@@ -1,5 +1,5 @@
 import { beforeEach, describe, expect, it } from "vitest";
-import { type Env, adminReviewFlags, adminReviewSet, adminSetQuestionStatus, answer, countPlaying, reportQuestion, sponsorClick, getQuestion, getResult, resetCaches, runCron, setPlayerState, startGame } from "../src/engine";
+import { type Env, adminReviewFlags, adminReviewSet, adminSetQuestionStatus, answer, countPlaying, reportQuestion, sponsorClick, getQuestion, getResult, headToHead, resetCaches, runCron, setPlayerState, startGame } from "../src/engine";
 import { RULES } from "../src/logic";
 import { unseal } from "../src/seal";
 import { D1Shim, KVShim, memGuard, seeded } from "./d1-shim";
@@ -275,6 +275,36 @@ describe("stats job: totals once a minute, retire rule, leaderboard, cleanup", (
     expect(board.unranked.find((r: any) => r.state === "TN")?.games).toBe(1);
     await runCron(env, T0 + 260_000);
     expect((env.DB.db.prepare("SELECT games FROM state_stats WHERE state = 'KA'").get() as any).games).toBe(1);
+  });
+
+  it("keeps an all-time head-to-head per pair of states, this duel included before the job runs", async () => {
+    // duel 1: TN beats KA
+    const o = await start(env, await join(env, "KA", 1), T0, opener());
+    const od = await playAll(env, o, [true, true, true, false, false]);
+    const c = await start(env, await join(env, "TN", 1), T0 + 60_000, challenger());
+    const cd = await playAll(env, c, [true, true, true, true, false]);
+    // before the stats job: both sides already see the duel they just played
+    expect(await headToHead(env, cd.finalToken, T0 + 70_000)).toEqual({ me: "TN", opp: "KA", wins: 1, losses: 0, draws: 0, total: 1 });
+    expect(await headToHead(env, od.finalToken, T0 + 70_000)).toEqual({ me: "KA", opp: "TN", wins: 0, losses: 1, draws: 0, total: 1 });
+    await runCron(env, T0 + 200_000);
+    await runCron(env, T0 + 260_000); // a second run doesn't count it again
+    expect(env.DB.db.prepare("SELECT * FROM state_h2h").all()).toEqual([{ a: "KA", b: "TN", a_wins: 0, b_wins: 1, draws: 0 }]);
+    // after the job: the same numbers, not doubled
+    expect(await headToHead(env, cd.finalToken, T0 + 270_000)).toEqual({ me: "TN", opp: "KA", wins: 1, losses: 0, draws: 0, total: 1 });
+    // a game still in play has no head-to-head yet
+    const o2 = await start(env, await join(env, "KA", 2), T0 + 300_000, opener());
+    expect(await headToHead(env, o2.token, T0 + 300_000)).toBeNull();
+  });
+
+  it("the stats still save when the head-to-head table is missing", async () => {
+    env.DB.db.exec("DROP TABLE state_h2h");
+    const o = await start(env, await join(env, "KA", 1), T0, opener());
+    await playAll(env, o, [true, true, true, false, false]);
+    const c = await start(env, await join(env, "TN", 1), T0 + 60_000, challenger());
+    const cd = await playAll(env, c, [true, true, true, true, false]);
+    await runCron(env, T0 + 200_000);
+    expect((env.DB.db.prepare("SELECT duels FROM state_stats WHERE state = 'TN'").get() as any).duels).toBe(1);
+    expect(await headToHead(env, cd.finalToken, T0 + 210_000)).toBeNull();
   });
 
   it("counts games per sponsor per day, once", async () => {

@@ -29,6 +29,7 @@ minute; question stats are written once per set of 10 games.
 | `public/sponsors/` | Sponsor logo files |
 | `public/` | The site: home, state picker, duel, result, share card, leaderboard, about, privacy, and `review.html` for checking questions |
 | `migrations/0001_init.sql` | D1 schema |
+| `migrations/0002_state_h2h.sql` | state head-to-head table |
 | `questions/bank.jsonl` | 21,913 live questions (passed automated checks and a second check; 2025-26 facts confirmed online, with the source in a `src` field). Questions taken out stay in the file marked `removed` |
 | `questions/held-for-review.jsonl` | 123 questions held back, each with the reason (2 more new ones in `questions/fresh/new-held.jsonl`) |
 | `seed/*.sql` | The bank as SQL for D1 (built by `npm run questions:sql`) |
@@ -86,6 +87,20 @@ Tests: `npm test` (40 tests) and `npm run typecheck`.
 11. Billing guardrails: stay on the free plan at launch (it stops at 100,000 requests a day
     instead of charging). Before you move to the $5 paid plan, set usage notifications under
     Account > Notifications.
+
+### Updating the live site
+
+When a change adds a file in `migrations/`, apply it before or with the deploy. It only adds what is
+new and skips what is already there:
+
+```
+npx wrangler d1 migrations apply smartest-state --remote
+npx wrangler deploy
+```
+
+`0002_state_h2h.sql` (21 Dec) adds the state head-to-head table. If the code goes out before the
+migration, games and rankings carry on as normal; the head-to-head card just stays hidden, and duels
+played in that gap are not in the head-to-head.
 
 ## Your domain: smarteststate.in
 
@@ -221,6 +236,15 @@ counted.
 - Totals: the stats job runs every minute and counts games that finished up to 5 seconds before it
   runs, so the leaderboard lags by about a minute.
 
+### State head-to-head
+
+After a duel the result reads state against state ("Karnataka beat Tamil Nadu 4–3"), with a card for
+the two states' all-time record: wins, draws, a bar in both colours and who leads. The record lives in
+`state_h2h`, one row per pair of states, which the minute job adds to, so it costs no extra writes per
+game. The card counts the duel you just played even before the job has added it. Games flagged for
+too many very fast answers don't count, the same as for the rankings. The X post and the share image
+get an "All time" line once the two states have met more than once.
+
 ## Check questions yourself
 
 A page for answering a random mix from the bank yourself, flagging bad questions and seeing your
@@ -262,4 +286,3 @@ retires questions automatically once 50+ players have answered them (above 95% o
 
 More maths: `node scripts/gen-maths.mjs 5000 more-maths.jsonl 7` (a different seed gives
 different questions; drop duplicates with the checker).
-# smartest-state

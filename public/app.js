@@ -215,7 +215,7 @@ function boardSection() {
     const ranked = b.ranked.length
       ? h('ol', { class: 'rows' }, b.ranked.map((r) => h('li', { class: 'row' + (r.state === mine ? ' mine' : '') },
         h('span', { class: 'rank' }, r.rank), chip(r.state),
-        h('div', { class: 'nm' }, h('b', null, name(r.state)), h('small', null, `${fmtN(r.games)} games`)),
+        h('div', { class: 'nm' }, h('b', null, name(r.state)), h('small', null, `${fmtN(r.games)} ${r.games === 1 ? 'game' : 'games'}`)),
         h('div', { class: 'pc' }, h('b', null, Number(r.pct).toFixed(1) + '%'), r.duelPct != null && h('small', null, `duels won ${Math.round(r.duelPct)}%`)))))
       : h('p', { class: 'empty' }, 'No state has reached 100 games yet. Every game you play moves yours closer.');
     const un = b.unranked.length ? [h('h3', { class: 'sub' }, 'Not ranked yet'),
@@ -224,7 +224,7 @@ function boardSection() {
         h('div', { class: 'nm' }, h('b', null, name(r.state)),
           h('div', { class: 'prog', role: 'progressbar', 'aria-valuemin': 0, 'aria-valuemax': min, 'aria-valuenow': r.games },
             h('i', { style: `width:${Math.min(100, (100 * r.games) / min)}%` }))),
-        h('span', { class: 'cnt' }, `${fmtN(r.games)} games`))))] : null;
+        h('span', { class: 'cnt' }, `${fmtN(r.games)} ${r.games === 1 ? 'game' : 'games'}`))))] : null;
     body.replaceChildren(ranked, ...(un || []));
     tot.replaceChildren(...[
       b.totals && h('span', { class: 'tg' }, h('b', null, fmtN(b.totals.games)), ' games played'),
@@ -593,6 +593,42 @@ function outcomeLine(r) {
   return `You scored ${r.you}/5`;
 }
 
+// the result told state against state: "Karnataka beat Tamil Nadu 4–3"
+function stateLine(me, r) {
+  const m = name(me), o = name(r.oppState);
+  if (r.outcome === 'win') return `${m} beat ${o} ${r.you}–${r.opp}`;
+  if (r.outcome === 'loss') return `${o} beat ${m} ${r.opp}–${r.you}`;
+  return `${m} and ${o} tied ${r.you}–${r.opp}`;
+}
+function forLine(me, r) {
+  if (r.outcome === 'win') return `You won it for ${name(me)}`;
+  if (r.outcome === 'loss') return `Your opponent won it for ${name(r.oppState)}`;
+  return 'Same score, same time';
+}
+// all-time record between the two states (this duel included), from /api/h2h
+function h2hCard(H, won) {
+  if (!H || !BY[H.me] || !BY[H.opp] || !H.total) return null;
+  const me = BY[H.me], op = BY[H.opp];
+  const pc = (n) => Math.round((n / H.total) * 100);
+  const side = (s, n, right) => h('div', { class: 'h2h-s' + (right ? ' r' : '') }, chip(s.code, ''),
+    h('div', null, h('b', null, fmtN(n)), h('small', null, `wins · ${pc(n)}%`)));
+  const gap = H.wins - H.losses;
+  let line;
+  if (H.total === 1) line = `First ever ${me.name} vs ${op.name} duel`;
+  else if (gap === 0) line = 'The rivalry is level';
+  else {
+    const lead = gap > 0 ? me.name : op.name;
+    const still = (gap > 0 && !won) || (gap < 0 && won);
+    line = [gap > 0 && won ? h('span', { class: 'up', 'aria-hidden': 'true' }, '▲ ') : '', `${lead} ${still ? 'still ' : ''}leads the rivalry by ${fmtN(Math.abs(gap))}`];
+  }
+  const seg = (n, color) => (n ? h('i', { style: `width:${(n / H.total) * 100}%;background:${color}` }) : '');
+  return h('div', { class: 'h2h' },
+    h('div', { class: 'h2h-t' }, h('span', null, `${me.name} vs ${op.name} · all time`), h('span', null, `${fmtN(H.total)} ${H.total === 1 ? 'duel' : 'duels'}`)),
+    h('div', { class: 'h2h-row' }, side(me, H.wins, false), h('div', { class: 'h2h-d' }, h('b', null, fmtN(H.draws)), 'draws'), side(op, H.losses, true)),
+    h('div', { class: 'h2h-bar', 'aria-hidden': 'true' }, seg(H.wins, me.color), seg(H.draws, '#5A6B85'), seg(H.losses, op.color)),
+    h('p', { class: 'h2h-l' }, ...[].concat(line)));
+}
+
 function finish(G, final) {
   const games = num('sq_games') + 1;
   store.set('sq_games', games);
@@ -608,6 +644,7 @@ function renderResult(G, games) {
   const run = RUN;
   const head = h('div');
   const sub = h('p', { class: 'sub2', 'aria-live': 'polite' });
+  const h2hBox = h('div');
   const shareBtn = h('button', { class: 'btn', type: 'button', onclick: () => doShare(G) }, 'Share');
   // X is where most players come from, so it gets its own button on every device
   const xBtn = h('a', { class: 'btn primary xbtn', target: '_blank', rel: 'noopener' }, h('span', { class: 'xlogo', 'aria-hidden': 'true' }, '𝕏'), 'Post on X');
@@ -618,8 +655,19 @@ function renderResult(G, games) {
       h('div', { class: 'big' }, chip(G.me, 'lg'),
         h('span', { class: 'n' }, duelDone ? `${r.you}–${r.opp}` : `${r.you}/5`),
         chip(duelDone ? r.oppState : null, 'lg')),
-      h('div', { class: 'out' + (r.outcome === 'win' ? ' win' : '') }, duelDone ? outcomeLine(r) : `You scored ${r.you}/5`),
+      h('div', { class: 'out' + (duelDone ? ' st' : '') + (r.outcome === 'win' ? ' win' : '') }, duelDone ? stateLine(G.me, r) : `You scored ${r.you}/5`),
+      duelDone ? h('div', { class: 'you' }, forLine(G.me, r)) : '',
       timesLine(r, duelDone) || '');
+    h2hBox.replaceChildren(h2hCard(G.h2h, r.outcome === 'win') || '');
+    // the head-to-head comes once, when the duel is decided; it then goes into the card, X post and image
+    if (duelDone && G.h2h === undefined) {
+      G.h2h = null;
+      api('/h2h' + G.q).then((x) => {
+        if (run !== RUN || !x.ok || !x.data || x.data.opp !== r.oppState) return;
+        G.h2h = x.data;
+        paint();
+      });
+    }
     if (duelDone && r.you === r.opp && r.outcome !== 'draw') sub.textContent = 'Same score, so the faster time on right answers won.';
     xBtn.href = xIntent(shareText(G));
     G.file = null;
@@ -630,7 +678,7 @@ function renderResult(G, games) {
   const chai = games >= 10 && !!tipUrl() && !store.get('sq_chai');
   if (chai) store.set('sq_chai', '1');
   app.replaceChildren(h('div', { class: 'res' },
-    head, sub,
+    head, sub, h2hBox,
     h('div', { class: 'actions' }, xBtn, shareBtn,
       h('button', { class: 'btn', type: 'button', onclick: () => { reset(); startGame(); } }, 'Next match'),
       h('a', { class: 'btn', href: '#/' }, 'Home')),
@@ -730,7 +778,9 @@ function shareText(G) {
   if (r.resolved && BY[r.oppState] && r.outcome) {
     const o = BY[r.oppState];
     const v = r.outcome === 'win' ? 'beat' : r.outcome === 'loss' ? 'lost to' : 'tied with';
-    return `${m.sq} ${m.name} ${v} ${o.sq} ${o.name} ${r.you}–${r.opp} at general knowledge. Which state knows India best? #SmartestState`;
+    const H = G.h2h && G.h2h.opp === r.oppState && G.h2h.total > 1 ? G.h2h : null;
+    const all = H ? ` All time: ${m.name} ${fmtN(H.wins)}, ${o.name} ${fmtN(H.losses)}${H.draws ? `, ${fmtN(H.draws)} draws` : ''}.` : '';
+    return `${m.sq} ${m.name} ${v} ${o.sq} ${o.name} ${r.you}–${r.opp} at general knowledge.${all} Which state knows India best? #SmartestState`;
   }
   return `${m.sq} ${m.name} scored ${r.you}/5 at general knowledge. Which state knows India best? #SmartestState`;
 }
@@ -784,9 +834,10 @@ function makeImage(G) {
       if (duelDone) {
         block(G.me, 290); block(r.oppState, 790);
         x.font = `800 48px ${FF}`; x.fillStyle = '#A9B4C6'; x.fillText('vs', 540, 425);
-        x.font = `900 150px ${FF}`; x.fillStyle = '#FFB703'; x.fillText(`${r.you} – ${r.opp}`, 540, 840);
-        const v = r.outcome === 'win' ? 'beat' : r.outcome === 'loss' ? 'lost to' : 'tied with';
-        fitText(x, `${BY[G.me].name} ${v} ${BY[r.oppState].name}`, 540, 920, 960, 42, 600, '#A9B4C6');
+        const H = G.h2h && G.h2h.opp === r.oppState && G.h2h.total > 1 ? G.h2h : null;
+        x.font = `900 150px ${FF}`; x.fillStyle = '#FFB703'; x.fillText(`${r.you} – ${r.opp}`, 540, H ? 810 : 840);
+        fitText(x, stateLine(G.me, r).replace(/ \d+–\d+$/, ''), 540, H ? 878 : 920, 960, 42, 600, '#A9B4C6');
+        if (H) fitText(x, `All time: ${BY[G.me].name} ${fmtN(H.wins)} – ${fmtN(H.losses)} ${BY[r.oppState].name}`, 540, 940, 960, 38, 700, '#F4F1EA');
       } else {
         block(G.me, 540);
         x.font = `900 150px ${FF}`; x.fillStyle = '#FFB703'; x.fillText(`${r.you}/5`, 540, 840);

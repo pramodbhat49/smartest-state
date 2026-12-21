@@ -13,6 +13,7 @@ import {
   answer,
   getQuestion,
   getResult,
+  headToHead,
   leaderboard,
   randomId,
   reportQuestion,
@@ -280,6 +281,11 @@ async function api(req: Request, env: Env, url: URL): Promise<Response> {
     const b = await body<{ t: string; step: number; choice: number }>(req);
     const choice = Number.isInteger(b.choice) ? b.choice : -1;
     return json(await answer(env, String(b.t ?? ""), Number(b.step), choice));
+  }
+
+  // all-time record between the two states of a finished duel
+  if (path === "/h2h" && req.method === "GET") {
+    return json(await headToHead(env, url.searchParams.get("t") ?? ""));
   }
 
   if (path === "/result" && req.method === "GET") {

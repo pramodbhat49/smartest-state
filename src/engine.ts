@@ -522,6 +522,55 @@ export async function getResult(env: Env, token: string, now = Date.now()): Prom
   return { status: "resolved", you, oppState: first.s, opp: ft.correct, outcome, challengers: done.length, beatYou, youMs: tally(mine, g.y).correctMs, oppMs: ft.correctMs };
 }
 
+// ---------- state head-to-head ----------
+
+export interface HeadToHead {
+  me: string; // your state
+  opp: string;
+  wins: number; // your state's all-time wins over opp
+  losses: number;
+  draws: number;
+  total: number;
+}
+
+/** The all-time record between your state and the state you just played, this duel included
+ * (the stats job adds duels within about a minute, so a duel it hasn't counted yet is added here). */
+export async function headToHead(env: Env, token: string, now = Date.now()): Promise<HeadToHead | null> {
+  const g = await open(env, token);
+  if (g.k < RULES.questionsPerSet) return null;
+  const row = await env.DB.prepare("SELECT entries FROM sets WHERE id = ?").bind(g.s).first<{ entries: string }>();
+  const entries = row ? (JSON.parse(row.entries) as Entry[]) : [];
+  // the duel this player saw: a challenger's own game, or an opener's first finished challenger
+  let duel: Entry | undefined;
+  if (g.r === "c") duel = entries.find((x) => x.e === g.e && x.st === "d");
+  else duel = entries.filter((x) => x.o === g.e && x.st === "d").sort((p, q) => (p.f ?? 0) - (q.f ?? 0))[0];
+  const opp = g.r === "c" ? g.o?.s : duel?.s;
+  if (!opp || opp === g.st) return null;
+  const [a, b] = g.st < opp ? [g.st, opp] : [opp, g.st];
+  let rec: { a_wins: number; b_wins: number; draws: number } | null;
+  let cursor = 0;
+  try {
+    const [r1, r2] = await env.DB.batch([
+      env.DB.prepare("SELECT a_wins, b_wins, draws FROM state_h2h WHERE a = ? AND b = ?").bind(a, b),
+      env.DB.prepare("SELECT v FROM meta WHERE k = 'cursor'"),
+    ]);
+    rec = (r1.results[0] as { a_wins: number; b_wins: number; draws: number } | undefined) ?? null;
+    cursor = Number((r2.results[0] as { v: string } | undefined)?.v ?? 0);
+  } catch {
+    return null; // table not there yet
+  }
+  const h: H2H = new Map([[`${a}|${b}`, { a, b, aw: rec?.a_wins ?? 0, bw: rec?.b_wins ?? 0, d: rec?.draws ?? 0 }]]);
+  // add this duel if the stats job hasn't counted it yet (same rules as the job: no fast-flagged games)
+  if (duel && duel.r === "c" && duel.x && duel.os && (duel.f ?? 0) > cursor && (duel.ff ?? 0) < RULES.fastFlagLimit) {
+    addPair(h, duel.s, duel.os, duel.x);
+  }
+  const r = h.get(`${a}|${b}`)!;
+  const mineA = g.st === a;
+  const wins = mineA ? r.aw : r.bw;
+  const losses = mineA ? r.bw : r.aw;
+  return { me: g.st, opp, wins, losses, draws: r.d, total: wins + losses + r.d };
+}
+
 // ---------- sponsor clicks ----------
 
 /** A Visit tap on the sponsor of a finished game; counted once per game, one row write. */
@@ -554,7 +603,20 @@ const LAG_MS = 5_000; // games that finish in the last 5 s are counted next minu
 
 type Totals = Map<string, StateStat>;
 
-function addGame(st: Totals, en: Entry) {
+type H2H = Map<string, { a: string; b: string; aw: number; bw: number; d: number }>;
+/** One duel into the pair's all-time record (a < b). win/loss/draw is from state s's side. */
+function addPair(h: H2H, s: string, o: string, x: Outcome) {
+  if (s === o) return;
+  const [a, b] = s < o ? [s, o] : [o, s];
+  const k = `${a}|${b}`;
+  const r = h.get(k) ?? { a, b, aw: 0, bw: 0, d: 0 };
+  if (x === "draw") r.d++;
+  else if ((x === "win") === (s === a)) r.aw++;
+  else r.bw++;
+  h.set(k, r);
+}
+
+function addGame(st: Totals, en: Entry, h2h?: H2H) {
   const get = (code: string) => {
     let s = st.get(code);
     if (!s) st.set(code, (s = { state: code, games: 0, answers: 0, correct: 0, duels: 0, duel_wins: 0, duel_draws: 0 }));
@@ -568,6 +630,7 @@ function addGame(st: Totals, en: Entry) {
     const o = get(en.os);
     s.duels++;
     o.duels++;
+    if (h2h) addPair(h2h, en.s, en.os, en.x);
     if (en.x === "win") s.duel_wins++;
     else if (en.x === "loss") o.duel_wins++;
     else {
@@ -617,6 +680,7 @@ export async function runCron(env: Env, now = Date.now()) {
   const totals: Totals = new Map();
   const qs = new Map<number, { shown: number; correct: number }>();
   const spons = new Map<string, number>(); // "day|sponsor" -> finished games
+  const h2h: H2H = new Map(); // "A|B" -> duels between the two states this run
 
   // sets with a game finished since the last run (finished games move updated_at)
   const touched = await env.DB.batch<SetRow>(
@@ -630,7 +694,7 @@ export async function runCron(env: Env, now = Date.now()) {
     const entries = JSON.parse(r.entries) as Entry[];
     const done = entries.filter((en) => en.st === "d");
     for (const en of done) {
-      if ((en.f ?? 0) > from && (en.f ?? 0) <= to && (en.ff ?? 0) < RULES.fastFlagLimit) addGame(totals, en);
+      if ((en.f ?? 0) > from && (en.f ?? 0) <= to && (en.ff ?? 0) < RULES.fastFlagLimit) addGame(totals, en, h2h);
       if (en.sp && (en.f ?? 0) > from && (en.f ?? 0) <= to) {
         const key = `${istDay(en.f!)}|${en.sp}`;
         spons.set(key, (spons.get(key) ?? 0) + 1);
@@ -683,6 +747,20 @@ export async function runCron(env: Env, now = Date.now()) {
   }
   stmts.push(env.DB.prepare("INSERT INTO meta (k, v) VALUES ('cursor', ?) ON CONFLICT(k) DO UPDATE SET v = excluded.v").bind(String(Math.max(from, to))));
   await env.DB.batch(stmts);
+
+  // head-to-head rows, in their own batch so a missing table (migration 0002 not applied yet)
+  // never stops the main stats; those duels are then simply not in the head-to-head
+  if (h2h.size) {
+    try {
+      await env.DB.batch([...h2h.values()].map((r) =>
+        env.DB.prepare(
+          `INSERT INTO state_h2h (a, b, a_wins, b_wins, draws) VALUES (?, ?, ?, ?, ?)
+           ON CONFLICT(a, b) DO UPDATE SET a_wins = a_wins + excluded.a_wins, b_wins = b_wins + excluded.b_wins, draws = draws + excluded.draws`,
+        ).bind(r.a, r.b, r.aw, r.bw, r.d)));
+    } catch (e) {
+      console.log("state_h2h not written:", String(e));
+    }
+  }
 
   // retire rule on the questions touched this run
   const ids = [...qs.keys()];

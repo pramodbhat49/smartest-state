@@ -41,7 +41,9 @@ export class D1Shim {
   db: DatabaseSync;
   constructor() {
     this.db = new DatabaseSync(":memory:");
-    this.db.exec(readFileSync(new URL("../migrations/0001_init.sql", import.meta.url), "utf8"));
+    for (const f of ["0001_init.sql", "0002_state_h2h.sql"]) {
+      this.db.exec(readFileSync(new URL(`../migrations/${f}`, import.meta.url), "utf8"));
+    }
   }
   prepare(sql: string) {
     return new Stmt(this.db, sql);
