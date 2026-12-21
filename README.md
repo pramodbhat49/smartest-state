@@ -262,3 +262,4 @@ retires questions automatically once 50+ players have answered them (above 95% o
 
 More maths: `node scripts/gen-maths.mjs 5000 more-maths.jsonl 7` (a different seed gives
 different questions; drop duplicates with the checker).
+# smartest-state
