@@ -16,7 +16,7 @@ export const RULES = {
   minStartGapMs: 8_000, // one game start per device every 8 seconds
   openerRate: 0.1, // about 1 in 10 games opens a fresh set
   candidateSets: 40, // open sets read per challenger lookup
-  minGamesToRank: 100, // a state shows on the leaderboard after this many games
+  minGamesToRank: 50, // a state shows on the leaderboard after this many games
   retireMinShown: 50, // a question is judged only after this many answers
   retireHigh: 0.95, // retire if more than 95% get it right
   retireLow: 0.4, // retire if fewer than 40% get it right
@@ -214,7 +214,7 @@ export interface BoardRow {
 
 /**
  * Leaderboard: states ranked by share of correct answers, like Smartest Country.
- * A state is ranked once it has 100 games; below that it shows as "not ranked yet".
+ * A state is ranked once it has 50 games; below that it shows as "not ranked yet".
  */
 export function buildBoard(stats: StateStat[]): { ranked: BoardRow[]; unranked: BoardRow[] } {
   const rows: BoardRow[] = stats.map((s) => ({

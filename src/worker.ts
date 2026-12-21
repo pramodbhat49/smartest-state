@@ -216,7 +216,8 @@ async function api(req: Request, env: Env, url: URL): Promise<Response> {
   if (path === "/leaderboard" && req.method === "GET") {
     // one database read a minute per data centre: the response is kept in Cloudflare's cache
     const cache = (globalThis as unknown as { caches?: { default: Cache } }).caches?.default;
-    const key = new Request(`${url.origin}/api/leaderboard`);
+    // the key changes every 30 s, so a copy that some data centre failed to expire can never be served
+    const key = new Request(`${url.origin}/api/leaderboard?b=${Math.floor(Date.now() / 30_000)}`);
     // Cloudflare keeps it 30 s (one database read per 30 s per data centre); the browser keeps
     // nothing, so a refresh always shows the newest copy
     const toBrowser = (r: Response) => new Response(r.body, { status: 200, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" } });

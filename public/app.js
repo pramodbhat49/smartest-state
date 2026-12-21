@@ -1,5 +1,9 @@
 'use strict';
 (() => {
+// this site has never used a service worker; remove any left in this browser by an earlier site on
+// the domain, since one could keep serving old answers
+try { if (navigator.serviceWorker && navigator.serviceWorker.getRegistrations) navigator.serviceWorker.getRegistrations().then((rs) => rs.forEach((r) => r.unregister())).catch(() => {}); } catch (e) { /* ignore */ }
+
 // ---------- data ----------
 const RAW = 'AP|Andhra Pradesh|E69999|🟥,AR|Arunachal Pradesh|C91DA6|🟪,AS|Assam|3EAA09|🟩,BR|Bihar|EFCF8F|🟨,CG|Chhattisgarh|818F24|🟨,GA|Goa|00A6A6|🟦,GJ|Gujarat|7E98CE|🟦,HR|Haryana|25F425|🟩,HP|Himachal Pradesh|55F6F6|🟦,JH|Jharkhand|816131|🟫,KA|Karnataka|D62839|🟥,KL|Kerala|2FA05A|🟩,MP|Madhya Pradesh|96F655|🟩,MH|Maharashtra|A63F62|🟥,MN|Manipur|8525F4|🟪,ML|Meghalaya|A3DCB6|🟩,MZ|Mizoram|DCA3D0|🟪,NL|Nagaland|DA500B|🟫,OD|Odisha|A64D3F|🟫,PB|Punjab|D8F425|🟨,RJ|Rajasthan|FF5DA2|🟪,SK|Sikkim|318161|🟩,TN|Tamil Nadu|F7C600|🟨,TG|Telangana|DC8FEF|🟪,TR|Tripura|F425F4|🟪,UP|Uttar Pradesh|8F8FEF|🟦,UK|Uttarakhand|25F485|🟩,WB|West Bengal|7B2FBE|🟪,AN|Andaman and Nicobar Islands|316C81|🟦,CH|Chandigarh|CBF986|🟩,DH|Dadra and Nagar Haveli and Daman and Diu|AA7409|🟫,DL|Delhi|1F6FEB|🟦,JK|Jammu and Kashmir|F4F4F4|⬜,LA|Ladakh|86DAF9|🟦,LD|Lakshadweep|25F4CA|🟦,PY|Puducherry|F68B55|🟧';
 const STATES = RAW.split(',').map((x) => { const [code, name, c, sq] = x.split('|'); return { code, name, color: '#' + c, sq }; });
@@ -92,7 +96,8 @@ function reset() {
 
 // ---------- API ----------
 async function api(path, body) {
-  const opt = { method: body ? 'POST' : 'GET', credentials: 'same-origin', headers: { 'x-device': device(), 'x-session': store.get('sq_session') || '' } };
+  // cache: 'no-store': answers here are always live, so the browser never reuses an old copy
+  const opt = { method: body ? 'POST' : 'GET', cache: 'no-store', credentials: 'same-origin', headers: { 'x-device': device(), 'x-session': store.get('sq_session') || '' } };
   if (body) { opt.headers['content-type'] = 'application/json'; opt.body = JSON.stringify(body); }
   let r;
   try { r = await fetch('/api' + path, opt); } catch (e) { return { ok: false, status: 0, data: { error: 'network' } }; }
@@ -194,7 +199,7 @@ function footer() {
 let BOARD = null, boardAt = 0;
 async function getBoard() {
   if (BOARD && Date.now() - boardAt < 15000) return BOARD; // moving between screens; a page reload always fetches
-  const r = await api('/leaderboard');
+  const r = await api('/leaderboard?t=' + Date.now()); // unique address: nothing between here and the server can hand back an old copy
   if (r.ok && r.data && Array.isArray(r.data.ranked)) { BOARD = r.data; boardAt = Date.now(); }
   return BOARD;
 }
@@ -205,19 +210,19 @@ function boardSection() {
   const sec = h('section', { class: 'board', id: 'ranking' },
     h('h2', null, 'State ranking'),
     tot,
-    h('p', { class: 'note' }, 'Ranked by share of correct answers. A state appears after 100 games.'),
+    h('p', { class: 'note' }, 'Ranked by share of correct answers. A state appears after 50 games.'),
     body);
   const run = RUN;
   getBoard().then((b) => {
     if (run !== RUN) return;
     if (!b) { body.replaceChildren(h('p', { class: 'empty' }, 'The ranking could not load. Pull to refresh in a moment.')); return; }
-    const mine = myState(), min = b.minGames || 100;
+    const mine = myState(), min = b.minGames || 50;
     const ranked = b.ranked.length
       ? h('ol', { class: 'rows' }, b.ranked.map((r) => h('li', { class: 'row' + (r.state === mine ? ' mine' : '') },
         h('span', { class: 'rank' }, r.rank), chip(r.state),
         h('div', { class: 'nm' }, h('b', null, name(r.state)), h('small', null, `${fmtN(r.games)} ${r.games === 1 ? 'game' : 'games'}`)),
         h('div', { class: 'pc' }, h('b', null, Number(r.pct).toFixed(1) + '%'), r.duelPct != null && h('small', null, `duels won ${Math.round(r.duelPct)}%`)))))
-      : h('p', { class: 'empty' }, 'No state has reached 100 games yet. Every game you play moves yours closer.');
+      : h('p', { class: 'empty' }, `No state has reached ${min} games yet. Every game you play moves yours closer.`);
     const un = b.unranked.length ? [h('h3', { class: 'sub' }, 'Not ranked yet'),
       h('ul', { class: 'rows' }, b.unranked.map((r) => h('li', { class: 'row ur' + (r.state === mine ? ' mine' : '') },
         chip(r.state),

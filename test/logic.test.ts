@@ -121,8 +121,8 @@ describe("leaderboard", () => {
   const s = (state: string, games: number, correct: number, duels = 0, wins = 0) => ({
     state, games, answers: games * 5, correct, duels, duel_wins: wins, duel_draws: 0,
   });
-  it("ranks by share of correct answers and only shows states with 100+ games", () => {
-    const b = buildBoard([s("KA", 120, 480), s("TN", 200, 820), s("BR", 99, 495), s("UP", 100, 400)]);
+  it("ranks by share of correct answers and only shows states with 50+ games", () => {
+    const b = buildBoard([s("KA", 120, 480), s("TN", 200, 820), s("BR", 49, 245), s("UP", 50, 200)]);
     expect(b.ranked.map((r) => [r.state, r.pct, r.rank])).toEqual([
       ["TN", 82, 1],
       ["KA", 80, 2],

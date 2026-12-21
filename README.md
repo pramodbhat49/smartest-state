@@ -2,7 +2,7 @@
 
 A 1-vs-1 quiz between Indian states: 5 questions, 12 seconds each, against a real player from
 another state. Players are anonymous; only states are shown. States are ranked by their share of
-correct answers once they have 100 games.
+correct answers once they have 50 games.
 
 Runs entirely on Cloudflare: one Worker serves the site from `public/` and the game API under
 `/api/*`, with D1 (SQLite) for questions, sets and totals, KV for the kill switch and sponsors,
@@ -232,7 +232,7 @@ counted.
 - Reveal: as soon as both have answered, or at 12 seconds.
 - Duel winner: more correct answers; on a tie, less total time on the correct ones (a gap under
   0.05 s is a draw). The result screen shows both: "You 4/5 · 23.4 s, Bihar 4/5 · 27.1 s".
-- State ranking: share of correct answers, shown from 100 games; duel win % beside it.
+- State ranking: share of correct answers, shown from 50 games; duel win % beside it.
 - Fair play: the answer key never reaches the phone readable (it is sealed in the token); a resent
   answer for the same question is refused (checked in Cloudflare's cache, per data centre); the
   server keeps the clock (12 s + 1.5 s network grace); one game start per device every 8 seconds;
