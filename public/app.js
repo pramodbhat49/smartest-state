@@ -207,9 +207,11 @@ async function getBoard() {
 function boardSection() {
   const body = h('div', null, h('p', { class: 'muted small' }, 'Loading ranking…'));
   const tot = h('div', { class: 'totals' });
+  const shareBox = h('div');
   const sec = h('section', { class: 'board', id: 'ranking' },
     h('h2', null, 'State ranking'),
     tot,
+    shareBox,
     h('p', { class: 'note' }, 'Ranked by share of correct answers. A state appears after 50 games.'),
     body);
   const run = RUN;
@@ -231,6 +233,7 @@ function boardSection() {
             h('i', { style: `width:${Math.min(100, (100 * r.games) / min)}%` }))),
         h('span', { class: 'cnt' }, `${fmtN(r.games)} ${r.games === 1 ? 'game' : 'games'}`))))] : null;
     body.replaceChildren(ranked, ...(un || []));
+    shareBox.replaceChildren(h('p', { class: 'share-lead' }, 'Share the ranking so more states join in:'), shareRow(() => SHARE_TEXT, homeUrl));
     tot.replaceChildren(...[
       b.totals && h('span', { class: 'tg' }, h('b', null, fmtN(b.totals.games)), ' games played'),
       b.playingNow != null && h('span', { class: 'live' }, h('i', { 'aria-hidden': 'true' }), h('b', null, fmtN(b.playingNow)), ' playing now'),
@@ -263,7 +266,8 @@ function renderHome(boardOnly) {
         h('h1', null, 'Which state in India is smartest?'),
         h('p', null, 'Take on a stranger from another state: 5 questions, 12 seconds each. Every right answer counts for your state.'),
         h('a', { class: 'btn primary big', href: '#/play' }, 'Play now'),
-        whereLine()),
+        whereLine(),
+        inviteCard()),
       sponsorCard(sponsorNow()),
       slotsLine(),
     ],
@@ -791,7 +795,7 @@ function shareText(G) {
 }
 // share links point at the real domain (SITE_URL), even when testing on localhost or workers.dev
 const siteBase = () => (CFG.siteUrl && /^https:\/\/[a-z0-9.-]+$/i.test(CFG.siteUrl) ? CFG.siteUrl : location.origin);
-const shareUrl = () => siteBase() + '/?s=' + (myState() || '');
+const shareUrl = () => { const st = myState() || guessState(); return siteBase() + (st ? '/?s=' + st : '/'); };
 
 function rr(x, X, Y, W, H, R) {
   x.beginPath(); x.moveTo(X + R, Y); x.arcTo(X + W, Y, X + W, Y + H, R); x.arcTo(X + W, Y + H, X, Y + H, R);
@@ -874,8 +878,44 @@ async function doShare(G) {
 }
 
 // X's post composer with the result line, #SmartestState and the link (opens the X app on phones)
-function xIntent(text) {
-  return 'https://twitter.com/intent/tweet?text=' + encodeURIComponent(text) + '&url=' + encodeURIComponent(shareUrl());
+function xIntent(text, url) {
+  return 'https://twitter.com/intent/tweet?text=' + encodeURIComponent(text) + '&url=' + encodeURIComponent(url || shareUrl());
+}
+// share buttons: WhatsApp (groups), X, and Copy link
+function shareRow(getText, getUrl) {
+  const wa = h('a', { class: 'btn sm', target: '_blank', rel: 'noopener', href: '#' }, 'WhatsApp');
+  const x = h('a', { class: 'btn sm xbtn', target: '_blank', rel: 'noopener', href: '#' }, h('span', { class: 'xlogo', 'aria-hidden': 'true' }, '𝕏'), 'Post');
+  const set = () => {
+    wa.href = 'https://wa.me/?text=' + encodeURIComponent(getText() + ' ' + getUrl());
+    x.href = xIntent(getText() + ' #SmartestState', getUrl());
+  };
+  set();
+  wa.addEventListener('click', set); x.addEventListener('click', set);
+  const copy = h('button', { class: 'btn sm', type: 'button' }, 'Copy link');
+  copy.addEventListener('click', async () => {
+    const t = getText() + ' ' + getUrl();
+    let ok = false;
+    try { await navigator.clipboard.writeText(t); ok = true; } catch (e) {
+      const ta = h('textarea', { style: 'position:fixed;opacity:0' }); ta.value = t; document.body.append(ta); ta.select();
+      try { ok = document.execCommand('copy'); } catch (e2) { ok = false; }
+      ta.remove();
+    }
+    copy.textContent = ok ? 'Copied' : 'Copy failed';
+    later(() => { copy.textContent = 'Copy link'; }, 2500);
+  });
+  const row = h('div', { class: 'share-row' }, wa, x, copy);
+  row.refresh = set;
+  return row;
+}
+// one plain ask for every group, whatever states are in it (no rank, no state pride)
+const SHARE_TEXT = 'Which state in India is smartest? Play a quick 5-question duel against someone from another state and help settle it.';
+const homeUrl = () => siteBase() + '/';
+// the home page's ask under Play now
+function inviteCard() {
+  return h('div', { class: 'invite' },
+    h('b', null, "Help us find India's smartest state."),
+    h('p', null, 'Share this in your groups so people from every state play. More players make the ranking fairer.'),
+    shareRow(() => SHARE_TEXT, homeUrl));
 }
 // the tip link (Topmate, Buy Me a Coffee or any https page) comes from TIP_URL in wrangler.toml
 const tipUrl = () => safeUrl(CFG.tipUrl);

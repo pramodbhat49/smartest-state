@@ -187,3 +187,21 @@ footer.foot a{padding:8px 0}
 .out.st{font-size:23px}
 .you{color:var(--mu);font-size:14px;margin-top:4px}
 .sub2:empty{display:none}
+
+/* share asks: under Play now, and on the ranking */
+.invite{margin:16px 0 0;padding:14px;border-radius:14px;background:var(--s1);border:1px solid var(--s2)}
+.invite b{display:block;font-size:16px}
+.invite p{margin:4px 0 0;color:var(--mu);font-size:14px}
+.share-row{display:flex;gap:8px;margin-top:10px}
+.share-row .btn{flex:1 1 0;min-width:0;padding:0 8px}
+.share-lead{margin:2px 0 0;color:var(--mu);font-size:14px}
+.board .share-row{margin:8px 0 12px}
+
+/* sponsor cards stand out: teal tint and border, filled Visit button, label kept */
+.sponsor,.spf{background:linear-gradient(135deg,rgba(46,196,182,.22),rgba(46,196,182,.06) 70%);border:1.5px solid rgba(46,196,182,.65);box-shadow:0 4px 18px rgba(46,196,182,.12)}
+.sponsor{color:var(--tx)}
+.sponsor .sp-tx small,.spf-top small{color:var(--te);opacity:1;font-weight:700}
+.sponsor .sp-tag{color:var(--mu)}
+.sp-go{background:var(--te);color:#0F1B2D;border-radius:10px;padding:9px 14px;text-decoration:none;font-weight:800}
+.spf-go{background:var(--te);border-color:var(--te);color:#0F1B2D;font-weight:800}
+.spl{color:var(--te)}
