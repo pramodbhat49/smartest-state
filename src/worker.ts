@@ -217,11 +217,14 @@ async function api(req: Request, env: Env, url: URL): Promise<Response> {
     // one database read a minute per data centre: the response is kept in Cloudflare's cache
     const cache = (globalThis as unknown as { caches?: { default: Cache } }).caches?.default;
     const key = new Request(`${url.origin}/api/leaderboard`);
+    // Cloudflare keeps it 30 s (one database read per 30 s per data centre); the browser keeps
+    // nothing, so a refresh always shows the newest copy
+    const toBrowser = (r: Response) => new Response(r.body, { status: 200, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store" } });
     const hit = cache ? await cache.match(key) : undefined;
-    if (hit) return hit;
-    const res = json(await leaderboard(env), 200, { "cache-control": "public, max-age=60" });
+    if (hit) return toBrowser(hit);
+    const res = json(await leaderboard(env), 200, { "cache-control": "public, max-age=30" });
     if (cache) await cache.put(key, res.clone());
-    return res;
+    return toBrowser(res);
   }
 
   // the state guessed from the request's location, and the one this device already has

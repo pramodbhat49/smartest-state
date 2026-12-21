@@ -193,7 +193,7 @@ function footer() {
 // ---------- home and ranking ----------
 let BOARD = null, boardAt = 0;
 async function getBoard() {
-  if (BOARD && Date.now() - boardAt < 60000) return BOARD;
+  if (BOARD && Date.now() - boardAt < 15000) return BOARD; // moving between screens; a page reload always fetches
   const r = await api('/leaderboard');
   if (r.ok && r.data && Array.isArray(r.data.ranked)) { BOARD = r.data; boardAt = Date.now(); }
   return BOARD;
@@ -255,7 +255,7 @@ function renderHome(boardOnly) {
       h('div', { class: 'cats', 'aria-label': 'Question categories' }, Object.values(CATS).map((c) => h('span', { class: 'cat' }, c))),
       s && h('div', { class: 'banner' }, chip(s, 'sm'), `${BY[s].name} needs you`),
       h('section', { class: 'hero' },
-        h('h1', null, 'Which state knows India best?'),
+        h('h1', null, 'Which state in India is smartest?'),
         h('p', null, 'Take on a stranger from another state: 5 questions, 12 seconds each. Every right answer counts for your state.'),
         h('a', { class: 'btn primary big', href: '#/play' }, 'Play now'),
         whereLine()),
@@ -780,9 +780,9 @@ function shareText(G) {
     const v = r.outcome === 'win' ? 'beat' : r.outcome === 'loss' ? 'lost to' : 'tied with';
     const H = G.h2h && G.h2h.opp === r.oppState && G.h2h.total > 1 ? G.h2h : null;
     const all = H ? ` All time: ${m.name} ${fmtN(H.wins)}, ${o.name} ${fmtN(H.losses)}${H.draws ? `, ${fmtN(H.draws)} draws` : ''}.` : '';
-    return `${m.sq} ${m.name} ${v} ${o.sq} ${o.name} ${r.you}–${r.opp} at general knowledge.${all} Which state knows India best? #SmartestState`;
+    return `${m.sq} ${m.name} ${v} ${o.sq} ${o.name} ${r.you}–${r.opp} at general knowledge.${all} Which state in India is smartest? #SmartestState`;
   }
-  return `${m.sq} ${m.name} scored ${r.you}/5 at general knowledge. Which state knows India best? #SmartestState`;
+  return `${m.sq} ${m.name} scored ${r.you}/5 at general knowledge. Which state in India is smartest? #SmartestState`;
 }
 // share links point at the real domain (SITE_URL), even when testing on localhost or workers.dev
 const siteBase = () => (CFG.siteUrl && /^https:\/\/[a-z0-9.-]+$/i.test(CFG.siteUrl) ? CFG.siteUrl : location.origin);
@@ -818,7 +818,7 @@ function makeImage(G) {
       x.textAlign = 'center'; x.textBaseline = 'alphabetic';
       drawLogo(x, 380, 52, 64);
       x.textAlign = 'left'; x.font = `850 46px ${FF}`; x.fillStyle = '#F4F1EA'; x.fillText('Smartest State', 462, 100); x.textAlign = 'center';
-      fitText(x, 'Which state knows India best?', 540, 190, 960, 52, 700, '#A9B4C6');
+      fitText(x, 'Which state in India is smartest?', 540, 190, 960, 52, 700, '#A9B4C6');
       const r = G.res, duelDone = r.resolved && BY[r.oppState];
       const block = (code, cx) => {
         const s = BY[code];

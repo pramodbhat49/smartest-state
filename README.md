@@ -1,4 +1,4 @@
-# Smartest State: which state knows India best?
+# Smartest State: which state in India is smartest?
 
 A 1-vs-1 quiz between Indian states: 5 questions, 12 seconds each, against a real player from
 another state. Players are anonymous; only states are shown. States are ranked by their share of
@@ -215,10 +215,11 @@ counted.
   IP address, so on mobile data it is sometimes another state (carriers route traffic through
   hubs); that is why the Change button sits right under Play now.
 
-- A set is 5 random questions from 5 different categories. Up to 10 players play it, from as many
-  different states as possible, then it retires and fresh sets take its place.
+- A set is 5 random questions from 5 different categories. Up to 10 players play it, each from a
+  different state, then it retires and fresh sets take its place.
 - About 9 in 10 games are challengers: the server picks an open set this device hasn't played,
-  preferring sets with nobody from the player's state, and locks as opponent a finished game
+  and that has nobody from the player's state (so nobody replays questions their state already
+  played, even from a second browser or phone), and locks as opponent a finished game
   from another state (one nobody has challenged yet first). Two players from the same state are
   never paired. The opponent's recorded answer times play on the same clock.
 - About 1 in 10 games (or whenever no set fits) opens a fresh set. That player sees
@@ -234,7 +235,8 @@ counted.
   Turnstile at the start of a visit; games with 3+ answers faster than 0.4 s don't count for the
   state.
 - Totals: the stats job runs every minute and counts games that finished up to 5 seconds before it
-  runs, so the leaderboard lags by about a minute.
+  runs. Cloudflare keeps the leaderboard 30 seconds and the browser keeps nothing, so a refresh
+  shows new games within about a minute and a half at most.
 
 ### State head-to-head
 

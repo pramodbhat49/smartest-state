@@ -103,12 +103,13 @@ export function rankCandidates(
   me: { state: string; device: string; ip: string },
   rand: () => number = Math.random,
 ): SetCandidate[] {
+  // one player per state on a set, so nobody replays questions their state already played,
+  // even from a second browser or phone; a device never gets a set it touched either
   const usable = sets.filter(
-    (s) => !s.devices.includes(me.device) && s.nEntries < RULES.maxPlayersPerSet,
+    (s) => !s.devices.includes(me.device) && !s.states.includes(me.state) && s.nEntries < RULES.maxPlayersPerSet,
   );
   const scored = usable.map((s) => {
     let score = 0;
-    if (s.states.includes(me.state)) score += 10;
     if (s.ips.includes(me.ip)) score += 1;
     return { s, score, r: rand() };
   });
@@ -247,5 +248,5 @@ export function shareLine(
   outcome: Outcome,
 ): string {
   const verb = outcome === "win" ? "beat" : outcome === "loss" ? "lost to" : "tied with";
-  return `${me.sq} ${me.name} ${verb} ${opp.sq} ${opp.name} ${myScore}–${oppScore} at general knowledge. Which state knows India best?`;
+  return `${me.sq} ${me.name} ${verb} ${opp.sq} ${opp.name} ${myScore}–${oppScore} at general knowledge. Which state in India is smartest?`;
 }

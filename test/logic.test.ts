@@ -70,8 +70,8 @@ describe("set picking for challengers", () => {
     expect(ids).not.toContain("c");
     expect(ids).not.toContain("e");
   });
-  it("prefers sets without the player's state, then without the same IP", () => {
-    expect(rankCandidates(sets, me, seeded()).map((s) => s.id)).toEqual(["d", "b", "a"]);
+  it("never gives a set that already has the player's state, and prefers a different IP", () => {
+    expect(rankCandidates(sets, me, seeded()).map((s) => s.id)).toEqual(["d", "b"]);
   });
 });
 
@@ -146,7 +146,7 @@ describe("states and share line", () => {
   });
   it("writes the share line", () => {
     expect(shareLine({ name: "Karnataka", sq: "🟥" }, { name: "Bihar", sq: "🟧" }, 4, 3, "win")).toBe(
-      "🟥 Karnataka beat 🟧 Bihar 4–3 at general knowledge. Which state knows India best?",
+      "🟥 Karnataka beat 🟧 Bihar 4–3 at general knowledge. Which state in India is smartest?",
     );
   });
 });

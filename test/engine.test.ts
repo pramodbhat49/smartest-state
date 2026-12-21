@@ -145,6 +145,17 @@ describe("opener and challenger", () => {
     expect((await peek(env, r.token)).s).not.toBe((await peek(env, o.token)).s);
   });
 
+  it("a second browser from the same state never lands on a set its state already played", async () => {
+    // KA opens, TN challenges; a KA player on a new device must not join that set to face TN
+    const o = await start(env, await join(env, "KA", 1), T0, opener());
+    await playAll(env, o, [true, true, true, true, true]);
+    const c = await start(env, await join(env, "TN", 1), T0 + 60_000, challenger());
+    await playAll(env, c, [true, false, true, false, true]);
+    const k2 = await start(env, await join(env, "KA", 2), T0 + 120_000, challenger());
+    expect(k2.role).toBe("opener");
+    expect((await peek(env, k2.token)).s).not.toBe((await peek(env, o.token)).s);
+  });
+
   it("a device never gets the same set twice", async () => {
     const o = await start(env, await join(env, "KA", 1), T0, opener());
     await playAll(env, o, [true, true, true, true, true]);

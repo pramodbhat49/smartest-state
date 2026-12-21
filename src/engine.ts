@@ -288,7 +288,7 @@ async function tryChallenge(
       const lv = entries.filter((en) => live(en, now));
       return {
         id: row.id,
-        states: lv.map((en) => en.s),
+        states: entries.map((en) => en.s), // any game on the set, abandoned too: its state saw the questions
         devices: entries.map((en) => en.d), // a device never gets a set it touched, even abandoned
         ips: lv.map((en) => en.i),
         nEntries: lv.length,
