@@ -1,0 +1,100 @@
+{"cat": "india", "q": "On which date did the Constituent Assembly first meet?", "o": ["26 November 1949", "9 December 1946", "15 August 1947", "26 January 1950"], "a": 1, "d": 2, "topic": "Constituent"}
+{"cat": "india", "q": "Who was the President of the Constituent Assembly?", "o": ["B.R. Ambedkar", "Jawaharlal Nehru", "Rajendra Prasad", "Sardar Patel"], "a": 2, "d": 1, "topic": "Constituent"}
+{"cat": "india", "q": "Who was the interim President of the Constituent Assembly?", "o": ["Rajendra Prasad", "B.N. Rau", "Sachchidananda Sinha", "G.V. Mavalankar"], "a": 2, "d": 2, "topic": "Constituent"}
+{"cat": "india", "q": "Who chaired the Drafting Committee of the Constitution?", "o": ["Rajendra Prasad", "B.N. Rau", "K.M. Munshi", "B.R. Ambedkar"], "a": 3, "d": 1, "topic": "Constituent"}
+{"cat": "india", "q": "Who moved the Objectives Resolution in the Constituent Assembly?", "o": ["B.R. Ambedkar", "Jawaharlal Nehru", "Rajendra Prasad", "Sardar Patel"], "a": 1, "d": 2, "topic": "Constituent"}
+{"cat": "india", "q": "Who was the constitutional adviser to the Constituent Assembly?", "o": ["K.M. Munshi", "B.N. Rau", "Alladi Krishnaswami", "H.J. Kania"], "a": 1, "d": 3, "topic": "Constituent"}
+{"cat": "india", "q": "On which date was the Constitution of India adopted?", "o": ["26 January 1950", "15 August 1947", "26 November 1949", "9 December 1946"], "a": 2, "d": 1, "topic": "Constitution"}
+{"cat": "india", "q": "On which date did the Constitution of India come into force?", "o": ["26 November 1949", "15 August 1950", "26 January 1950", "2 October 1950"], "a": 2, "d": 1, "topic": "Constitution"}
+{"cat": "india", "q": "Roughly how long did it take to frame the Constitution?", "o": ["About 1 year", "About 5 years", "About 3 years", "About 7 years"], "a": 2, "d": 2, "topic": "Constitution"}
+{"cat": "india", "q": "How many members signed the Constitution in January 1950?", "o": ["284", "389", "299", "552"], "a": 0, "d": 3, "topic": "Constitution"}
+{"cat": "india", "q": "Who hand-wrote the original English Constitution?", "o": ["Nandalal Bose", "B.N. Rau", "Vasant Vaidya", "Prem Behari Raizada"], "a": 3, "d": 3, "topic": "Constitution"}
+{"cat": "india", "q": "Which artist decorated the original Constitution?", "o": ["Nandalal Bose", "Raja Ravi Varma", "Amrita Sher-Gil", "M.F. Husain"], "a": 0, "d": 3, "topic": "Constitution"}
+{"cat": "india", "q": "Who is credited with designing the Indian national flag?", "o": ["Bhikaiji Cama", "Nandalal Bose", "Sister Nivedita", "Pingali Venkayya"], "a": 3, "d": 1, "topic": "Symbols"}
+{"cat": "india", "q": "On which date did the Constituent Assembly adopt the national flag?", "o": ["15 August 1947", "22 July 1947", "26 January 1950", "24 January 1950"], "a": 1, "d": 3, "topic": "Symbols"}
+{"cat": "india", "q": "How many spokes does the Ashoka Chakra on the flag have?", "o": ["12", "24", "16", "32"], "a": 1, "d": 1, "topic": "Symbols"}
+{"cat": "india", "q": "On which date was the national emblem adopted?", "o": ["15 August 1947", "22 July 1947", "26 January 1950", "26 November 1949"], "a": 2, "d": 3, "topic": "Symbols"}
+{"cat": "india", "q": "India's national emblem is adapted from the Lion Capital at?", "o": ["Sarnath", "Sanchi", "Bodh Gaya", "Vaishali"], "a": 0, "d": 1, "topic": "Symbols"}
+{"cat": "india", "q": "Which calendar was adopted as India's national calendar?", "o": ["Vikram Samvat", "Gregorian", "Saka calendar", "Bengali calendar"], "a": 2, "d": 2, "topic": "Symbols"}
+{"cat": "india", "q": "Hindi Diwas, marking Hindi's adoption as official language, is on?", "o": ["14 September", "26 January", "21 February", "2 October"], "a": 0, "d": 2, "topic": "Symbols"}
+{"cat": "india", "q": "Who was the first President of India?", "o": ["Rajendra Prasad", "S. Radhakrishnan", "Zakir Hussain", "V.V. Giri"], "a": 0, "d": 1, "topic": "Firsts"}
+{"cat": "india", "q": "Who was the first Prime Minister of India?", "o": ["Sardar Patel", "Lal Bahadur Shastri", "Rajendra Prasad", "Jawaharlal Nehru"], "a": 3, "d": 1, "topic": "Firsts"}
+{"cat": "india", "q": "Who was the first Vice President of India?", "o": ["Zakir Hussain", "V.V. Giri", "S. Radhakrishnan", "Rajendra Prasad"], "a": 2, "d": 1, "topic": "Firsts"}
+{"cat": "india", "q": "Teachers' Day (5 September) marks whose birthday?", "o": ["Rajendra Prasad", "S. Radhakrishnan", "Zakir Hussain", "Maulana Azad"], "a": 1, "d": 1, "topic": "Firsts"}
+{"cat": "india", "q": "Children's Day (14 November) marks whose birthday?", "o": ["Jawaharlal Nehru", "Mahatma Gandhi", "Indira Gandhi", "Sardar Patel"], "a": 0, "d": 1, "topic": "Firsts"}
+{"cat": "india", "q": "Which leader was fondly called 'Chacha' by children?", "o": ["Mahatma Gandhi", "Jawaharlal Nehru", "Sardar Patel", "Lal Bahadur Shastri"], "a": 1, "d": 1, "topic": "Firsts"}
+{"cat": "india", "q": "Who was India's first Deputy Prime Minister?", "o": ["Morarji Desai", "Sardar Patel", "Rajendra Prasad", "C. Rajagopalachari"], "a": 1, "d": 1, "topic": "Firsts"}
+{"cat": "india", "q": "Who is known as the 'Iron Man of India'?", "o": ["Jawaharlal Nehru", "Subhas Chandra Bose", "Sardar Patel", "B.G. Tilak"], "a": 2, "d": 1, "topic": "Patel"}
+{"cat": "india", "q": "In which year did Sardar Patel die?", "o": ["1948", "1955", "1964", "1950"], "a": 3, "d": 2, "topic": "Patel"}
+{"cat": "india", "q": "Who was Sardar Patel's secretary in integrating the princely states?", "o": ["B.N. Rau", "K.M. Munshi", "H.V.R. Iengar", "V.P. Menon"], "a": 3, "d": 2, "topic": "Integration"}
+{"cat": "india", "q": "Princely states joined India by signing the?", "o": ["Instrument of Accession", "Treaty of Union", "Act of Merger", "Deed of Transfer"], "a": 0, "d": 2, "topic": "Integration"}
+{"cat": "india", "q": "Hyderabad was integrated into India through which operation?", "o": ["Operation Vijay", "Operation Meghdoot", "Operation Polo", "Operation Trident"], "a": 2, "d": 2, "topic": "Integration"}
+{"cat": "india", "q": "In which year did Operation Polo take place?", "o": ["1948", "1947", "1950", "1956"], "a": 0, "d": 2, "topic": "Integration"}
+{"cat": "india", "q": "Who was the Nizam of Hyderabad in 1948?", "o": ["Mir Osman Ali Khan", "Asaf Jah I", "Mahabat Khan", "Salar Jung"], "a": 0, "d": 3, "topic": "Integration"}
+{"cat": "india", "q": "Junagadh's accession to India was confirmed by a?", "o": ["Court ruling", "Royal decree", "Treaty with Britain", "Plebiscite"], "a": 3, "d": 3, "topic": "Integration"}
+{"cat": "india", "q": "Which Indian agent-general was posted in Hyderabad in 1948?", "o": ["V.P. Menon", "B.N. Rau", "H.J. Kania", "K.M. Munshi"], "a": 3, "d": 3, "topic": "Integration"}
+{"cat": "india", "q": "In which year was Goa freed from Portuguese rule?", "o": ["1947", "1954", "1961", "1975"], "a": 2, "d": 2, "topic": "Goa"}
+{"cat": "india", "q": "What was the 1961 military action to free Goa called?", "o": ["Operation Polo", "Operation Cactus", "Operation Vijay", "Operation Trident"], "a": 2, "d": 2, "topic": "Goa"}
+{"cat": "india", "q": "French territories in India were handed over de facto in?", "o": ["1954", "1947", "1961", "1962"], "a": 0, "d": 3, "topic": "French"}
+{"cat": "india", "q": "In which year did Sikkim become a state of India?", "o": ["1975", "1961", "1947", "1987"], "a": 0, "d": 2, "topic": "Sikkim"}
+{"cat": "india", "q": "In which year was the States Reorganisation Act passed?", "o": ["1950", "1956", "1953", "1960"], "a": 1, "d": 2, "topic": "Reorganisation"}
+{"cat": "india", "q": "Who chaired the States Reorganisation Commission?", "o": ["K.M. Panikkar", "H.N. Kunzru", "Fazl Ali", "V.P. Menon"], "a": 2, "d": 2, "topic": "Reorganisation"}
+{"cat": "india", "q": "The first state formed on a linguistic basis was created in?", "o": ["1953", "1947", "1956", "1960"], "a": 0, "d": 3, "topic": "Reorganisation"}
+{"cat": "india", "q": "India's first general election was held in?", "o": ["1947-48", "1950-51", "1951-52", "1955-56"], "a": 2, "d": 1, "topic": "Elections"}
+{"cat": "india", "q": "Who was India's first Chief Election Commissioner?", "o": ["Sukumar Sen", "T.N. Seshan", "K.V.K. Sundaram", "S.P. Sen Verma"], "a": 0, "d": 2, "topic": "Elections"}
+{"cat": "india", "q": "National Voters' Day (25 January) marks the founding of the?", "o": ["Supreme Court", "Lok Sabha", "Planning Commission", "Election Commission"], "a": 3, "d": 3, "topic": "Elections"}
+{"cat": "india", "q": "Who was the first Speaker of the Lok Sabha?", "o": ["G.V. Mavalankar", "M.A. Ayyangar", "Hukam Singh", "N. Sanjiva Reddy"], "a": 0, "d": 2, "topic": "Elections"}
+{"cat": "india", "q": "What was the voting age in India's first general election?", "o": ["18 years", "21 years", "25 years", "16 years"], "a": 1, "d": 2, "topic": "Elections"}
+{"cat": "india", "q": "Who was the first Chief Justice of India?", "o": ["M. Patanjali Sastri", "H.J. Kania", "B.K. Mukherjea", "S.R. Das"], "a": 1, "d": 2, "topic": "Judiciary"}
+{"cat": "india", "q": "In which year was the Supreme Court of India inaugurated?", "o": ["1947", "1937", "1950", "1952"], "a": 2, "d": 2, "topic": "Judiciary"}
+{"cat": "india", "q": "In which year was independent India's first census held?", "o": ["1947", "1950", "1961", "1951"], "a": 3, "d": 2, "topic": "Census"}
+{"cat": "india", "q": "Who was chief guest at India's first Republic Day in 1950?", "o": ["Gamal Abdel Nasser", "Josip Broz Tito", "Sukarno", "Zhou Enlai"], "a": 2, "d": 3, "topic": "Republic"}
+{"cat": "india", "q": "Who was India's first woman Governor?", "o": ["Vijaya Lakshmi Pandit", "Sucheta Kripalani", "Padmaja Naidu", "Sarojini Naidu"], "a": 3, "d": 1, "topic": "Firsts"}
+{"cat": "india", "q": "Who became India's first woman Chief Minister in 1963?", "o": ["Nandini Satpathy", "Sarojini Naidu", "Indira Gandhi", "Sucheta Kripalani"], "a": 3, "d": 2, "topic": "Firsts"}
+{"cat": "india", "q": "Who was independent India's first Health Minister?", "o": ["Sushila Nayar", "Rajkumari Amrit Kaur", "Sarojini Naidu", "Vijaya Lakshmi Pandit"], "a": 1, "d": 2, "topic": "Firsts"}
+{"cat": "india", "q": "In which year was AIIMS New Delhi set up?", "o": ["1947", "1956", "1961", "1969"], "a": 1, "d": 3, "topic": "Firsts"}
+{"cat": "india", "q": "Who was independent India's first Education Minister?", "o": ["Rajendra Prasad", "Maulana Azad", "Zakir Hussain", "K.M. Munshi"], "a": 1, "d": 2, "topic": "Firsts"}
+{"cat": "india", "q": "Who was independent India's first Law Minister?", "o": ["K.M. Munshi", "Rajendra Prasad", "Alladi Krishnaswami", "B.R. Ambedkar"], "a": 3, "d": 1, "topic": "Firsts"}
+{"cat": "india", "q": "Who was independent India's first Defence Minister?", "o": ["Baldev Singh", "V.K. Krishna Menon", "Sardar Patel", "Y.B. Chavan"], "a": 0, "d": 3, "topic": "Firsts"}
+{"cat": "india", "q": "Who presented independent India's first budget?", "o": ["R.K. Shanmukham Chetty", "John Mathai", "C.D. Deshmukh", "T.T. Krishnamachari"], "a": 0, "d": 3, "topic": "Firsts"}
+{"cat": "india", "q": "In which year was the Bharat Ratna instituted?", "o": ["1947", "1950", "1962", "1954"], "a": 3, "d": 2, "topic": "Honours"}
+{"cat": "india", "q": "Who was the first recipient of the Param Vir Chakra?", "o": ["Abdul Hamid", "Somnath Sharma", "Arun Khetarpal", "Shaitan Singh"], "a": 1, "d": 2, "topic": "Honours"}
+{"cat": "india", "q": "Who designed the Param Vir Chakra medal?", "o": ["Nandalal Bose", "Pingali Venkayya", "Satish Gujral", "Savitri Khanolkar"], "a": 3, "d": 3, "topic": "Honours"}
+{"cat": "india", "q": "Who was the first Indian Commander-in-Chief of the Indian Army?", "o": ["Sam Manekshaw", "K.S. Thimayya", "Rajendrasinhji", "K.M. Cariappa"], "a": 3, "d": 2, "topic": "Army"}
+{"cat": "india", "q": "Who was the first Indian Chief of the Naval Staff?", "o": ["A.K. Chatterji", "R.D. Katari", "S.M. Nanda", "B.S. Soman"], "a": 1, "d": 3, "topic": "Navy"}
+{"cat": "india", "q": "Who was the first Indian Chief of the Air Staff?", "o": ["Arjan Singh", "Aspy Engineer", "Subroto Mukerjee", "P.C. Lal"], "a": 2, "d": 3, "topic": "Air Force"}
+{"cat": "india", "q": "In which year was the State Bank of India formed?", "o": ["1947", "1969", "1955", "1935"], "a": 2, "d": 2, "topic": "Banks"}
+{"cat": "india", "q": "The State Bank of India was formed from which bank?", "o": ["Imperial Bank of India", "Bank of Bengal", "Allahabad Bank", "Punjab National Bank"], "a": 0, "d": 2, "topic": "Banks"}
+{"cat": "india", "q": "In which year was the Life Insurance Corporation formed?", "o": ["1947", "1961", "1969", "1956"], "a": 3, "d": 2, "topic": "Banks"}
+{"cat": "india", "q": "In which year was the Reserve Bank of India nationalised?", "o": ["1949", "1947", "1955", "1969"], "a": 0, "d": 3, "topic": "Banks"}
+{"cat": "india", "q": "India's first IIT opened in 1951 at?", "o": ["Bombay", "Madras", "Kanpur", "Kharagpur"], "a": 3, "d": 2, "topic": "Education"}
+{"cat": "india", "q": "Who started the Bhoodan movement?", "o": ["Vinoba Bhave", "Jayaprakash Narayan", "Baba Amte", "Sunderlal Bahuguna"], "a": 0, "d": 1, "topic": "Bhoodan"}
+{"cat": "india", "q": "In which year did the Bhoodan movement begin?", "o": ["1947", "1951", "1957", "1962"], "a": 1, "d": 2, "topic": "Bhoodan"}
+{"cat": "india", "q": "In which year was the Community Development Programme launched?", "o": ["1947", "1952", "1959", "1965"], "a": 1, "d": 3, "topic": "Rural"}
+{"cat": "india", "q": "Which committee recommended Panchayati Raj in 1957?", "o": ["Ashok Mehta", "Balwant Rai Mehta", "Fazl Ali", "Kothari"], "a": 1, "d": 2, "topic": "Rural"}
+{"cat": "india", "q": "Who launched Panchayati Raj on 2 October 1959?", "o": ["Rajendra Prasad", "Vinoba Bhave", "Jawaharlal Nehru", "Lal Bahadur Shastri"], "a": 2, "d": 2, "topic": "Rural"}
+{"cat": "india", "q": "India signed the Panchsheel agreement in 1954 with?", "o": ["Pakistan", "Nepal", "China", "USSR"], "a": 2, "d": 2, "topic": "Foreign"}
+{"cat": "india", "q": "India joined the United Nations as a founding member in?", "o": ["1945", "1947", "1950", "1955"], "a": 0, "d": 2, "topic": "Foreign"}
+{"cat": "india", "q": "Who was the first woman President of the UN General Assembly?", "o": ["Indira Gandhi", "Vijaya Lakshmi Pandit", "Sarojini Naidu", "Rajkumari Amrit Kaur"], "a": 1, "d": 2, "topic": "Foreign"}
+{"cat": "india", "q": "Which Indian general headed the Korean War prisoner repatriation body?", "o": ["K.M. Cariappa", "Sam Manekshaw", "J.N. Chaudhuri", "K.S. Thimayya"], "a": 3, "d": 3, "topic": "Foreign"}
+{"cat": "india", "q": "How many sessions did the Constituent Assembly hold?", "o": ["7", "15", "20", "11"], "a": 3, "d": 3, "topic": "Constituent"}
+{"cat": "india", "q": "How many members did the Drafting Committee have?", "o": ["7", "5", "9", "12"], "a": 0, "d": 3, "topic": "Constituent"}
+{"cat": "india", "q": "Besides framing the Constitution, the Constituent Assembly also served as?", "o": ["Supreme Court", "Provisional Parliament", "Election Commission", "Planning Commission"], "a": 1, "d": 3, "topic": "Constituent"}
+{"cat": "india", "q": "The original 1950 Preamble called India a Sovereign Democratic?", "o": ["Union", "Federation", "Republic", "Dominion"], "a": 2, "d": 2, "topic": "Constitution"}
+{"cat": "india", "q": "How many articles did the original Constitution have?", "o": ["448", "356", "370", "395"], "a": 3, "d": 2, "topic": "Constitution"}
+{"cat": "india", "q": "How many schedules did the original Constitution have?", "o": ["8", "10", "12", "6"], "a": 0, "d": 3, "topic": "Constitution"}
+{"cat": "india", "q": "Who was India's second Prime Minister?", "o": ["Indira Gandhi", "Lal Bahadur Shastri", "Morarji Desai", "Gulzarilal Nanda"], "a": 1, "d": 1, "topic": "Firsts"}
+{"cat": "india", "q": "Who became Home Minister after Sardar Patel's death?", "o": ["Govind Ballabh Pant", "Lal Bahadur Shastri", "C. Rajagopalachari", "K.N. Katju"], "a": 2, "d": 3, "topic": "Firsts"}
+{"cat": "india", "q": "Who was India's first Attorney General?", "o": ["C.K. Daphtary", "B.N. Rau", "H.J. Kania", "M.C. Setalvad"], "a": 3, "d": 3, "topic": "Firsts"}
+{"cat": "india", "q": "Who was India's first Comptroller and Auditor General?", "o": ["V. Narahari Rao", "A.K. Chanda", "C.D. Deshmukh", "M.C. Setalvad"], "a": 0, "d": 3, "topic": "Firsts"}
+{"cat": "india", "q": "In which year did the first Lok Sabha first meet?", "o": ["1950", "1952", "1951", "1947"], "a": 1, "d": 2, "topic": "Firsts"}
+{"cat": "india", "q": "Who was India's first High Commissioner to the UK?", "o": ["Vijaya Lakshmi Pandit", "Asaf Ali", "V.K. Krishna Menon", "K.M. Panikkar"], "a": 2, "d": 2, "topic": "Diplomacy"}
+{"cat": "india", "q": "Who was independent India's first ambassador to the USA?", "o": ["V.K. Krishna Menon", "Vijaya Lakshmi Pandit", "B.R. Sen", "Asaf Ali"], "a": 3, "d": 3, "topic": "Diplomacy"}
+{"cat": "india", "q": "India's first general election was held on the basis of?", "o": ["Adult franchise", "Property ownership", "Literacy test", "Tax payment"], "a": 0, "d": 1, "topic": "Elections"}
+{"cat": "india", "q": "The Radhakrishnan Commission of 1948 dealt with?", "o": ["Health care", "University education", "Land reform", "Language"], "a": 1, "d": 2, "topic": "Commissions"}
+{"cat": "india", "q": "The Kothari Commission of 1964-66 dealt with?", "o": ["Health", "Banking", "Education", "Railways"], "a": 2, "d": 3, "topic": "Commissions"}
+{"cat": "india", "q": "The Mudaliar Commission of 1952 dealt with?", "o": ["Primary health", "Land reform", "Higher courts", "Secondary education"], "a": 3, "d": 3, "topic": "Commissions"}
+{"cat": "india", "q": "The Bhore Committee of 1946 dealt with?", "o": ["Health", "Education", "Railways", "Defence"], "a": 0, "d": 3, "topic": "Commissions"}
+{"cat": "india", "q": "India remained in the Commonwealth as a republic under which 1949 declaration?", "o": ["Delhi Declaration", "London Declaration", "Balfour Declaration", "Simla Declaration"], "a": 1, "d": 3, "topic": "Foreign"}
+{"cat": "india", "q": "Besides being PM, Nehru also held which ministry?", "o": ["Finance", "Defence", "External Affairs", "Railways"], "a": 2, "d": 2, "topic": "Foreign"}
+{"cat": "india", "q": "When did the Constituent Assembly hold its final sitting?", "o": ["November 1949", "August 1947", "December 1946", "January 1950"], "a": 3, "d": 3, "topic": "Constituent"}

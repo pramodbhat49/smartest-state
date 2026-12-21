@@ -1,0 +1,100 @@
+{"cat": "sports", "q": "Pelé played for which national team?", "o": ["Argentina", "Brazil", "Portugal", "Uruguay"], "a": 1, "d": 1, "topic": "football players"}
+{"cat": "sports", "q": "Diego Maradona played for which national team?", "o": ["Uruguay", "Argentina", "Brazil", "Spain"], "a": 1, "d": 1, "topic": "football players"}
+{"cat": "sports", "q": "Johan Cruyff played for which national team?", "o": ["Belgium", "Germany", "Denmark", "Netherlands"], "a": 3, "d": 1, "topic": "football players"}
+{"cat": "sports", "q": "Franz Beckenbauer played for which national team?", "o": ["West Germany", "Austria", "Netherlands", "Switzerland"], "a": 0, "d": 1, "topic": "football players"}
+{"cat": "sports", "q": "Eusébio played for which national team?", "o": ["Brazil", "Spain", "Angola", "Portugal"], "a": 3, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "Goalkeeper Lev Yashin played for which national team?", "o": ["Poland", "Hungary", "Soviet Union", "Czechoslovakia"], "a": 2, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "Winger Garrincha played for which national team?", "o": ["Argentina", "Uruguay", "Brazil", "Chile"], "a": 2, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "Zico played for which national team?", "o": ["Portugal", "Italy", "Mexico", "Brazil"], "a": 3, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "Ronaldinho played for which national team?", "o": ["Portugal", "Brazil", "Argentina", "Colombia"], "a": 1, "d": 1, "topic": "football players"}
+{"cat": "sports", "q": "Kaká played for which national team?", "o": ["Portugal", "Spain", "Brazil", "Paraguay"], "a": 2, "d": 1, "topic": "football players"}
+{"cat": "sports", "q": "Michel Platini played for which national team?", "o": ["Italy", "Belgium", "France", "Switzerland"], "a": 2, "d": 1, "topic": "football players"}
+{"cat": "sports", "q": "Just Fontaine played for which national team?", "o": ["Belgium", "Morocco", "France", "Switzerland"], "a": 2, "d": 3, "topic": "football players"}
+{"cat": "sports", "q": "Raymond Kopa played for which national team?", "o": ["Poland", "France", "Belgium", "Hungary"], "a": 1, "d": 3, "topic": "football players"}
+{"cat": "sports", "q": "Thierry Henry played for which national team?", "o": ["France", "Belgium", "Senegal", "Switzerland"], "a": 0, "d": 1, "topic": "football players"}
+{"cat": "sports", "q": "Bobby Charlton played for which national team?", "o": ["Scotland", "England", "Wales", "Ireland"], "a": 1, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "George Best played for which national team?", "o": ["Scotland", "Ireland", "Wales", "Northern Ireland"], "a": 3, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "Kenny Dalglish played for which national team?", "o": ["England", "Ireland", "Wales", "Scotland"], "a": 3, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "Striker Ian Rush played for which national team?", "o": ["Wales", "Scotland", "England", "Ireland"], "a": 0, "d": 3, "topic": "football players"}
+{"cat": "sports", "q": "Gareth Bale played for which national team?", "o": ["England", "Scotland", "Wales", "Ireland"], "a": 2, "d": 1, "topic": "football players"}
+{"cat": "sports", "q": "Gerd Müller played for which national team?", "o": ["Austria", "West Germany", "Switzerland", "Netherlands"], "a": 1, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "Paolo Maldini played for which national team?", "o": ["Italy", "Spain", "Argentina", "Portugal"], "a": 0, "d": 1, "topic": "football players"}
+{"cat": "sports", "q": "Franco Baresi played for which national team?", "o": ["Spain", "France", "Argentina", "Italy"], "a": 3, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "Giuseppe Meazza played for which national team?", "o": ["Italy", "Argentina", "Spain", "Uruguay"], "a": 0, "d": 3, "topic": "football players"}
+{"cat": "sports", "q": "Marco van Basten played for which national team?", "o": ["Belgium", "Netherlands", "Germany", "Denmark"], "a": 1, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "Ruud Gullit played for which national team?", "o": ["Suriname", "Belgium", "France", "Netherlands"], "a": 3, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "Dennis Bergkamp played for which national team?", "o": ["Belgium", "Denmark", "Sweden", "Netherlands"], "a": 3, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "Hristo Stoichkov played for which national team?", "o": ["Romania", "Serbia", "Greece", "Bulgaria"], "a": 3, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "Gheorghe Hagi played for which national team?", "o": ["Bulgaria", "Hungary", "Moldova", "Romania"], "a": 3, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "George Weah played for which national team?", "o": ["Ghana", "Nigeria", "Sierra Leone", "Liberia"], "a": 3, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "Samuel Eto'o played for which national team?", "o": ["Nigeria", "Cameroon", "Ivory Coast", "Senegal"], "a": 1, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "Didier Drogba played for which national team?", "o": ["Ghana", "Ivory Coast", "Cameroon", "Senegal"], "a": 1, "d": 1, "topic": "football players"}
+{"cat": "sports", "q": "Abedi Pelé played for which national team?", "o": ["Nigeria", "Togo", "Ghana", "Benin"], "a": 2, "d": 3, "topic": "football players"}
+{"cat": "sports", "q": "Jay-Jay Okocha played for which national team?", "o": ["Nigeria", "Ghana", "Cameroon", "South Africa"], "a": 0, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "Andriy Shevchenko played for which national team?", "o": ["Russia", "Belarus", "Poland", "Ukraine"], "a": 3, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "Pavel Nedvěd played for which national team?", "o": ["Slovakia", "Czech Republic", "Poland", "Croatia"], "a": 1, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "Davor Šuker played for which national team?", "o": ["Serbia", "Slovenia", "Croatia", "Bosnia"], "a": 2, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "Zlatan Ibrahimović played for which national team?", "o": ["Sweden", "Norway", "Denmark", "Finland"], "a": 0, "d": 1, "topic": "football players"}
+{"cat": "sports", "q": "Henrik Larsson played for which national team?", "o": ["Denmark", "Norway", "Sweden", "Finland"], "a": 2, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "Goalkeeper Peter Schmeichel played for which national team?", "o": ["Norway", "Sweden", "Netherlands", "Denmark"], "a": 3, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "Michael Laudrup played for which national team?", "o": ["Sweden", "Denmark", "Norway", "Germany"], "a": 1, "d": 3, "topic": "football players"}
+{"cat": "sports", "q": "Gabriel Batistuta played for which national team?", "o": ["Uruguay", "Italy", "Chile", "Argentina"], "a": 3, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "Enzo Francescoli played for which national team?", "o": ["Argentina", "Uruguay", "Italy", "Paraguay"], "a": 1, "d": 3, "topic": "football players"}
+{"cat": "sports", "q": "Diego Forlán played for which national team?", "o": ["Argentina", "Spain", "Chile", "Uruguay"], "a": 3, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "Luis Suárez, the striker, played for which national team?", "o": ["Argentina", "Uruguay", "Spain", "Colombia"], "a": 1, "d": 1, "topic": "football players"}
+{"cat": "sports", "q": "Carlos Valderrama played for which national team?", "o": ["Venezuela", "Ecuador", "Colombia", "Peru"], "a": 2, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "Goalkeeper René Higuita played for which national team?", "o": ["Mexico", "Colombia", "Ecuador", "Paraguay"], "a": 1, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "Hugo Sánchez played for which national team?", "o": ["Spain", "Colombia", "Mexico", "Chile"], "a": 2, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "Goalkeeper Iker Casillas played for which national team?", "o": ["Spain", "Portugal", "Mexico", "Italy"], "a": 0, "d": 1, "topic": "football players"}
+{"cat": "sports", "q": "Midfielder Xavi Hernández played for which national team?", "o": ["Spain", "Mexico", "Portugal", "Argentina"], "a": 0, "d": 1, "topic": "football players"}
+{"cat": "sports", "q": "Luís Figo played for which national team?", "o": ["Spain", "Brazil", "Italy", "Portugal"], "a": 3, "d": 1, "topic": "football players"}
+{"cat": "sports", "q": "Cristiano Ronaldo has played for which national team?", "o": ["Brazil", "Spain", "Portugal", "Argentina"], "a": 2, "d": 1, "topic": "football players"}
+{"cat": "sports", "q": "Hidetoshi Nakata played for which national team?", "o": ["South Korea", "China", "Thailand", "Japan"], "a": 3, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "Park Ji-sung played for which national team?", "o": ["South Korea", "North Korea", "Japan", "China"], "a": 0, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "Tim Cahill played for which national team?", "o": ["New Zealand", "England", "Australia", "USA"], "a": 2, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "Mohamed Salah has played for which national team?", "o": ["Morocco", "Tunisia", "Egypt", "Saudi Arabia"], "a": 2, "d": 1, "topic": "football players"}
+{"cat": "sports", "q": "Sadio Mané has played for which national team?", "o": ["Senegal", "Mali", "Guinea", "Ivory Coast"], "a": 0, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "Riyad Mahrez has played for which national team?", "o": ["Morocco", "Algeria", "Tunisia", "France"], "a": 1, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "Robert Lewandowski has played for which national team?", "o": ["Germany", "Czech Republic", "Ukraine", "Poland"], "a": 3, "d": 1, "topic": "football players"}
+{"cat": "sports", "q": "Zbigniew Boniek played for which national team?", "o": ["Poland", "Hungary", "Czechoslovakia", "Yugoslavia"], "a": 0, "d": 3, "topic": "football players"}
+{"cat": "sports", "q": "Ferenc Puskás led which nation's 1950s 'Golden Team'?", "o": ["Austria", "Hungary", "Spain", "Yugoslavia"], "a": 1, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "Miroslav Klose played for which national team?", "o": ["Germany", "Poland", "Austria", "Czech Republic"], "a": 0, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "Goalkeeper Gianluigi Buffon played for which national team?", "o": ["France", "Spain", "Italy", "Croatia"], "a": 2, "d": 1, "topic": "football players"}
+{"cat": "sports", "q": "Arjen Robben played for which national team?", "o": ["Belgium", "Denmark", "Germany", "Netherlands"], "a": 3, "d": 1, "topic": "football players"}
+{"cat": "sports", "q": "Eden Hazard played for which national team?", "o": ["France", "Belgium", "Netherlands", "Switzerland"], "a": 1, "d": 1, "topic": "football players"}
+{"cat": "sports", "q": "Hakan Şükür played for which national team?", "o": ["Greece", "Iran", "Bulgaria", "Turkey"], "a": 3, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "Oleg Blokhin played for which national team?", "o": ["Poland", "Romania", "Soviet Union", "Bulgaria"], "a": 2, "d": 3, "topic": "football players"}
+{"cat": "sports", "q": "Striker Ali Daei played for which national team?", "o": ["Iraq", "Iran", "Saudi Arabia", "UAE"], "a": 1, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "Landon Donovan played for which national team?", "o": ["Canada", "Australia", "USA", "England"], "a": 2, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "Javier Zanetti played for which national team?", "o": ["Argentina", "Italy", "Uruguay", "Paraguay"], "a": 0, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "Emilio Butragueño played for which national team?", "o": ["Mexico", "Argentina", "Spain", "Portugal"], "a": 2, "d": 3, "topic": "football players"}
+{"cat": "sports", "q": "Michael Ballack played for which national team?", "o": ["Austria", "Czech Republic", "Germany", "Switzerland"], "a": 2, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "Rui Costa played for which national team?", "o": ["Brazil", "Portugal", "Spain", "Costa Rica"], "a": 1, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "Who became the first African to win the Ballon d'Or, in 1995?", "o": ["George Weah", "Roger Milla", "Abedi Pelé", "Samuel Eto'o"], "a": 0, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "Which defender won the 2006 Ballon d'Or?", "o": ["Paolo Maldini", "Fabio Cannavaro", "John Terry", "Lilian Thuram"], "a": 1, "d": 3, "topic": "football players"}
+{"cat": "sports", "q": "Which Brazilian won the 1997 Ballon d'Or aged 21?", "o": ["Rivaldo", "Romário", "Ronaldo", "Ronaldinho"], "a": 2, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "Who won the 2008 Ballon d'Or?", "o": ["Lionel Messi", "Kaká", "Cristiano Ronaldo", "Fernando Torres"], "a": 2, "d": 1, "topic": "football players"}
+{"cat": "sports", "q": "Who won the Ballon d'Or three years in a row from 1983?", "o": ["Johan Cruyff", "Michel Platini", "Marco van Basten", "Karl-Heinz Rummenigge"], "a": 1, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "Which English striker won the 2001 Ballon d'Or?", "o": ["Michael Owen", "Alan Shearer", "David Beckham", "Wayne Rooney"], "a": 0, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "Which Brazilian won the 2007 Ballon d'Or?", "o": ["Ronaldinho", "Kaká", "Ronaldo", "Robinho"], "a": 1, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "Which Scotland striker won the 1964 Ballon d'Or?", "o": ["Kenny Dalglish", "Jim Baxter", "Denis Law", "Billy Bremner"], "a": 2, "d": 3, "topic": "football players"}
+{"cat": "sports", "q": "Pelé spent most of his club career at which club?", "o": ["Santos", "Flamengo", "Corinthians", "Palmeiras"], "a": 0, "d": 1, "topic": "football players"}
+{"cat": "sports", "q": "Pelé ended his playing career at which club?", "o": ["LA Galaxy", "New York Cosmos", "Santos", "Benfica"], "a": 1, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "Maradona won Serie A titles with which Italian club?", "o": ["Napoli", "Juventus", "AC Milan", "Roma"], "a": 0, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "Who coached Barcelona to their first European Cup in 1992?", "o": ["Louis van Gaal", "Bobby Robson", "Terry Venables", "Johan Cruyff"], "a": 3, "d": 3, "topic": "football players"}
+{"cat": "sports", "q": "Eusébio starred for which Portuguese club?", "o": ["Porto", "Sporting CP", "Benfica", "Braga"], "a": 2, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "Alfredo Di Stéfano starred for which club in the 1950s?", "o": ["Real Madrid", "Barcelona", "Juventus", "AC Milan"], "a": 0, "d": 2, "topic": "football players"}
+{"cat": "sports", "q": "In which year did India win Asian Games football gold in New Delhi?", "o": ["1951", "1954", "1958", "1966"], "a": 0, "d": 2, "topic": "India football"}
+{"cat": "sports", "q": "India won Asian Games football gold in 1962 in which city?", "o": ["Jakarta", "Tokyo", "Bangkok", "Seoul"], "a": 0, "d": 3, "topic": "India football"}
+{"cat": "sports", "q": "At which Olympics did India finish fourth in football?", "o": ["1960 Rome", "1952 Helsinki", "1956 Melbourne", "1948 London"], "a": 2, "d": 3, "topic": "India football"}
+{"cat": "sports", "q": "Who scored a hat-trick for India at the 1956 Olympics?", "o": ["Chuni Goswami", "P. K. Banerjee", "Tulsidas Balaram", "Neville D'Souza"], "a": 3, "d": 3, "topic": "India football"}
+{"cat": "sports", "q": "Who coached India to Asian Games gold in 1951 and 1962?", "o": ["Bob Houghton", "Syed Abdul Rahim", "Stephen Constantine", "Rahim Nabi"], "a": 1, "d": 3, "topic": "India football"}
+{"cat": "sports", "q": "The Santosh Trophy is a national championship in which sport?", "o": ["Football", "Hockey", "Kabaddi", "Volleyball"], "a": 0, "d": 2, "topic": "India football"}
+{"cat": "sports", "q": "The Durand Cup is a tournament in which sport?", "o": ["Football", "Hockey", "Cricket", "Polo"], "a": 0, "d": 1, "topic": "India football"}
+{"cat": "sports", "q": "In which year was the Durand Cup first held?", "o": ["1898", "1911", "1877", "1888"], "a": 3, "d": 3, "topic": "India football"}
+{"cat": "sports", "q": "The Durand Cup is named after which British official?", "o": ["Mortimer Durand", "Lord Curzon", "Lord Ripon", "Henry Lawrence"], "a": 0, "d": 3, "topic": "India football"}
+{"cat": "sports", "q": "Who scored the 'Goal of the Century' at the 1986 World Cup?", "o": ["Michel Platini", "Gary Lineker", "Diego Maradona", "Zico"], "a": 2, "d": 1, "topic": "World Cup"}
+{"cat": "sports", "q": "Lionel Messi has played for which national team?", "o": ["Uruguay", "Argentina", "Spain", "Chile"], "a": 1, "d": 1, "topic": "football players"}
+{"cat": "sports", "q": "Neymar has played for which national team?", "o": ["Portugal", "Argentina", "Colombia", "Brazil"], "a": 3, "d": 1, "topic": "football players"}
+{"cat": "sports", "q": "Kylian Mbappé has played for which national team?", "o": ["France", "Cameroon", "Belgium", "Morocco"], "a": 0, "d": 1, "topic": "football players"}
+{"cat": "sports", "q": "Harry Kane has played for which national team?", "o": ["Wales", "Scotland", "Ireland", "England"], "a": 3, "d": 1, "topic": "football players"}

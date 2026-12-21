@@ -1,0 +1,100 @@
+{"cat": "sports", "q": "Which town hosted the first Winter Olympics in 1924?", "o": ["St Moritz", "Oslo", "Chamonix", "Innsbruck"], "a": 2, "d": 2, "topic": "Winter Olympics"}
+{"cat": "sports", "q": "Which town hosted the 1932 Winter Olympics?", "o": ["Squaw Valley", "Lake Placid", "Calgary", "Aspen"], "a": 1, "d": 3, "topic": "Winter Olympics"}
+{"cat": "sports", "q": "Which city hosted the 1952 Winter Olympics?", "o": ["Oslo", "Stockholm", "Helsinki", "Copenhagen"], "a": 0, "d": 2, "topic": "Winter Olympics"}
+{"cat": "sports", "q": "Which Italian town hosted the 1956 Winter Olympics?", "o": ["Turin", "Cortina d'Ampezzo", "Milan", "Bormio"], "a": 1, "d": 3, "topic": "Winter Olympics"}
+{"cat": "sports", "q": "Which city hosted the 1964 Winter Olympics?", "o": ["Innsbruck", "Grenoble", "Salzburg", "Zurich"], "a": 0, "d": 3, "topic": "Winter Olympics"}
+{"cat": "sports", "q": "Which city hosted the first Winter Olympics in Asia, in 1972?", "o": ["Nagano", "Seoul", "Sapporo", "Beijing"], "a": 2, "d": 2, "topic": "Winter Olympics"}
+{"cat": "sports", "q": "Which city hosted the 1984 Winter Olympics?", "o": ["Belgrade", "Zagreb", "Sarajevo", "Ljubljana"], "a": 2, "d": 3, "topic": "Winter Olympics"}
+{"cat": "sports", "q": "Which city hosted the 1988 Winter Olympics?", "o": ["Vancouver", "Montreal", "Toronto", "Calgary"], "a": 3, "d": 2, "topic": "Winter Olympics"}
+{"cat": "sports", "q": "Which town hosted the 1994 Winter Olympics?", "o": ["Oslo", "Albertville", "Nagano", "Lillehammer"], "a": 3, "d": 2, "topic": "Winter Olympics"}
+{"cat": "sports", "q": "Which city hosted the 1998 Winter Olympics?", "o": ["Sapporo", "Nagano", "Osaka", "Seoul"], "a": 1, "d": 2, "topic": "Winter Olympics"}
+{"cat": "sports", "q": "Which city hosted the 2002 Winter Olympics?", "o": ["Denver", "Salt Lake City", "Lake Placid", "Calgary"], "a": 1, "d": 2, "topic": "Winter Olympics"}
+{"cat": "sports", "q": "Which city hosted the 2006 Winter Olympics?", "o": ["Milan", "Innsbruck", "Geneva", "Turin"], "a": 3, "d": 2, "topic": "Winter Olympics"}
+{"cat": "sports", "q": "Which city hosted the 2010 Winter Olympics?", "o": ["Vancouver", "Calgary", "Toronto", "Denver"], "a": 0, "d": 1, "topic": "Winter Olympics"}
+{"cat": "sports", "q": "Which city hosted the 2014 Winter Olympics?", "o": ["Moscow", "Sochi", "Kazan", "Minsk"], "a": 1, "d": 1, "topic": "Winter Olympics"}
+{"cat": "sports", "q": "Which city hosted the 2018 Winter Olympics?", "o": ["Sapporo", "Seoul", "Nagano", "PyeongChang"], "a": 3, "d": 1, "topic": "Winter Olympics"}
+{"cat": "sports", "q": "Which city hosted the 2022 Winter Olympics?", "o": ["Beijing", "Shanghai", "Seoul", "Tokyo"], "a": 0, "d": 1, "topic": "Winter Olympics"}
+{"cat": "sports", "q": "From which year were Winter Games held two years after Summer Games?", "o": ["1992", "1988", "1994", "2002"], "a": 2, "d": 3, "topic": "Winter Olympics"}
+{"cat": "sports", "q": "Biathlon combines cross-country skiing with what?", "o": ["Archery", "Shooting", "Skating", "Running"], "a": 1, "d": 1, "topic": "Winter Olympics"}
+{"cat": "sports", "q": "Figure skating was first held at which Summer Olympics?", "o": ["1908 London", "1896 Athens", "1924 Paris", "1936 Berlin"], "a": 0, "d": 3, "topic": "Winter Olympics"}
+{"cat": "sports", "q": "India's Shiva Keshavan competed in which Winter Olympic sport?", "o": ["Luge", "Skeleton", "Biathlon", "Curling"], "a": 0, "d": 2, "topic": "Winter Olympics"}
+{"cat": "sports", "q": "In which Winter Olympic sport are stones slid towards a target?", "o": ["Luge", "Biathlon", "Bobsleigh", "Curling"], "a": 3, "d": 1, "topic": "Winter Olympics"}
+{"cat": "sports", "q": "In which sport do athletes slide head-first lying on their front?", "o": ["Skeleton", "Luge", "Bobsleigh", "Curling"], "a": 0, "d": 2, "topic": "Winter Olympics"}
+{"cat": "sports", "q": "In which year did badminton become a full Olympic sport?", "o": ["1992", "1988", "1996", "2000"], "a": 0, "d": 2, "topic": "Olympic sports"}
+{"cat": "sports", "q": "Table tennis made its Olympic debut at which Games?", "o": ["1992 Barcelona", "1988 Seoul", "1996 Atlanta", "1980 Moscow"], "a": 1, "d": 3, "topic": "Olympic sports"}
+{"cat": "sports", "q": "Tennis returned to the Olympics at which Games after 64 years?", "o": ["1988 Seoul", "1984 Los Angeles", "1992 Barcelona", "1996 Atlanta"], "a": 0, "d": 3, "topic": "Olympic sports"}
+{"cat": "sports", "q": "Taekwondo became a full Olympic sport at which Games?", "o": ["1988 Seoul", "1996 Atlanta", "2004 Athens", "2000 Sydney"], "a": 3, "d": 2, "topic": "Olympic sports"}
+{"cat": "sports", "q": "Triathlon made its Olympic debut at which Games?", "o": ["2000 Sydney", "1996 Atlanta", "2004 Athens", "1992 Barcelona"], "a": 0, "d": 3, "topic": "Olympic sports"}
+{"cat": "sports", "q": "In which year did golf return to the Olympics?", "o": ["2012", "2008", "2020", "2016"], "a": 3, "d": 2, "topic": "Olympic sports"}
+{"cat": "sports", "q": "Rugby sevens made its Olympic debut at which Games?", "o": ["2012 London", "2016 Rio", "2008 Beijing", "2020 Tokyo"], "a": 1, "d": 2, "topic": "Olympic sports"}
+{"cat": "sports", "q": "Skateboarding made its Olympic debut at which Games?", "o": ["2016 Rio", "2012 London", "2024 Paris", "2020 Tokyo"], "a": 3, "d": 2, "topic": "Olympic sports"}
+{"cat": "sports", "q": "Where were the Paris 2024 Olympic surfing events held?", "o": ["Biarritz", "Tahiti", "Nice", "Marseille"], "a": 1, "d": 2, "topic": "Olympic sports"}
+{"cat": "sports", "q": "Breaking made its Olympic debut at which Games?", "o": ["2020 Tokyo", "2016 Rio", "2012 London", "2024 Paris"], "a": 3, "d": 2, "topic": "Olympic sports"}
+{"cat": "sports", "q": "Basketball became an Olympic sport at which Games?", "o": ["1948 London", "1936 Berlin", "1924 Paris", "1960 Rome"], "a": 1, "d": 3, "topic": "Olympic sports"}
+{"cat": "sports", "q": "Judo made its Olympic debut at which Games?", "o": ["1972 Munich", "1964 Tokyo", "1956 Melbourne", "1988 Seoul"], "a": 1, "d": 2, "topic": "Olympic sports"}
+{"cat": "sports", "q": "Beach volleyball made its Olympic debut at which Games?", "o": ["1992 Barcelona", "2000 Sydney", "1996 Atlanta", "1988 Seoul"], "a": 2, "d": 3, "topic": "Olympic sports"}
+{"cat": "sports", "q": "Kabaddi was shown as a demonstration sport at which Olympics?", "o": ["1948 London", "1952 Helsinki", "1936 Berlin", "1928 Amsterdam"], "a": 2, "d": 3, "topic": "Olympic sports"}
+{"cat": "sports", "q": "Which city hosted the first Paralympic Games in 1960?", "o": ["Tokyo", "London", "Rome", "Melbourne"], "a": 2, "d": 2, "topic": "Paralympics"}
+{"cat": "sports", "q": "Who founded the Stoke Mandeville Games, forerunner of the Paralympics?", "o": ["Pierre de Coubertin", "Ludwig Guttmann", "Avery Brundage", "Jacques Rogge"], "a": 1, "d": 3, "topic": "Paralympics"}
+{"cat": "sports", "q": "On which date did the Beijing 2008 Olympics open?", "o": ["1 August 2008", "15 August 2008", "8 September 2008", "8 August 2008"], "a": 3, "d": 2, "topic": "Olympic history"}
+{"cat": "sports", "q": "What was the nickname of the Beijing 2008 main stadium?", "o": ["Water Cube", "Dragon's Den", "Pearl Tower", "Bird's Nest"], "a": 3, "d": 2, "topic": "Olympic history"}
+{"cat": "sports", "q": "What was the nickname of the Beijing 2008 swimming venue?", "o": ["Bird's Nest", "Blue Box", "Ice Ribbon", "Water Cube"], "a": 3, "d": 2, "topic": "Olympic history"}
+{"cat": "sports", "q": "Which stadium hosted the Rio 2016 opening ceremony?", "o": ["Morumbi", "Mineirao", "Engenhao", "Maracana"], "a": 3, "d": 3, "topic": "Olympic history"}
+{"cat": "sports", "q": "Most Tokyo 2020 Olympic events were held without what?", "o": ["Referees", "Medals", "Anthems", "Spectators"], "a": 3, "d": 1, "topic": "Olympic history"}
+{"cat": "sports", "q": "Which ancient Olympic sport combined boxing and wrestling?", "o": ["Pentathlon", "Stadion", "Pankration", "Diaulos"], "a": 2, "d": 3, "topic": "Ancient Olympics"}
+{"cat": "sports", "q": "An Olympic gold medal is mostly made of which metal?", "o": ["Silver", "Gold", "Copper", "Bronze"], "a": 0, "d": 2, "topic": "Olympic history"}
+{"cat": "sports", "q": "Which multi-sport event was devised by Pierre de Coubertin?", "o": ["Decathlon", "Triathlon", "Modern pentathlon", "Heptathlon"], "a": 2, "d": 3, "topic": "Olympic history"}
+{"cat": "sports", "q": "What do Olympic finishers from 4th to 8th place receive?", "o": ["Copper medal", "Silver pin", "Olympic diploma", "Cash prize"], "a": 2, "d": 3, "topic": "Olympic history"}
+{"cat": "sports", "q": "At Athens 2004, which event was held at ancient Olympia?", "o": ["Shot put", "Marathon", "Javelin", "Wrestling"], "a": 0, "d": 3, "topic": "Olympic history"}
+{"cat": "sports", "q": "Including white, how many colours are on the Olympic flag?", "o": ["5", "6", "7", "4"], "a": 1, "d": 3, "topic": "Olympic symbols"}
+{"cat": "sports", "q": "What colour is the left ring on the top row of the Olympic rings?", "o": ["Red", "Green", "Blue", "Yellow"], "a": 2, "d": 2, "topic": "Olympic symbols"}
+{"cat": "sports", "q": "Which was the first Olympics held outside Europe?", "o": ["1904 St Louis", "1932 Los Angeles", "1956 Melbourne", "1964 Tokyo"], "a": 0, "d": 2, "topic": "Olympic history"}
+{"cat": "sports", "q": "Which city hosted the first Olympics in Latin America?", "o": ["Rio de Janeiro", "Mexico City", "Buenos Aires", "Havana"], "a": 1, "d": 2, "topic": "Olympic history"}
+{"cat": "sports", "q": "At the closing ceremony, the Olympic flag is handed to whom?", "o": ["Oldest athlete", "Next host's mayor", "Youngest athlete", "IOC's founder"], "a": 1, "d": 2, "topic": "Olympic history"}
+{"cat": "sports", "q": "In which year did India first send an official Olympic team?", "o": ["1900", "1928", "1920", "1948"], "a": 2, "d": 3, "topic": "India at Olympics"}
+{"cat": "sports", "q": "In which year was the Indian Olympic Association founded?", "o": ["1947", "1911", "1927", "1950"], "a": 2, "d": 3, "topic": "India at Olympics"}
+{"cat": "sports", "q": "Who was the first president of the Indian Olympic Association?", "o": ["Maharaja of Patiala", "Karni Singh", "Dorabji Tata", "GD Sondhi"], "a": 2, "d": 3, "topic": "India at Olympics"}
+{"cat": "sports", "q": "Who won independent India's first individual Olympic medal?", "o": ["KD Jadhav", "Milkha Singh", "Dhyan Chand", "Leander Paes"], "a": 0, "d": 2, "topic": "India at Olympics"}
+{"cat": "sports", "q": "Leander Paes won an Olympic bronze in 1996 in which sport?", "o": ["Badminton", "Table tennis", "Squash", "Tennis"], "a": 3, "d": 1, "topic": "India at Olympics"}
+{"cat": "sports", "q": "Who was the first Indian woman to win an Olympic medal?", "o": ["PT Usha", "Mary Kom", "Saina Nehwal", "Karnam Malleswari"], "a": 3, "d": 2, "topic": "India at Olympics"}
+{"cat": "sports", "q": "Rajyavardhan Rathore won 2004 Olympic silver in which event?", "o": ["Trap", "Double trap", "Skeet", "10 m air rifle"], "a": 1, "d": 2, "topic": "India at Olympics"}
+{"cat": "sports", "q": "Who won India's first individual Olympic gold medal?", "o": ["Neeraj Chopra", "Sushil Kumar", "Gagan Narang", "Abhinav Bindra"], "a": 3, "d": 1, "topic": "India at Olympics"}
+{"cat": "sports", "q": "Who won India's first Olympic medal in boxing?", "o": ["Mary Kom", "Akhil Kumar", "Vijender Singh", "Dingko Singh"], "a": 2, "d": 2, "topic": "India at Olympics"}
+{"cat": "sports", "q": "Sushil Kumar won an Olympic bronze in 2008 in which sport?", "o": ["Boxing", "Wrestling", "Judo", "Weightlifting"], "a": 1, "d": 1, "topic": "India at Olympics"}
+{"cat": "sports", "q": "What medal did Sushil Kumar win at the 2012 London Olympics?", "o": ["Gold", "Bronze", "Silver", "No medal"], "a": 2, "d": 2, "topic": "India at Olympics"}
+{"cat": "sports", "q": "Vijay Kumar won 2012 Olympic silver in which shooting event?", "o": ["10 m air pistol", "25 m rapid fire pistol", "50 m rifle prone", "Double trap"], "a": 1, "d": 3, "topic": "India at Olympics"}
+{"cat": "sports", "q": "Gagan Narang won 2012 Olympic bronze in which event?", "o": ["10 m air pistol", "Double trap", "10 m air rifle", "Skeet"], "a": 2, "d": 2, "topic": "India at Olympics"}
+{"cat": "sports", "q": "Yogeshwar Dutt won a 2012 Olympic medal in which sport?", "o": ["Boxing", "Shooting", "Weightlifting", "Wrestling"], "a": 3, "d": 2, "topic": "India at Olympics"}
+{"cat": "sports", "q": "Mary Kom won an Olympic bronze in 2012 in which sport?", "o": ["Boxing", "Wrestling", "Judo", "Archery"], "a": 0, "d": 1, "topic": "India at Olympics"}
+{"cat": "sports", "q": "Who won India's first Olympic medal in badminton?", "o": ["PV Sindhu", "Jwala Gutta", "Ashwini Ponnappa", "Saina Nehwal"], "a": 3, "d": 1, "topic": "India at Olympics"}
+{"cat": "sports", "q": "What medal did PV Sindhu win at the 2016 Rio Olympics?", "o": ["Gold", "Bronze", "No medal", "Silver"], "a": 3, "d": 1, "topic": "India at Olympics"}
+{"cat": "sports", "q": "What medal did PV Sindhu win at the Tokyo 2020 Olympics?", "o": ["Bronze", "Silver", "Gold", "No medal"], "a": 0, "d": 2, "topic": "India at Olympics"}
+{"cat": "sports", "q": "Who was the first Indian woman wrestler to win an Olympic medal?", "o": ["Vinesh Phogat", "Geeta Phogat", "Babita Phogat", "Sakshi Malik"], "a": 3, "d": 1, "topic": "India at Olympics"}
+{"cat": "sports", "q": "Who won India's first Olympic gold medal in athletics?", "o": ["Milkha Singh", "Neeraj Chopra", "PT Usha", "Anju Bobby George"], "a": 1, "d": 1, "topic": "India at Olympics"}
+{"cat": "sports", "q": "What medal did Neeraj Chopra win at the Paris 2024 Olympics?", "o": ["Silver", "Gold", "Bronze", "No medal"], "a": 0, "d": 1, "topic": "India at Olympics"}
+{"cat": "sports", "q": "Mirabai Chanu won an Olympic silver in which sport?", "o": ["Weightlifting", "Boxing", "Wrestling", "Shooting"], "a": 0, "d": 1, "topic": "India at Olympics"}
+{"cat": "sports", "q": "Ravi Kumar Dahiya won a Tokyo 2020 silver in which sport?", "o": ["Wrestling", "Boxing", "Weightlifting", "Judo"], "a": 0, "d": 2, "topic": "India at Olympics"}
+{"cat": "sports", "q": "Bajrang Punia won a Tokyo 2020 bronze in which sport?", "o": ["Boxing", "Shooting", "Athletics", "Wrestling"], "a": 3, "d": 2, "topic": "India at Olympics"}
+{"cat": "sports", "q": "Lovlina Borgohain won a Tokyo 2020 bronze in which sport?", "o": ["Boxing", "Wrestling", "Weightlifting", "Archery"], "a": 0, "d": 2, "topic": "India at Olympics"}
+{"cat": "sports", "q": "Who was the first Indian woman to win an Olympic shooting medal?", "o": ["Heena Sidhu", "Anjali Bhagwat", "Manu Bhaker", "Rahi Sarnobat"], "a": 2, "d": 2, "topic": "India at Olympics"}
+{"cat": "sports", "q": "How many medals did Manu Bhaker win at the Paris 2024 Olympics?", "o": ["1", "3", "2", "0"], "a": 2, "d": 2, "topic": "India at Olympics"}
+{"cat": "sports", "q": "Who partnered Manu Bhaker to mixed team bronze at Paris 2024?", "o": ["Sarabjot Singh", "Saurabh Chaudhary", "Abhishek Verma", "Arjun Babuta"], "a": 0, "d": 2, "topic": "India at Olympics"}
+{"cat": "sports", "q": "Swapnil Kusale won Paris 2024 bronze in which event?", "o": ["10 m air rifle", "25 m pistol", "Trap", "50 m rifle 3 positions"], "a": 3, "d": 3, "topic": "India at Olympics"}
+{"cat": "sports", "q": "Aman Sehrawat won a Paris 2024 bronze in which sport?", "o": ["Boxing", "Weightlifting", "Wrestling", "Shooting"], "a": 2, "d": 2, "topic": "India at Olympics"}
+{"cat": "sports", "q": "How many medals did India win at the 2008 Beijing Olympics?", "o": ["1", "3", "2", "5"], "a": 1, "d": 2, "topic": "India at Olympics"}
+{"cat": "sports", "q": "How many medals did India win at the 2012 London Olympics?", "o": ["4", "6", "5", "7"], "a": 1, "d": 2, "topic": "India at Olympics"}
+{"cat": "sports", "q": "How many medals did India win at the 2016 Rio Olympics?", "o": ["1", "3", "4", "2"], "a": 3, "d": 2, "topic": "India at Olympics"}
+{"cat": "sports", "q": "How many medals did India win at the Tokyo 2020 Olympics?", "o": ["7", "5", "6", "8"], "a": 0, "d": 1, "topic": "India at Olympics"}
+{"cat": "sports", "q": "How many medals did India win at the Paris 2024 Olympics?", "o": ["5", "6", "7", "4"], "a": 1, "d": 2, "topic": "India at Olympics"}
+{"cat": "sports", "q": "India's only medal at the 2004 Athens Olympics came in which sport?", "o": ["Shooting", "Wrestling", "Boxing", "Tennis"], "a": 0, "d": 2, "topic": "India at Olympics"}
+{"cat": "sports", "q": "Which medal is given for third place at the Olympics?", "o": ["Silver", "Copper", "Bronze", "Iron"], "a": 2, "d": 1, "topic": "Olympic medals"}
+{"cat": "sports", "q": "What colour was Saina Nehwal's 2012 Olympic medal?", "o": ["Silver", "Gold", "None", "Bronze"], "a": 3, "d": 1, "topic": "India at Olympics"}
+{"cat": "sports", "q": "Neeraj Chopra won his Olympic gold in which event?", "o": ["Shot put", "Discus throw", "Javelin throw", "Hammer throw"], "a": 2, "d": 1, "topic": "India at Olympics"}
+{"cat": "sports", "q": "Which Indian boxer is nicknamed \"Magnificent Mary\"?", "o": ["Sarita Devi", "Nikhat Zareen", "Mary Kom", "Lovlina Borgohain"], "a": 2, "d": 1, "topic": "India at Olympics"}
+{"cat": "sports", "q": "In which Winter Olympic sport is a puck used?", "o": ["Curling", "Luge", "Ice hockey", "Biathlon"], "a": 2, "d": 1, "topic": "Winter Olympics"}
+{"cat": "sports", "q": "Which country hosted the 1904, 1932, 1984 and 1996 Olympics?", "o": ["Canada", "United States", "Australia", "Mexico"], "a": 1, "d": 2, "topic": "Olympic hosts"}
+{"cat": "sports", "q": "The 1956 and 2000 Summer Olympics were held in which country?", "o": ["Australia", "New Zealand", "Canada", "Japan"], "a": 0, "d": 1, "topic": "Olympic hosts"}
+{"cat": "sports", "q": "The Sapporo and Nagano Winter Olympics were held in which country?", "o": ["Japan", "South Korea", "China", "Canada"], "a": 0, "d": 1, "topic": "Winter Olympics"}
+{"cat": "sports", "q": "In how many rows are the five Olympic rings arranged?", "o": ["1", "3", "2", "5"], "a": 2, "d": 2, "topic": "Olympic symbols"}
+{"cat": "sports", "q": "In which sport do athletes slide feet-first lying on their back?", "o": ["Skeleton", "Luge", "Bobsleigh", "Curling"], "a": 1, "d": 2, "topic": "Winter Olympics"}
+{"cat": "sports", "q": "What medal does an Olympic runner-up receive?", "o": ["Bronze", "Silver", "Gold", "Copper"], "a": 1, "d": 2, "topic": "Olympic medals"}

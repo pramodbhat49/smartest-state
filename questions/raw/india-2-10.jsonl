@@ -1,0 +1,100 @@
+{"cat": "india", "q": "The Great Stupa at Sanchi became a World Heritage Site in?", "o": ["1983", "1993", "2002", "1989"], "a": 3, "d": 3, "topic": "Monuments"}
+{"cat": "india", "q": "The Elephanta Caves are on an island near which city?", "o": ["Surat", "Kochi", "Mumbai", "Chennai"], "a": 2, "d": 1, "topic": "Monuments"}
+{"cat": "india", "q": "How many caves make up the Ellora group?", "o": ["34", "12", "29", "50"], "a": 0, "d": 3, "topic": "Monuments"}
+{"cat": "india", "q": "Ajanta and Ellora became World Heritage Sites in?", "o": ["1986", "1983", "1993", "2004"], "a": 1, "d": 3, "topic": "Monuments"}
+{"cat": "india", "q": "Fatehpur Sikri became a World Heritage Site in?", "o": ["1983", "1986", "1993", "2004"], "a": 1, "d": 3, "topic": "Monuments"}
+{"cat": "india", "q": "How many storeys does the Qutub Minar have?", "o": ["3", "4", "5", "7"], "a": 2, "d": 2, "topic": "Monuments"}
+{"cat": "india", "q": "The Qutub Minar is about how tall?", "o": ["43 m", "103 m", "153 m", "73 m"], "a": 3, "d": 2, "topic": "Monuments"}
+{"cat": "india", "q": "The Qutub Minar became a World Heritage Site in?", "o": ["1983", "1986", "1993", "2007"], "a": 2, "d": 3, "topic": "Monuments"}
+{"cat": "india", "q": "Who built the Jantar Mantar observatories?", "o": ["Raja Man Singh I", "Akbar", "Shah Jahan", "Sawai Jai Singh II"], "a": 3, "d": 2, "topic": "Monuments"}
+{"cat": "india", "q": "Who founded the city of Jaipur in 1727?", "o": ["Raja Man Singh I", "Sawai Jai Singh II", "Rao Jodha", "Udai Singh II"], "a": 1, "d": 2, "topic": "Cities"}
+{"cat": "india", "q": "Jaipur's Jantar Mantar became a World Heritage Site in?", "o": ["2002", "1993", "2019", "2010"], "a": 3, "d": 3, "topic": "Monuments"}
+{"cat": "india", "q": "Who built the Hawa Mahal in Jaipur?", "o": ["Sawai Jai Singh II", "Sawai Pratap Singh", "Raja Man Singh I", "Rana Kumbha"], "a": 1, "d": 2, "topic": "Monuments"}
+{"cat": "india", "q": "Construction of the Amber Fort was begun by?", "o": ["Raja Man Singh I", "Sawai Jai Singh II", "Rana Sanga", "Rao Jodha"], "a": 0, "d": 2, "topic": "Monuments"}
+{"cat": "india", "q": "Gwalior's Man Mandir palace was built by?", "o": ["Raja Man Singh I", "Mahadji Scindia", "Raja Man Singh Tomar", "Rana Kumbha"], "a": 2, "d": 2, "topic": "Monuments"}
+{"cat": "india", "q": "Jaisalmer Fort is popularly called the?", "o": ["Lal Quila", "Kala Quila", "Moti Quila", "Sonar Quila"], "a": 3, "d": 1, "topic": "Monuments"}
+{"cat": "india", "q": "Jaisalmer was founded by?", "o": ["Rao Jodha", "Rao Bika", "Udai Singh II", "Rawal Jaisal"], "a": 3, "d": 2, "topic": "Cities"}
+{"cat": "india", "q": "Who built the Jama Masjid in Delhi?", "o": ["Akbar", "Aurangzeb", "Humayun", "Shah Jahan"], "a": 3, "d": 1, "topic": "Monuments"}
+{"cat": "india", "q": "The Jahaz Mahal (Ship Palace) is at?", "o": ["Mandu", "Agra", "Bijapur", "Gwalior"], "a": 0, "d": 2, "topic": "Monuments"}
+{"cat": "india", "q": "Who built the Jagannath temple at Puri?", "o": ["Narasimhadeva I", "Anantavarman Chodaganga", "Rajaraja I", "Krishnadevaraya"], "a": 1, "d": 3, "topic": "Monuments"}
+{"cat": "india", "q": "Srinagar's Nishat Bagh was laid out by?", "o": ["Jahangir", "Asaf Khan", "Shah Jahan", "Ali Mardan Khan"], "a": 1, "d": 3, "topic": "Monuments"}
+{"cat": "india", "q": "Srinagar's Pari Mahal was built by?", "o": ["Jahangir", "Dara Shikoh", "Nur Jahan", "Aurangzeb"], "a": 1, "d": 2, "topic": "Monuments"}
+{"cat": "india", "q": "The Taj Mahal's four minarets lean slightly?", "o": ["Inward", "Eastward", "Outward", "Westward"], "a": 2, "d": 2, "topic": "Monuments"}
+{"cat": "india", "q": "Inlaying coloured stones into marble is called?", "o": ["Fresco", "Pietra dura", "Terracotta", "Stucco"], "a": 1, "d": 2, "topic": "Monuments"}
+{"cat": "india", "q": "Which tomb is said to have India's first true arch?", "o": ["Balban's tomb", "Iltutmish's tomb", "Humayun's tomb", "Sikandar Lodi's tomb"], "a": 0, "d": 2, "topic": "Monuments"}
+{"cat": "india", "q": "Lucknow's Bara Imambara was built by?", "o": ["Asaf-ud-Daula", "Saadat Khan", "Wajid Ali Shah", "Shuja-ud-Daula"], "a": 0, "d": 2, "topic": "Monuments"}
+{"cat": "india", "q": "Safdarjung, buried in a late Mughal tomb, was Nawab of?", "o": ["Awadh", "Arcot", "Murshidabad", "Rampur"], "a": 0, "d": 2, "topic": "Monuments"}
+{"cat": "india", "q": "The Kalinjar fort was a stronghold of which dynasty?", "o": ["Cholas", "Paramaras", "Solankis", "Chandellas"], "a": 3, "d": 2, "topic": "Monuments"}
+{"cat": "india", "q": "The Jahangiri Mahal stands inside?", "o": ["Red Fort", "Lahore Fort", "Agra Fort", "Fatehpur Sikri"], "a": 2, "d": 2, "topic": "Monuments"}
+{"cat": "india", "q": "The Lotus Mahal is among the ruins at?", "o": ["Mandu", "Hampi", "Bijapur", "Fatehpur Sikri"], "a": 1, "d": 2, "topic": "Monuments"}
+{"cat": "india", "q": "Akbar's tomb at Sikandra was completed by?", "o": ["Shah Jahan", "Jahangir", "Akbar himself", "Aurangzeb"], "a": 1, "d": 2, "topic": "Monuments"}
+{"cat": "india", "q": "Humayun's Tomb is built of red sandstone and?", "o": ["Granite", "Brick", "White marble", "Basalt"], "a": 2, "d": 1, "topic": "Monuments"}
+{"cat": "india", "q": "The deep Chand Baori stepwell is at?", "o": ["Patan", "Abhaneri", "Mandu", "Bundi"], "a": 1, "d": 3, "topic": "Monuments"}
+{"cat": "india", "q": "Mehrangarh Fort towers over which city?", "o": ["Jaipur", "Udaipur", "Jodhpur", "Bikaner"], "a": 2, "d": 1, "topic": "Monuments"}
+{"cat": "india", "q": "Junagarh Fort is in which city?", "o": ["Bikaner", "Jodhpur", "Jaisalmer", "Ajmer"], "a": 0, "d": 2, "topic": "Monuments"}
+{"cat": "india", "q": "Udaipur's City Palace overlooks which lake?", "o": ["Fateh Sagar", "Ana Sagar", "Lake Pichola", "Nakki Lake"], "a": 2, "d": 2, "topic": "Monuments"}
+{"cat": "india", "q": "At Takkolam in 949, Rashtrakuta Krishna III defeated the?", "o": ["Pallavas", "Cholas", "Pandyas", "Chalukyas"], "a": 1, "d": 3, "topic": "Battles"}
+{"cat": "india", "q": "Marthanda Varma defeated the Dutch in 1741 at?", "o": ["Kolachel", "Plassey", "Buxar", "Wandiwash"], "a": 0, "d": 2, "topic": "Battles"}
+{"cat": "india", "q": "Baji Rao I defeated whom at Palkhed in 1728?", "o": ["Nizam-ul-Mulk", "Siddis of Janjira", "Rohillas", "Portuguese"], "a": 0, "d": 2, "topic": "Battles"}
+{"cat": "india", "q": "At Khatoli in 1517, Rana Sanga defeated?", "o": ["Babur", "Mahmud Khalji II", "Bahadur Shah", "Ibrahim Lodi"], "a": 3, "d": 2, "topic": "Battles"}
+{"cat": "india", "q": "Akbar's army beat Daud Khan Karrani in 1575 at?", "o": ["Tukaroi", "Haldighati", "Sarnal", "Rajmahal"], "a": 0, "d": 3, "topic": "Battles"}
+{"cat": "india", "q": "At Udgir in 1760, the Marathas defeated the?", "o": ["Mughals", "Afghans", "Portuguese", "Nizam"], "a": 3, "d": 2, "topic": "Battles"}
+{"cat": "india", "q": "At Jajau in 1707, Bahadur Shah I defeated his brother?", "o": ["Azam Shah", "Kam Bakhsh", "Murad Bakhsh", "Dara Shikoh"], "a": 0, "d": 2, "topic": "Battles"}
+{"cat": "india", "q": "At Manupur in 1748, the Mughals defeated?", "o": ["Nadir Shah", "The Marathas", "The Rohillas", "Ahmad Shah Abdali"], "a": 3, "d": 3, "topic": "Battles"}
+{"cat": "india", "q": "At Bhatvadi in 1624, Malik Ambar defeated the?", "o": ["Mughals", "Portuguese", "Marathas", "Vijayanagara"], "a": 0, "d": 3, "topic": "Battles"}
+{"cat": "india", "q": "In 1509 the Portuguese won a key naval battle off?", "o": ["Calicut", "Cochin", "Diu", "Surat"], "a": 2, "d": 2, "topic": "Battles"}
+{"cat": "india", "q": "Akbar renamed Prayag as?", "o": ["Fatehabad", "Sikandra", "Ilahabad", "Akbarpur"], "a": 2, "d": 2, "topic": "Cities"}
+{"cat": "india", "q": "Under the Tomaras, Delhi was known as?", "o": ["Indraprastha", "Shahjahanabad", "Siri", "Dhillika"], "a": 3, "d": 3, "topic": "Cities"}
+{"cat": "india", "q": "Who founded the city of Ahmadnagar?", "o": ["Ahmad Shah", "Ahmad Nizam Shah", "Malik Ambar", "Aurangzeb"], "a": 1, "d": 3, "topic": "Cities"}
+{"cat": "india", "q": "Aurangabad was first founded as Khadki by?", "o": ["Aurangzeb", "Malik Ambar", "Shahaji", "Murtaza Nizam Shah"], "a": 1, "d": 2, "topic": "Cities"}
+{"cat": "india", "q": "Who founded Bengaluru in 1537?", "o": ["Kempe Gowda I", "Hyder Ali", "Krishnadevaraya", "Chikka Devaraya"], "a": 0, "d": 2, "topic": "Cities"}
+{"cat": "india", "q": "Ferishta wrote his famous history at which court?", "o": ["Golconda", "Agra", "Bijapur", "Bidar"], "a": 2, "d": 2, "topic": "Historians"}
+{"cat": "india", "q": "Who wrote the Tabaqat-i-Akbari?", "o": ["Abul Fazl", "Badauni", "Nizamuddin Ahmad", "Faizi"], "a": 2, "d": 3, "topic": "Historians"}
+{"cat": "india", "q": "Raja Man Singh Tomar of Gwalior is linked to which music style?", "o": ["Dhrupad", "Khayal", "Thumri", "Qawwali"], "a": 0, "d": 2, "topic": "Music"}
+{"cat": "india", "q": "Which painter did Jahangir title 'Nadir-uz-Zaman'?", "o": ["Ustad Mansur", "Basawan", "Abu'l Hasan", "Bishandas"], "a": 2, "d": 3, "topic": "Mughal art"}
+{"cat": "india", "q": "Which city was famed for fine muslin in Mughal times?", "o": ["Surat", "Agra", "Lahore", "Dhaka"], "a": 3, "d": 2, "topic": "Trade"}
+{"cat": "india", "q": "Which Roman writer complained of gold draining to India?", "o": ["Julius Caesar", "Pliny the Elder", "Cicero", "Tacitus"], "a": 1, "d": 2, "topic": "Trade"}
+{"cat": "india", "q": "The ancient Periplus of the Erythraean Sea describes?", "o": ["Indian Ocean trade", "Mughal court life", "Himalayan passes", "Gupta coinage"], "a": 0, "d": 2, "topic": "Trade"}
+{"cat": "india", "q": "Megasthenes' Indica survives today only as?", "o": ["A complete book", "Stone inscriptions", "Quotes in later works", "Palm-leaf copies"], "a": 2, "d": 2, "topic": "Travellers"}
+{"cat": "india", "q": "Who was the first Director-General of the ASI?", "o": ["John Marshall", "Alexander Cunningham", "Mortimer Wheeler", "James Prinsep"], "a": 1, "d": 2, "topic": "Archaeology"}
+{"cat": "india", "q": "In which year was the Archaeological Survey of India set up?", "o": ["1902", "1784", "1861", "1947"], "a": 2, "d": 2, "topic": "Archaeology"}
+{"cat": "india", "q": "The Chinese pilgrim I-Tsing came to India in which century?", "o": ["5th", "3rd", "7th", "10th"], "a": 2, "d": 3, "topic": "Travellers"}
+{"cat": "india", "q": "Bimbisara annexed which kingdom by conquest?", "o": ["Kosala", "Avanti", "Gandhara", "Anga"], "a": 3, "d": 2, "topic": "Mahajanapadas"}
+{"cat": "india", "q": "King Prasenajit ruled which Mahajanapada?", "o": ["Kosala", "Magadha", "Vatsa", "Avanti"], "a": 0, "d": 2, "topic": "Mahajanapadas"}
+{"cat": "india", "q": "Chanda Pradyota ruled which Mahajanapada?", "o": ["Kosala", "Vatsa", "Avanti", "Kuru"], "a": 2, "d": 2, "topic": "Mahajanapadas"}
+{"cat": "india", "q": "King Udayana of legend ruled which Mahajanapada?", "o": ["Avanti", "Vatsa", "Kosala", "Anga"], "a": 1, "d": 2, "topic": "Mahajanapadas"}
+{"cat": "india", "q": "Which admiral sailed Alexander's fleet from the Indus to Persia?", "o": ["Nearchus", "Seleucus", "Ptolemy", "Craterus"], "a": 0, "d": 2, "topic": "Alexander"}
+{"cat": "india", "q": "Tosali was the Mauryan provincial capital of?", "o": ["Avanti", "Kalinga", "Gandhara", "Magadha"], "a": 1, "d": 3, "topic": "Mauryas"}
+{"cat": "india", "q": "What was the capital of the southern Mauryan province?", "o": ["Tosali", "Ujjayini", "Suvarnagiri", "Taxila"], "a": 2, "d": 3, "topic": "Mauryas"}
+{"cat": "india", "q": "The carved railings of the Bharhut stupa date from which period?", "o": ["Gupta", "Chola", "Mughal", "Shunga"], "a": 3, "d": 2, "topic": "Art"}
+{"cat": "india", "q": "Kalidasa's poem Ritusamhara is about the?", "o": ["Seasons", "Stars", "Rivers", "Kings"], "a": 0, "d": 1, "topic": "Literature"}
+{"cat": "india", "q": "Who wrote the Sanskrit play Uttararamacharita?", "o": ["Kalidasa", "Bhasa", "Shudraka", "Bhavabhuti"], "a": 3, "d": 3, "topic": "Literature"}
+{"cat": "india", "q": "Who wrote the epic poem Shishupalavadha?", "o": ["Magha", "Bharavi", "Dandin", "Bhasa"], "a": 0, "d": 3, "topic": "Literature"}
+{"cat": "india", "q": "Who compiled the story collection Kathasaritsagara?", "o": ["Vishnu Sharma", "Kalhana", "Banabhatta", "Somadeva"], "a": 3, "d": 2, "topic": "Literature"}
+{"cat": "india", "q": "Who is called the 'Adikavi' of Kannada poetry?", "o": ["Ranna", "Ponna", "Kumaravyasa", "Pampa"], "a": 3, "d": 2, "topic": "Literature"}
+{"cat": "india", "q": "Who built the Hauz-i-Shamsi reservoir in Delhi?", "o": ["Balban", "Alauddin Khalji", "Firoz Shah Tughlaq", "Iltutmish"], "a": 3, "d": 3, "topic": "Sultanate"}
+{"cat": "india", "q": "Who founded the Qutb Shahi dynasty?", "o": ["Muhammad Quli", "Sultan Quli", "Abdullah Qutb Shah", "Abul Hasan"], "a": 1, "d": 2, "topic": "Deccan"}
+{"cat": "india", "q": "Who founded the Adil Shahi dynasty of Bijapur?", "o": ["Ibrahim Adil Shah II", "Muhammad Adil Shah", "Ali Adil Shah", "Yusuf Adil Shah"], "a": 3, "d": 2, "topic": "Deccan"}
+{"cat": "india", "q": "Who united Bengal as an independent sultanate in 1352?", "o": ["Alauddin Hussain Shah", "Murshid Quli Khan", "Shamsuddin Ilyas Shah", "Bakhtiyar Khalji"], "a": 2, "d": 3, "topic": "Regional"}
+{"cat": "india", "q": "Who founded the Sultanate of Kashmir in 1339?", "o": ["Zain-ul-Abidin", "Yusuf Shah Chak", "Sikandar", "Shah Mir"], "a": 3, "d": 3, "topic": "Regional"}
+{"cat": "india", "q": "Which Gujarat Sultan was attacked by Humayun in 1535?", "o": ["Ahmad Shah", "Bahadur Shah", "Mahmud Begada", "Muzaffar Shah"], "a": 1, "d": 2, "topic": "Regional"}
+{"cat": "india", "q": "Akbar's half-brother Mirza Hakim ruled which city?", "o": ["Lahore", "Kabul", "Kandahar", "Multan"], "a": 1, "d": 2, "topic": "Mughals"}
+{"cat": "india", "q": "Mir Jumla first served which Deccan sultanate?", "o": ["Bijapur", "Ahmadnagar", "Golconda", "Bidar"], "a": 2, "d": 2, "topic": "Mughals"}
+{"cat": "india", "q": "Who became the first Nawab of Bengal in 1717?", "o": ["Alivardi Khan", "Siraj-ud-Daula", "Mir Jafar", "Murshid Quli Khan"], "a": 3, "d": 2, "topic": "Later Mughals"}
+{"cat": "india", "q": "Which Sultan of Delhi was Balban's grandson?", "o": ["Iltutmish", "Kaiqubad", "Jalaluddin Khalji", "Nasiruddin Mahmud"], "a": 1, "d": 3, "topic": "Sultanate"}
+{"cat": "india", "q": "How many 'Great Mughals' ruled from Babur to Aurangzeb?", "o": ["4", "5", "6", "8"], "a": 2, "d": 2, "topic": "Mughals"}
+{"cat": "india", "q": "Which Mughal emperor was Babur's great-grandson?", "o": ["Akbar", "Shah Jahan", "Aurangzeb", "Jahangir"], "a": 3, "d": 2, "topic": "Mughals"}
+{"cat": "india", "q": "Which Mughal emperor was Akbar's grandson?", "o": ["Shah Jahan", "Jahangir", "Aurangzeb", "Humayun"], "a": 0, "d": 2, "topic": "Mughals"}
+{"cat": "india", "q": "Which of these empires came first?", "o": ["Gupta", "Mughal", "Maurya", "Vijayanagara"], "a": 2, "d": 1, "topic": "Chronology"}
+{"cat": "india", "q": "Which of these rulers lived earliest?", "o": ["Akbar", "Ashoka", "Harsha", "Shivaji"], "a": 1, "d": 1, "topic": "Chronology"}
+{"cat": "india", "q": "Which of these rulers came last in time?", "o": ["Shivaji", "Ashoka", "Harsha", "Rajaraja I"], "a": 0, "d": 1, "topic": "Chronology"}
+{"cat": "india", "q": "In which century did Babur found the Mughal empire?", "o": ["14th", "15th", "17th", "16th"], "a": 3, "d": 1, "topic": "Chronology"}
+{"cat": "india", "q": "In which century BCE did Ashoka rule?", "o": ["3rd", "5th", "1st", "6th"], "a": 0, "d": 2, "topic": "Chronology"}
+{"cat": "india", "q": "In which century did Shivaji live?", "o": ["15th", "17th", "16th", "19th"], "a": 1, "d": 1, "topic": "Chronology"}
+{"cat": "india", "q": "In which century did Krishnadevaraya rule?", "o": ["13th", "14th", "16th", "18th"], "a": 2, "d": 2, "topic": "Chronology"}
+{"cat": "india", "q": "In which century BCE did Chandragupta Maurya rule?", "o": ["6th", "4th", "2nd", "1st"], "a": 1, "d": 2, "topic": "Chronology"}
+{"cat": "india", "q": "Which civilisation came before the Vedic age?", "o": ["Harappan", "Mauryan", "Gupta", "Mughal"], "a": 0, "d": 1, "topic": "Chronology"}
+{"cat": "india", "q": "What came just before Mughal rule in north India?", "o": ["Delhi Sultanate", "Gupta Empire", "Maratha Empire", "Maurya Empire"], "a": 0, "d": 1, "topic": "Chronology"}
+{"cat": "india", "q": "Which of these dynasties was based in South India?", "o": ["Cholas", "Lodis", "Sayyids", "Nandas"], "a": 0, "d": 1, "topic": "Chronology"}
+{"cat": "india", "q": "Tagore called which monument 'a teardrop on the cheek of time'?", "o": ["Qutub Minar", "Red Fort", "Taj Mahal", "Charminar"], "a": 2, "d": 1, "topic": "Monuments"}
+{"cat": "india", "q": "In which city does the Charminar stand?", "o": ["Bijapur", "Aurangabad", "Bidar", "Hyderabad"], "a": 3, "d": 1, "topic": "Monuments"}

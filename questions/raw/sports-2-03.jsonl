@@ -1,0 +1,100 @@
+{"cat": "sports", "q": "Which country hosted the 1986 World Cup?", "o": ["Colombia", "Mexico", "Spain", "USA"], "a": 1, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Which team won the 1986 World Cup?", "o": ["Argentina", "West Germany", "France", "Belgium"], "a": 0, "d": 1, "topic": "World Cup"}
+{"cat": "sports", "q": "Whom did Argentina beat in the 1986 World Cup final?", "o": ["Belgium", "France", "West Germany", "Brazil"], "a": 2, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "What was the score in the 1986 World Cup final?", "o": ["3-2", "2-1", "3-1", "1-0"], "a": 0, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Maradona's handball goal at the 1986 World Cup is known as the?", "o": ["Hand of Fate", "Golden Hand", "Hand of Glory", "Hand of God"], "a": 3, "d": 1, "topic": "World Cup"}
+{"cat": "sports", "q": "Maradona scored the 'Hand of God' goal against which team?", "o": ["Belgium", "Italy", "England", "Brazil"], "a": 2, "d": 1, "topic": "World Cup"}
+{"cat": "sports", "q": "Who scored Argentina's winner in the 1986 World Cup final?", "o": ["Jorge Valdano", "Diego Maradona", "José Luis Brown", "Jorge Burruchaga"], "a": 3, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Who was top scorer at the 1986 World Cup?", "o": ["Diego Maradona", "Emilio Butragueño", "Careca", "Gary Lineker"], "a": 3, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Who coached Argentina to the 1986 World Cup title?", "o": ["César Menotti", "Carlos Bilardo", "Alfio Basile", "Daniel Passarella"], "a": 1, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Who won the Golden Ball at the 1986 World Cup?", "o": ["Diego Maradona", "Gary Lineker", "Michel Platini", "Zico"], "a": 0, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Which country hosted the 1990 World Cup?", "o": ["Spain", "Italy", "France", "West Germany"], "a": 1, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Which team won the 1990 World Cup?", "o": ["West Germany", "Argentina", "Italy", "England"], "a": 0, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Who were West Germany's opponents in the 1990 final?", "o": ["England", "Italy", "Brazil", "Argentina"], "a": 3, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Who scored the only goal of the 1990 World Cup final?", "o": ["Lothar Matthäus", "Jürgen Klinsmann", "Rudi Völler", "Andreas Brehme"], "a": 3, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Who was top scorer at the 1990 World Cup?", "o": ["Salvatore Schillaci", "Gary Lineker", "Roger Milla", "Diego Maradona"], "a": 0, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Who captained West Germany to the 1990 World Cup title?", "o": ["Jürgen Klinsmann", "Rudi Völler", "Lothar Matthäus", "Andreas Brehme"], "a": 2, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Who coached West Germany to the 1990 World Cup title?", "o": ["Berti Vogts", "Helmut Schön", "Jupp Derwall", "Franz Beckenbauer"], "a": 3, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Which became the first African World Cup quarter-finalist in 1990?", "o": ["Nigeria", "Egypt", "Cameroon", "Morocco"], "a": 2, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Which veteran striker starred for Cameroon at the 1990 World Cup?", "o": ["Roger Milla", "Samuel Eto'o", "Patrick Mboma", "François Omam-Biyik"], "a": 0, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Which country hosted the 1994 World Cup?", "o": ["Mexico", "Canada", "USA", "Brazil"], "a": 2, "d": 1, "topic": "World Cup"}
+{"cat": "sports", "q": "Which team won the 1994 World Cup?", "o": ["Italy", "Sweden", "Bulgaria", "Brazil"], "a": 3, "d": 1, "topic": "World Cup"}
+{"cat": "sports", "q": "Who were Brazil's opponents in the 1994 World Cup final?", "o": ["Sweden", "Italy", "Bulgaria", "Netherlands"], "a": 1, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "How was the 1994 World Cup final decided?", "o": ["Golden goal", "Replay", "Penalty shootout", "Extra-time goal"], "a": 2, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Which Italian missed the deciding penalty in the 1994 final?", "o": ["Gianfranco Zola", "Roberto Baggio", "Paolo Maldini", "Giuseppe Signori"], "a": 1, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Which stadium hosted the 1994 World Cup final?", "o": ["Giants Stadium", "Rose Bowl", "Soldier Field", "Cotton Bowl"], "a": 1, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Who won the Golden Ball at the 1994 World Cup?", "o": ["Romário", "Roberto Baggio", "Hristo Stoichkov", "Bebeto"], "a": 0, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Oleg Salenko scored 5 goals in a 1994 World Cup game against?", "o": ["Cameroon", "Sweden", "Brazil", "Greece"], "a": 0, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Which team finished third at the 1994 World Cup?", "o": ["Bulgaria", "Netherlands", "Sweden", "Romania"], "a": 2, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Who coached Brazil to the 1994 World Cup title?", "o": ["Carlos Alberto Parreira", "Mário Zagallo", "Telê Santana", "Luiz Felipe Scolari"], "a": 0, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Which country hosted the 1998 World Cup?", "o": ["Spain", "France", "Italy", "England"], "a": 1, "d": 1, "topic": "World Cup"}
+{"cat": "sports", "q": "Which team won the 1998 World Cup?", "o": ["Brazil", "Croatia", "Netherlands", "France"], "a": 3, "d": 1, "topic": "World Cup"}
+{"cat": "sports", "q": "Whom did France beat in the 1998 World Cup final?", "o": ["Brazil", "Croatia", "Italy", "Netherlands"], "a": 0, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "What was the score in the 1998 World Cup final?", "o": ["3-0", "2-0", "2-1", "1-0"], "a": 0, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Who scored two headers in the 1998 World Cup final?", "o": ["Emmanuel Petit", "Thierry Henry", "Youri Djorkaeff", "Zinedine Zidane"], "a": 3, "d": 1, "topic": "World Cup"}
+{"cat": "sports", "q": "Which stadium hosted the 1998 World Cup final?", "o": ["Parc des Princes", "Stade Vélodrome", "Stade de France", "Stade de Gerland"], "a": 2, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Who was top scorer at the 1998 World Cup?", "o": ["Ronaldo", "Gabriel Batistuta", "Christian Vieri", "Davor Šuker"], "a": 3, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Who captained France to the 1998 World Cup title?", "o": ["Didier Deschamps", "Zinedine Zidane", "Laurent Blanc", "Marcel Desailly"], "a": 0, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Which World Cup debutant finished third in 1998?", "o": ["Croatia", "Jamaica", "Japan", "South Africa"], "a": 0, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "1998 was the first World Cup with how many teams?", "o": ["32", "24", "28", "36"], "a": 0, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Who won the Golden Ball at the 1998 World Cup?", "o": ["Ronaldo", "Zinedine Zidane", "Davor Šuker", "Lilian Thuram"], "a": 0, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Which two countries co-hosted the 2002 World Cup?", "o": ["China and Japan", "Japan and Australia", "South Korea and China", "South Korea and Japan"], "a": 3, "d": 1, "topic": "World Cup"}
+{"cat": "sports", "q": "Which team won the 2002 World Cup?", "o": ["Germany", "Brazil", "Turkey", "South Korea"], "a": 1, "d": 1, "topic": "World Cup"}
+{"cat": "sports", "q": "Whom did Brazil beat in the 2002 World Cup final?", "o": ["Germany", "Turkey", "South Korea", "Italy"], "a": 0, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Who scored both goals in the 2002 World Cup final?", "o": ["Rivaldo", "Ronaldinho", "Roberto Carlos", "Ronaldo"], "a": 3, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Who was top scorer at the 2002 World Cup?", "o": ["Miroslav Klose", "Rivaldo", "Ronaldo", "Hakan Şükür"], "a": 2, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Which goalkeeper won the Golden Ball at the 2002 World Cup?", "o": ["Oliver Kahn", "Gianluigi Buffon", "Rüştü Reçber", "Iker Casillas"], "a": 0, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Which became the first Asian World Cup semi-finalist in 2002?", "o": ["Japan", "Saudi Arabia", "South Korea", "China"], "a": 2, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Which team finished third at the 2002 World Cup?", "o": ["Turkey", "South Korea", "Senegal", "USA"], "a": 0, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Which debutant beat France in the 2002 World Cup opener?", "o": ["Senegal", "Cameroon", "Nigeria", "Tunisia"], "a": 0, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Who captained Brazil to the 2002 World Cup title?", "o": ["Ronaldo", "Roberto Carlos", "Cafu", "Rivaldo"], "a": 2, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Which country hosted the 2006 World Cup?", "o": ["France", "Italy", "Germany", "Austria"], "a": 2, "d": 1, "topic": "World Cup"}
+{"cat": "sports", "q": "Which team won the 2006 World Cup?", "o": ["France", "Italy", "Germany", "Portugal"], "a": 1, "d": 1, "topic": "World Cup"}
+{"cat": "sports", "q": "Whom did Italy beat in the 2006 World Cup final?", "o": ["Germany", "France", "Portugal", "Brazil"], "a": 1, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Zidane was sent off in the 2006 final for headbutting whom?", "o": ["Marco Materazzi", "Fabio Cannavaro", "Gennaro Gattuso", "Andrea Pirlo"], "a": 0, "d": 1, "topic": "World Cup"}
+{"cat": "sports", "q": "Who was top scorer at the 2006 World Cup?", "o": ["Thierry Henry", "Ronaldo", "Miroslav Klose", "Lukas Podolski"], "a": 2, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Who captained Italy to the 2006 World Cup title?", "o": ["Gianluigi Buffon", "Andrea Pirlo", "Francesco Totti", "Fabio Cannavaro"], "a": 3, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Who coached Italy to the 2006 World Cup title?", "o": ["Arrigo Sacchi", "Marcello Lippi", "Cesare Prandelli", "Roberto Mancini"], "a": 1, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "In which city was the 2006 World Cup final played?", "o": ["Munich", "Dortmund", "Berlin", "Frankfurt"], "a": 2, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Who won the Golden Ball at the 2006 World Cup?", "o": ["Fabio Cannavaro", "Zinedine Zidane", "Andrea Pirlo", "Gianluigi Buffon"], "a": 1, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Which country hosted the 2010 World Cup?", "o": ["South Africa", "Nigeria", "Egypt", "Morocco"], "a": 0, "d": 1, "topic": "World Cup"}
+{"cat": "sports", "q": "Which team won the 2010 World Cup?", "o": ["Spain", "Netherlands", "Germany", "Uruguay"], "a": 0, "d": 1, "topic": "World Cup"}
+{"cat": "sports", "q": "Whom did Spain beat in the 2010 World Cup final?", "o": ["Germany", "Uruguay", "Netherlands", "Portugal"], "a": 2, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Who scored the winner in the 2010 World Cup final?", "o": ["David Villa", "Xavi", "Fernando Torres", "Andrés Iniesta"], "a": 3, "d": 1, "topic": "World Cup"}
+{"cat": "sports", "q": "Who won the Golden Boot at the 2010 World Cup?", "o": ["Miroslav Klose", "Lionel Messi", "Thomas Müller", "Gonzalo Higuaín"], "a": 2, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Who won the Golden Ball at the 2010 World Cup?", "o": ["Andrés Iniesta", "Diego Forlán", "Lionel Messi", "Arjen Robben"], "a": 1, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Which loud plastic horn became famous at the 2010 World Cup?", "o": ["Vuvuzela", "Didgeridoo", "Bugle", "Kazoo"], "a": 0, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Who coached Spain to the 2010 World Cup title?", "o": ["Luis Aragonés", "José Camacho", "Vicente del Bosque", "Javier Clemente"], "a": 2, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Which country hosted the 2014 World Cup?", "o": ["Argentina", "Chile", "Brazil", "Colombia"], "a": 2, "d": 1, "topic": "World Cup"}
+{"cat": "sports", "q": "Which team won the 2014 World Cup?", "o": ["Argentina", "Germany", "Netherlands", "Brazil"], "a": 1, "d": 1, "topic": "World Cup"}
+{"cat": "sports", "q": "Who were Germany's opponents in the 2014 World Cup final?", "o": ["Brazil", "Netherlands", "France", "Argentina"], "a": 3, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Who scored the winner in the 2014 World Cup final?", "o": ["Thomas Müller", "Miroslav Klose", "Mario Götze", "André Schürrle"], "a": 2, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "By what score did Germany beat Brazil in the 2014 semi-final?", "o": ["5-1", "7-1", "6-2", "4-0"], "a": 1, "d": 1, "topic": "World Cup"}
+{"cat": "sports", "q": "Who won the Golden Boot at the 2014 World Cup?", "o": ["Thomas Müller", "James Rodríguez", "Neymar", "Lionel Messi"], "a": 1, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Who won the Golden Ball at the 2014 World Cup?", "o": ["James Rodríguez", "Arjen Robben", "Lionel Messi", "Thomas Müller"], "a": 2, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Who won the Golden Glove at the 2014 World Cup?", "o": ["Keylor Navas", "Manuel Neuer", "Sergio Romero", "Tim Howard"], "a": 1, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Which stadium hosted the 2014 World Cup final?", "o": ["Mineirão", "Arena Corinthians", "Mané Garrincha", "Maracanã"], "a": 3, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Who coached Germany to the 2014 World Cup title?", "o": ["Jürgen Klinsmann", "Hansi Flick", "Rudi Völler", "Joachim Löw"], "a": 3, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Which country hosted the 2018 World Cup?", "o": ["Germany", "Russia", "Ukraine", "Poland"], "a": 1, "d": 1, "topic": "World Cup"}
+{"cat": "sports", "q": "Which team won the 2018 World Cup?", "o": ["Croatia", "Belgium", "France", "England"], "a": 2, "d": 1, "topic": "World Cup"}
+{"cat": "sports", "q": "Whom did France beat in the 2018 World Cup final?", "o": ["Belgium", "England", "Uruguay", "Croatia"], "a": 3, "d": 1, "topic": "World Cup"}
+{"cat": "sports", "q": "What was the score in the 2018 World Cup final?", "o": ["3-1", "2-1", "3-2", "4-2"], "a": 3, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Who won the Golden Ball at the 2018 World Cup?", "o": ["Kylian Mbappé", "Harry Kane", "Luka Modrić", "Antoine Griezmann"], "a": 2, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Who won the Golden Boot at the 2018 World Cup?", "o": ["Antoine Griezmann", "Harry Kane", "Romelu Lukaku", "Cristiano Ronaldo"], "a": 1, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Who coached France to the 2018 World Cup title?", "o": ["Laurent Blanc", "Didier Deschamps", "Zinedine Zidane", "Raymond Domenech"], "a": 1, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Which Moscow stadium hosted the 2018 World Cup final?", "o": ["Krestovsky", "Otkritie Arena", "Kazan Arena", "Luzhniki"], "a": 3, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Which country hosted the 2022 World Cup?", "o": ["UAE", "Saudi Arabia", "Qatar", "Bahrain"], "a": 2, "d": 1, "topic": "World Cup"}
+{"cat": "sports", "q": "Which team won the 2022 World Cup?", "o": ["France", "Argentina", "Croatia", "Morocco"], "a": 1, "d": 1, "topic": "World Cup"}
+{"cat": "sports", "q": "Whom did Argentina beat in the 2022 World Cup final?", "o": ["Croatia", "Morocco", "Brazil", "France"], "a": 3, "d": 1, "topic": "World Cup"}
+{"cat": "sports", "q": "Who scored a hat-trick in the 2022 World Cup final?", "o": ["Lionel Messi", "Kylian Mbappé", "Ángel Di María", "Julián Álvarez"], "a": 1, "d": 1, "topic": "World Cup"}
+{"cat": "sports", "q": "What was the score after extra time in the 2022 final?", "o": ["2-2", "1-1", "3-3", "4-4"], "a": 2, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Who was named best player of the 2022 World Cup?", "o": ["Kylian Mbappé", "Luka Modrić", "Julián Álvarez", "Lionel Messi"], "a": 3, "d": 1, "topic": "World Cup"}
+{"cat": "sports", "q": "Who won the Golden Boot at the 2022 World Cup?", "o": ["Lionel Messi", "Olivier Giroud", "Julián Álvarez", "Kylian Mbappé"], "a": 3, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Which became the first African World Cup semi-finalist in 2022?", "o": ["Senegal", "Morocco", "Cameroon", "Ghana"], "a": 1, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Which stadium hosted the 2022 World Cup final?", "o": ["Al Bayt Stadium", "Khalifa Stadium", "Al Janoub Stadium", "Lusail Stadium"], "a": 3, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "In which months was the 2022 World Cup held?", "o": ["June–July", "January–February", "November–December", "September–October"], "a": 2, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Who coached Argentina to the 2022 World Cup title?", "o": ["Lionel Scaloni", "Jorge Sampaoli", "Gerardo Martino", "Alejandro Sabella"], "a": 0, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Which team beat Argentina in their 2022 World Cup opener?", "o": ["Saudi Arabia", "Mexico", "Poland", "Australia"], "a": 0, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Which three nations co-hosted the 2026 World Cup?", "o": ["USA, Canada and Mexico", "USA, Mexico and Cuba", "Canada, USA and Jamaica", "USA, Mexico and Panama"], "a": 0, "d": 1, "topic": "World Cup"}
+{"cat": "sports", "q": "How many teams played at the 2026 World Cup?", "o": ["32", "48", "40", "64"], "a": 1, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "With 2026, which became the first nation to host 3 men's World Cups?", "o": ["Brazil", "Italy", "France", "Mexico"], "a": 3, "d": 2, "topic": "World Cup"}

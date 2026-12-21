@@ -1,0 +1,100 @@
+{"cat": "gk", "q": "In which year was the Magna Carta sealed?", "o": ["1066", "1215", "1314", "1415"], "a": 1, "d": 2, "topic": "medieval"}
+{"cat": "gk", "q": "Which English king sealed the Magna Carta?", "o": ["Henry VIII", "Richard I", "King John", "Edward I"], "a": 2, "d": 2, "topic": "medieval"}
+{"cat": "gk", "q": "In which year was the Battle of Hastings fought?", "o": ["1215", "1012", "1100", "1066"], "a": 3, "d": 1, "topic": "medieval"}
+{"cat": "gk", "q": "Who won the Battle of Hastings?", "o": ["William the Conqueror", "Harold II", "Alfred the Great", "Richard I"], "a": 0, "d": 1, "topic": "medieval"}
+{"cat": "gk", "q": "The Hundred Years' War was fought between England and?", "o": ["France", "Spain", "Scotland", "Holland"], "a": 0, "d": 2, "topic": "medieval"}
+{"cat": "gk", "q": "Joan of Arc was a heroine of which country?", "o": ["England", "Spain", "France", "Italy"], "a": 2, "d": 2, "topic": "medieval"}
+{"cat": "gk", "q": "The Black Death of the 1300s was which disease?", "o": ["Smallpox", "Plague", "Cholera", "Typhoid"], "a": 1, "d": 1, "topic": "medieval"}
+{"cat": "gk", "q": "In which year did Constantinople fall to the Ottomans?", "o": ["1492", "1204", "1571", "1453"], "a": 3, "d": 2, "topic": "ottomans"}
+{"cat": "gk", "q": "Which sultan captured Constantinople in 1453?", "o": ["Suleiman I", "Mehmed II", "Osman I", "Selim I"], "a": 1, "d": 3, "topic": "ottomans"}
+{"cat": "gk", "q": "Who was US President during the American Civil War?", "o": ["Abraham Lincoln", "George Washington", "Ulysses Grant", "Andrew Jackson"], "a": 0, "d": 1, "topic": "usa history"}
+{"cat": "gk", "q": "In which year did the American Civil War begin?", "o": ["1776", "1812", "1865", "1861"], "a": 3, "d": 2, "topic": "usa history"}
+{"cat": "gk", "q": "Which city was hit by the first atomic bomb used in war?", "o": ["Nagasaki", "Tokyo", "Hiroshima", "Osaka"], "a": 2, "d": 1, "topic": "world war 2"}
+{"cat": "gk", "q": "Which country attacked Pearl Harbor in 1941?", "o": ["Germany", "Japan", "Italy", "Soviet Union"], "a": 1, "d": 1, "topic": "world war 2"}
+{"cat": "gk", "q": "The D-Day landings of 1944 took place in which region?", "o": ["Normandy", "Brittany", "Sicily", "Flanders"], "a": 0, "d": 1, "topic": "world war 2"}
+{"cat": "gk", "q": "Who was Britain's Prime Minister for most of World War II?", "o": ["Neville Chamberlain", "Clement Attlee", "Winston Churchill", "David Lloyd George"], "a": 2, "d": 1, "topic": "world war 2"}
+{"cat": "gk", "q": "Which treaty formally ended World War I with Germany?", "o": ["Paris", "Vienna", "Utrecht", "Versailles"], "a": 3, "d": 2, "topic": "world war 1"}
+{"cat": "gk", "q": "Whose assassination in 1914 sparked World War I?", "o": ["Tsar Nicholas II", "Franz Ferdinand", "Kaiser Wilhelm", "Otto von Bismarck"], "a": 1, "d": 2, "topic": "world war 1"}
+{"cat": "gk", "q": "In which city was Archduke Franz Ferdinand shot?", "o": ["Vienna", "Belgrade", "Budapest", "Sarajevo"], "a": 3, "d": 2, "topic": "world war 1"}
+{"cat": "gk", "q": "In which year was the United Nations founded?", "o": ["1945", "1919", "1948", "1950"], "a": 0, "d": 2, "topic": "world history"}
+{"cat": "gk", "q": "The Industrial Revolution began in which country?", "o": ["Germany", "USA", "Britain", "France"], "a": 2, "d": 1, "topic": "industrial age"}
+{"cat": "gk", "q": "Who greatly improved the steam engine in the 1760s?", "o": ["James Watt", "George Stephenson", "Thomas Edison", "Isaac Newton"], "a": 0, "d": 1, "topic": "industrial age"}
+{"cat": "gk", "q": "The Cuban Missile Crisis took place in which year?", "o": ["1959", "1968", "1962", "1972"], "a": 2, "d": 2, "topic": "cold war"}
+{"cat": "gk", "q": "In which year did the Chernobyl nuclear disaster occur?", "o": ["1979", "1991", "1984", "1986"], "a": 3, "d": 2, "topic": "world history"}
+{"cat": "gk", "q": "Which Spaniard conquered the Aztec Empire?", "o": ["Francisco Pizarro", "Hernán Cortés", "Hernando de Soto", "Ponce de León"], "a": 1, "d": 2, "topic": "conquest"}
+{"cat": "gk", "q": "Which Spaniard conquered the Inca Empire?", "o": ["Hernán Cortés", "Francisco Pizarro", "Vasco Balboa", "Diego Velázquez"], "a": 1, "d": 2, "topic": "conquest"}
+{"cat": "gk", "q": "What was the capital city of the Aztecs?", "o": ["Cusco", "Teotihuacan", "Tikal", "Tenochtitlan"], "a": 3, "d": 2, "topic": "aztecs"}
+{"cat": "gk", "q": "What was the capital city of the Inca Empire?", "o": ["Lima", "Quito", "Cusco", "Tenochtitlan"], "a": 2, "d": 2, "topic": "incas"}
+{"cat": "gk", "q": "The Great Wall is in which country?", "o": ["China", "Mongolia", "Japan", "Korea"], "a": 0, "d": 1, "topic": "monuments"}
+{"cat": "gk", "q": "The Forbidden City is in which city?", "o": ["Beijing", "Shanghai", "Hong Kong", "Nanjing"], "a": 0, "d": 1, "topic": "monuments"}
+{"cat": "gk", "q": "In which museum does the Mona Lisa hang?", "o": ["Prado", "Louvre", "Uffizi", "British Museum"], "a": 1, "d": 1, "topic": "monuments"}
+{"cat": "gk", "q": "The Arc de Triomphe is in which city?", "o": ["Rome", "Madrid", "Brussels", "Paris"], "a": 3, "d": 1, "topic": "monuments"}
+{"cat": "gk", "q": "The Golden Gate Bridge is in which city?", "o": ["New York", "Seattle", "San Francisco", "Los Angeles"], "a": 2, "d": 1, "topic": "monuments"}
+{"cat": "gk", "q": "The Burj Khalifa is in which city?", "o": ["Abu Dhabi", "Doha", "Dubai", "Riyadh"], "a": 2, "d": 1, "topic": "monuments"}
+{"cat": "gk", "q": "The giant Moai statues are on which island?", "o": ["Easter Island", "Tahiti", "Hawaii", "Fiji"], "a": 0, "d": 2, "topic": "monuments"}
+{"cat": "gk", "q": "Easter Island belongs to which country?", "o": ["Peru", "Ecuador", "New Zealand", "Chile"], "a": 3, "d": 2, "topic": "monuments"}
+{"cat": "gk", "q": "The Sagrada Família is in which city?", "o": ["Madrid", "Barcelona", "Seville", "Lisbon"], "a": 1, "d": 1, "topic": "monuments"}
+{"cat": "gk", "q": "Which architect designed the Sagrada Família?", "o": ["Le Corbusier", "Antoni Gaudí", "Frank Lloyd Wright", "Christopher Wren"], "a": 1, "d": 2, "topic": "monuments"}
+{"cat": "gk", "q": "The temples of Abu Simbel are in which country?", "o": ["Sudan", "Jordan", "Egypt", "Libya"], "a": 2, "d": 2, "topic": "monuments"}
+{"cat": "gk", "q": "Borobudur temple is in which country?", "o": ["Indonesia", "Malaysia", "Thailand", "Myanmar"], "a": 0, "d": 2, "topic": "monuments"}
+{"cat": "gk", "q": "The Trevi Fountain is in which city?", "o": ["Florence", "Venice", "Milan", "Rome"], "a": 3, "d": 1, "topic": "monuments"}
+{"cat": "gk", "q": "St Basil's Cathedral stands in which city's Red Square?", "o": ["St Petersburg", "Warsaw", "Prague", "Moscow"], "a": 3, "d": 2, "topic": "monuments"}
+{"cat": "gk", "q": "The Potala Palace is in which city?", "o": ["Kathmandu", "Lhasa", "Thimphu", "Beijing"], "a": 1, "d": 2, "topic": "monuments"}
+{"cat": "gk", "q": "The Atomium is a landmark of which city?", "o": ["Brussels", "Amsterdam", "Paris", "Berlin"], "a": 0, "d": 2, "topic": "monuments"}
+{"cat": "gk", "q": "The Little Mermaid statue is in which city?", "o": ["Oslo", "Stockholm", "Copenhagen", "Helsinki"], "a": 2, "d": 2, "topic": "monuments"}
+{"cat": "gk", "q": "The ancient Lighthouse, or Pharos, stood at which city?", "o": ["Athens", "Alexandria", "Rhodes", "Carthage"], "a": 1, "d": 2, "topic": "wonders"}
+{"cat": "gk", "q": "The ancient Temple of Artemis stood at which city?", "o": ["Ephesus", "Olympia", "Delphi", "Sparta"], "a": 0, "d": 3, "topic": "wonders"}
+{"cat": "gk", "q": "Which is the only Ancient Wonder still standing?", "o": ["Colossus of Rhodes", "Hanging Gardens", "Lighthouse of Pharos", "Great Pyramid"], "a": 3, "d": 2, "topic": "wonders"}
+{"cat": "gk", "q": "The word 'mausoleum' comes from a tomb at which city?", "o": ["Ephesus", "Babylon", "Halicarnassus", "Olympia"], "a": 2, "d": 3, "topic": "wonders"}
+{"cat": "gk", "q": "On which islands was Captain James Cook killed in 1779?", "o": ["Fiji", "Tahiti", "Hawaii", "Samoa"], "a": 2, "d": 2, "topic": "explorers"}
+{"cat": "gk", "q": "Tasmania is named after which Dutch explorer?", "o": ["Abel Tasman", "Willem Janszoon", "Henry Hudson", "Dirk Hartog"], "a": 0, "d": 2, "topic": "explorers"}
+{"cat": "gk", "q": "The Americas are named after which explorer?", "o": ["Christopher Columbus", "John Cabot", "Ferdinand Magellan", "Amerigo Vespucci"], "a": 3, "d": 2, "topic": "explorers"}
+{"cat": "gk", "q": "Which Frenchman explored the St Lawrence River in the 1530s?", "o": ["Samuel de Champlain", "Jacques Cartier", "La Salle", "Jacques Cousteau"], "a": 1, "d": 3, "topic": "explorers"}
+{"cat": "gk", "q": "Francis Drake sailed round the world in which ship?", "o": ["Mayflower", "Golden Hind", "Victoria", "Endeavour"], "a": 1, "d": 2, "topic": "explorers"}
+{"cat": "gk", "q": "Which Scottish explorer named the Victoria Falls?", "o": ["David Livingstone", "Mungo Park", "Henry Stanley", "Richard Burton"], "a": 0, "d": 2, "topic": "explorers"}
+{"cat": "gk", "q": "Who said 'Dr Livingstone, I presume?'", "o": ["Richard Burton", "John Speke", "Mungo Park", "Henry Stanley"], "a": 3, "d": 2, "topic": "explorers"}
+{"cat": "gk", "q": "What was the name of Nansen's polar ship?", "o": ["Endurance", "Terra Nova", "Fram", "Discovery"], "a": 2, "d": 3, "topic": "polar"}
+{"cat": "gk", "q": "Who was the first woman in space?", "o": ["Sally Ride", "Kalpana Chawla", "Valentina Tereshkova", "Svetlana Savitskaya"], "a": 2, "d": 1, "topic": "space race"}
+{"cat": "gk", "q": "Who made the first solo non-stop transatlantic flight?", "o": ["Amelia Earhart", "Louis Blériot", "Orville Wright", "Charles Lindbergh"], "a": 3, "d": 2, "topic": "aviation"}
+{"cat": "gk", "q": "In which year did the Wright brothers first fly?", "o": ["1903", "1899", "1910", "1895"], "a": 0, "d": 1, "topic": "aviation"}
+{"cat": "gk", "q": "Where did the Wright brothers make their first flight?", "o": ["Dayton", "Kitty Hawk", "Detroit", "Chicago"], "a": 1, "d": 2, "topic": "aviation"}
+{"cat": "gk", "q": "Who co-invented the Aqua-Lung for divers?", "o": ["Auguste Piccard", "Jacques Cousteau", "Robert Ballard", "William Beebe"], "a": 1, "d": 2, "topic": "ocean"}
+{"cat": "gk", "q": "The Trieste dived to which deepest ocean point in 1960?", "o": ["Puerto Rico Trench", "Java Trench", "Tonga Trench", "Challenger Deep"], "a": 3, "d": 2, "topic": "ocean"}
+{"cat": "gk", "q": "Who is the Greek goddess of love?", "o": ["Aphrodite", "Athena", "Hera", "Artemis"], "a": 0, "d": 1, "topic": "greek myth"}
+{"cat": "gk", "q": "What is the Roman name for Aphrodite?", "o": ["Juno", "Minerva", "Diana", "Venus"], "a": 3, "d": 1, "topic": "roman myth"}
+{"cat": "gk", "q": "Who is the Greek god of war?", "o": ["Apollo", "Hermes", "Ares", "Hades"], "a": 2, "d": 1, "topic": "greek myth"}
+{"cat": "gk", "q": "Who is the Greek goddess of the hunt?", "o": ["Artemis", "Athena", "Demeter", "Hestia"], "a": 0, "d": 2, "topic": "greek myth"}
+{"cat": "gk", "q": "Who is the Greek god of fire and the forge?", "o": ["Ares", "Hephaestus", "Apollo", "Hermes"], "a": 1, "d": 2, "topic": "greek myth"}
+{"cat": "gk", "q": "What is the Roman name for Hephaestus?", "o": ["Mars", "Vulcan", "Mercury", "Saturn"], "a": 1, "d": 2, "topic": "roman myth"}
+{"cat": "gk", "q": "Who is the Greek god of wine?", "o": ["Apollo", "Pan", "Dionysus", "Hermes"], "a": 2, "d": 2, "topic": "greek myth"}
+{"cat": "gk", "q": "Who is the wife of Zeus and queen of the gods?", "o": ["Athena", "Demeter", "Rhea", "Hera"], "a": 3, "d": 1, "topic": "greek myth"}
+{"cat": "gk", "q": "What is the Roman name for Hera?", "o": ["Juno", "Venus", "Vesta", "Minerva"], "a": 0, "d": 2, "topic": "roman myth"}
+{"cat": "gk", "q": "Which fruit's seeds bound Persephone to the underworld?", "o": ["Apple", "Pomegranate", "Fig", "Grape"], "a": 1, "d": 2, "topic": "greek myth"}
+{"cat": "gk", "q": "Who is the Greek goddess of the harvest?", "o": ["Demeter", "Hera", "Hestia", "Athena"], "a": 0, "d": 2, "topic": "greek myth"}
+{"cat": "gk", "q": "What are the names of Odin's two ravens?", "o": ["Geri and Freki", "Hati and Skoll", "Odin and Vili", "Huginn and Muninn"], "a": 3, "d": 3, "topic": "norse myth"}
+{"cat": "gk", "q": "Which Norse god is known as the trickster?", "o": ["Thor", "Baldur", "Loki", "Tyr"], "a": 2, "d": 2, "topic": "norse myth"}
+{"cat": "gk", "q": "What is the giant world tree in Norse myth?", "o": ["Yggdrasil", "Bifrost", "Gjallarhorn", "Mjolnir"], "a": 0, "d": 2, "topic": "norse myth"}
+{"cat": "gk", "q": "What is the Norse doom of the gods called?", "o": ["Valhalla", "Asgard", "Jotunheim", "Ragnarok"], "a": 3, "d": 2, "topic": "norse myth"}
+{"cat": "gk", "q": "Which giant wolf is a son of Loki?", "o": ["Sleipnir", "Jormungandr", "Fenrir", "Garm"], "a": 2, "d": 2, "topic": "norse myth"}
+{"cat": "gk", "q": "Which Egyptian god of writing had an ibis head?", "o": ["Horus", "Thoth", "Anubis", "Sobek"], "a": 1, "d": 2, "topic": "egyptian myth"}
+{"cat": "gk", "q": "Who was the wife of Osiris?", "o": ["Hathor", "Nut", "Bastet", "Isis"], "a": 3, "d": 2, "topic": "egyptian myth"}
+{"cat": "gk", "q": "Which Egyptian goddess took the form of a cat?", "o": ["Isis", "Hathor", "Bastet", "Nut"], "a": 2, "d": 2, "topic": "egyptian myth"}
+{"cat": "gk", "q": "Who were the twin founders of Rome in legend?", "o": ["Castor and Pollux", "Romulus and Remus", "Apollo and Artemis", "Cain and Abel"], "a": 1, "d": 1, "topic": "roman myth"}
+{"cat": "gk", "q": "Romulus and Remus were nursed by which animal?", "o": ["She-wolf", "Lioness", "Bear", "Goat"], "a": 0, "d": 1, "topic": "roman myth"}
+{"cat": "gk", "q": "Which Trojan hero is the subject of Virgil's epic?", "o": ["Hector", "Paris", "Aeneas", "Priam"], "a": 2, "d": 2, "topic": "roman myth"}
+{"cat": "gk", "q": "Which island was Odysseus king of?", "o": ["Ithaca", "Crete", "Rhodes", "Corfu"], "a": 0, "d": 2, "topic": "greek myth"}
+{"cat": "gk", "q": "Who was the faithful wife of Odysseus?", "o": ["Helen", "Andromache", "Clytemnestra", "Penelope"], "a": 3, "d": 2, "topic": "greek myth"}
+{"cat": "gk", "q": "Which one-eyed giant did Odysseus blind?", "o": ["Atlas", "Polyphemus", "Cronus", "Typhon"], "a": 1, "d": 2, "topic": "greek myth"}
+{"cat": "gk", "q": "Who stole fire from the gods for humans?", "o": ["Prometheus", "Atlas", "Hermes", "Epimetheus"], "a": 0, "d": 1, "topic": "greek myth"}
+{"cat": "gk", "q": "Which Titan was made to hold up the sky?", "o": ["Prometheus", "Cronus", "Atlas", "Hyperion"], "a": 2, "d": 1, "topic": "greek myth"}
+{"cat": "gk", "q": "Who guards the gates of Hades?", "o": ["Hydra", "Chimera", "Typhon", "Cerberus"], "a": 3, "d": 1, "topic": "greek myth"}
+{"cat": "gk", "q": "Whose touch turned everything to gold?", "o": ["King Minos", "King Priam", "King Midas", "King Croesus"], "a": 2, "d": 1, "topic": "greek myth"}
+{"cat": "gk", "q": "Which hero sought the Golden Fleece?", "o": ["Perseus", "Theseus", "Odysseus", "Jason"], "a": 3, "d": 1, "topic": "greek myth"}
+{"cat": "gk", "q": "Who was the Trojan prince who took Helen to Troy?", "o": ["Paris", "Hector", "Aeneas", "Priam"], "a": 0, "d": 1, "topic": "greek myth"}
+{"cat": "gk", "q": "Which Trojan hero did Achilles kill?", "o": ["Paris", "Hector", "Aeneas", "Priam"], "a": 1, "d": 2, "topic": "greek myth"}
+{"cat": "gk", "q": "Who fell in love with his own reflection?", "o": ["Adonis", "Orpheus", "Narcissus", "Echo"], "a": 2, "d": 1, "topic": "greek myth"}
+{"cat": "gk", "q": "On which mountain did the Greek gods live?", "o": ["Parnassus", "Ida", "Etna", "Olympus"], "a": 3, "d": 1, "topic": "greek myth"}
+{"cat": "gk", "q": "Which god's statue at Olympia was an Ancient Wonder?", "o": ["Zeus", "Athena", "Apollo", "Hermes"], "a": 0, "d": 2, "topic": "wonders"}
+{"cat": "gk", "q": "Hudson Bay is named after which explorer?", "o": ["John Cabot", "Jacques Cartier", "Martin Frobisher", "Henry Hudson"], "a": 3, "d": 2, "topic": "explorers"}
+{"cat": "gk", "q": "The Great Sphinx stands at which site in Egypt?", "o": ["Luxor", "Giza", "Aswan", "Saqqara"], "a": 1, "d": 2, "topic": "monuments"}
+{"cat": "gk", "q": "Which Mongol ruler founded the Yuan dynasty of China?", "o": ["Genghis Khan", "Ogedei Khan", "Kublai Khan", "Timur"], "a": 2, "d": 2, "topic": "mongols"}

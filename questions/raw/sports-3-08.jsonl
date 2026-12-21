@@ -1,0 +1,100 @@
+{"cat": "sports", "q": "What is the Olympic flame carried in during the torch relay?", "o": ["A glass jar", "A torch", "A candle", "A lamp post"], "a": 1, "d": 1, "topic": "Olympic symbols"}
+{"cat": "sports", "q": "What does the final torchbearer light at the opening ceremony?", "o": ["A bonfire", "The cauldron", "The scoreboard", "A lighthouse"], "a": 1, "d": 1, "topic": "Olympic symbols"}
+{"cat": "sports", "q": "Who usually declares the Olympic Games open?", "o": ["IOC president", "Oldest athlete", "Host head of state", "Host city mayor"], "a": 2, "d": 2, "topic": "Opening ceremony"}
+{"cat": "sports", "q": "What promise of fair play is taken at the opening ceremony?", "o": ["Olympic oath", "Olympic creed", "Olympic charter", "Olympic truce"], "a": 0, "d": 1, "topic": "Opening ceremony"}
+{"cat": "sports", "q": "Where do athletes stay during the Olympic Games?", "o": ["Olympic Park", "Olympic Museum", "Olympic Hall", "Olympic Village"], "a": 3, "d": 1, "topic": "Olympic history"}
+{"cat": "sports", "q": "The Paralympic Games are held for athletes with what?", "o": ["Junior age", "Amateur status", "Military service", "Disabilities"], "a": 3, "d": 1, "topic": "Paralympics"}
+{"cat": "sports", "q": "Where are the Paralympics held?", "o": ["A neighbouring country", "Lausanne always", "Same host city", "Athens always"], "a": 2, "d": 2, "topic": "Paralympics"}
+{"cat": "sports", "q": "Which body owns the rights to the Olympic Games?", "o": ["United Nations", "IOC", "FIFA", "UNESCO"], "a": 1, "d": 1, "topic": "IOC"}
+{"cat": "sports", "q": "What is the rulebook of the Olympic Movement called?", "o": ["Olympic Charter", "Olympic Code", "Olympic Treaty", "Olympic Manual"], "a": 0, "d": 2, "topic": "IOC"}
+{"cat": "sports", "q": "Olympic medal tables are usually ranked first by what?", "o": ["Total medals", "Silver medals", "Gold medals", "Athletes sent"], "a": 2, "d": 2, "topic": "Olympic medals"}
+{"cat": "sports", "q": "In which month are the Winter Olympics usually held?", "o": ["December", "April", "November", "February"], "a": 3, "d": 2, "topic": "Winter Olympics"}
+{"cat": "sports", "q": "What is the world body that fights doping in sport called?", "o": ["WHO", "UNICEF", "ICC", "WADA"], "a": 3, "d": 2, "topic": "Olympic history"}
+{"cat": "sports", "q": "How do athletes usually enter the Olympic closing ceremony?", "o": ["By nation in order", "Host nation only", "Medallists only", "All mixed together"], "a": 3, "d": 2, "topic": "Closing ceremony"}
+{"cat": "sports", "q": "How was the Olympic cauldron lit at Barcelona 1992?", "o": ["A torch on wires", "By the King", "A flaming arrow", "A fireworks rocket"], "a": 2, "d": 2, "topic": "Olympic history"}
+{"cat": "sports", "q": "Which tennis star lit the Olympic cauldron at Tokyo 2020?", "o": ["Kei Nishikori", "Ai Sugiyama", "Naomi Osaka", "Kimiko Date"], "a": 2, "d": 2, "topic": "Olympic history"}
+{"cat": "sports", "q": "Teddy Riner and which athlete lit the Paris 2024 cauldron?", "o": ["Amelie Mauresmo", "Laure Manaudou", "Jeannie Longo", "Marie-Jose Perec"], "a": 3, "d": 3, "topic": "Olympic history"}
+{"cat": "sports", "q": "Paris 2024 came how many years after Paris last hosted?", "o": ["50", "76", "100", "88"], "a": 2, "d": 1, "topic": "Olympic history"}
+{"cat": "sports", "q": "Paris 2024 beach volleyball was played beside which landmark?", "o": ["Louvre", "Arc de Triomphe", "Sacre-Coeur", "Eiffel Tower"], "a": 3, "d": 2, "topic": "Olympic history"}
+{"cat": "sports", "q": "Paris 2024 equestrian events were held at which palace?", "o": ["Fontainebleau", "Louvre", "Versailles", "Chambord"], "a": 2, "d": 2, "topic": "Olympic history"}
+{"cat": "sports", "q": "Paris 2024 was the first Olympics to have what?", "o": ["No spectators", "A boat parade only", "Esports medals", "Full gender parity"], "a": 3, "d": 2, "topic": "Olympic history"}
+{"cat": "sports", "q": "What was the official slogan of the Beijing 2008 Olympics?", "o": ["Faster Together", "Light the Fire", "One World One Dream", "Games Wide Open"], "a": 2, "d": 3, "topic": "Olympic history"}
+{"cat": "sports", "q": "Which high-speed train opened in Japan just before the 1964 Olympics?", "o": ["Maglev", "Shinkansen", "TGV", "Eurostar"], "a": 1, "d": 2, "topic": "Olympic history"}
+{"cat": "sports", "q": "In which year did the Soviet Union first compete at the Summer Olympics?", "o": ["1948", "1936", "1956", "1952"], "a": 3, "d": 3, "topic": "Olympic history"}
+{"cat": "sports", "q": "India first competed at the Winter Olympics in which year?", "o": ["1964", "1988", "1952", "1998"], "a": 0, "d": 3, "topic": "Winter Olympics"}
+{"cat": "sports", "q": "Which Wonder of the Ancient World stood at Olympia?", "o": ["Colossus of Rhodes", "Lighthouse of Alexandria", "Temple of Artemis", "Statue of Zeus"], "a": 3, "d": 2, "topic": "Ancient Olympics"}
+{"cat": "sports", "q": "At which Olympics in West Germany did India win hockey bronze?", "o": ["1936 Berlin", "1968 Mexico City", "1976 Montreal", "1972 Munich"], "a": 3, "d": 2, "topic": "Hockey Olympics"}
+{"cat": "sports", "q": "What are running shoes with metal pins in the sole called?", "o": ["Studs", "Cleats", "Trainers", "Spikes"], "a": 3, "d": 1, "topic": "Athletics terms"}
+{"cat": "sports", "q": "What is a winner's celebratory run around the track called?", "o": ["Victory dash", "Final lap", "Cool-down", "Lap of honour"], "a": 3, "d": 1, "topic": "Athletics terms"}
+{"cat": "sports", "q": "In distance running, what is the \"kick\"?", "o": ["A false start", "A final sprint", "A trip", "A pace drop"], "a": 1, "d": 2, "topic": "Athletics terms"}
+{"cat": "sports", "q": "What is the race run over grass, mud and hills called?", "o": ["Steeplechase", "Road race", "Track relay", "Cross-country"], "a": 3, "d": 1, "topic": "Athletics terms"}
+{"cat": "sports", "q": "Jumps and throws are known as what kind of events?", "o": ["Track events", "Field events", "Road events", "Mixed events"], "a": 1, "d": 1, "topic": "Athletics terms"}
+{"cat": "sports", "q": "What is the Olympic decathlon champion often called?", "o": ["King of the track", "World's greatest athlete", "Iron athlete", "Master of ten"], "a": 1, "d": 2, "topic": "Athletics terms"}
+{"cat": "sports", "q": "How often are the World Athletics Championships held?", "o": ["Every year", "Every 4 years", "Every 3 years", "Every 2 years"], "a": 3, "d": 2, "topic": "Championships"}
+{"cat": "sports", "q": "Which Indian sprinter is nicknamed the \"Dhing Express\"?", "o": ["Hima Das", "Dutee Chand", "PT Usha", "Jyothi Yarraji"], "a": 0, "d": 2, "topic": "Indian athletes"}
+{"cat": "sports", "q": "Jyothi Yarraji specialises in which event?", "o": ["100 m hurdles", "400 m", "Long jump", "Heptathlon"], "a": 0, "d": 2, "topic": "Indian athletes"}
+{"cat": "sports", "q": "Murali Sreeshankar competes in which event?", "o": ["High jump", "Triple jump", "Javelin", "Long jump"], "a": 3, "d": 2, "topic": "Indian athletes"}
+{"cat": "sports", "q": "Tajinderpal Singh Toor competes in which event?", "o": ["Shot put", "Discus throw", "Hammer throw", "Javelin throw"], "a": 0, "d": 2, "topic": "Indian athletes"}
+{"cat": "sports", "q": "Annu Rani competes in which event?", "o": ["Discus throw", "Shot put", "Hammer throw", "Javelin throw"], "a": 3, "d": 2, "topic": "Indian athletes"}
+{"cat": "sports", "q": "Sumit Antil has won Paralympic golds in which event?", "o": ["Javelin throw", "Shot put", "Long jump", "Discus throw"], "a": 0, "d": 2, "topic": "Indian athletes"}
+{"cat": "sports", "q": "Sprinter Ben Johnson represented which country?", "o": ["United States", "Jamaica", "Canada", "Britain"], "a": 2, "d": 2, "topic": "Athletics legends"}
+{"cat": "sports", "q": "As a child, Wilma Rudolph overcame which disease?", "o": ["Malaria", "Smallpox", "Tuberculosis", "Polio"], "a": 3, "d": 2, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Emil Zatopek represented which country?", "o": ["Poland", "Hungary", "Austria", "Czechoslovakia"], "a": 3, "d": 2, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Mo Farah won his Olympic golds for which country?", "o": ["Somalia", "Kenya", "Ethiopia", "Great Britain"], "a": 3, "d": 2, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Marathoners' sudden exhaustion late in a race is called what?", "o": ["Runner's high", "Hitting the wall", "Second wind", "Cool-down"], "a": 1, "d": 2, "topic": "Marathon"}
+{"cat": "sports", "q": "The steeplechase race takes its name from which sport?", "o": ["Hunting", "Cycling", "Horse racing", "Rowing"], "a": 2, "d": 2, "topic": "Steeplechase"}
+{"cat": "sports", "q": "The heptathlon replaced which event at the 1984 Olympics?", "o": ["Decathlon", "Pentathlon", "Triathlon", "Biathlon"], "a": 1, "d": 3, "topic": "Combined events"}
+{"cat": "sports", "q": "Modern vaulting poles are mostly made of what?", "o": ["Bamboo", "Steel", "Fibreglass", "Aluminium"], "a": 2, "d": 2, "topic": "Jumps"}
+{"cat": "sports", "q": "Shot putters use either the glide or which technique?", "o": ["Scissor", "Rotational", "Hitch-kick", "Fosbury"], "a": 1, "d": 2, "topic": "Throws"}
+{"cat": "sports", "q": "Which throwing implement weighs 7.26 kg, like the men's shot?", "o": ["Hammer", "Discus", "Javelin", "Weight belt"], "a": 0, "d": 2, "topic": "Throws"}
+{"cat": "sports", "q": "What are modern athletics tracks made of?", "o": ["Cinder", "Synthetic rubber", "Grass", "Clay"], "a": 1, "d": 2, "topic": "Track"}
+{"cat": "sports", "q": "Which lane is closest to the inside of a running track?", "o": ["Lane 8", "Lane 4", "Lane 1", "Lane 5"], "a": 2, "d": 1, "topic": "Track"}
+{"cat": "sports", "q": "Why do 400 m runners start at staggered positions?", "o": ["To avoid collisions", "To save time", "To equalise distance", "For the cameras"], "a": 2, "d": 2, "topic": "Track"}
+{"cat": "sports", "q": "Running the second half of a race faster than the first is called?", "o": ["Even pace", "Fast finish", "Negative split", "Reverse split"], "a": 2, "d": 2, "topic": "Athletics terms"}
+{"cat": "sports", "q": "Jesse Owens represented which country?", "o": ["United States", "Germany", "Canada", "Britain"], "a": 0, "d": 1, "topic": "Athletics legends"}
+{"cat": "sports", "q": "The marathon is a race run mainly on what?", "o": ["Tracks", "Grass", "Roads", "Sand"], "a": 2, "d": 1, "topic": "Marathon"}
+{"cat": "sports", "q": "In pole vault, what do athletes try to clear?", "o": ["A hurdle", "A net", "A rope", "A bar"], "a": 3, "d": 1, "topic": "Jumps"}
+{"cat": "sports", "q": "What happens to a hurdler who knocks a hurdle down by accident?", "o": ["Nothing", "Disqualified", "Time added", "Restart"], "a": 0, "d": 1, "topic": "Hurdles"}
+{"cat": "sports", "q": "Which team enters last in the Olympic Parade of Nations?", "o": ["Host nation", "Greece", "Refugee team", "Previous host"], "a": 0, "d": 1, "topic": "Opening ceremony"}
+{"cat": "sports", "q": "In which city did Neeraj Chopra win 2018 Asian Games gold?", "o": ["Incheon", "Jakarta", "Hangzhou", "Doha"], "a": 1, "d": 3, "topic": "Indian athletes"}
+{"cat": "sports", "q": "Baseball and softball returned at which Olympics after 2008?", "o": ["Rio 2016", "London 2012", "Tokyo 2020", "Paris 2024"], "a": 2, "d": 2, "topic": "Olympic sports"}
+{"cat": "sports", "q": "Sport climbing debuted at which Olympics?", "o": ["Rio 2016", "Tokyo 2020", "Paris 2024", "London 2012"], "a": 1, "d": 2, "topic": "Olympic sports"}
+{"cat": "sports", "q": "Which Indian city hosted the IOC Session in 2023?", "o": ["Ahmedabad", "Bengaluru", "Mumbai", "Kolkata"], "a": 2, "d": 3, "topic": "India at Olympics"}
+{"cat": "sports", "q": "Where were ancient Olympic chariot races held?", "o": ["Colosseum", "Agora", "Acropolis", "Hippodrome"], "a": 3, "d": 2, "topic": "Ancient Olympics"}
+{"cat": "sports", "q": "Which throwing event uses a runway instead of a circle?", "o": ["Javelin throw", "Discus throw", "Shot put", "Hammer throw"], "a": 0, "d": 2, "topic": "Throws"}
+{"cat": "sports", "q": "A valid throw must land inside the marked what?", "o": ["Circle", "Sector", "Box", "Lane"], "a": 1, "d": 2, "topic": "Throws"}
+{"cat": "sports", "q": "In high jump, choosing not to attempt a height is called?", "o": ["Fouling", "Passing", "Scratching", "Resting"], "a": 1, "d": 2, "topic": "Jumps"}
+{"cat": "sports", "q": "Sprinters start their races from which position?", "o": ["Crouch start", "Standing start", "Rolling start", "Flying start"], "a": 0, "d": 1, "topic": "Sprints"}
+{"cat": "sports", "q": "Which start do 1500 m runners use?", "o": ["Standing start", "Crouch start", "Block start", "Rolling start"], "a": 0, "d": 2, "topic": "Track"}
+{"cat": "sports", "q": "What is the longest track race at the Olympics?", "o": ["5000 m", "10,000 m", "3000 m steeplechase", "1500 m"], "a": 1, "d": 2, "topic": "Track"}
+{"cat": "sports", "q": "Which of these is a middle-distance race?", "o": ["100 m", "10,000 m", "800 m", "Marathon"], "a": 2, "d": 2, "topic": "Track"}
+{"cat": "sports", "q": "Which anthem is played as the Olympic flag is raised?", "o": ["Olympic Anthem", "Host's anthem", "Greek anthem", "IOC march"], "a": 0, "d": 2, "topic": "Opening ceremony"}
+{"cat": "sports", "q": "What do doves released at Olympic ceremonies symbolise?", "o": ["Victory", "Peace", "Speed", "Wealth"], "a": 1, "d": 1, "topic": "Olympic symbols"}
+{"cat": "sports", "q": "When is the Olympic cauldron put out?", "o": ["After the marathon", "At closing ceremony", "Before the final day", "At the opening"], "a": 1, "d": 1, "topic": "Olympic symbols"}
+{"cat": "sports", "q": "Who was IOC president from 2013 to 2025?", "o": ["Thomas Bach", "Jacques Rogge", "Sebastian Coe", "Juan Antonio Samaranch"], "a": 0, "d": 2, "topic": "IOC"}
+{"cat": "sports", "q": "Kirsty Coventry, first woman IOC president, won Olympic golds in which sport?", "o": ["Athletics", "Swimming", "Rowing", "Shooting"], "a": 1, "d": 2, "topic": "IOC"}
+{"cat": "sports", "q": "Jamaica famously debuted in which sport at Calgary 1988?", "o": ["Ice hockey", "Ski jumping", "Bobsleigh", "Curling"], "a": 2, "d": 2, "topic": "Winter Olympics"}
+{"cat": "sports", "q": "Kipchoge Keino won 1500 m gold at which Olympics?", "o": ["1964 Tokyo", "1972 Munich", "1968 Mexico City", "1976 Montreal"], "a": 2, "d": 3, "topic": "Athletics legends"}
+{"cat": "sports", "q": "In which city did Neeraj Chopra first throw beyond 90 m?", "o": ["Doha", "Paris", "Zurich", "Budapest"], "a": 0, "d": 3, "topic": "Indian athletes"}
+{"cat": "sports", "q": "What is sprinter Dutee Chand's main event?", "o": ["400 m", "100 m", "800 m", "100 m hurdles"], "a": 1, "d": 2, "topic": "Indian athletes"}
+{"cat": "sports", "q": "Vikas Gowda competed in which athletics event?", "o": ["Shot put", "Javelin throw", "Discus throw", "Hammer throw"], "a": 2, "d": 2, "topic": "Indian athletes"}
+{"cat": "sports", "q": "Arpinder Singh won 2018 Asian Games gold in which event?", "o": ["Long jump", "Triple jump", "High jump", "Pole vault"], "a": 1, "d": 2, "topic": "Indian athletes"}
+{"cat": "sports", "q": "Swapna Barman won 2018 Asian Games gold in which event?", "o": ["High jump", "Heptathlon", "Long jump", "400 m"], "a": 1, "d": 2, "topic": "Indian athletes"}
+{"cat": "sports", "q": "What do Olympic medallists stand on during the ceremony?", "o": ["Podium", "Stage", "Scoreboard", "Bench"], "a": 0, "d": 1, "topic": "Olympic medals"}
+{"cat": "sports", "q": "How many medals are usually awarded in each Olympic event?", "o": ["2", "4", "3", "5"], "a": 2, "d": 1, "topic": "Olympic medals"}
+{"cat": "sports", "q": "Apart from summer, Olympic Games are also held in which season?", "o": ["Spring", "Winter", "Autumn", "Monsoon"], "a": 1, "d": 1, "topic": "Olympic history"}
+{"cat": "sports", "q": "What does a high jumper land on?", "o": ["Sand pit", "Water pool", "Grass", "Foam mat"], "a": 3, "d": 1, "topic": "Jumps"}
+{"cat": "sports", "q": "What do runners collect at stations along a marathon course?", "o": ["Drinks", "Medals", "Batons", "Numbers"], "a": 0, "d": 1, "topic": "Marathon"}
+{"cat": "sports", "q": "What is a person who has competed at the Olympics called?", "o": ["Olympian", "Olympiad", "Paralympian", "Laureate"], "a": 0, "d": 1, "topic": "Olympic history"}
+{"cat": "sports", "q": "Roughly how long do the Summer Olympics last?", "o": ["About 2 months", "About 4 days", "About 6 months", "About 2 weeks"], "a": 3, "d": 1, "topic": "Olympic history"}
+{"cat": "sports", "q": "In athletics, what is a \"heat\"?", "o": ["A warm-up lap", "A final", "A qualifying race", "A relay leg"], "a": 2, "d": 1, "topic": "Athletics terms"}
+{"cat": "sports", "q": "If a relay baton is dropped, who must pick it up?", "o": ["Next runner", "Runner who dropped it", "An official", "Team coach"], "a": 1, "d": 2, "topic": "Relays"}
+{"cat": "sports", "q": "What do gold medallists hear during the medal ceremony?", "o": ["National anthem", "Olympic hymn", "Crowd chant", "Drum roll"], "a": 0, "d": 1, "topic": "Olympic medals"}
+{"cat": "sports", "q": "Excellence, friendship and which value are the Olympic values?", "o": ["Wealth", "Speed", "Respect", "Power"], "a": 2, "d": 2, "topic": "Olympic values"}
+{"cat": "sports", "q": "How many runners usually race in an Olympic 100 m final?", "o": ["8", "6", "10", "12"], "a": 0, "d": 1, "topic": "Sprints"}
+{"cat": "sports", "q": "Sprinters mostly run on which part of the foot?", "o": ["Balls of the feet", "Heels", "Flat soles", "Outer edges"], "a": 0, "d": 1, "topic": "Sprints"}
+{"cat": "sports", "q": "What marks the inside edge of a running track?", "o": ["Kerb", "Hedge", "Ditch", "Wall"], "a": 0, "d": 2, "topic": "Track"}
+{"cat": "sports", "q": "Distance runners train at altitude to boost what?", "o": ["Red blood cells", "Muscle size", "Bone density", "Lung size"], "a": 0, "d": 2, "topic": "Athletics terms"}
+{"cat": "sports", "q": "Along with English, which is an official language of the IOC?", "o": ["Greek", "German", "Spanish", "French"], "a": 3, "d": 2, "topic": "IOC"}
+{"cat": "sports", "q": "What is a runner's number pinned to the vest called?", "o": ["Tag", "Bib", "Badge", "Ticket"], "a": 1, "d": 1, "topic": "Athletics terms"}
+{"cat": "sports", "q": "The Olympic creed says the most important thing is to do what?", "o": ["Win gold", "Break records", "Take part", "Beat rivals"], "a": 2, "d": 2, "topic": "Olympic values"}

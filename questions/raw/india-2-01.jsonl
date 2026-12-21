@@ -1,0 +1,100 @@
+{"cat": "india", "q": "Who first excavated Harappa in 1921?", "o": ["R.D. Banerji", "John Marshall", "Mortimer Wheeler", "Daya Ram Sahni"], "a": 3, "d": 2, "topic": "Indus Valley"}
+{"cat": "india", "q": "Who discovered Mohenjo-daro in 1922?", "o": ["R.D. Banerji", "Daya Ram Sahni", "S.R. Rao", "B.B. Lal"], "a": 0, "d": 2, "topic": "Indus Valley"}
+{"cat": "india", "q": "The Great Bath was found at which Harappan site?", "o": ["Harappa", "Lothal", "Mohenjo-daro", "Kalibangan"], "a": 2, "d": 1, "topic": "Indus Valley"}
+{"cat": "india", "q": "The bronze 'Dancing Girl' was found at?", "o": ["Harappa", "Mohenjo-daro", "Dholavira", "Lothal"], "a": 1, "d": 1, "topic": "Indus Valley"}
+{"cat": "india", "q": "The 'Priest-King' bust was found at?", "o": ["Kalibangan", "Mohenjo-daro", "Lothal", "Rakhigarhi"], "a": 1, "d": 2, "topic": "Indus Valley"}
+{"cat": "india", "q": "A Harappan dockyard was found at?", "o": ["Harappa", "Kalibangan", "Lothal", "Banawali"], "a": 2, "d": 1, "topic": "Indus Valley"}
+{"cat": "india", "q": "Harappa lies on the banks of which river?", "o": ["Indus", "Sutlej", "Beas", "Ravi"], "a": 3, "d": 2, "topic": "Indus Valley"}
+{"cat": "india", "q": "Mohenjo-daro lies on the banks of which river?", "o": ["Ravi", "Ganga", "Jhelum", "Indus"], "a": 3, "d": 1, "topic": "Indus Valley"}
+{"cat": "india", "q": "Kalibangan lies on the banks of which river?", "o": ["Ravi", "Indus", "Chenab", "Ghaggar"], "a": 3, "d": 2, "topic": "Indus Valley"}
+{"cat": "india", "q": "Evidence of a ploughed field was found at?", "o": ["Mohenjo-daro", "Kalibangan", "Lothal", "Chanhudaro"], "a": 1, "d": 2, "topic": "Indus Valley"}
+{"cat": "india", "q": "What does 'Mohenjo-daro' mean?", "o": ["City of Kings", "Mound of the Dead", "House of Water", "Black Bangles"], "a": 1, "d": 1, "topic": "Indus Valley"}
+{"cat": "india", "q": "What does 'Kalibangan' mean?", "o": ["Black bangles", "Red fort", "River town", "White stone"], "a": 0, "d": 2, "topic": "Indus Valley"}
+{"cat": "india", "q": "The Indus script was mostly written in which direction?", "o": ["Left to right", "Top to bottom", "Bottom to top", "Right to left"], "a": 3, "d": 2, "topic": "Indus Valley"}
+{"cat": "india", "q": "The Indus Valley Civilisation is also called the?", "o": ["Harappan Civilisation", "Vedic Civilisation", "Gangetic Civilisation", "Magadhan Civilisation"], "a": 0, "d": 1, "topic": "Indus Valley"}
+{"cat": "india", "q": "The Harappan civilisation belongs to which age?", "o": ["Iron Age", "Old Stone Age", "Middle Stone Age", "Bronze Age"], "a": 3, "d": 1, "topic": "Indus Valley"}
+{"cat": "india", "q": "Which metal was unknown to the Harappans?", "o": ["Copper", "Bronze", "Gold", "Iron"], "a": 3, "d": 1, "topic": "Indus Valley"}
+{"cat": "india", "q": "Harappan seals were mostly made of?", "o": ["Marble", "Granite", "Iron", "Steatite"], "a": 3, "d": 2, "topic": "Indus Valley"}
+{"cat": "india", "q": "Which animal appears most often on Harappan seals?", "o": ["Horse", "Unicorn", "Camel", "Lion"], "a": 1, "d": 2, "topic": "Indus Valley"}
+{"cat": "india", "q": "Harappan city streets were laid out in a?", "o": ["Circular pattern", "Spiral pattern", "Grid pattern", "Random pattern"], "a": 2, "d": 1, "topic": "Indus Valley"}
+{"cat": "india", "q": "Standard Harappan bricks had a size ratio of?", "o": ["1:2:3", "1:3:5", "1:2:4", "2:3:4"], "a": 2, "d": 3, "topic": "Indus Valley"}
+{"cat": "india", "q": "Mesopotamian texts called the Indus region?", "o": ["Dilmun", "Magan", "Meluhha", "Sumer"], "a": 2, "d": 3, "topic": "Indus Valley"}
+{"cat": "india", "q": "Mehrgarh, an early farming site, is in present-day?", "o": ["Afghanistan", "Iran", "Nepal", "Pakistan"], "a": 3, "d": 2, "topic": "Indus Valley"}
+{"cat": "india", "q": "Harappan weights were mostly multiples of?", "o": ["10", "12", "16", "20"], "a": 2, "d": 3, "topic": "Indus Valley"}
+{"cat": "india", "q": "Shortughai, a Harappan trading post, is in?", "o": ["Iran", "Iraq", "Afghanistan", "Oman"], "a": 2, "d": 2, "topic": "Indus Valley"}
+{"cat": "india", "q": "The westernmost known Harappan site is?", "o": ["Sutkagen Dor", "Alamgirpur", "Daimabad", "Manda"], "a": 0, "d": 3, "topic": "Indus Valley"}
+{"cat": "india", "q": "The easternmost known Harappan site is?", "o": ["Alamgirpur", "Sutkagen Dor", "Shortughai", "Lothal"], "a": 0, "d": 3, "topic": "Indus Valley"}
+{"cat": "india", "q": "The mature Harappan phase began around?", "o": ["1500 BCE", "600 BCE", "2600 BCE", "4500 BCE"], "a": 2, "d": 2, "topic": "Indus Valley"}
+{"cat": "india", "q": "Who excavated the Harappan port of Lothal?", "o": ["S.R. Rao", "R.S. Bisht", "B.B. Lal", "Daya Ram Sahni"], "a": 0, "d": 3, "topic": "Indus Valley"}
+{"cat": "india", "q": "Who led the excavation of Dholavira?", "o": ["S.R. Rao", "R.D. Banerji", "M.S. Vats", "R.S. Bisht"], "a": 3, "d": 3, "topic": "Indus Valley"}
+{"cat": "india", "q": "Dholavira became a World Heritage Site in?", "o": ["2014", "2004", "2021", "2019"], "a": 2, "d": 2, "topic": "Indus Valley"}
+{"cat": "india", "q": "Which ASI chief announced the Indus civilisation in 1924?", "o": ["John Marshall", "Alexander Cunningham", "Mortimer Wheeler", "James Prinsep"], "a": 0, "d": 2, "topic": "Indus Valley"}
+{"cat": "india", "q": "A large Harappan 'signboard' was found at?", "o": ["Lothal", "Dholavira", "Harappa", "Kalibangan"], "a": 1, "d": 3, "topic": "Indus Valley"}
+{"cat": "india", "q": "Dholavira is famous for its advanced?", "o": ["Dockyard", "Water reservoirs", "Great Bath", "Iron furnaces"], "a": 1, "d": 2, "topic": "Indus Valley"}
+{"cat": "india", "q": "Harappans were among the earliest people to grow?", "o": ["Tea", "Coffee", "Cotton", "Tobacco"], "a": 2, "d": 1, "topic": "Indus Valley"}
+{"cat": "india", "q": "Most Harappan seals were what shape?", "o": ["Circular", "Triangular", "Square", "Hexagonal"], "a": 2, "d": 2, "topic": "Indus Valley"}
+{"cat": "india", "q": "The Harappan civilisation marks India's first?", "o": ["Empire", "Iron Age", "Coinage", "Urbanisation"], "a": 3, "d": 1, "topic": "Indus Valley"}
+{"cat": "india", "q": "India's 'second urbanisation' took place in the?", "o": ["Ganga valley", "Indus valley", "Deccan", "Kaveri delta"], "a": 0, "d": 2, "topic": "Indus Valley"}
+{"cat": "india", "q": "The Indus script is generally described as?", "o": ["Alphabetic", "Pictographic", "Cuneiform", "Brahmi-based"], "a": 1, "d": 2, "topic": "Indus Valley"}
+{"cat": "india", "q": "Painted Grey Ware pottery is linked to the?", "o": ["Harappan age", "Mughal age", "Gupta age", "Later Vedic age"], "a": 3, "d": 3, "topic": "Vedic Age"}
+{"cat": "india", "q": "Northern Black Polished Ware is linked to the?", "o": ["Harappan age", "Mahajanapada age", "Early Vedic age", "Chola age"], "a": 1, "d": 3, "topic": "Mahajanapadas"}
+{"cat": "india", "q": "The earliest coins of India are called?", "o": ["Gold dinars", "Tankas", "Jitals", "Punch-marked coins"], "a": 3, "d": 1, "topic": "Mahajanapadas"}
+{"cat": "india", "q": "Which is the oldest of the four Vedas?", "o": ["Samaveda", "Yajurveda", "Atharvaveda", "Rigveda"], "a": 3, "d": 1, "topic": "Vedic Age"}
+{"cat": "india", "q": "How many mandalas (books) does the Rigveda have?", "o": ["10", "8", "12", "18"], "a": 0, "d": 2, "topic": "Vedic Age"}
+{"cat": "india", "q": "Who won the Battle of Ten Kings in the Rigveda?", "o": ["Divodasa", "Bharata", "Sudas", "Purukutsa"], "a": 2, "d": 3, "topic": "Vedic Age"}
+{"cat": "india", "q": "The Battle of Ten Kings was fought on which river?", "o": ["Parushni", "Vipasha", "Shutudri", "Asikni"], "a": 0, "d": 3, "topic": "Vedic Age"}
+{"cat": "india", "q": "Main measure of wealth in the Early Vedic age?", "o": ["Gold", "Land", "Cattle", "Silver"], "a": 2, "d": 1, "topic": "Vedic Age"}
+{"cat": "india", "q": "In Vedic texts, 'Gavishti' literally meant?", "o": ["Rain ritual", "Royal council", "Search for cows", "Land grant"], "a": 2, "d": 3, "topic": "Vedic Age"}
+{"cat": "india", "q": "Sabha and Samiti in the Vedic age were?", "o": ["Taxes", "Assemblies", "Weapons", "Chariots"], "a": 1, "d": 1, "topic": "Vedic Age"}
+{"cat": "india", "q": "In Rigvedic times the tribal chief was called?", "o": ["Gramani", "Purohita", "Rajan", "Senani"], "a": 2, "d": 2, "topic": "Vedic Age"}
+{"cat": "india", "q": "In the Vedic age, 'Bali' referred to?", "o": ["A war chariot", "Tribute to the king", "A village", "A river"], "a": 1, "d": 2, "topic": "Vedic Age"}
+{"cat": "india", "q": "Later Vedic texts call iron?", "o": ["Krishna ayas", "Rajata", "Tamra", "Suvarna"], "a": 0, "d": 3, "topic": "Vedic Age"}
+{"cat": "india", "q": "How many Vedas are there?", "o": ["3", "5", "4", "6"], "a": 2, "d": 1, "topic": "Vedic Age"}
+{"cat": "india", "q": "Which Veda is linked to melodies and chanting?", "o": ["Rigveda", "Samaveda", "Yajurveda", "Atharvaveda"], "a": 1, "d": 2, "topic": "Vedic Age"}
+{"cat": "india", "q": "India's motto 'Satyameva Jayate' comes from the?", "o": ["Rigveda", "Mundaka Upanishad", "Arthashastra", "Mahabharata"], "a": 1, "d": 2, "topic": "Vedic Age"}
+{"cat": "india", "q": "The early Vedic people lived in the land of?", "o": ["Deccan Plateau", "Sapta Sindhu", "Ganga Delta", "Kaveri Delta"], "a": 1, "d": 2, "topic": "Vedic Age"}
+{"cat": "india", "q": "The Rigveda was composed in which language?", "o": ["Vedic Sanskrit", "Pali", "Prakrit", "Tamil"], "a": 0, "d": 1, "topic": "Vedic Age"}
+{"cat": "india", "q": "The Rigveda was composed roughly around?", "o": ["500 BCE", "300 CE", "3500 BCE", "1500 BCE"], "a": 3, "d": 2, "topic": "Vedic Age"}
+{"cat": "india", "q": "In Vedic polity, the royal priest was the?", "o": ["Senani", "Purohita", "Gramani", "Bhagadugha"], "a": 1, "d": 2, "topic": "Vedic Age"}
+{"cat": "india", "q": "In Vedic polity, the 'Senani' was the?", "o": ["Army chief", "Tax collector", "Village head", "Royal priest"], "a": 0, "d": 3, "topic": "Vedic Age"}
+{"cat": "india", "q": "In the Vedic age, the 'Gramani' was the?", "o": ["Army chief", "Royal priest", "Treasurer", "Village head"], "a": 3, "d": 2, "topic": "Vedic Age"}
+{"cat": "india", "q": "How many Mahajanapadas do Buddhist texts list?", "o": ["12", "18", "8", "16"], "a": 3, "d": 1, "topic": "Mahajanapadas"}
+{"cat": "india", "q": "Which Mahajanapada grew into India's first big empire?", "o": ["Kosala", "Avanti", "Magadha", "Vatsa"], "a": 2, "d": 1, "topic": "Mahajanapadas"}
+{"cat": "india", "q": "The earliest capital of Magadha was?", "o": ["Pataliputra", "Rajagriha", "Vaishali", "Champa"], "a": 1, "d": 2, "topic": "Mahajanapadas"}
+{"cat": "india", "q": "Vaishali was the capital of which Mahajanapada?", "o": ["Vajji", "Kosala", "Kashi", "Anga"], "a": 0, "d": 2, "topic": "Mahajanapadas"}
+{"cat": "india", "q": "Ujjain was the capital of which Mahajanapada?", "o": ["Avanti", "Vatsa", "Matsya", "Chedi"], "a": 0, "d": 2, "topic": "Mahajanapadas"}
+{"cat": "india", "q": "Kaushambi was the capital of which Mahajanapada?", "o": ["Kosala", "Vatsa", "Kuru", "Panchala"], "a": 1, "d": 2, "topic": "Mahajanapadas"}
+{"cat": "india", "q": "Shravasti was the capital of which Mahajanapada?", "o": ["Magadha", "Anga", "Kosala", "Kashi"], "a": 2, "d": 2, "topic": "Mahajanapadas"}
+{"cat": "india", "q": "Champa was the capital of which Mahajanapada?", "o": ["Vatsa", "Magadha", "Malla", "Anga"], "a": 3, "d": 3, "topic": "Mahajanapadas"}
+{"cat": "india", "q": "Taxila was the capital of which Mahajanapada?", "o": ["Kamboja", "Gandhara", "Kuru", "Matsya"], "a": 1, "d": 2, "topic": "Mahajanapadas"}
+{"cat": "india", "q": "Indraprastha was the capital of which Mahajanapada?", "o": ["Kuru", "Panchala", "Matsya", "Surasena"], "a": 0, "d": 3, "topic": "Mahajanapadas"}
+{"cat": "india", "q": "Mathura was the capital of which Mahajanapada?", "o": ["Surasena", "Kuru", "Matsya", "Chedi"], "a": 0, "d": 3, "topic": "Mahajanapadas"}
+{"cat": "india", "q": "Which was the only Mahajanapada south of the Vindhyas?", "o": ["Avanti", "Chedi", "Vatsa", "Assaka"], "a": 3, "d": 3, "topic": "Mahajanapadas"}
+{"cat": "india", "q": "Vajji was ruled as a?", "o": ["Republic", "Monarchy", "Theocracy", "Colony"], "a": 0, "d": 2, "topic": "Mahajanapadas"}
+{"cat": "india", "q": "Magadha's rise was helped by nearby deposits of?", "o": ["Gold", "Iron ore", "Diamonds", "Salt"], "a": 1, "d": 2, "topic": "Mahajanapadas"}
+{"cat": "india", "q": "Old Rajagriha was ringed by how many hills?", "o": ["3", "7", "9", "5"], "a": 3, "d": 3, "topic": "Mahajanapadas"}
+{"cat": "india", "q": "Bimbisara belonged to which dynasty?", "o": ["Shishunaga", "Nanda", "Haryanka", "Maurya"], "a": 2, "d": 2, "topic": "Mahajanapadas"}
+{"cat": "india", "q": "Bimbisara was succeeded by his son?", "o": ["Udayin", "Shishunaga", "Ajatashatru", "Mahapadma"], "a": 2, "d": 2, "topic": "Mahajanapadas"}
+{"cat": "india", "q": "Who moved Magadha's capital to Pataliputra?", "o": ["Udayin", "Bimbisara", "Shishunaga", "Dhana Nanda"], "a": 0, "d": 3, "topic": "Mahajanapadas"}
+{"cat": "india", "q": "Who founded the Nanda dynasty?", "o": ["Dhana Nanda", "Shishunaga", "Mahapadma Nanda", "Udayin"], "a": 2, "d": 2, "topic": "Mahajanapadas"}
+{"cat": "india", "q": "Who was the last Nanda ruler of Magadha?", "o": ["Mahapadma Nanda", "Ajatashatru", "Dhana Nanda", "Kalashoka"], "a": 2, "d": 2, "topic": "Mahajanapadas"}
+{"cat": "india", "q": "The Shishunaga dynasty annexed which rival kingdom?", "o": ["Avanti", "Gandhara", "Assaka", "Kamboja"], "a": 0, "d": 3, "topic": "Mahajanapadas"}
+{"cat": "india", "q": "In which year was the Battle of the Hydaspes fought?", "o": ["321 BCE", "326 BCE", "305 BCE", "261 BCE"], "a": 1, "d": 2, "topic": "Alexander"}
+{"cat": "india", "q": "Which Indian king fought Alexander at the Hydaspes?", "o": ["Ambhi", "Dhana Nanda", "Chandragupta", "Porus"], "a": 3, "d": 1, "topic": "Alexander"}
+{"cat": "india", "q": "Hydaspes is the Greek name of which river?", "o": ["Chenab", "Jhelum", "Ravi", "Beas"], "a": 1, "d": 2, "topic": "Alexander"}
+{"cat": "india", "q": "Alexander's army refused to march beyond which river?", "o": ["Ravi", "Jhelum", "Beas", "Indus"], "a": 2, "d": 2, "topic": "Alexander"}
+{"cat": "india", "q": "Which ruler of Taxila submitted to Alexander?", "o": ["Porus", "Abhisara", "Dhana Nanda", "Ambhi"], "a": 3, "d": 3, "topic": "Alexander"}
+{"cat": "india", "q": "Alexander's famous horse that died in India?", "o": ["Bucephalus", "Pegasus", "Arion", "Marengo"], "a": 0, "d": 1, "topic": "Alexander"}
+{"cat": "india", "q": "Alexander the Great came from which kingdom?", "o": ["Persia", "Egypt", "Sparta", "Macedonia"], "a": 3, "d": 1, "topic": "Alexander"}
+{"cat": "india", "q": "Where did Alexander die in 323 BCE?", "o": ["Taxila", "Babylon", "Athens", "Persepolis"], "a": 1, "d": 2, "topic": "Alexander"}
+{"cat": "india", "q": "The Greeks called the Beas river the?", "o": ["Hydaspes", "Hyphasis", "Acesines", "Hydraotes"], "a": 1, "d": 3, "topic": "Alexander"}
+{"cat": "india", "q": "Harappan houses were mostly built of?", "o": ["Stone blocks", "Baked bricks", "Wood", "Bamboo"], "a": 1, "d": 1, "topic": "Indus Valley"}
+{"cat": "india", "q": "Covered drains are a feature of which civilisation?", "o": ["Vedic", "Mauryan", "Harappan", "Sangam"], "a": 2, "d": 1, "topic": "Indus Valley"}
+{"cat": "india", "q": "The Great Bath at Mohenjo-daro was made watertight using?", "o": ["Bitumen", "Lime", "Clay", "Wax"], "a": 0, "d": 2, "topic": "Indus Valley"}
+{"cat": "india", "q": "Harappan sites were first found in which present-day country?", "o": ["India", "Afghanistan", "Iran", "Pakistan"], "a": 3, "d": 1, "topic": "Indus Valley"}
+{"cat": "india", "q": "Which Harappan city lies on Khadir island in the Rann of Kutch?", "o": ["Kalibangan", "Rakhigarhi", "Dholavira", "Ropar"], "a": 2, "d": 2, "topic": "Indus Valley"}
+{"cat": "india", "q": "Which raised part of a Harappan city held big buildings?", "o": ["Citadel", "Lower town", "Agora", "Stupa"], "a": 0, "d": 2, "topic": "Indus Valley"}
+{"cat": "india", "q": "In the Rigveda, which river is called 'Sindhu'?", "o": ["Indus", "Ganga", "Yamuna", "Narmada"], "a": 0, "d": 1, "topic": "Vedic Age"}
+{"cat": "india", "q": "The Harappan civilisation grew mainly along which river?", "o": ["Indus", "Ganga", "Godavari", "Kaveri"], "a": 0, "d": 1, "topic": "Indus Valley"}
+{"cat": "india", "q": "Ancient Pataliputra is which present-day city?", "o": ["Prayagraj", "Patna", "Varanasi", "Gaya"], "a": 1, "d": 1, "topic": "Mahajanapadas"}
+{"cat": "india", "q": "Kashi is an ancient name of which city?", "o": ["Patna", "Ayodhya", "Mathura", "Varanasi"], "a": 3, "d": 1, "topic": "Mahajanapadas"}

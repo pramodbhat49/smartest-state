@@ -1,0 +1,100 @@
+{"cat": "sports", "q": "How many points does it take to win a game of table tennis?", "o": ["21", "15", "11", "7"], "a": 2, "d": 1, "topic": "table tennis rules"}
+{"cat": "sports", "q": "In which year did table tennis switch from 21-point to 11-point games?", "o": ["1995", "2008", "1988", "2001"], "a": 3, "d": 3, "topic": "table tennis rules"}
+{"cat": "sports", "q": "What is the diameter of a table tennis ball?", "o": ["38 mm", "40 mm", "44 mm", "35 mm"], "a": 1, "d": 2, "topic": "table tennis rules"}
+{"cat": "sports", "q": "Before 2000, what was the diameter of a table tennis ball?", "o": ["40 mm", "38 mm", "36 mm", "42 mm"], "a": 1, "d": 3, "topic": "table tennis rules"}
+{"cat": "sports", "q": "Roughly how much does a table tennis ball weigh?", "o": ["2.7 grams", "5 grams", "1.5 grams", "4.5 grams"], "a": 0, "d": 3, "topic": "table tennis rules"}
+{"cat": "sports", "q": "In 2014, table tennis balls changed from celluloid to?", "o": ["Rubber", "Cork", "Plastic", "Glass"], "a": 2, "d": 3, "topic": "table tennis rules"}
+{"cat": "sports", "q": "How high is the top of a table tennis table from the floor?", "o": ["90 cm", "68 cm", "100 cm", "76 cm"], "a": 3, "d": 3, "topic": "table tennis rules"}
+{"cat": "sports", "q": "How long is a table tennis table?", "o": ["3 metres", "2.5 metres", "2.74 metres", "3.2 metres"], "a": 2, "d": 3, "topic": "table tennis rules"}
+{"cat": "sports", "q": "How wide is a table tennis table?", "o": ["1.525 metres", "1.2 metres", "1.8 metres", "1.37 metres"], "a": 0, "d": 3, "topic": "table tennis rules"}
+{"cat": "sports", "q": "How high is a table tennis net?", "o": ["15.25 cm", "12 cm", "18 cm", "20 cm"], "a": 0, "d": 3, "topic": "table tennis rules"}
+{"cat": "sports", "q": "In table tennis, each player serves how many points in a row?", "o": ["2", "5", "1", "3"], "a": 0, "d": 2, "topic": "table tennis rules"}
+{"cat": "sports", "q": "At 10-all in table tennis, how often does the serve change?", "o": ["Every point", "Every 2 points", "Every 5 points", "Never"], "a": 0, "d": 3, "topic": "table tennis rules"}
+{"cat": "sports", "q": "In a table tennis serve, the ball must be tossed at least how high?", "o": ["10 cm", "30 cm", "5 cm", "16 cm"], "a": 3, "d": 3, "topic": "table tennis rules"}
+{"cat": "sports", "q": "Before a table tennis serve, the ball must rest on the?", "o": ["Closed fist", "Racket face", "Fingertips", "Open palm"], "a": 3, "d": 2, "topic": "table tennis rules"}
+{"cat": "sports", "q": "A table tennis serve that clips the net and lands in is a?", "o": ["Fault", "Let", "Ace", "Point to server"], "a": 1, "d": 2, "topic": "table tennis rules"}
+{"cat": "sports", "q": "In table tennis doubles, the serve must go from?", "o": ["Left half to left half", "Any half to any half", "Centre to centre", "Right half to right half"], "a": 3, "d": 3, "topic": "table tennis rules"}
+{"cat": "sports", "q": "In table tennis doubles, how do partners strike the ball?", "o": ["Twice each", "In any order", "Alternately", "Server only"], "a": 2, "d": 2, "topic": "table tennis rules"}
+{"cat": "sports", "q": "Which system speeds up a table tennis game still going after 10 minutes?", "o": ["Expedite system", "Golden point", "Shot clock", "Sudden death"], "a": 0, "d": 3, "topic": "table tennis rules"}
+{"cat": "sports", "q": "A game of table tennis must be won by a margin of at least?", "o": ["1 point", "2 points", "3 points", "5 points"], "a": 1, "d": 2, "topic": "table tennis rules"}
+{"cat": "sports", "q": "In a serve, where must the ball bounce first?", "o": ["Receiver's court", "On the net", "Off the table", "Server's own court"], "a": 3, "d": 2, "topic": "table tennis rules"}
+{"cat": "sports", "q": "When struck on a serve, the ball must be behind the table's?", "o": ["Centre line", "End line", "Side line", "Net post"], "a": 1, "d": 3, "topic": "table tennis rules"}
+{"cat": "sports", "q": "If a player's free hand touches the table in a rally, what happens?", "o": ["Opponent wins point", "A let is played", "Nothing happens", "A warning is given"], "a": 0, "d": 3, "topic": "table tennis rules"}
+{"cat": "sports", "q": "By rule, a table tennis blade must be at least 85% what?", "o": ["Carbon", "Plastic", "Aluminium", "Wood"], "a": 3, "d": 3, "topic": "table tennis rules"}
+{"cat": "sports", "q": "What is the maximum thickness of rubber plus sponge on a bat?", "o": ["2 mm", "6 mm", "4 mm", "8 mm"], "a": 2, "d": 3, "topic": "table tennis rules"}
+{"cat": "sports", "q": "Table tennis balls must be white or which other colour?", "o": ["Yellow", "Orange", "Green", "Red"], "a": 1, "d": 2, "topic": "table tennis rules"}
+{"cat": "sports", "q": "Table tennis is also popularly known as?", "o": ["Squash", "Ping-pong", "Paddle ball", "Pickleball"], "a": 1, "d": 1, "topic": "table tennis terms"}
+{"cat": "sports", "q": "Besides 'shakehand', which is a common table tennis grip?", "o": ["Fisthold", "Palmhold", "Fingerhold", "Penhold"], "a": 3, "d": 2, "topic": "table tennis terms"}
+{"cat": "sports", "q": "A heavy topspin attacking stroke in table tennis is a?", "o": ["Chop", "Push", "Block", "Loop"], "a": 3, "d": 2, "topic": "table tennis terms"}
+{"cat": "sports", "q": "A defensive backspin stroke played far from the table is a?", "o": ["Loop", "Flick", "Smash", "Chop"], "a": 3, "d": 2, "topic": "table tennis terms"}
+{"cat": "sports", "q": "A short backspin stroke played over the table is a?", "o": ["Loop", "Smash", "Drive", "Push"], "a": 3, "d": 2, "topic": "table tennis terms"}
+{"cat": "sports", "q": "A short, controlled return of a fast attack is a?", "o": ["Chop", "Block", "Lob", "Serve"], "a": 1, "d": 2, "topic": "table tennis terms"}
+{"cat": "sports", "q": "In Britain, a table tennis racket is often called a?", "o": ["Club", "Stick", "Bat", "Mallet"], "a": 2, "d": 2, "topic": "table tennis terms"}
+{"cat": "sports", "q": "In which country did table tennis originate?", "o": ["China", "Japan", "Germany", "England"], "a": 3, "d": 2, "topic": "table tennis history"}
+{"cat": "sports", "q": "What is the world governing body of table tennis?", "o": ["BWF", "FIBA", "ITTF", "ITF"], "a": 2, "d": 1, "topic": "table tennis history"}
+{"cat": "sports", "q": "In which year was the ITTF founded?", "o": ["1926", "1946", "1900", "1958"], "a": 0, "d": 3, "topic": "table tennis history"}
+{"cat": "sports", "q": "Which city hosted the first World Table Tennis Championships?", "o": ["London", "Paris", "Budapest", "Berlin"], "a": 0, "d": 3, "topic": "table tennis history"}
+{"cat": "sports", "q": "Table tennis became an Olympic sport in which year?", "o": ["1988", "1992", "1984", "1996"], "a": 0, "d": 2, "topic": "table tennis history"}
+{"cat": "sports", "q": "What is the men's team trophy at the World Championships called?", "o": ["Corbillon Cup", "Thomas Cup", "Swaythling Cup", "Davis Cup"], "a": 2, "d": 3, "topic": "table tennis history"}
+{"cat": "sports", "q": "What is the women's team trophy at the World Championships called?", "o": ["Uber Cup", "Fed Cup", "Wightman Cup", "Corbillon Cup"], "a": 3, "d": 3, "topic": "table tennis history"}
+{"cat": "sports", "q": "The 1971 'ping-pong diplomacy' was between China and which country?", "o": ["USA", "Japan", "USSR", "UK"], "a": 0, "d": 2, "topic": "table tennis history"}
+{"cat": "sports", "q": "Ping-pong diplomacy began at the 1971 World Championships held in?", "o": ["China", "USA", "Japan", "Sweden"], "a": 2, "d": 3, "topic": "table tennis history"}
+{"cat": "sports", "q": "Which Indian city hosted the 1987 World Table Tennis Championships?", "o": ["New Delhi", "Mumbai", "Chennai", "Kolkata"], "a": 0, "d": 3, "topic": "table tennis history"}
+{"cat": "sports", "q": "Who won the first Olympic men's singles table tennis gold in 1988?", "o": ["Kim Ki-taik", "Erik Lindh", "Yoo Nam-kyu", "Jiang Jialiang"], "a": 2, "d": 3, "topic": "table tennis Olympics"}
+{"cat": "sports", "q": "Who won Olympic men's singles table tennis gold in 1992?", "o": ["Jean-Philippe Gatien", "Ma Wenge", "Kim Taek-soo", "Jan-Ove Waldner"], "a": 3, "d": 2, "topic": "table tennis Olympics"}
+{"cat": "sports", "q": "Who won Olympic women's singles table tennis gold in 1992 and 1996?", "o": ["Qiao Hong", "Wang Nan", "Deng Yaping", "Chen Jing"], "a": 2, "d": 2, "topic": "table tennis Olympics"}
+{"cat": "sports", "q": "Who won Olympic men's singles table tennis gold in 1996?", "o": ["Liu Guoliang", "Wang Tao", "Jörg Roßkopf", "Kong Linghui"], "a": 0, "d": 3, "topic": "table tennis Olympics"}
+{"cat": "sports", "q": "Who won Olympic men's singles table tennis gold in 2000?", "o": ["Jan-Ove Waldner", "Liu Guoliang", "Ma Lin", "Kong Linghui"], "a": 3, "d": 3, "topic": "table tennis Olympics"}
+{"cat": "sports", "q": "Who won Olympic men's singles table tennis gold in 2004?", "o": ["Ryu Seung-min", "Wang Hao", "Wang Liqin", "Jan-Ove Waldner"], "a": 0, "d": 3, "topic": "table tennis Olympics"}
+{"cat": "sports", "q": "Who won Olympic women's singles table tennis gold in 2004 and 2008?", "o": ["Wang Nan", "Guo Yue", "Zhang Yining", "Kim Hyang-mi"], "a": 2, "d": 3, "topic": "table tennis Olympics"}
+{"cat": "sports", "q": "Who won Olympic men's singles table tennis gold in 2008?", "o": ["Wang Hao", "Ma Lin", "Wang Liqin", "Ma Long"], "a": 1, "d": 3, "topic": "table tennis Olympics"}
+{"cat": "sports", "q": "Who won Olympic men's singles table tennis gold in 2012?", "o": ["Wang Hao", "Ma Long", "Zhang Jike", "Dimitrij Ovtcharov"], "a": 2, "d": 3, "topic": "table tennis Olympics"}
+{"cat": "sports", "q": "Who won Olympic women's singles table tennis gold in 2012?", "o": ["Li Xiaoxia", "Ding Ning", "Feng Tianwei", "Kasumi Ishikawa"], "a": 0, "d": 3, "topic": "table tennis Olympics"}
+{"cat": "sports", "q": "Who won Olympic men's singles table tennis gold in 2016 and 2020?", "o": ["Fan Zhendong", "Ma Long", "Zhang Jike", "Xu Xin"], "a": 1, "d": 2, "topic": "table tennis Olympics"}
+{"cat": "sports", "q": "Who won Olympic women's singles table tennis gold in 2016?", "o": ["Li Xiaoxia", "Ding Ning", "Liu Shiwen", "Chen Meng"], "a": 1, "d": 3, "topic": "table tennis Olympics"}
+{"cat": "sports", "q": "Who won Olympic women's singles table tennis gold in 2020 and 2024?", "o": ["Sun Yingsha", "Chen Meng", "Ding Ning", "Mima Ito"], "a": 1, "d": 2, "topic": "table tennis Olympics"}
+{"cat": "sports", "q": "Who won Olympic men's singles table tennis gold in 2024?", "o": ["Truls Möregårdh", "Fan Zhendong", "Wang Chuqin", "Ma Long"], "a": 1, "d": 1, "topic": "table tennis Olympics"}
+{"cat": "sports", "q": "Which country won the first Olympic mixed doubles table tennis gold?", "o": ["China", "South Korea", "Japan", "Germany"], "a": 2, "d": 3, "topic": "table tennis Olympics"}
+{"cat": "sports", "q": "Which Swede won men's singles table tennis silver at Paris 2024?", "o": ["Mattias Falck", "Jan-Ove Waldner", "Anton Källberg", "Truls Möregårdh"], "a": 3, "d": 3, "topic": "table tennis Olympics"}
+{"cat": "sports", "q": "Who is known as the 'Mozart of table tennis'?", "o": ["Ma Long", "Timo Boll", "Jan-Ove Waldner", "Jean-Michel Saive"], "a": 2, "d": 2, "topic": "table tennis players"}
+{"cat": "sports", "q": "Timo Boll represented which country?", "o": ["Austria", "Germany", "Sweden", "Netherlands"], "a": 1, "d": 1, "topic": "table tennis players"}
+{"cat": "sports", "q": "Dimitrij Ovtcharov has represented which country?", "o": ["Austria", "Germany", "Netherlands", "Denmark"], "a": 1, "d": 2, "topic": "table tennis players"}
+{"cat": "sports", "q": "Ma Long has represented which country?", "o": ["Japan", "South Korea", "China", "Singapore"], "a": 2, "d": 1, "topic": "table tennis players"}
+{"cat": "sports", "q": "Deng Yaping represented which country?", "o": ["China", "Japan", "Singapore", "South Korea"], "a": 0, "d": 1, "topic": "table tennis players"}
+{"cat": "sports", "q": "Mima Ito has represented which country?", "o": ["China", "South Korea", "Thailand", "Japan"], "a": 3, "d": 2, "topic": "table tennis players"}
+{"cat": "sports", "q": "Jun Mizutani represented which country?", "o": ["South Korea", "China", "Singapore", "Japan"], "a": 3, "d": 2, "topic": "table tennis players"}
+{"cat": "sports", "q": "Tomokazu Harimoto has represented which country?", "o": ["China", "Japan", "South Korea", "Singapore"], "a": 1, "d": 2, "topic": "table tennis players"}
+{"cat": "sports", "q": "Hugo Calderano has represented which country?", "o": ["Argentina", "Portugal", "Brazil", "Spain"], "a": 2, "d": 2, "topic": "table tennis players"}
+{"cat": "sports", "q": "Quadri Aruna has represented which country?", "o": ["Nigeria", "Ghana", "Egypt", "Cameroon"], "a": 0, "d": 2, "topic": "table tennis players"}
+{"cat": "sports", "q": "Feng Tianwei has represented which country?", "o": ["Thailand", "Singapore", "Malaysia", "Japan"], "a": 1, "d": 3, "topic": "table tennis players"}
+{"cat": "sports", "q": "Which Austrian won the 2003 men's world table tennis title?", "o": ["Michael Maze", "Timo Boll", "Wang Liqin", "Werner Schlager"], "a": 3, "d": 3, "topic": "table tennis players"}
+{"cat": "sports", "q": "Ichiro Ogimura, 1950s world champion, represented which country?", "o": ["China", "Japan", "South Korea", "Hungary"], "a": 1, "d": 3, "topic": "table tennis players"}
+{"cat": "sports", "q": "Victor Barna won world titles for which country?", "o": ["Austria", "Czechoslovakia", "England", "Hungary"], "a": 3, "d": 3, "topic": "table tennis players"}
+{"cat": "sports", "q": "Felix Lebrun has represented which country?", "o": ["Belgium", "France", "Switzerland", "Canada"], "a": 1, "d": 2, "topic": "table tennis players"}
+{"cat": "sports", "q": "Who won women's singles table tennis gold at the 2018 Commonwealth Games?", "o": ["Ayhika Mukherjee", "Mouma Das", "Sreeja Akula", "Manika Batra"], "a": 3, "d": 2, "topic": "India table tennis"}
+{"cat": "sports", "q": "Who won men's singles table tennis gold at the 2022 Commonwealth Games?", "o": ["Sharath Kamal", "Sathiyan Gnanasekaran", "Harmeet Desai", "Soumyajit Ghosh"], "a": 0, "d": 2, "topic": "India table tennis"}
+{"cat": "sports", "q": "In which year did Sharath Kamal first win Commonwealth singles gold?", "o": ["2006", "2002", "2010", "2014"], "a": 0, "d": 3, "topic": "India table tennis"}
+{"cat": "sports", "q": "In which year did India's women win Commonwealth team table tennis gold?", "o": ["2010", "2018", "2014", "2022"], "a": 1, "d": 3, "topic": "India table tennis"}
+{"cat": "sports", "q": "India won its first Asian Games table tennis medals in which year?", "o": ["2018", "2010", "2014", "2006"], "a": 0, "d": 3, "topic": "India table tennis"}
+{"cat": "sports", "q": "A table tennis ball clips the net in a rally and lands in. It is?", "o": ["Still in play", "A let", "A fault", "Point to receiver"], "a": 0, "d": 2, "topic": "table tennis rules"}
+{"cat": "sports", "q": "How many games must a player win in a best-of-seven table tennis match?", "o": ["3", "4", "5", "7"], "a": 1, "d": 1, "topic": "table tennis rules"}
+{"cat": "sports", "q": "Kasumi Ishikawa represented which country?", "o": ["China", "South Korea", "Thailand", "Japan"], "a": 3, "d": 2, "topic": "table tennis players"}
+{"cat": "sports", "q": "Who partnered Manika Batra to 2018 Asian Games mixed doubles bronze?", "o": ["Sathiyan Gnanasekaran", "Harmeet Desai", "Anthony Amalraj", "Sharath Kamal"], "a": 3, "d": 3, "topic": "India table tennis"}
+{"cat": "sports", "q": "Manika Batra is an Indian star in which sport?", "o": ["Badminton", "Tennis", "Table tennis", "Squash"], "a": 2, "d": 1, "topic": "India table tennis"}
+{"cat": "sports", "q": "Sharath Kamal is an Indian star in which sport?", "o": ["Tennis", "Badminton", "Table tennis", "Squash"], "a": 2, "d": 1, "topic": "India table tennis"}
+{"cat": "sports", "q": "In a table tennis rally, how many times may the ball bounce on your side?", "o": ["Twice", "Three times", "Once", "Never"], "a": 2, "d": 1, "topic": "table tennis rules"}
+{"cat": "sports", "q": "Saina Nehwal is an Indian star in which sport?", "o": ["Tennis", "Table tennis", "Badminton", "Squash"], "a": 2, "d": 1, "topic": "India badminton"}
+{"cat": "sports", "q": "P. V. Sindhu is an Indian star in which sport?", "o": ["Tennis", "Table tennis", "Athletics", "Badminton"], "a": 3, "d": 1, "topic": "India badminton"}
+{"cat": "sports", "q": "Pullela Gopichand is known for which sport?", "o": ["Table tennis", "Tennis", "Badminton", "Squash"], "a": 2, "d": 1, "topic": "India badminton"}
+{"cat": "sports", "q": "The Thomas Cup is a team event in which sport?", "o": ["Tennis", "Table tennis", "Badminton", "Squash"], "a": 2, "d": 1, "topic": "badminton history"}
+{"cat": "sports", "q": "Sania Mirza is an Indian star in which sport?", "o": ["Badminton", "Tennis", "Table tennis", "Squash"], "a": 1, "d": 1, "topic": "India tennis"}
+{"cat": "sports", "q": "Leander Paes is an Indian star in which sport?", "o": ["Badminton", "Tennis", "Table tennis", "Hockey"], "a": 1, "d": 1, "topic": "India tennis"}
+{"cat": "sports", "q": "The Davis Cup is a team event in which sport?", "o": ["Badminton", "Golf", "Table tennis", "Tennis"], "a": 3, "d": 1, "topic": "tennis history"}
+{"cat": "sports", "q": "Which sister of Serena Williams is also a Grand Slam champion?", "o": ["Venus Williams", "Lindsay Davenport", "Jennifer Capriati", "Monica Seles"], "a": 0, "d": 1, "topic": "tennis players"}
+{"cat": "sports", "q": "Serena Williams represented which country?", "o": ["Canada", "Australia", "USA", "Great Britain"], "a": 2, "d": 1, "topic": "tennis players"}
+{"cat": "sports", "q": "Which Grand Slam is played at Flushing Meadows?", "o": ["US Open", "Wimbledon", "French Open", "Australian Open"], "a": 0, "d": 2, "topic": "tennis majors"}
+{"cat": "sports", "q": "The Premier League is the top football league of which country?", "o": ["Scotland", "England", "Ireland", "Australia"], "a": 1, "d": 1, "topic": "football clubs"}
+{"cat": "sports", "q": "La Liga is the top football league of which country?", "o": ["Spain", "Mexico", "Portugal", "Argentina"], "a": 0, "d": 1, "topic": "football clubs"}
+{"cat": "sports", "q": "Serie A is the top football league of which country?", "o": ["Italy", "Spain", "France", "Portugal"], "a": 0, "d": 1, "topic": "football clubs"}
+{"cat": "sports", "q": "The Bundesliga is the top football league of which country?", "o": ["Netherlands", "Germany", "Belgium", "Denmark"], "a": 1, "d": 1, "topic": "football clubs"}
+{"cat": "sports", "q": "Ligue 1 is the top football league of which country?", "o": ["Belgium", "Switzerland", "France", "Italy"], "a": 2, "d": 2, "topic": "football clubs"}

@@ -1,0 +1,57 @@
+{"cat": "geography", "q": "Gondwana and Laurasia split from which supercontinent?", "o": ["Rodinia", "Pangaea", "Pannotia", "Columbia"], "a": 1, "d": 3, "topic": "geology"}
+{"cat": "geography", "q": "What does \"Nilgiri\" mean?", "o": ["Green hills", "Snow peaks", "Blue mountains", "Black rocks"], "a": 2, "d": 2, "topic": "ranges"}
+{"cat": "geography", "q": "Which is the world's highest mountain range?", "o": ["Himalayas", "Alps", "Rockies", "Andes"], "a": 0, "d": 1, "topic": "himalayas"}
+{"cat": "geography", "q": "Ploughing across slopes to reduce erosion is called?", "o": ["Shifting cultivation", "Strip cropping", "Mulching", "Contour ploughing"], "a": 3, "d": 2, "topic": "soils"}
+{"cat": "geography", "q": "Mainland India's southern tip lies at about which latitude?", "o": ["10°N", "8°4'N", "6°45'N", "12°30'N"], "a": 1, "d": 3, "topic": "extremes"}
+{"cat": "geography", "q": "Black soil's deep summer cracks give it which property?", "o": ["Self-ploughing", "Leaching", "Salinity", "Acidity"], "a": 0, "d": 3, "topic": "soils"}
+{"cat": "geography", "q": "Leh lies in which kind of region?", "o": ["Rainforest", "Mangrove swamp", "Cold desert", "Hot desert"], "a": 2, "d": 2, "topic": "desert"}
+{"cat": "geography", "q": "Zemu glacier lies at the foot of which peak?", "o": ["Nanda Devi", "Kanchenjunga", "Everest", "Kamet"], "a": 1, "d": 3, "topic": "glaciers"}
+{"cat": "geography", "q": "Most major peninsular rivers rise in the?", "o": ["Himalayas", "Eastern Ghats", "Western Ghats", "Aravallis"], "a": 2, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "Black soil forms from the weathering of which rock?", "o": ["Sandstone", "Granite", "Basalt", "Limestone"], "a": 2, "d": 2, "topic": "soils"}
+{"cat": "geography", "q": "The Sardar Sarovar Dam is on which river?", "o": ["Tapi", "Mahi", "Narmada", "Sabarmati"], "a": 2, "d": 2, "topic": "dams"}
+{"cat": "geography", "q": "In winter, which jet stream blows south of the Himalayas?", "o": ["Tropical easterly", "Somali jet", "Polar jet", "Subtropical westerly"], "a": 3, "d": 3, "topic": "monsoon"}
+{"cat": "geography", "q": "The Himalaya between the Kali and Teesta rivers is called?", "o": ["Kumaon Himalaya", "Nepal Himalaya", "Punjab Himalaya", "Assam Himalaya"], "a": 1, "d": 3, "topic": "himalayas"}
+{"cat": "geography", "q": "The Tungabhadra is a tributary of which river?", "o": ["Krishna", "Godavari", "Penna", "Kaveri"], "a": 0, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "The Yamuna rises from which glacier?", "o": ["Satopanth", "Yamunotri", "Milam", "Gangotri"], "a": 1, "d": 2, "topic": "glaciers"}
+{"cat": "geography", "q": "The Hirakud Dam is on which river?", "o": ["Mahanadi", "Damodar", "Godavari", "Brahmani"], "a": 0, "d": 2, "topic": "dams"}
+{"cat": "geography", "q": "Bangladesh touches how many Indian states?", "o": ["5", "3", "7", "4"], "a": 0, "d": 3, "topic": "borders"}
+{"cat": "geography", "q": "India's SW monsoon season officially spans?", "o": ["June-September", "April-July", "July-October", "May-August"], "a": 0, "d": 1, "topic": "climate"}
+{"cat": "geography", "q": "Black soil is also known as?", "o": ["Bhabar", "Khadar", "Regur", "Kankar"], "a": 2, "d": 2, "topic": "soils"}
+{"cat": "geography", "q": "In Bangladesh, the Padma and Jamuna flow on to the sea as?", "o": ["Karnaphuli", "Surma", "Hooghly", "Meghna"], "a": 3, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "The Godavari flows into which sea?", "o": ["Laccadive Sea", "Arabian Sea", "Bay of Bengal", "Andaman Sea"], "a": 2, "d": 1, "topic": "rivers"}
+{"cat": "geography", "q": "Ring-shaped coral islands, common in Lakshadweep, are called?", "o": ["Fjords", "Sandbars", "Deltas", "Atolls"], "a": 3, "d": 2, "topic": "islands"}
+{"cat": "geography", "q": "Chitrakote Falls are on which river?", "o": ["Indravati", "Godavari", "Mahanadi", "Sabari"], "a": 0, "d": 3, "topic": "waterfalls"}
+{"cat": "geography", "q": "Guwahati lies on the banks of which river?", "o": ["Brahmaputra", "Teesta", "Barak", "Ganga"], "a": 0, "d": 1, "topic": "rivers"}
+{"cat": "geography", "q": "Hogenakkal Falls are on which river?", "o": ["Kaveri", "Penna", "Vaigai", "Krishna"], "a": 0, "d": 2, "topic": "waterfalls"}
+{"cat": "geography", "q": "Red soil gets its colour from?", "o": ["Salt", "Humus", "Iron oxide", "Lime"], "a": 2, "d": 2, "topic": "soils"}
+{"cat": "geography", "q": "Pakistan's standard time is how far behind IST?", "o": ["15 minutes", "30 minutes", "1 hour", "45 minutes"], "a": 1, "d": 3, "topic": "ist"}
+{"cat": "geography", "q": "The Coco Islands, just north of the Andamans, belong to?", "o": ["India", "Bangladesh", "Myanmar", "Thailand"], "a": 2, "d": 2, "topic": "islands"}
+{"cat": "geography", "q": "Which is the largest of India's neighbours by area?", "o": ["Bangladesh", "China", "Myanmar", "Pakistan"], "a": 1, "d": 1, "topic": "neighbours"}
+{"cat": "geography", "q": "Paro, home to an international airport, is in?", "o": ["Myanmar", "Nepal", "Sri Lanka", "Bhutan"], "a": 3, "d": 2, "topic": "neighbours"}
+{"cat": "geography", "q": "Which is the commercial capital of Sri Lanka?", "o": ["Jaffna", "Galle", "Kandy", "Colombo"], "a": 3, "d": 1, "topic": "neighbours"}
+{"cat": "geography", "q": "The Banas is a tributary of which river?", "o": ["Yamuna", "Mahi", "Luni", "Chambal"], "a": 3, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "Long valleys between the Lesser Himalaya and Shiwaliks are called?", "o": ["Karewas", "Duns", "Kayals", "Doabs"], "a": 1, "d": 3, "topic": "himalayas"}
+{"cat": "geography", "q": "Which gap in the Western Ghats lies south of the Palghat Gap?", "o": ["Garo-Rajmahal gap", "Thal Ghat", "Bhor Ghat", "Shencottah Gap"], "a": 3, "d": 3, "topic": "ranges"}
+{"cat": "geography", "q": "Which gap separates the Nilgiris from the Anamalai hills?", "o": ["Palghat Gap", "Thal Ghat", "Shencottah Gap", "Bhor Ghat"], "a": 0, "d": 2, "topic": "passes"}
+{"cat": "geography", "q": "The lowest layer of a soil profile is the?", "o": ["Subsoil", "Parent rock", "Topsoil", "Humus"], "a": 1, "d": 2, "topic": "soils"}
+{"cat": "geography", "q": "Which peninsular river is called the \"Vriddha Ganga\"?", "o": ["Kaveri", "Mahanadi", "Krishna", "Godavari"], "a": 3, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "Highest peak lying wholly within India?", "o": ["Trisul", "Kanchenjunga", "Saramati", "Nanda Devi"], "a": 3, "d": 3, "topic": "peaks"}
+{"cat": "geography", "q": "Ujjain and Indore lie on which plateau?", "o": ["Deccan", "Chota Nagpur", "Malwa", "Bundelkhand"], "a": 2, "d": 3, "topic": "plateaus"}
+{"cat": "geography", "q": "Mumbai gets heavy monsoon rain as it lies on the Ghats'?", "o": ["Windward side", "Inland plateau", "Rain shadow", "Leeward side"], "a": 0, "d": 2, "topic": "climate"}
+{"cat": "geography", "q": "Which neighbour is called the \"Pearl of the Indian Ocean\"?", "o": ["Maldives", "Sri Lanka", "Bangladesh", "Myanmar"], "a": 1, "d": 2, "topic": "neighbours"}
+{"cat": "geography", "q": "Which is the highest and innermost range of the Himalayas?", "o": ["Pir Panjal", "Dhauladhar", "Shiwalik", "Himadri"], "a": 3, "d": 2, "topic": "himalayas"}
+{"cat": "geography", "q": "Lucknow lies on the banks of which river?", "o": ["Yamuna", "Ganga", "Ghaghara", "Gomti"], "a": 3, "d": 1, "topic": "rivers"}
+{"cat": "geography", "q": "Jog Falls are on which river?", "o": ["Krishna", "Netravati", "Sharavathi", "Kaveri"], "a": 2, "d": 2, "topic": "waterfalls"}
+{"cat": "geography", "q": "Which branch of the SW monsoon first strikes the Western Ghats?", "o": ["Retreating monsoon", "Bay of Bengal branch", "Arabian Sea branch", "Western disturbance"], "a": 2, "d": 2, "topic": "monsoon"}
+{"cat": "geography", "q": "A deep, narrow valley cut by a river is a?", "o": ["Gorge", "Delta", "Plain", "Doab"], "a": 0, "d": 1, "topic": "rivers"}
+{"cat": "geography", "q": "Which mountain range lies along India's northern frontier?", "o": ["Western Ghats", "Himalayas", "Vindhyas", "Aravallis"], "a": 1, "d": 1, "topic": "himalayas"}
+{"cat": "geography", "q": "What does \"Lakshadweep\" mean?", "o": ["Blue islands", "Southern islands", "Coral islands", "A lakh islands"], "a": 3, "d": 2, "topic": "islands"}
+{"cat": "geography", "q": "The Yamunotri glacier lies on which massif?", "o": ["Trisul", "Kamet", "Bandarpunch", "Nanda Devi"], "a": 2, "d": 3, "topic": "glaciers"}
+{"cat": "geography", "q": "Chennai lies on the coast of which water body?", "o": ["Bay of Bengal", "Laccadive Sea", "Arabian Sea", "Red Sea"], "a": 0, "d": 1, "topic": "seas"}
+{"cat": "geography", "q": "Where does the Kaveri rise?", "o": ["Amarkantak", "Trimbakeshwar", "Talakaveri", "Mahabaleshwar"], "a": 2, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "The Periyar flows into which sea?", "o": ["Andaman Sea", "Arabian Sea", "Bay of Bengal", "Red Sea"], "a": 1, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "Bhutan is known as the land of the?", "o": ["White Elephant", "Rising Sun", "Morning Calm", "Thunder Dragon"], "a": 3, "d": 2, "topic": "neighbours"}
+{"cat": "geography", "q": "Approximate length of the Himalayan arc?", "o": ["6,500 km", "2,400 km", "4,000 km", "1,200 km"], "a": 1, "d": 3, "topic": "himalayas"}
+{"cat": "geography", "q": "Time difference between India's far east and far west is about?", "o": ["2 hours", "30 minutes", "4 hours", "1 hour"], "a": 0, "d": 2, "topic": "ist"}
+{"cat": "geography", "q": "Delhi lies on the banks of which river?", "o": ["Gomti", "Yamuna", "Ganga", "Sutlej"], "a": 1, "d": 1, "topic": "rivers"}
+{"cat": "geography", "q": "Currency of Bhutan?", "o": ["Kyat", "Rufiyaa", "Ngultrum", "Taka"], "a": 2, "d": 2, "topic": "neighbours"}

@@ -1,0 +1,260 @@
+30448	Which team finished third at the 2018 World Cup?	A) England | B) Croatia | C) Uruguay | D) Belgium
+30449	Which team beat England in the 2018 World Cup semi-final?	A) Croatia | B) France | C) Belgium | D) Sweden
+30450	Which team beat holders Germany 2-0 at the 2018 World Cup?	A) Mexico | B) South Korea | C) Sweden | D) Japan
+30451	Hosts Russia beat which team 5-0 in the 2018 World Cup opener?	A) Egypt | B) Uruguay | C) Saudi Arabia | D) Iran
+30452	Which nation made its World Cup debut in 2018 along with Panama?	A) Wales | B) Albania | C) Finland | D) Iceland
+30453	Who scored a hat-trick against Spain at the 2018 World Cup?	A) Cristiano Ronaldo | B) Luis Suárez | C) Harry Kane | D) Romelu Lukaku
+30454	Which teenager scored for France in the 2018 World Cup final?	A) Ousmane Dembélé | B) Kylian Mbappé | C) Benjamin Pavard | D) Lucas Hernandez
+30455	Who captained France to the 2018 World Cup title?	A) Raphaël Varane | B) Antoine Griezmann | C) Hugo Lloris | D) Paul Pogba
+30456	Who captained Croatia in the 2018 World Cup final?	A) Ivan Rakitić | B) Mario Mandžukić | C) Ivan Perišić | D) Luka Modrić
+30457	Which team won Euro 2020?	A) Italy | B) England | C) Spain | D) Denmark
+30458	In which year was Euro 2020 actually played?	A) 2020 | B) 2021 | C) 2022 | D) 2019
+30459	Who was Player of the Tournament at Euro 2020?	A) Jorginho | B) Leonardo Bonucci | C) Gianluigi Donnarumma | D) Federico Chiesa
+30460	Who scored England's goal in the Euro 2020 final?	A) Harry Kane | B) Raheem Sterling | C) Kieran Trippier | D) Luke Shaw
+30461	Who coached Italy to the Euro 2020 title?	A) Roberto Mancini | B) Antonio Conte | C) Luciano Spalletti | D) Carlo Ancelotti
+30462	How did Italy beat England in the Euro 2020 final?	A) In extra time | B) On penalties | C) In normal time | D) By a golden goal
+30463	Which team won Euro 2024?	A) England | B) France | C) Spain | D) Germany
+30464	Which country hosted Euro 2024?	A) France | B) England | C) Netherlands | D) Germany
+30465	Whom did Spain beat in the Euro 2024 final?	A) England | B) France | C) Germany | D) Croatia
+30466	In which city was the Euro 2024 final played?	A) Munich | B) Berlin | C) Dortmund | D) Hamburg
+30467	Who scored Spain's winner in the Euro 2024 final?	A) Nico Williams | B) Dani Olmo | C) Mikel Oyarzabal | D) Álvaro Morata
+30468	Who scored England's goal in the Euro 2024 final?	A) Harry Kane | B) Jude Bellingham | C) Bukayo Saka | D) Cole Palmer
+30469	Who was Player of the Tournament at Euro 2024?	A) Rodri | B) Lamine Yamal | C) Dani Olmo | D) Jude Bellingham
+30470	Who was Young Player of the Tournament at Euro 2024?	A) Kobbie Mainoo | B) Lamine Yamal | C) Arda Güler | D) Jamal Musiala
+30471	Spain's Euro 2024 win was its which European title?	A) 3rd | B) 2nd | C) 4th | D) 5th
+30472	Who managed England in the Euro 2020 and Euro 2024 finals?	A) Thomas Tuchel | B) Roy Hodgson | C) Lee Carsley | D) Gareth Southgate
+30473	Whose overhead kick rescued England against Slovakia at Euro 2024?	A) Jude Bellingham | B) Harry Kane | C) Phil Foden | D) Bukayo Saka
+30474	Lamine Yamal's famous Euro 2024 semi-final goal came against?	A) Germany | B) France | C) England | D) Croatia
+30475	Which team won the 2021 Copa America?	A) Brazil | B) Colombia | C) Argentina | D) Uruguay
+30476	Which country hosted the 2021 Copa America?	A) Argentina | B) Colombia | C) Chile | D) Brazil
+30477	Who scored the winner in the 2021 Copa America final?	A) Ángel Di María | B) Lionel Messi | C) Lautaro Martínez | D) Rodrigo De Paul
+30478	Which stadium hosted the 2021 Copa America final?	A) Mané Garrincha | B) Maracanã | C) Monumental | D) Morumbi
+30479	Whom did Argentina beat in the 2024 Copa America final?	A) Uruguay | B) Canada | C) Colombia | D) Brazil
+30480	Which country hosted the 2024 Copa America?	A) Mexico | B) Brazil | C) Ecuador | D) United States
+30481	Who scored the winner in the 2024 Copa America final?	A) Lautaro Martínez | B) Lionel Messi | C) Julián Álvarez | D) Alexis Mac Allister
+30482	Who was named best player of the 2024 Copa America?	A) Lionel Messi | B) James Rodríguez | C) Luis Díaz | D) Federico Valverde
+30483	Which CONCACAF team reached the 2024 Copa America semi-finals?	A) Mexico | B) United States | C) Canada | D) Panama
+30484	Who won the 2018 Ballon d'Or?	A) Cristiano Ronaldo | B) Antoine Griezmann | C) Kylian Mbappé | D) Luka Modrić
+30485	In which year was the Ballon d'Or cancelled due to COVID-19?	A) 2020 | B) 2019 | C) 2021 | D) 2022
+30486	Who won the 2022 Ballon d'Or?	A) Robert Lewandowski | B) Karim Benzema | C) Sadio Mané | D) Kevin De Bruyne
+30487	Who won the 2024 Ballon d'Or?	A) Vinícius Júnior | B) Jude Bellingham | C) Rodri | D) Dani Carvajal
+30489	In which year did Lionel Messi win his 8th Ballon d'Or?	A) 2023 | B) 2021 | C) 2022 | D) 2019
+30490	Who won the first women's Ballon d'Or in 2018?	A) Megan Rapinoe | B) Ada Hegerberg | C) Marta | D) Sam Kerr
+30491	Who won the women's Ballon d'Or in both 2021 and 2022?	A) Aitana Bonmatí | B) Sam Kerr | C) Alexia Putellas | D) Beth Mead
+30494	Who won the Yashin Trophy in both 2023 and 2024?	A) Thibaut Courtois | B) Emiliano Martínez | C) Gianluigi Donnarumma | D) André Onana
+30496	Which club won the 2018 Champions League?	A) Liverpool | B) Bayern Munich | C) Juventus | D) Real Madrid
+30497	Who scored an overhead kick in the 2018 Champions League final?	A) Gareth Bale | B) Cristiano Ronaldo | C) Karim Benzema | D) Sadio Mané
+30498	Whom did Liverpool beat in the 2019 Champions League final?	A) Barcelona | B) Tottenham Hotspur | C) Ajax | D) Real Madrid
+30499	Which club won the 2020 Champions League final in Lisbon?	A) Paris Saint-Germain | B) RB Leipzig | C) Bayern Munich | D) Lyon
+30500	Which club won the 2021 Champions League?	A) Manchester City | B) Real Madrid | C) Paris Saint-Germain | D) Chelsea
+30501	Who scored Chelsea's winner in the 2021 Champions League final?	A) Kai Havertz | B) Timo Werner | C) Mason Mount | D) N'Golo Kanté
+30502	Who scored Real Madrid's winner in the 2022 Champions League final?	A) Karim Benzema | B) Vinícius Júnior | C) Luka Modrić | D) Federico Valverde
+30503	Which club won its first Champions League title in 2023?	A) Inter Milan | B) Chelsea | C) Manchester City | D) Arsenal
+30504	Whom did Real Madrid beat in the 2024 Champions League final?	A) Bayern Munich | B) Liverpool | C) Inter Milan | D) Borussia Dortmund
+30516	In which season did Liverpool win their first Premier League title?	A) 2019-20 | B) 2018-19 | C) 2020-21 | D) 2021-22
+30517	Which club went unbeaten to win the 2023-24 Bundesliga?	A) Bayern Munich | B) Bayer Leverkusen | C) Borussia Dortmund | D) RB Leipzig
+30518	Which club won the 2022-23 Serie A, its first title since 1990?	A) Inter Milan | B) AC Milan | C) Napoli | D) Lazio
+30519	Which English club won the treble in 2022-23?	A) Liverpool | B) Arsenal | C) Manchester United | D) Manchester City
+30521	Which club did Lionel Messi join after leaving Barcelona in 2021?	A) Manchester City | B) Paris Saint-Germain | C) Inter Miami | D) Juventus
+30522	Which US club did Lionel Messi join in 2023?	A) LA Galaxy | B) New York City FC | C) Inter Miami | D) Orlando City
+30523	Which Saudi club did Cristiano Ronaldo join at the end of 2022?	A) Al Hilal | B) Al Ittihad | C) Al Ahli | D) Al Nassr
+30524	Which club did Kylian Mbappé join in 2024?	A) Real Madrid | B) Liverpool | C) Barcelona | D) Chelsea
+30525	Which club signed Erling Haaland from Dortmund in 2022?	A) Real Madrid | B) Manchester City | C) Bayern Munich | D) Chelsea
+30526	Which club signed Harry Kane from Tottenham in 2023?	A) Real Madrid | B) Manchester United | C) Bayern Munich | D) Paris Saint-Germain
+30527	Which club did Cristiano Ronaldo join from Real Madrid in 2018?	A) Manchester United | B) Paris Saint-Germain | C) AC Milan | D) Juventus
+30528	Who was appointed England men's manager in October 2024?	A) Thomas Tuchel | B) Lee Carsley | C) Graham Potter | D) Eddie Howe
+30529	Which team won the first UEFA Nations League, in 2019?	A) Netherlands | B) Portugal | C) France | D) Spain
+30531	Which team won the 2019 Women's World Cup?	A) Netherlands | B) England | C) Sweden | D) United States
+30532	Which country hosted the 2019 Women's World Cup?	A) France | B) Germany | C) Canada | D) England
+30533	Who won the Golden Ball at the 2019 Women's World Cup?	A) Alex Morgan | B) Megan Rapinoe | C) Lucy Bronze | D) Rose Lavelle
+30534	Whom did the USA beat in the 2019 Women's World Cup final?	A) Sweden | B) England | C) Netherlands | D) France
+30535	Which team won the 2023 Women's World Cup?	A) England | B) Sweden | C) Australia | D) Spain
+30536	Which two countries co-hosted the 2023 Women's World Cup?	A) Australia & New Zealand | B) Japan & South Korea | C) Canada & United States | D) Australia & Japan
+30537	Who scored the winner in the 2023 Women's World Cup final?	A) Aitana Bonmatí | B) Olga Carmona | C) Jennifer Hermoso | D) Salma Paralluelo
+30538	In which city was the 2023 Women's World Cup final played?	A) Auckland | B) Melbourne | C) Sydney | D) Brisbane
+30539	Who won the Golden Boot at the 2023 Women's World Cup?	A) Sam Kerr | B) Alexandra Popp | C) Lauren Hemp | D) Hinata Miyazawa
+30540	Who won the Golden Ball at the 2023 Women's World Cup?	A) Aitana Bonmatí | B) Lauren James | C) Salma Paralluelo | D) Hinata Miyazawa
+30544	Which team won men's football gold at the Tokyo 2020 Olympics?	A) Brazil | B) Spain | C) Mexico | D) Japan
+30545	Which team won men's football gold at the Paris 2024 Olympics?	A) France | B) Spain | C) Morocco | D) Egypt
+30546	Which team won women's football gold at the Tokyo 2020 Olympics?	A) Sweden | B) United States | C) Canada | D) Australia
+30547	Which team won women's football gold at the Paris 2024 Olympics?	A) Brazil | B) Spain | C) Germany | D) United States
+30548	Which team won the 2023 AFC Asian Cup, held in early 2024?	A) Qatar | B) Jordan | C) South Korea | D) Japan
+30549	Whom did Qatar beat in the final of the 2023 AFC Asian Cup?	A) South Korea | B) Jordan | C) Iran | D) Japan
+30550	Which team did India beat in the 2021 SAFF Championship final?	A) Bangladesh | B) Maldives | C) Nepal | D) Sri Lanka
+30551	Which team did India beat on penalties in the 2023 SAFF final?	A) Lebanon | B) Nepal | C) Bangladesh | D) Kuwait
+30552	Against which team did Sunil Chhetri play his 2024 farewell match?	A) Kuwait | B) Qatar | C) Afghanistan | D) Bangladesh
+30553	In 2021, Chhetri became the first footballer to receive which award?	A) Arjuna Award | B) Khel Ratna | C) Padma Bhushan | D) Dronacharya Award
+30556	Which Croatian coached India's men's team from 2019 to 2024?	A) Igor Štimac | B) Slaven Bilić | C) Zlatko Dalić | D) Niko Kovač
+30558	Who was the first Indian to play in the Women's Champions League, in 2021?	A) Bala Devi | B) Sanju Yadav | C) Manisha Kalyan | D) Ashalata Devi
+30559	Which country hosted the 2022 FIFA U-17 Women's World Cup?	A) Uruguay | B) Costa Rica | C) Jordan | D) India
+30561	Which club won the ISL final in both 2020-21 and 2023-24?	A) ATK Mohun Bagan | B) Mumbai City FC | C) Hyderabad FC | D) Bengaluru FC
+30562	India's women lost the Tokyo 2020 hockey bronze match to which team?	A) Argentina | B) Great Britain | C) Netherlands | D) Australia
+30563	Arshad Nadeem's gold-winning javelin throw at Paris 2024 measured?	A) 92.97 m | B) 89.45 m | C) 90.57 m | D) 88.72 m
+30564	Arshad Nadeem's 2024 gold was Pakistan's first Olympic gold since?	A) 1992 | B) 1960 | C) 1968 | D) 1984
+30565	Which Indian wrestler was disqualified before her Paris 2024 final?	A) Sakshi Malik | B) Antim Panghal | C) Vinesh Phogat | D) Reetika Hooda
+30566	Vinesh Phogat was ruled out of the Paris 2024 final for being overweight by?	A) 500 g | B) 100 g | C) 1 kg | D) 50 g
+30567	Who carried India's flag with Sharath Kamal at the Paris 2024 opening?	A) PV Sindhu | B) Manu Bhaker | C) Mirabai Chanu | D) Lovlina Borgohain
+30568	Manu Bhaker and which hockey star were India's Paris 2024 closing flag bearers?	A) Harmanpreet Singh | B) Manpreet Singh | C) Hardik Singh | D) PR Sreejesh
+30569	Which Indian badminton player finished fourth at Paris 2024?	A) HS Prannoy | B) Kidambi Srikanth | C) Lakshya Sen | D) Satwiksairaj
+30570	Lakshya Sen lost the Paris 2024 bronze medal match to whom?	A) Viktor Axelsen | B) Lee Zii Jia | C) Kunlavut Vitidsarn | D) Anthony Ginting
+30571	Ankita Bhakat and Dhiraj Bommadevara finished fourth at Paris 2024 in?	A) Archery | B) Shooting | C) Badminton | D) Table tennis
+30572	Bhavani Devi became India's first Olympic fencer at which Games?	A) Rio 2016 | B) Paris 2024 | C) London 2012 | D) Tokyo 2020
+30573	At Tokyo 2020, Nethra Kumanan became India's first woman Olympian in?	A) Rowing | B) Fencing | C) Sailing | D) Equestrian
+30574	Who was India's flag bearer at the Tokyo 2020 closing ceremony?	A) Neeraj Chopra | B) Bajrang Punia | C) PR Sreejesh | D) Ravi Kumar Dahiya
+30575	PV Sindhu beat which player for bronze at Tokyo 2020?	A) He Bingjiao | B) Tai Tzu-ying | C) Chen Yufei | D) Akane Yamaguchi
+30576	How many gold medals did India win at Tokyo 2020?	A) 2 | B) 0 | C) 3 | D) 1
+30577	How many gold medals did India win at Paris 2024?	A) 1 | B) 2 | C) 0 | D) 3
+30578	Who won India's first medal of the Paris 2024 Olympics?	A) Swapnil Kusale | B) Manu Bhaker | C) Neeraj Chopra | D) Aman Sehrawat
+30579	How many medals did India win at the Tokyo 2020 Paralympics?	A) 19 | B) 29 | C) 13 | D) 24
+30580	How many medals did India win at the Paris 2024 Paralympics?	A) 19 | B) 26 | C) 33 | D) 29
+30581	How many gold medals did India win at the Paris 2024 Paralympics?	A) 5 | B) 9 | C) 7 | D) 4
+30582	Who became India's first woman Paralympic gold medallist, in 2021?	A) Bhavina Patel | B) Avani Lekhara | C) Deepa Malik | D) Mona Agarwal
+30583	Which Indian won 10 m air rifle gold at both the Tokyo and Paris Paralympics?	A) Avani Lekhara | B) Manish Narwal | C) Mona Agarwal | D) Rubina Francis
+30584	Bhavina Patel won Tokyo 2020 Paralympic silver in which sport?	A) Badminton | B) Shooting | C) Archery | D) Table tennis
+30585	Pramod Bhagat won Tokyo 2020 Paralympic gold in which sport?	A) Table tennis | B) Shooting | C) Badminton | D) Athletics
+30586	Manish Narwal won Tokyo 2020 Paralympic gold in which sport?	A) Archery | B) Shooting | C) Athletics | D) Powerlifting
+30587	Which IAS officer won Paralympic badminton silver at Tokyo 2020?	A) Suhas Yathiraj | B) Tarun Dhillon | C) Pramod Bhagat | D) Manoj Sarkar
+30588	In 2024, Harvinder Singh won India's first Paralympic gold in which sport?	A) Shooting | B) Judo | C) Rowing | D) Archery
+30589	Which armless Indian archer won a Paris 2024 Paralympic medal?	A) Sarita Adhana | B) Jyothi Surekha | C) Sheetal Devi | D) Pooja Jatyan
+30590	Who won Paralympic badminton SL3 gold for India at Paris 2024?	A) Pramod Bhagat | B) Nitesh Kumar | C) Suhas Yathiraj | D) Manoj Sarkar
+30591	Praveen Kumar won Paris 2024 Paralympic gold in which event?	A) High jump | B) Long jump | C) Javelin throw | D) Shot put
+30592	Navdeep Singh won Paris 2024 Paralympic gold in which event?	A) Shot put | B) Discus throw | C) Long jump | D) Javelin throw
+30593	Preethi Pal won two Paris 2024 Paralympic bronzes in which sport?	A) Swimming | B) Shooting | C) Athletics | D) Cycling
+30594	Kapil Parmar won India's first Paralympic medal in which sport, in 2024?	A) Wrestling | B) Judo | C) Taekwondo | D) Boxing
+30595	What medal did Mariyappan Thangavelu win at the Tokyo 2020 Paralympics?	A) Silver | B) Gold | C) Bronze | D) Fourth place
+30596	Which country topped the Paris 2024 Paralympics medal table?	A) United States | B) Great Britain | C) France | D) China
+30597	Which country topped the Tokyo 2020 Olympic gold medal table?	A) China | B) Japan | C) United States | D) Great Britain
+30598	Which country topped the Paris 2024 Olympic medal table?	A) China | B) United States | C) Japan | D) France
+30599	The Tokyo 2020 Olympics were postponed by a year because of?	A) COVID-19 pandemic | B) An earthquake | C) A boycott | D) A tsunami
+30600	Which martial art debuted at Tokyo 2020 but was dropped for Paris 2024?	A) Taekwondo | B) Judo | C) Kung fu | D) Karate
+30601	Surfing made its Olympic debut at which Games?	A) Rio 2016 | B) Paris 2024 | C) Tokyo 2020 | D) London 2012
+30602	Flora Duffy won Bermuda's first Olympic gold, in 2021, in which sport?	A) Sailing | B) Triathlon | C) Swimming | D) Athletics
+30603	Emma McKeon won seven medals at Tokyo 2020 for which country?	A) Australia | B) United States | C) Canada | D) Great Britain
+30604	How many gold medals did Simone Biles win at Paris 2024?	A) 3 | B) 4 | C) 2 | D) 5
+30605	Rebeca Andrade beat Simone Biles to Paris 2024 floor gold for which country?	A) Romania | B) Italy | C) Japan | D) Brazil
+30606	Which medal did Simone Biles win on the beam at Tokyo 2020?	A) Gold | B) Silver | C) Bronze | D) No medal
+30607	Sydney McLaughlin-Levrone won Paris 2024 gold in which event?	A) 100 m hurdles | B) 400 m hurdles | C) 400 m | D) 200 m
+30608	What height did Mondo Duplantis clear to win Paris 2024 pole vault gold?	A) 6.25 m | B) 6.10 m | C) 6.02 m | D) 6.30 m
+30609	Sifan Hassan won Paris 2024 marathon gold for which country?	A) Ethiopia | B) Kenya | C) Belgium | D) Netherlands
+30610	Beatrice Chebet won Paris 2024 5000 m and 10,000 m golds for?	A) Ethiopia | B) Uganda | C) Kenya | D) Netherlands
+30611	Summer McIntosh won three swimming golds at Paris 2024 for which country?	A) Australia | B) Canada | C) United States | D) Great Britain
+30612	Pan Zhanle won Paris 2024 100 m freestyle gold for which country?	A) China | B) Japan | C) South Korea | D) Australia
+30613	Tom Daley won his Tokyo 2020 gold in which sport?	A) Swimming | B) Gymnastics | C) Rowing | D) Diving
+30614	The USA beat which host team in the Paris 2024 men's basketball final?	A) Serbia | B) Germany | C) France | D) Spain
+30615	Which city received the Olympic flag at the Paris 2024 closing ceremony?	A) Brisbane | B) Los Angeles | C) Milan | D) Tokyo
+30616	The Paris 2024 Olympic cauldron was shaped like a?	A) Hot-air balloon | B) Eiffel Tower | C) Giant torch | D) Rooster
+30617	Who won the men's golf gold at the Paris 2024 Olympics?	A) Tommy Fleetwood | B) Hideki Matsuyama | C) Xander Schauffele | D) Scottie Scheffler
+30618	Lydia Ko completed a full set of Olympic medals with gold at which Games?	A) Tokyo 2020 | B) Rio 2016 | C) Paris 2024 | D) London 2012
+30619	Who was India's only athlete at the Beijing 2022 Winter Olympics?	A) Shiva Keshavan | B) Arif Khan | C) Aanchal Thakur | D) Himanshu Thakur
+30620	Which country topped the Beijing 2022 Winter Olympics medal table?	A) Norway | B) Germany | C) China | D) United States
+30621	Eileen Gu won her Beijing 2022 golds for China in which sport?	A) Snowboarding | B) Figure skating | C) Speed skating | D) Freestyle skiing
+30622	Nathan Chen won Beijing 2022 gold in which sport?	A) Speed skating | B) Ski jumping | C) Figure skating | D) Snowboarding
+30623	Chloe Kim won halfpipe gold in 2018 and 2022 in which sport?	A) Freestyle skiing | B) Snowboarding | C) Skateboarding | D) Figure skating
+30633	Which city co-hosted the 2018 Asian Games with Jakarta?	A) Surabaya | B) Bandung | C) Palembang | D) Medan
+30634	Which country hosted the 2018 Asian Games?	A) Malaysia | B) Indonesia | C) Thailand | D) Philippines
+30635	In which card game did India win gold at the 2018 Asian Games?	A) Bridge | B) Rummy | C) Poker | D) Canasta
+30636	Who carried India's flag at the 2018 Asian Games opening ceremony?	A) PV Sindhu | B) Bajrang Punia | C) Rani Rampal | D) Neeraj Chopra
+30637	Who carried India's flag at the 2018 Asian Games closing ceremony?	A) Mary Kom | B) PR Sreejesh | C) Rani Rampal | D) Saina Nehwal
+30638	Who won India's first gold of the 2018 Asian Games?	A) Vinesh Phogat | B) Bajrang Punia | C) Saurabh Chaudhary | D) Neeraj Chopra
+30639	Dutee Chand won two silvers at the 2018 Asian Games in which events?	A) 100 m and 200 m | B) 200 m and 400 m | C) 100 m and 4x100 m | D) 400 m and 4x400 m
+30640	India's women won which hockey medal at the 2018 Asian Games?	A) Gold | B) Bronze | C) Fourth place | D) Silver
+30641	Which medal did PV Sindhu win at the 2018 Asian Games?	A) Gold | B) Bronze | C) Silver | D) No medal
+30642	Hima Das won 2018 Asian Games individual silver in which event?	A) 200 m | B) 400 m | C) 100 m | D) 800 m
+30643	In which year were the Hangzhou 2022 Asian Games held?	A) 2023 | B) 2022 | C) 2021 | D) 2024
+30644	How many medals did India win at the 2022 Asian Games in Hangzhou?	A) 100 | B) 70 | C) 92 | D) 107
+30645	How many gold medals did India win at the 2022 Asian Games?	A) 22 | B) 16 | C) 28 | D) 32
+30646	Which country won the most medals at the 2022 Asian Games?	A) Japan | B) China | C) South Korea | D) India
+30647	India finished where on the 2022 Asian Games medal table?	A) Fourth | B) Third | C) Fifth | D) Sixth
+30648	India's women beat which team in the 2022 Asian Games cricket final?	A) Bangladesh | B) Pakistan | C) Hong Kong | D) Sri Lanka
+30649	India's rained-off 2022 Asian Games men's cricket final was against?	A) Sri Lanka | B) Bangladesh | C) Afghanistan | D) Pakistan
+30650	Who won men's javelin gold at the 2022 Asian Games?	A) Neeraj Chopra | B) Kishore Jena | C) Arshad Nadeem | D) Shivpal Singh
+30651	Who won javelin silver behind Neeraj Chopra at the 2022 Asian Games?	A) Arshad Nadeem | B) Rohit Yadav | C) Shivpal Singh | D) Kishore Jena
+30652	Which archer won three golds for India at the 2022 Asian Games?	A) Deepika Kumari | B) Aditi Swami | C) Jyothi Surekha Vennam | D) Ankita Bhakat
+30653	In which equestrian discipline did India win 2022 Asian Games team gold?	A) Show jumping | B) Dressage | C) Eventing | D) Tent pegging
+30654	Parul Chaudhary won 2022 Asian Games gold in which event?	A) 5000 m | B) 3000 m steeplechase | C) 1500 m | D) 10,000 m
+30655	Rohan Bopanna won 2022 Asian Games mixed doubles gold with whom?	A) Ankita Raina | B) Sania Mirza | C) Karman Kaur Thandi | D) Rutuja Bhosale
+30656	India's men's squash team beat which country for 2022 Asian Games gold?	A) Malaysia | B) Hong Kong | C) Pakistan | D) Kuwait
+30657	Lovlina Borgohain and which hockey captain carried India's flag at Hangzhou 2022?	A) Manpreet Singh | B) Harmanpreet Singh | C) PR Sreejesh | D) Hardik Singh
+30658	At Hangzhou 2022, India's women's hockey team won which medal?	A) Bronze | B) Gold | C) Silver | D) No medal
+30659	Which city hosted the 2018 Commonwealth Games?	A) Glasgow | B) Birmingham | C) Brisbane | D) Gold Coast
+30660	How many medals did India win at the 2018 Commonwealth Games?	A) 61 | B) 101 | C) 66 | D) 64
+30661	Where did India finish on the 2018 Commonwealth Games medal table?	A) Second | B) Third | C) Fourth | D) Fifth
+30662	Who won India's first gold of the 2018 Commonwealth Games?	A) Mirabai Chanu | B) Manu Bhaker | C) Sanjita Chanu | D) Mary Kom
+30663	Which weightlifter won CWG gold for India in both 2018 and 2022?	A) Jeremy Lalrinnunga | B) Sanjita Chanu | C) Achinta Sheuli | D) Mirabai Chanu
+30664	At 15, Anish Bhanwala won 2018 Commonwealth Games gold in which sport?	A) Archery | B) Wrestling | C) Shooting | D) Boxing
+30665	Who was India's flag bearer at the 2018 Commonwealth Games opening?	A) Mary Kom | B) PV Sindhu | C) Saina Nehwal | D) Sushil Kumar
+30666	Borobi, the 2018 Commonwealth Games mascot, was which animal?	A) Koala | B) Kangaroo | C) Platypus | D) Wombat
+30667	Manu Bhaker won 2018 Commonwealth Games gold in which event?	A) 25 m pistol | B) 10 m air rifle | C) Skeet | D) 10 m air pistol
+30668	Which sport held at the 2018 CWG was dropped for the 2022 CWG?	A) Wrestling | B) Weightlifting | C) Shooting | D) Boxing
+30669	Which city hosted the 2022 Commonwealth Games?	A) Manchester | B) Birmingham | C) Glasgow | D) London
+30670	How many medals did India win at the 2022 Commonwealth Games?	A) 61 | B) 66 | C) 55 | D) 70
+30671	Perry, the 2022 Commonwealth Games mascot, was which animal?	A) Lion | B) Bear | C) Bull | D) Fox
+30672	In 2022, India's women won a first-ever CWG gold in which sport?	A) Squash | B) Lawn bowls | C) Netball | D) Cycling
+30673	Who won triple jump gold for India at the 2022 Commonwealth Games?	A) Eldhose Paul | B) Abdulla Aboobacker | C) Praveen Chithravel | D) Arpinder Singh
+30674	Who won women's singles badminton gold at the 2022 Commonwealth Games?	A) Saina Nehwal | B) Aakarshi Kashyap | C) Treesa Jolly | D) PV Sindhu
+30675	India's men lost the 2022 Commonwealth Games hockey final to?	A) England | B) New Zealand | C) Australia | D) South Africa
+30676	By what score did Australia beat India in the 2022 CWG hockey final?	A) 3-1 | B) 7-0 | C) 4-2 | D) 5-0
+30677	Which medal did Murali Sreeshankar win at the 2022 Commonwealth Games?	A) Silver | B) Gold | C) Bronze | D) Fourth place
+30678	Tejaswin Shankar won a 2022 Commonwealth Games bronze in which event?	A) Long jump | B) Triple jump | C) Decathlon | D) High jump
+30679	In which year did Nikhat Zareen win Commonwealth Games gold?	A) 2018 | B) 2014 | C) 2022 | D) 2010
+30680	Women's T20 cricket made its Commonwealth Games debut at?	A) Gold Coast 2018 | B) Birmingham 2022 | C) Glasgow 2014 | D) Delhi 2010
+30681	Which medal did India's women's hockey team win at the 2022 CWG?	A) Bronze | B) Gold | C) Silver | D) Fourth place
+30682	Which Indian won the David Dixon Award at the 2022 Commonwealth Games?	A) PV Sindhu | B) Mirabai Chanu | C) Nikhat Zareen | D) Sharath Kamal
+30683	Which city hosted the 2024 Summer Paralympics?	A) Tokyo | B) Los Angeles | C) Paris | D) London
+30684	Which Indian won javelin gold at the 2018 Commonwealth Games?	A) Shivpal Singh | B) Neeraj Chopra | C) Davinder Kang | D) Rohit Yadav
+30685	Which Indian boxer won 48 kg gold at the 2018 Commonwealth Games?	A) Mary Kom | B) Sarita Devi | C) Nikhat Zareen | D) Pinki Jangra
+30686	Simone Biles won Paris 2024 all-around gold in which sport?	A) Diving | B) Athletics | C) Swimming | D) Gymnastics
+30687	Arshad Nadeem, the Paris 2024 javelin champion, represents which country?	A) Sri Lanka | B) Bangladesh | C) Pakistan | D) Iran
+30690	The 2018 Commonwealth Games host city lies in which Australian state?	A) Victoria | B) New South Wales | C) Tasmania | D) Queensland
+30691	Paris 2024 fencing was held in which historic hall?	A) Louvre | B) Grand Palais | C) Palais Garnier | D) Pantheon
+30692	Paris 2024 Olympic tennis was played at which venue?	A) Roland Garros | B) Stade de France | C) Parc des Princes | D) Bercy Arena
+30693	Winning 2022 Asian Games hockey gold earned India a place at?	A) Tokyo 2020 Olympics | B) 2023 World Cup | C) 2022 CWG | D) Paris 2024 Olympics
+30694	How many golds did India win at the Tokyo 2020 Paralympics?	A) 7 | B) 3 | C) 5 | D) 9
+30695	Which country won the most medals at the 2018 Commonwealth Games?	A) England | B) Australia | C) India | D) Canada
+30696	Tahiti, the Paris 2024 surfing venue, belongs to which country?	A) France | B) New Zealand | C) Australia | D) United States
+30697	Paris 2024 Olympic sailing was held off which French city?	A) Nice | B) Bordeaux | C) Brest | D) Marseille
+30698	Which country won baseball gold at Tokyo 2020?	A) United States | B) South Korea | C) Japan | D) Cuba
+30699	Which country won men's basketball gold at Paris 2024?	A) France | B) United States | C) Serbia | D) Germany
+30700	Which Indian pair won men's doubles badminton gold at the 2022 CWG?	A) Satwik and Chirag | B) Arjun and Kapila | C) Attri and Reddy | D) Garaga and Panjala
+30701	Which UN agency won the 2020 Nobel Peace Prize?	A) World Food Programme | B) UNICEF | C) WHO | D) UNHCR
+30702	The 2021 Nobel Peace Prize went to two people of which profession?	A) Lawyers | B) Journalists | C) Teachers | D) Doctors
+30703	Maria Ressa, a 2021 Nobel Peace laureate, is from which country?	A) Indonesia | B) Thailand | C) Malaysia | D) Philippines
+30704	Dmitry Muratov, a 2021 Peace laureate, edited which newspaper?	A) Pravda | B) Novaya Gazeta | C) Kommersant | D) Izvestia
+30705	Narges Mohammadi, the 2023 Nobel Peace laureate, is from which country?	A) Syria | B) Afghanistan | C) Iran | D) Iraq
+30706	Nihon Hidankyo, the 2024 Peace Prize winner, speaks for survivors of what?	A) Tsunamis | B) Volcanic eruptions | C) Atomic bombings | D) Earthquakes
+30707	Denis Mukwege, a 2018 Nobel Peace laureate, is a doctor from which country?	A) Uganda | B) Kenya | C) DR Congo | D) Rwanda
+30708	Which South Korean writer won the 2024 Nobel Prize in Literature?	A) Han Kang | B) Ko Un | C) Hwang Sok-yong | D) Shin Kyung-sook
+30709	Jon Fosse, the 2023 Literature Nobel winner, is from which country?	A) Norway | B) Iceland | C) Sweden | D) Denmark
+30710	Jon Fosse, the 2023 Literature laureate, is best known as a?	A) Playwright | B) Journalist | C) Historian | D) Poet
+30711	Which French writer won the 2022 Nobel Prize in Literature?	A) Patrick Modiano | B) Michel Houellebecq | C) Annie Ernaux | D) Leïla Slimani
+30712	Abdulrazak Gurnah, the 2021 Literature laureate, was born in?	A) Lagos | B) Accra | C) Mombasa | D) Zanzibar
+30713	American poet Louise Glück won the Literature Nobel in which year?	A) 2020 | B) 2018 | C) 2016 | D) 2022
+30714	Austrian writer Peter Handke won the Literature Nobel of which year?	A) 2015 | B) 2017 | C) 2021 | D) 2019
+30715	The 2018 Literature Nobel, announced a year late in 2019, went to?	A) Olga Tokarczuk | B) Wisława Szymborska | C) Svetlana Alexievich | D) Herta Müller
+30717	Claudia Goldin won the 2023 Economics Nobel for work on?	A) Women in the job market | B) Auction design | C) Climate economics | D) Banking crises
+30718	Paul Milgrom and Robert Wilson won the 2020 Economics Nobel for?	A) Poverty experiments | B) Auction theory | C) Climate models | D) Behavioural nudges
+30719	William Nordhaus won the 2018 Economics Nobel for work on?	A) Auctions | B) Labour markets | C) Banking crises | D) Climate change
+30720	Ben Bernanke shared the 2022 Economics Nobel for research on?	A) Banks and crises | B) Women's earnings | C) Auction theory | D) Climate change
+30721	Acemoglu, Johnson and Robinson won the 2024 Economics Nobel for studying?	A) Minimum wages | B) Climate change | C) Institutions and wealth | D) Auction design
+30722	Which book did 2024 Nobel winners Acemoglu and Robinson write together?	A) Why Nations Fail | B) Poor Economics | C) Freakonomics | D) The Black Swan
+30723	David Card, who shared the 2021 Economics Nobel, famously studied?	A) Stock bubbles | B) Carbon taxes | C) Auction bids | D) Minimum wages
+30725	Who won the 2018 Booker Prize for the novel 'Milkman'?	A) Anna Burns | B) Rachel Cusk | C) Ali Smith | D) Sally Rooney
+30726	Margaret Atwood shared the 2019 Booker Prize with whom?	A) Elif Shafak | B) Salman Rushdie | C) Chigozie Obioma | D) Bernardine Evaristo
+30727	Douglas Stuart's 2020 Booker Prize winner was titled?	A) Burnt Shadows | B) Milkman | C) Real Life | D) Shuggie Bain
+30728	Damon Galgut, the 2021 Booker winner, is from which country?	A) New Zealand | B) Australia | C) South Africa | D) Zimbabwe
+30729	Shehan Karunatilaka, the 2022 Booker winner, is from which country?	A) Maldives | B) Nepal | C) Sri Lanka | D) Bangladesh
+30730	Which Irish writer won the 2023 Booker Prize for 'Prophet Song'?	A) Sally Rooney | B) Roddy Doyle | C) Paul Lynch | D) Colm Tóibín
+30731	Samantha Harvey's 2024 Booker winner 'Orbital' is set where?	A) On a submarine | B) On a desert island | C) On a space station | D) At an Antarctic base
+30734	Which book won Olga Tokarczuk the 2018 International Booker?	A) Celestial Bodies | B) Flights | C) Time Shelter | D) Kairos
+30735	Jokha Alharthi, the 2019 International Booker winner, is from?	A) Jordan | B) Oman | C) Lebanon | D) Egypt
+30736	In 2019 'Celestial Bodies' became the first International Booker winner in?	A) Arabic | B) Urdu | C) Turkish | D) Persian
+30737	'The Discomfort of Evening' (2020 International Booker) was written in?	A) Danish | B) German | C) Dutch | D) Swedish
+30738	Who won the 2021 International Booker for 'At Night All Blood Is Black'?	A) David Diop | B) Benjamin Labatut | C) Mathias Énard | D) Leïla Slimani
+30739	Georgi Gospodinov won the 2023 International Booker for which novel?	A) Tomb of Sand | B) Flights | C) Time Shelter | D) Kairos
+30740	German writer Jenny Erpenbeck won the 2024 International Booker for?	A) Kairos | B) Flights | C) Time Shelter | D) Celestial Bodies
+30743	In which year did a major fire badly damage Notre-Dame in Paris?	A) 2019 | B) 2015 | C) 2021 | D) 2017
+30744	In which year did Notre-Dame de Paris reopen after its fire?	A) 2022 | B) 2024 | C) 2021 | D) 2023
+30745	Which part of Notre-Dame collapsed in the 2019 fire?	A) The front facade | B) The spire | C) The rose window | D) The bell towers
+30746	In March 2021, the giant ship Ever Given got stuck in which canal?	A) Panama Canal | B) Suez Canal | C) Corinth Canal | D) Kiel Canal
+30747	For about how long did the Ever Given block the Suez Canal in 2021?	A) 2 months | B) 6 hours | C) 6 days | D) 3 weeks
+30748	In which year did WHO declare COVID-19 a pandemic?	A) 2020 | B) 2021 | C) 2022 | D) 2019

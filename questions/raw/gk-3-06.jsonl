@@ -1,0 +1,100 @@
+{"cat":"gk","q":"What is a young pigeon called?","o":["Poult","Squab","Eyas","Kit"],"a":1,"d":3,"topic":"young ones"}
+{"cat":"gk","q":"What is a baby koala called?","o":["Joey","Cub","Kit","Pup"],"a":0,"d":2,"topic":"young ones"}
+{"cat":"gk","q":"What is an adult male horse called?","o":["Mare","Ram","Stallion","Gander"],"a":2,"d":1,"topic":"male and female"}
+{"cat":"gk","q":"What is a male sheep called?","o":["Bull","Boar","Stag","Ram"],"a":3,"d":1,"topic":"male and female"}
+{"cat":"gk","q":"What is a female pig called?","o":["Ewe","Mare","Doe","Sow"],"a":3,"d":2,"topic":"male and female"}
+{"cat":"gk","q":"What is a female peafowl called?","o":["Peahen","Pullet","Vixen","Jenny"],"a":0,"d":1,"topic":"male and female"}
+{"cat":"gk","q":"What sound does a cow make?","o":["Bray","Moo","Hiss","Neigh"],"a":1,"d":1,"topic":"animal sounds"}
+{"cat":"gk","q":"What sound does a duck make?","o":["Cluck","Coo","Quack","Caw"],"a":2,"d":1,"topic":"animal sounds"}
+{"cat":"gk","q":"What sound does a turkey make?","o":["Cluck","Quack","Gobble","Hoot"],"a":2,"d":2,"topic":"animal sounds"}
+{"cat":"gk","q":"Termites build large earth structures called?","o":["Hives","Mounds","Dens","Lodges"],"a":1,"d":2,"topic":"animal homes"}
+{"cat":"gk","q":"A group of cattle is called a?","o":["Herd","Flock","Pack","Pride"],"a":0,"d":1,"topic":"animal groups"}
+{"cat":"gk","q":"Ants live together in large groups called?","o":["Herds","Packs","Pods","Colonies"],"a":3,"d":2,"topic":"animal groups"}
+{"cat":"gk","q":"The word 'lupine' refers to which animal?","o":["Fox","Lion","Wolf","Bear"],"a":2,"d":2,"topic":"animal words"}
+{"cat":"gk","q":"The word 'vulpine' refers to which animal?","o":["Fox","Wolf","Vulture","Owl"],"a":0,"d":3,"topic":"animal words"}
+{"cat":"gk","q":"A whale is a?","o":["Fish","Reptile","Amphibian","Mammal"],"a":3,"d":1,"topic":"animal classes"}
+{"cat":"gk","q":"Which group does a frog belong to?","o":["Reptiles","Amphibians","Insects","Mammals"],"a":1,"d":1,"topic":"animal classes"}
+{"cat":"gk","q":"A crab belongs to which group of animals?","o":["Insects","Arachnids","Molluscs","Crustaceans"],"a":3,"d":2,"topic":"animal classes"}
+{"cat":"gk","q":"How many arms does an octopus have?","o":["8","6","10","12"],"a":0,"d":1,"topic":"animal facts"}
+{"cat":"gk","q":"How many arms does a common starfish have?","o":["4","5","6","8"],"a":1,"d":2,"topic":"animal facts"}
+{"cat":"gk","q":"Which is the largest fish?","o":["Great white shark","Blue whale","Whale shark","Manta ray"],"a":2,"d":2,"topic":"animal facts"}
+{"cat":"gk","q":"Which is the largest species of cat?","o":["Lion","Jaguar","Leopard","Tiger"],"a":3,"d":1,"topic":"animal facts"}
+{"cat":"gk","q":"Which is the longest venomous snake?","o":["Black mamba","King cobra","Rattlesnake","Taipan"],"a":1,"d":2,"topic":"reptiles"}
+{"cat":"gk","q":"Which bird makes the longest yearly migration?","o":["Albatross","Swallow","Arctic tern","Stork"],"a":2,"d":2,"topic":"birds"}
+{"cat":"gk","q":"An acorn is the seed of which tree?","o":["Oak","Pine","Maple","Birch"],"a":0,"d":1,"topic":"plants"}
+{"cat":"gk","q":"Quinine, a malaria medicine, comes from which tree?","o":["Willow","Neem","Cinchona","Eucalyptus"],"a":2,"d":3,"topic":"plants"}
+{"cat":"gk","q":"Teriyaki is a cooking style from which country?","o":["Japan","China","Korea","Thailand"],"a":0,"d":2,"topic":"world dishes"}
+{"cat":"gk","q":"Miso is a fermented paste from which country?","o":["Thailand","Vietnam","Mongolia","Japan"],"a":3,"d":2,"topic":"world dishes"}
+{"cat":"gk","q":"Japanese soba noodles are made mainly from?","o":["Rice","Buckwheat","Corn","Potato"],"a":1,"d":3,"topic":"world dishes"}
+{"cat":"gk","q":"Ramen is a Japanese?","o":["Rice cake","Fried fish","Noodle soup","Sweet bun"],"a":2,"d":1,"topic":"world dishes"}
+{"cat":"gk","q":"Satay is meat grilled on?","o":["Stones","Banana leaves","Planks","Skewers"],"a":3,"d":2,"topic":"world dishes"}
+{"cat":"gk","q":"Chow mein is a dish of stir-fried?","o":["Noodles","Rice","Dumplings","Tofu"],"a":0,"d":1,"topic":"world dishes"}
+{"cat":"gk","q":"Sushi rolls are often wrapped in dried?","o":["Rice paper","Seaweed","Lettuce","Banana leaf"],"a":1,"d":1,"topic":"world dishes"}
+{"cat":"gk","q":"Nasi lemak is the national dish of which country?","o":["Thailand","Vietnam","Malaysia","Philippines"],"a":2,"d":3,"topic":"world dishes"}
+{"cat":"gk","q":"Biltong is dried meat from which country?","o":["South Africa","Argentina","Mongolia","Australia"],"a":0,"d":3,"topic":"world dishes"}
+{"cat":"gk","q":"Koshari is a popular street food of which country?","o":["Morocco","Egypt","Turkey","Iran"],"a":1,"d":3,"topic":"world dishes"}
+{"cat":"gk","q":"Tabbouleh salad is mainly chopped?","o":["Lettuce","Cabbage","Spinach","Parsley"],"a":3,"d":3,"topic":"world dishes"}
+{"cat":"gk","q":"Which Swiss cheese is famous for its holes?","o":["Emmental","Cheddar","Brie","Gouda"],"a":0,"d":2,"topic":"cheese"}
+{"cat":"gk","q":"Stilton is a blue cheese from which country?","o":["France","Italy","England","Denmark"],"a":2,"d":3,"topic":"cheese"}
+{"cat":"gk","q":"Manchego cheese comes from which country?","o":["Mexico","Spain","Italy","Portugal"],"a":1,"d":3,"topic":"cheese"}
+{"cat":"gk","q":"Prosciutto di Parma is a ham from which country?","o":["Spain","France","Portugal","Italy"],"a":3,"d":2,"topic":"food names"}
+{"cat":"gk","q":"Dijon mustard comes from which country?","o":["Germany","England","Belgium","France"],"a":3,"d":2,"topic":"food names"}
+{"cat":"gk","q":"Traditional Scottish porridge is made from?","o":["Oats","Rice","Maize","Barley"],"a":0,"d":2,"topic":"breakfast"}
+{"cat":"gk","q":"Muesli was created in which country?","o":["Germany","Switzerland","Austria","Sweden"],"a":1,"d":3,"topic":"breakfast"}
+{"cat":"gk","q":"Marmalade is usually made from?","o":["Apples","Grapes","Oranges","Strawberries"],"a":2,"d":2,"topic":"ingredients"}
+{"cat":"gk","q":"Tomatoes are native to which continent?","o":["Europe","Asia","Africa","South America"],"a":3,"d":2,"topic":"food origins"}
+{"cat":"gk","q":"Quinoa comes from which mountain range?","o":["Andes","Alps","Himalayas","Rockies"],"a":0,"d":2,"topic":"food origins"}
+{"cat":"gk","q":"Dragon fruit grows on a type of?","o":["Palm","Bush","Cactus","Fern"],"a":2,"d":3,"topic":"fruits"}
+{"cat":"gk","q":"Macadamia nuts are native to which country?","o":["Brazil","Australia","Kenya","Mexico"],"a":1,"d":3,"topic":"fruits"}
+{"cat":"gk","q":"Aubergine is also called?","o":["Okra","Zucchini","Gourd","Brinjal"],"a":3,"d":1,"topic":"vegetables"}
+{"cat":"gk","q":"Mocha coffee is named after a port in which country?","o":["Yemen","Oman","Ethiopia","Egypt"],"a":0,"d":2,"topic":"world drinks"}
+{"cat":"gk","q":"'Efharisto' means thank you in which language?","o":["Italian","Turkish","Greek","Albanian"],"a":2,"d":3,"topic":"thank you"}
+{"cat":"gk","q":"'Kamsahamnida' means thank you in which language?","o":["Japanese","Korean","Mandarin","Thai"],"a":1,"d":2,"topic":"thank you"}
+{"cat":"gk","q":"'Privet' is an informal hello in which language?","o":["Polish","Czech","Hungarian","Russian"],"a":3,"d":3,"topic":"greetings"}
+{"cat":"gk","q":"'Xin chao' means hello in which language?","o":["Thai","Vietnamese","Khmer","Lao"],"a":1,"d":3,"topic":"greetings"}
+{"cat":"gk","q":"'Moja, mbili, tatu' is counting in which language?","o":["Zulu","Hausa","Swahili","Amharic"],"a":2,"d":3,"topic":"counting"}
+{"cat":"gk","q":"'Uno, due, tre' is counting in which language?","o":["Italian","Spanish","Portuguese","Romanian"],"a":0,"d":1,"topic":"counting"}
+{"cat":"gk","q":"What does 'fromage' mean in French?","o":["Bread","Cheese","Butter","Milk"],"a":1,"d":2,"topic":"french words"}
+{"cat":"gk","q":"What does 'bambino' mean in Italian?","o":["Uncle","House","Song","Child"],"a":3,"d":2,"topic":"italian words"}
+{"cat":"gk","q":"Yiddish is written in which alphabet?","o":["Hebrew","Latin","Cyrillic","Greek"],"a":0,"d":3,"topic":"world languages"}
+{"cat":"gk","q":"Maltese is most closely related to which language?","o":["Italian","Greek","Arabic","Spanish"],"a":2,"d":3,"topic":"world languages"}
+{"cat":"gk","q":"Flemish, spoken in Belgium, is a form of?","o":["French","German","Danish","Dutch"],"a":3,"d":2,"topic":"world languages"}
+{"cat":"gk","q":"What is the official language of Suriname?","o":["Dutch","English","Spanish","Portuguese"],"a":0,"d":3,"topic":"official languages"}
+{"cat":"gk","q":"What is the official language of Cambodia?","o":["Thai","Khmer","Lao","Vietnamese"],"a":1,"d":2,"topic":"official languages"}
+{"cat":"gk","q":"Romanian belongs to which language family?","o":["Slavic","Germanic","Romance","Uralic"],"a":2,"d":2,"topic":"language families"}
+{"cat":"gk","q":"Welsh belongs to which language family?","o":["Celtic","Germanic","Romance","Slavic"],"a":0,"d":3,"topic":"language families"}
+{"cat":"gk","q":"Hungarian belongs to which language family?","o":["Slavic","Germanic","Romance","Uralic"],"a":3,"d":3,"topic":"language families"}
+{"cat":"gk","q":"Which language uses the letter 'ñ'?","o":["German","Spanish","French","Italian"],"a":1,"d":2,"topic":"letters"}
+{"cat":"gk","q":"The letter 'ß' is used in which language?","o":["Swedish","Dutch","German","Greek"],"a":2,"d":2,"topic":"letters"}
+{"cat":"gk","q":"Urdu is written in which script?","o":["Perso-Arabic","Devanagari","Gurmukhi","Cyrillic"],"a":0,"d":2,"topic":"scripts"}
+{"cat":"gk","q":"Words with the same meaning are called?","o":["Antonyms","Synonyms","Homophones","Acronyms"],"a":1,"d":1,"topic":"word types"}
+{"cat":"gk","q":"'Listen' and 'silent' are examples of?","o":["Synonyms","Antonyms","Homophones","Anagrams"],"a":3,"d":2,"topic":"word types"}
+{"cat":"gk","q":"The prefix 'micro' means?","o":["Large","Fast","Small","Many"],"a":2,"d":1,"topic":"word parts"}
+{"cat":"gk","q":"The word ending '-phobia' means?","o":["Love","Study","Pain","Fear"],"a":3,"d":1,"topic":"word parts"}
+{"cat":"gk","q":"What does 'bon appétit' mean?","o":["Good morning","Good luck","Enjoy your meal","Well done"],"a":2,"d":1,"topic":"french phrases"}
+{"cat":"gk","q":"The word 'catamaran' comes from which language?","o":["Tamil","Malay","Hindi","Arabic"],"a":0,"d":3,"topic":"word origins"}
+{"cat":"gk","q":"Ivory is an off shade of which colour?","o":["Brown","White","Grey","Green"],"a":1,"d":2,"topic":"colours"}
+{"cat":"gk","q":"The colour indigo is named after which country?","o":["Indonesia","China","Egypt","India"],"a":3,"d":3,"topic":"colours"}
+{"cat":"gk","q":"What does 'once in a blue moon' mean?","o":["Every month","At night","Very rarely","Very sadly"],"a":2,"d":1,"topic":"idioms"}
+{"cat":"gk","q":"The 'black sheep' of a family is the?","o":["Disgraced one","Eldest","Youngest","Richest"],"a":0,"d":2,"topic":"idioms"}
+{"cat":"gk","q":"Being 'caught red-handed' means being caught?","o":["Bleeding","In the act","Painting","Blushing"],"a":1,"d":1,"topic":"idioms"}
+{"cat":"gk","q":"How many faces does a triangular pyramid have?","o":["4","3","5","6"],"a":0,"d":2,"topic":"shapes"}
+{"cat":"gk","q":"A 4-sided shape with only one pair of parallel sides is a?","o":["Rhombus","Trapezium","Rectangle","Square"],"a":1,"d":3,"topic":"shapes"}
+{"cat":"gk","q":"The card game Solitaire is also called?","o":["Rummy","Snap","Bridge","Patience"],"a":3,"d":2,"topic":"playing cards"}
+{"cat":"gk","q":"How many square metres are in a hectare?","o":["1000","100","10000","100000"],"a":2,"d":3,"topic":"units"}
+{"cat":"gk","q":"Horsepower is used to rate the power of?","o":["Light bulbs","Batteries","Speakers","Engines"],"a":3,"d":1,"topic":"units"}
+{"cat":"gk","q":"Calories on a food label measure?","o":["Energy","Weight","Fat","Sugar"],"a":0,"d":1,"topic":"units"}
+{"cat":"gk","q":"A carat measures a diamond's?","o":["Purity","Weight","Colour","Shape"],"a":1,"d":2,"topic":"units"}
+{"cat":"gk","q":"A 'hand' is used to measure the height of?","o":["Trees","Waves","Horses","Children"],"a":2,"d":3,"topic":"units"}
+{"cat":"gk","q":"1 foot is about how many centimetres?","o":["25","30","20","40"],"a":1,"d":2,"topic":"units"}
+{"cat":"gk","q":"Two A4 sheets side by side make which paper size?","o":["A3","A5","A2","B4"],"a":0,"d":2,"topic":"paper sizes"}
+{"cat":"gk","q":"How many zeros are in 1 million?","o":["5","7","6","9"],"a":2,"d":1,"topic":"number words"}
+{"cat":"gk","q":"How many lakhs make 1 crore?","o":["10","1000","50","100"],"a":3,"d":2,"topic":"indian units"}
+{"cat":"gk","q":"October gets its name from the Latin word for?","o":["Ten","Nine","Eight","Twelve"],"a":2,"d":2,"topic":"calendar"}
+{"cat":"gk","q":"In which direction does the sun rise?","o":["West","East","North","South"],"a":1,"d":1,"topic":"directions"}
+{"cat":"gk","q":"What does 'QR' stand for in QR code?","o":["Quality Record","Quick Read","Query Reply","Quick Response"],"a":3,"d":2,"topic":"abbreviations"}
+{"cat":"gk","q":"In 'PIN', what does the 'I' stand for?","o":["Identification","Information","Internet","Instant"],"a":0,"d":2,"topic":"abbreviations"}
+{"cat":"gk","q":"In the radio alphabet, which word stands for 'T'?","o":["Tom","Tiger","Tango","Toronto"],"a":2,"d":2,"topic":"radio alphabet"}
+{"cat":"gk","q":"A four-leaf clover is a symbol of?","o":["Peace","Danger","Health","Good luck"],"a":3,"d":1,"topic":"symbols"}
+{"cat":"gk","q":"Which anniversary is traditionally marked with paper?","o":["1st","5th","10th","25th"],"a":0,"d":3,"topic":"anniversaries"}
+{"cat":"gk","q":"What number is 'IX' in Roman numerals?","o":["11","9","4","6"],"a":1,"d":2,"topic":"roman numerals"}

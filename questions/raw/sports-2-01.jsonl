@@ -1,0 +1,100 @@
+{"cat": "sports", "q": "How many players does each football team have on the pitch?", "o": ["11", "9", "10", "12"], "a": 0, "d": 1, "topic": "football rules"}
+{"cat": "sports", "q": "How long is a standard football match, excluding stoppages?", "o": ["90 minutes", "80 minutes", "60 minutes", "100 minutes"], "a": 0, "d": 1, "topic": "football rules"}
+{"cat": "sports", "q": "How long is each half of a football match?", "o": ["40 minutes", "45 minutes", "30 minutes", "50 minutes"], "a": 1, "d": 1, "topic": "football rules"}
+{"cat": "sports", "q": "How long is extra time in total in a football knockout match?", "o": ["20 minutes", "15 minutes", "30 minutes", "40 minutes"], "a": 2, "d": 1, "topic": "football rules"}
+{"cat": "sports", "q": "Which card does a football referee show to caution a player?", "o": ["Red", "Green", "Yellow", "Blue"], "a": 2, "d": 1, "topic": "football rules"}
+{"cat": "sports", "q": "Which card means a football player is sent off?", "o": ["Yellow", "White", "Orange", "Red"], "a": 3, "d": 1, "topic": "football rules"}
+{"cat": "sports", "q": "Two cautions in one football match result in which card?", "o": ["Green", "Blue", "Red", "White"], "a": 2, "d": 1, "topic": "football rules"}
+{"cat": "sports", "q": "Which player may handle the ball inside their own penalty area?", "o": ["Goalkeeper", "Defender", "Captain", "Sweeper"], "a": 0, "d": 1, "topic": "football rules"}
+{"cat": "sports", "q": "How is play restarted when the ball crosses the touchline?", "o": ["Corner kick", "Goal kick", "Dropped ball", "Throw-in"], "a": 3, "d": 1, "topic": "football rules"}
+{"cat": "sports", "q": "Attacker last touches ball over the goal line, no goal. Restart?", "o": ["Corner kick", "Goal kick", "Throw-in", "Penalty kick"], "a": 1, "d": 2, "topic": "football rules"}
+{"cat": "sports", "q": "Defender last touches ball over own goal line, no goal. Restart?", "o": ["Goal kick", "Throw-in", "Corner kick", "Free kick"], "a": 2, "d": 2, "topic": "football rules"}
+{"cat": "sports", "q": "What is it called when one player scores 3 goals in a match?", "o": ["Hat-trick", "Brace", "Double", "Full house"], "a": 0, "d": 1, "topic": "football terms"}
+{"cat": "sports", "q": "In football, a 'brace' means a player scored how many goals?", "o": ["3", "2", "4", "1"], "a": 1, "d": 1, "topic": "football terms"}
+{"cat": "sports", "q": "How far is the penalty mark from the goal line?", "o": ["11 metres", "9 metres", "12 metres", "16.5 metres"], "a": 0, "d": 2, "topic": "football rules"}
+{"cat": "sports", "q": "How wide is a football goal?", "o": ["6.4 metres", "8.5 metres", "5.5 metres", "7.32 metres"], "a": 3, "d": 2, "topic": "football rules"}
+{"cat": "sports", "q": "How high is the crossbar of a football goal from the ground?", "o": ["2.14 metres", "2.74 metres", "3.04 metres", "2.44 metres"], "a": 3, "d": 2, "topic": "football rules"}
+{"cat": "sports", "q": "How far must opponents stand from the ball at a free kick?", "o": ["7.5 metres", "11 metres", "5 metres", "9.15 metres"], "a": 3, "d": 3, "topic": "football rules"}
+{"cat": "sports", "q": "What is the radius of the centre circle on a football pitch?", "o": ["11 metres", "7.32 metres", "9.15 metres", "5.5 metres"], "a": 2, "d": 3, "topic": "football rules"}
+{"cat": "sports", "q": "How far does the penalty area extend from the goal line?", "o": ["11 metres", "16.5 metres", "20 metres", "18 metres"], "a": 1, "d": 3, "topic": "football rules"}
+{"cat": "sports", "q": "How far does the goal area extend from the goal line?", "o": ["6 metres", "4 metres", "5.5 metres", "7 metres"], "a": 2, "d": 3, "topic": "football rules"}
+{"cat": "sports", "q": "What size of ball is used in adult football matches?", "o": ["Size 3", "Size 5", "Size 4", "Size 6"], "a": 1, "d": 1, "topic": "football rules"}
+{"cat": "sports", "q": "How many kicks does each team take in a penalty shootout's first round?", "o": ["3", "4", "5", "6"], "a": 2, "d": 1, "topic": "football rules"}
+{"cat": "sports", "q": "What does 'VAR' stand for in football?", "o": ["Video Action Review", "Virtual Aid Referee", "Video Appeal Rule", "Video Assistant Referee"], "a": 3, "d": 2, "topic": "football terms"}
+{"cat": "sports", "q": "At which FIFA World Cup was VAR first used?", "o": ["2014", "2018", "2010", "2022"], "a": 1, "d": 2, "topic": "football history"}
+{"cat": "sports", "q": "At which World Cup was goal-line technology first used?", "o": ["2010", "2006", "2018", "2014"], "a": 3, "d": 2, "topic": "football history"}
+{"cat": "sports", "q": "In football, what does a 'clean sheet' mean?", "o": ["No cards shown", "No fouls committed", "No corners given", "No goals conceded"], "a": 3, "d": 1, "topic": "football terms"}
+{"cat": "sports", "q": "A goal a player accidentally scores into their own net is a?", "o": ["Back goal", "Own goal", "Home goal", "Dead goal"], "a": 1, "d": 1, "topic": "football terms"}
+{"cat": "sports", "q": "Which old rule ended extra time as soon as a goal was scored?", "o": ["Away goal", "Golden goal", "Silver goal", "Penalty goal"], "a": 1, "d": 2, "topic": "football terms"}
+{"cat": "sports", "q": "The 'Panenka' is a type of what in football?", "o": ["Free kick", "Header", "Throw-in", "Penalty kick"], "a": 3, "d": 2, "topic": "football terms"}
+{"cat": "sports", "q": "Antonín Panenka, of the Panenka penalty, played for which nation?", "o": ["Czechoslovakia", "Hungary", "Poland", "Yugoslavia"], "a": 0, "d": 3, "topic": "football terms"}
+{"cat": "sports", "q": "What is another name for a bicycle kick?", "o": ["Rabona", "Back heel", "Chip shot", "Overhead kick"], "a": 3, "d": 1, "topic": "football terms"}
+{"cat": "sports", "q": "In a 'rabona', the kicking leg goes where?", "o": ["Over own head", "Under the ball", "Across the chest", "Behind standing leg"], "a": 3, "d": 3, "topic": "football terms"}
+{"cat": "sports", "q": "'Total Football' is most linked with which national team?", "o": ["Italy", "Brazil", "Netherlands", "England"], "a": 2, "d": 2, "topic": "football terms"}
+{"cat": "sports", "q": "'Catenaccio', a defensive system, comes from which country?", "o": ["Italy", "Spain", "Germany", "Portugal"], "a": 0, "d": 2, "topic": "football terms"}
+{"cat": "sports", "q": "'Tiki-taka' passing style is most linked with which club?", "o": ["Juventus", "Bayern Munich", "Barcelona", "Liverpool"], "a": 2, "d": 2, "topic": "football terms"}
+{"cat": "sports", "q": "A foul in which marked area can lead to a penalty kick?", "o": ["Centre circle", "Corner arc", "Penalty area", "Halfway line"], "a": 2, "d": 1, "topic": "football rules"}
+{"cat": "sports", "q": "What is the world governing body of football?", "o": ["UEFA", "IOC", "AFC", "FIFA"], "a": 3, "d": 1, "topic": "football bodies"}
+{"cat": "sports", "q": "In which year was FIFA founded?", "o": ["1930", "1920", "1904", "1896"], "a": 2, "d": 2, "topic": "football bodies"}
+{"cat": "sports", "q": "In which city was FIFA founded?", "o": ["Zurich", "Paris", "London", "Brussels"], "a": 1, "d": 2, "topic": "football bodies"}
+{"cat": "sports", "q": "Which body governs football in Europe?", "o": ["CAF", "AFC", "UEFA", "CONMEBOL"], "a": 2, "d": 1, "topic": "football bodies"}
+{"cat": "sports", "q": "Which confederation governs football in Asia?", "o": ["AFC", "UEFA", "CAF", "OFC"], "a": 0, "d": 2, "topic": "football bodies"}
+{"cat": "sports", "q": "Which confederation governs football in Africa?", "o": ["AFC", "CAF", "OFC", "UEFA"], "a": 1, "d": 2, "topic": "football bodies"}
+{"cat": "sports", "q": "Which confederation governs football in South America?", "o": ["CONCACAF", "UEFA", "CAF", "CONMEBOL"], "a": 3, "d": 2, "topic": "football bodies"}
+{"cat": "sports", "q": "CONCACAF governs football in which region?", "o": ["North & Central America", "South America", "Oceania", "West Asia"], "a": 0, "d": 2, "topic": "football bodies"}
+{"cat": "sports", "q": "Which confederation governs football in Oceania?", "o": ["AFC", "CAF", "OFC", "CONCACAF"], "a": 2, "d": 3, "topic": "football bodies"}
+{"cat": "sports", "q": "Outfield players may not play the ball with which body part?", "o": ["Head", "Arms", "Chest", "Thigh"], "a": 1, "d": 1, "topic": "football rules"}
+{"cat": "sports", "q": "Which official runs along the touchline with a flag?", "o": ["Fourth official", "Match commissioner", "Assistant referee", "Video referee"], "a": 2, "d": 1, "topic": "football rules"}
+{"cat": "sports", "q": "Which official holds up the board for substitutions?", "o": ["Assistant referee", "Referee", "Fourth official", "Match commissioner"], "a": 2, "d": 2, "topic": "football rules"}
+{"cat": "sports", "q": "A direct free kick foul by a defender in own penalty area gives?", "o": ["Corner kick", "Goal kick", "Penalty kick", "Throw-in"], "a": 2, "d": 1, "topic": "football rules"}
+{"cat": "sports", "q": "What are the two long boundary lines of a football pitch called?", "o": ["Goal lines", "Halfway lines", "Touchlines", "Box lines"], "a": 2, "d": 2, "topic": "football terms"}
+{"cat": "sports", "q": "What is the arc at the edge of the penalty area called?", "o": ["Centre arc", "Penalty arc", "Goal arc", "Corner arc"], "a": 1, "d": 2, "topic": "football terms"}
+{"cat": "sports", "q": "What is the radius of the corner arc on a football pitch?", "o": ["1 metre", "2 metres", "0.5 metres", "1.5 metres"], "a": 0, "d": 3, "topic": "football rules"}
+{"cat": "sports", "q": "In football, 'libero' is another name for which position?", "o": ["Striker", "Winger", "Goalkeeper", "Sweeper"], "a": 3, "d": 2, "topic": "football terms"}
+{"cat": "sports", "q": "In football, what is a 'cross'?", "o": ["Shot from long range", "Pass from wing into box", "Back pass to keeper", "Foul on a goalkeeper"], "a": 1, "d": 2, "topic": "football terms"}
+{"cat": "sports", "q": "What does a 'nutmeg' involve in football?", "o": ["Ball over the head", "Foul from behind", "Shot off the post", "Ball through the legs"], "a": 3, "d": 2, "topic": "football terms"}
+{"cat": "sports", "q": "In football, a 'derby' is a match between?", "o": ["Top two teams", "Local rivals", "Cup finalists", "Reserve teams"], "a": 1, "d": 2, "topic": "football terms"}
+{"cat": "sports", "q": "Which famous fixture is Real Madrid vs Barcelona?", "o": ["Old Firm", "Superclásico", "Der Klassiker", "El Clásico"], "a": 3, "d": 1, "topic": "football terms"}
+{"cat": "sports", "q": "The 'Old Firm' derby is Celtic against which club?", "o": ["Rangers", "Hearts", "Aberdeen", "Hibernian"], "a": 0, "d": 2, "topic": "football terms"}
+{"cat": "sports", "q": "Argentina's 'Superclásico' is Boca Juniors against?", "o": ["Racing Club", "Independiente", "San Lorenzo", "River Plate"], "a": 3, "d": 2, "topic": "football terms"}
+{"cat": "sports", "q": "The Derby della Madonnina is played in which city?", "o": ["Rome", "Milan", "Turin", "Naples"], "a": 1, "d": 3, "topic": "football terms"}
+{"cat": "sports", "q": "'Der Klassiker' is Bayern Munich against which club?", "o": ["Schalke 04", "Borussia Dortmund", "Hamburg", "Werder Bremen"], "a": 1, "d": 2, "topic": "football terms"}
+{"cat": "sports", "q": "In club football, what is 'the Treble'?", "o": ["Three goals in a game", "Three wins in a row", "League, cup and Europe", "Three red cards"], "a": 2, "d": 2, "topic": "football terms"}
+{"cat": "sports", "q": "A match cannot start if a team has fewer than how many players?", "o": ["8", "7", "9", "6"], "a": 1, "d": 2, "topic": "football rules"}
+{"cat": "sports", "q": "Being past the second-last defender as the ball is played is?", "o": ["Handball", "Obstruction", "Offside", "Dissent"], "a": 2, "d": 2, "topic": "football rules"}
+{"cat": "sports", "q": "What is the maximum length of the half-time interval?", "o": ["10 minutes", "15 minutes", "20 minutes", "30 minutes"], "a": 1, "d": 2, "topic": "football rules"}
+{"cat": "sports", "q": "Which World Cup award goes to the best player?", "o": ["Golden Boot", "Golden Ball", "Golden Glove", "Silver Boot"], "a": 1, "d": 1, "topic": "football terms"}
+{"cat": "sports", "q": "Which World Cup award goes to the top scorer?", "o": ["Golden Boot", "Golden Ball", "Golden Glove", "Bronze Ball"], "a": 0, "d": 1, "topic": "football terms"}
+{"cat": "sports", "q": "Which World Cup award goes to the best goalkeeper?", "o": ["Golden Glove", "Golden Ball", "Golden Boot", "Silver Ball"], "a": 0, "d": 1, "topic": "football terms"}
+{"cat": "sports", "q": "Which magazine created the Ballon d'Or award?", "o": ["World Soccer", "Kicker", "France Football", "Marca"], "a": 2, "d": 2, "topic": "football history"}
+{"cat": "sports", "q": "In which year was the Ballon d'Or first awarded?", "o": ["1950", "1960", "1956", "1946"], "a": 2, "d": 2, "topic": "football history"}
+{"cat": "sports", "q": "Who won the first Ballon d'Or in 1956?", "o": ["Alfredo Di Stéfano", "Stanley Matthews", "Raymond Kopa", "Ferenc Puskás"], "a": 1, "d": 2, "topic": "football history"}
+{"cat": "sports", "q": "Which goalkeeper won the 1963 Ballon d'Or?", "o": ["Gordon Banks", "Lev Yashin", "Dino Zoff", "Sepp Maier"], "a": 1, "d": 3, "topic": "football history"}
+{"cat": "sports", "q": "In football, what is a 'one-two'?", "o": ["Give-and-go pass", "Two-goal lead", "Double substitution", "Two-man wall"], "a": 0, "d": 2, "topic": "football terms"}
+{"cat": "sports", "q": "Players lined up to block a free kick form a?", "o": ["Wall", "Chain", "Fence", "Screen"], "a": 0, "d": 1, "topic": "football terms"}
+{"cat": "sports", "q": "Time added at the end of each half is called?", "o": ["Half-time", "Extra time", "Dead time", "Added time"], "a": 3, "d": 1, "topic": "football terms"}
+{"cat": "sports", "q": "A sliding challenge to win the ball is called a?", "o": ["Body check", "Dropkick", "Lay-off", "Slide tackle"], "a": 3, "d": 2, "topic": "football terms"}
+{"cat": "sports", "q": "In football, a 'false nine' is a?", "o": ["Deep-lying forward", "Spare goalkeeper", "Holding midfielder", "Attacking full-back"], "a": 0, "d": 2, "topic": "football terms"}
+{"cat": "sports", "q": "In which year were keepers barred from handling back-passes?", "o": ["1986", "1992", "1998", "1974"], "a": 1, "d": 2, "topic": "football history"}
+{"cat": "sports", "q": "At which World Cup were red and yellow cards first used?", "o": ["1966", "1974", "1962", "1970"], "a": 3, "d": 3, "topic": "football history"}
+{"cat": "sports", "q": "Which referee came up with the red and yellow card idea?", "o": ["Pierluigi Collina", "Howard Webb", "Jack Taylor", "Ken Aston"], "a": 3, "d": 3, "topic": "football history"}
+{"cat": "sports", "q": "In which year was the penalty kick added to football's laws?", "o": ["1863", "1891", "1904", "1920"], "a": 1, "d": 3, "topic": "football history"}
+{"cat": "sports", "q": "In which year was England's Football Association founded?", "o": ["1888", "1904", "1872", "1863"], "a": 3, "d": 3, "topic": "football history"}
+{"cat": "sports", "q": "The first official international football match was England vs?", "o": ["Scotland", "Wales", "Ireland", "France"], "a": 0, "d": 2, "topic": "football history"}
+{"cat": "sports", "q": "Kicking the ball before it touches the ground is called a?", "o": ["Header", "Chip", "Dribble", "Volley"], "a": 3, "d": 1, "topic": "football terms"}
+{"cat": "sports", "q": "Lifting the ball gently over a goalkeeper is called a?", "o": ["Volley", "Chip", "Tackle", "Cross"], "a": 1, "d": 2, "topic": "football terms"}
+{"cat": "sports", "q": "Running with the ball at one's feet is called?", "o": ["Tackling", "Heading", "Dribbling", "Marking"], "a": 2, "d": 1, "topic": "football terms"}
+{"cat": "sports", "q": "'Man-to-man' and 'zonal' are types of what in football?", "o": ["Passing", "Shooting", "Marking", "Dribbling"], "a": 2, "d": 2, "topic": "football terms"}
+{"cat": "sports", "q": "A player who attacks down the flanks is a?", "o": ["Winger", "Sweeper", "Libero", "Goalkeeper"], "a": 0, "d": 1, "topic": "football terms"}
+{"cat": "sports", "q": "What is the 'six-yard box' officially called?", "o": ["Goal area", "Penalty area", "Centre box", "Safe zone"], "a": 0, "d": 2, "topic": "football terms"}
+{"cat": "sports", "q": "Which tie-break rule did UEFA scrap in 2021?", "o": ["Golden goal", "Penalty shootout", "Away goals rule", "Extra time"], "a": 2, "d": 3, "topic": "football history"}
+{"cat": "sports", "q": "Oliver Bierhoff's golden goal won Euro 1996 for which team?", "o": ["Germany", "Czech Republic", "England", "France"], "a": 0, "d": 2, "topic": "football history"}
+{"cat": "sports", "q": "David Trezeguet's golden goal won which Euro final for France?", "o": ["Euro 1996", "Euro 2004", "Euro 2000", "Euro 1984"], "a": 2, "d": 3, "topic": "football history"}
+{"cat": "sports", "q": "What is the bar across the top of a football goal called?", "o": ["Crossbar", "Goalpost", "Top beam", "Net rail"], "a": 0, "d": 1, "topic": "football terms"}
+{"cat": "sports", "q": "In football, what is the 'woodwork'?", "o": ["Corner flags", "Goalposts and crossbar", "Dugout benches", "Advertising boards"], "a": 1, "d": 2, "topic": "football terms"}
+{"cat": "sports", "q": "How is play restarted after a goal is scored?", "o": ["Kick-off", "Goal kick", "Dropped ball", "Free kick"], "a": 0, "d": 1, "topic": "football rules"}
+{"cat": "sports", "q": "From where on the pitch is a kick-off taken?", "o": ["Penalty mark", "Corner arc", "Goal line", "Centre mark"], "a": 3, "d": 2, "topic": "football rules"}
+{"cat": "sports", "q": "A hat-trick with left foot, right foot and head is a?", "o": ["Golden hat-trick", "Classic hat-trick", "Royal hat-trick", "Perfect hat-trick"], "a": 3, "d": 2, "topic": "football terms"}
+{"cat": "sports", "q": "A 'header' means playing the ball with the?", "o": ["Head", "Chest", "Knee", "Shoulder"], "a": 0, "d": 1, "topic": "football terms"}
+{"cat": "sports", "q": "In football slang, 'parking the bus' means?", "o": ["Defending very deep", "Long-ball attack", "Time-wasting subs", "High pressing"], "a": 0, "d": 2, "topic": "football terms"}
+{"cat": "sports", "q": "How many league points is a win usually worth in football?", "o": ["3", "2", "1", "4"], "a": 0, "d": 1, "topic": "football rules"}

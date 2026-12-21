@@ -1,0 +1,100 @@
+{"cat":"gk","q":"What is a young duck called?","o":["Gosling","Cygnet","Duckling","Eaglet"],"a":2,"d":1,"topic":"young ones"}
+{"cat":"gk","q":"What is a young owl called?","o":["Eaglet","Cygnet","Owlet","Poult"],"a":2,"d":2,"topic":"young ones"}
+{"cat":"gk","q":"What is a young hen called?","o":["Chick","Kid","Cub","Pup"],"a":0,"d":1,"topic":"young ones"}
+{"cat":"gk","q":"What is a baby seal called?","o":["Kid","Pup","Foal","Joey"],"a":1,"d":2,"topic":"young ones"}
+{"cat":"gk","q":"What is a young hare called?","o":["Cygnet","Elver","Leveret","Squab"],"a":2,"d":3,"topic":"young ones"}
+{"cat":"gk","q":"What sound does a sheep make?","o":["Moo","Bleat","Neigh","Bray"],"a":1,"d":1,"topic":"animal sounds"}
+{"cat":"gk","q":"Which animal howls at night?","o":["Wolf","Cat","Cow","Sheep"],"a":0,"d":1,"topic":"animal sounds"}
+{"cat":"gk","q":"What sound does a crow make?","o":["Coo","Hoot","Quack","Caw"],"a":3,"d":2,"topic":"animal sounds"}
+{"cat":"gk","q":"Which animal is known for its 'laughing' call?","o":["Hyena","Jackal","Wolf","Fox"],"a":0,"d":2,"topic":"animal sounds"}
+{"cat":"gk","q":"Rabbits live in a network of burrows called a?","o":["Sett","Warren","Holt","Drey"],"a":1,"d":2,"topic":"animal homes"}
+{"cat":"gk","q":"What is a beaver's home called?","o":["Sett","Eyrie","Drey","Lodge"],"a":3,"d":2,"topic":"animal homes"}
+{"cat":"gk","q":"Where are hens usually kept?","o":["Stable","Kennel","Coop","Sty"],"a":2,"d":1,"topic":"animal homes"}
+{"cat":"gk","q":"A group of sheep is called a?","o":["Pack","Pride","Flock","School"],"a":2,"d":1,"topic":"animal groups"}
+{"cat":"gk","q":"A large flying group of bees is called a?","o":["Swarm","Herd","Pack","Pod"],"a":0,"d":2,"topic":"animal groups"}
+{"cat":"gk","q":"What does a camel store in its hump?","o":["Water","Milk","Blood","Fat"],"a":3,"d":2,"topic":"animal facts"}
+{"cat":"gk","q":"How many humps does a Bactrian camel have?","o":["1","2","3","4"],"a":1,"d":2,"topic":"animal facts"}
+{"cat":"gk","q":"How many legs does a spider have?","o":["8","6","10","4"],"a":0,"d":1,"topic":"animal facts"}
+{"cat":"gk","q":"Which is the largest species of penguin?","o":["King penguin","Adelie penguin","Emperor penguin","Gentoo penguin"],"a":2,"d":2,"topic":"animal facts"}
+{"cat":"gk","q":"Polar bears live in which region?","o":["Antarctic","Sahara","Amazon","Arctic"],"a":3,"d":1,"topic":"animal facts"}
+{"cat":"gk","q":"Which bird is a common symbol of peace?","o":["Crow","Dove","Eagle","Owl"],"a":1,"d":1,"topic":"birds"}
+{"cat":"gk","q":"Which bird has the largest wingspan?","o":["Andean condor","Bald eagle","Wandering albatross","Pelican"],"a":2,"d":2,"topic":"birds"}
+{"cat":"gk","q":"Which bird has a large throat pouch for scooping fish?","o":["Heron","Pelican","Stork","Swan"],"a":1,"d":2,"topic":"birds"}
+{"cat":"gk","q":"Which mosquito spreads malaria?","o":["Aedes","Culex","Tsetse","Anopheles"],"a":3,"d":3,"topic":"insects"}
+{"cat":"gk","q":"Which bee lays the eggs in a hive?","o":["Queen","Drone","Worker","Guard"],"a":0,"d":1,"topic":"insects"}
+{"cat":"gk","q":"Which plant snaps shut to trap insects?","o":["Sunflower","Aloe vera","Venus flytrap","Tulip"],"a":2,"d":1,"topic":"plants"}
+{"cat":"gk","q":"A mushroom belongs to which group?","o":["Plants","Algae","Mosses","Fungi"],"a":3,"d":1,"topic":"plants"}
+{"cat":"gk","q":"Linen cloth is made from which plant?","o":["Flax","Cotton","Jute","Hemp"],"a":0,"d":3,"topic":"plants"}
+{"cat":"gk","q":"Botanically, a potato is which part of the plant?","o":["Root","Stem","Fruit","Leaf"],"a":1,"d":3,"topic":"plants"}
+{"cat":"gk","q":"Risotto is a creamy dish made with?","o":["Pasta","Potato","Bread","Rice"],"a":3,"d":1,"topic":"world dishes"}
+{"cat":"gk","q":"Crêpes are thin pancakes from which country?","o":["Spain","Italy","France","Greece"],"a":2,"d":1,"topic":"world dishes"}
+{"cat":"gk","q":"Italian gnocchi are dumplings usually made from?","o":["Potato","Rice","Maize","Lentils"],"a":0,"d":2,"topic":"world dishes"}
+{"cat":"gk","q":"Italian polenta is made from?","o":["Rice","Maize","Wheat","Barley"],"a":1,"d":3,"topic":"world dishes"}
+{"cat":"gk","q":"Pierogi are dumplings from which country?","o":["Poland","Italy","Greece","Spain"],"a":0,"d":2,"topic":"world dishes"}
+{"cat":"gk","q":"Smorgasbord is a buffet style from which country?","o":["Germany","Sweden","Italy","Spain"],"a":1,"d":2,"topic":"world dishes"}
+{"cat":"gk","q":"Jerk chicken is a spicy dish from?","o":["Brazil","Peru","Cuba","Jamaica"],"a":3,"d":2,"topic":"world dishes"}
+{"cat":"gk","q":"Gumbo is a stew from which country?","o":["France","Cuba","USA","Spain"],"a":2,"d":3,"topic":"world dishes"}
+{"cat":"gk","q":"Tom yum is a hot and sour soup from?","o":["Japan","Thailand","China","Korea"],"a":1,"d":2,"topic":"world dishes"}
+{"cat":"gk","q":"Banh mi is a sandwich from which country?","o":["Thailand","France","Vietnam","Cambodia"],"a":2,"d":2,"topic":"world dishes"}
+{"cat":"gk","q":"Sliced raw fish served without rice is called?","o":["Sashimi","Sushi","Tempura","Ramen"],"a":0,"d":2,"topic":"world dishes"}
+{"cat":"gk","q":"Wasabi is a hot green paste served with?","o":["Pizza","Tacos","Pasta","Sushi"],"a":3,"d":1,"topic":"world dishes"}
+{"cat":"gk","q":"Gouda cheese comes from which country?","o":["Belgium","Denmark","Germany","Netherlands"],"a":3,"d":2,"topic":"cheese"}
+{"cat":"gk","q":"Cheddar cheese first came from which country?","o":["Ireland","England","France","Scotland"],"a":1,"d":2,"topic":"cheese"}
+{"cat":"gk","q":"Camembert cheese comes from which country?","o":["France","Italy","Spain","Switzerland"],"a":0,"d":2,"topic":"cheese"}
+{"cat":"gk","q":"Halloumi cheese comes from which island?","o":["Sicily","Crete","Cyprus","Malta"],"a":2,"d":3,"topic":"cheese"}
+{"cat":"gk","q":"Mozzarella di bufala is made from whose milk?","o":["Goat","Sheep","Water buffalo","Camel"],"a":2,"d":3,"topic":"cheese"}
+{"cat":"gk","q":"Black pepper is native to which country?","o":["Indonesia","Brazil","Mexico","India"],"a":3,"d":2,"topic":"spices"}
+{"cat":"gk","q":"Avocados are native to which country?","o":["Mexico","Spain","Australia","Kenya"],"a":0,"d":2,"topic":"food origins"}
+{"cat":"gk","q":"Pineapples are native to which continent?","o":["Africa","South America","Asia","Australia"],"a":1,"d":2,"topic":"food origins"}
+{"cat":"gk","q":"Lychees are native to which country?","o":["Mexico","Egypt","China","Brazil"],"a":2,"d":2,"topic":"food origins"}
+{"cat":"gk","q":"Earl Grey tea is flavoured with which fruit?","o":["Bergamot","Lemon","Lime","Grapefruit"],"a":0,"d":3,"topic":"world drinks"}
+{"cat":"gk","q":"Rooibos tea comes from which country?","o":["Kenya","China","Argentina","South Africa"],"a":3,"d":3,"topic":"world drinks"}
+{"cat":"gk","q":"Yoghurt is made by adding what to milk?","o":["Bacteria","Yeast","Salt","Vinegar"],"a":0,"d":2,"topic":"food science"}
+{"cat":"gk","q":"'Grazie' means thank you in which language?","o":["Spanish","French","Greek","Italian"],"a":3,"d":1,"topic":"greetings"}
+{"cat":"gk","q":"'Auf Wiedersehen' means goodbye in which language?","o":["Dutch","Swedish","German","Danish"],"a":2,"d":1,"topic":"farewells"}
+{"cat":"gk","q":"'Buenos días' means good morning in which language?","o":["Italian","Spanish","French","Greek"],"a":1,"d":1,"topic":"greetings"}
+{"cat":"gk","q":"'Guten Morgen' means good morning in which language?","o":["Dutch","Swedish","German","Polish"],"a":2,"d":1,"topic":"greetings"}
+{"cat":"gk","q":"'Kia ora' is a greeting in which language?","o":["Hawaiian","Samoan","Fijian","Maori"],"a":3,"d":3,"topic":"greetings"}
+{"cat":"gk","q":"What is the main language of Greece?","o":["Greek","Latin","Turkish","Italian"],"a":0,"d":1,"topic":"official languages"}
+{"cat":"gk","q":"What is the main language of the Netherlands?","o":["German","Dutch","Danish","Flemish"],"a":1,"d":1,"topic":"official languages"}
+{"cat":"gk","q":"What is the official language of Myanmar?","o":["Thai","Burmese","Bengali","Khmer"],"a":1,"d":2,"topic":"official languages"}
+{"cat":"gk","q":"What is the official language of Nepal?","o":["Hindi","Tibetan","Nepali","Bengali"],"a":2,"d":1,"topic":"official languages"}
+{"cat":"gk","q":"What is the national language of the Philippines?","o":["Filipino","Spanish","Malay","Indonesian"],"a":0,"d":3,"topic":"official languages"}
+{"cat":"gk","q":"What is the main working language of Ethiopia?","o":["Swahili","Arabic","Somali","Amharic"],"a":3,"d":3,"topic":"official languages"}
+{"cat":"gk","q":"Which language is mainly spoken in Quebec, Canada?","o":["English","Spanish","French","German"],"a":2,"d":1,"topic":"world languages"}
+{"cat":"gk","q":"The Basque language is spoken in Spain and?","o":["Italy","Portugal","Morocco","France"],"a":3,"d":2,"topic":"world languages"}
+{"cat":"gk","q":"Which language did the ancient Romans speak?","o":["Greek","Latin","Italian","Hebrew"],"a":1,"d":1,"topic":"world languages"}
+{"cat":"gk","q":"How many official languages does the United Nations have?","o":["6","4","5","8"],"a":0,"d":2,"topic":"world languages"}
+{"cat":"gk","q":"Braille was invented in which country?","o":["England","France","Germany","USA"],"a":1,"d":3,"topic":"scripts"}
+{"cat":"gk","q":"Runes were letters used by which people?","o":["Aztecs","Romans","Egyptians","Vikings"],"a":3,"d":2,"topic":"scripts"}
+{"cat":"gk","q":"'Algebra' comes from which language?","o":["Arabic","Greek","Latin","Persian"],"a":0,"d":2,"topic":"loanwords"}
+{"cat":"gk","q":"'Sauna' comes from which language?","o":["Swedish","Russian","Finnish","German"],"a":2,"d":2,"topic":"loanwords"}
+{"cat":"gk","q":"'Tycoon' comes from which language?","o":["Japanese","Chinese","Hindi","Malay"],"a":0,"d":3,"topic":"loanwords"}
+{"cat":"gk","q":"What does 'vice versa' mean?","o":["In good faith","For example","The other way round","By the way"],"a":2,"d":2,"topic":"latin"}
+{"cat":"gk","q":"What does 'bona fide' mean?","o":["Good morning","Well done","Good luck","In good faith"],"a":3,"d":3,"topic":"latin"}
+{"cat":"gk","q":"In a letter, what does 'P.S.' stand for?","o":["Please see","Postscript","Personal statement","Post sent"],"a":1,"d":2,"topic":"abbreviations"}
+{"cat":"gk","q":"A Japanese haiku has how many syllables?","o":["14","12","21","17"],"a":3,"d":2,"topic":"poetry"}
+{"cat":"gk","q":"Mixing red and green light gives which colour?","o":["Brown","White","Yellow","Purple"],"a":2,"d":2,"topic":"colours"}
+{"cat":"gk","q":"What colour is a ruby?","o":["Green","Red","Blue","Yellow"],"a":1,"d":1,"topic":"colours"}
+{"cat":"gk","q":"What colour is an emerald?","o":["Green","Red","Blue","Purple"],"a":0,"d":1,"topic":"colours"}
+{"cat":"gk","q":"What colour is a sapphire usually?","o":["Red","Blue","Green","Orange"],"a":1,"d":1,"topic":"colours"}
+{"cat":"gk","q":"Turquoise is a mix of blue and which colour?","o":["Green","Red","Yellow","Pink"],"a":0,"d":2,"topic":"colours"}
+{"cat":"gk","q":"What shape are the cells of a honeycomb?","o":["Square","Circle","Triangle","Hexagon"],"a":3,"d":1,"topic":"shapes"}
+{"cat":"gk","q":"What shape is the base of the Great Pyramid of Giza?","o":["Triangle","Circle","Square","Pentagon"],"a":2,"d":2,"topic":"shapes"}
+{"cat":"gk","q":"How many sides does a heptagon have?","o":["7","6","8","9"],"a":0,"d":2,"topic":"shapes"}
+{"cat":"gk","q":"What is a 12-sided polygon called?","o":["Decagon","Dodecagon","Hexagon","Icosagon"],"a":1,"d":3,"topic":"shapes"}
+{"cat":"gk","q":"How many aces are in a standard deck?","o":["2","1","8","4"],"a":3,"d":1,"topic":"playing cards"}
+{"cat":"gk","q":"In bridge, how many cards does each player get?","o":["10","12","13","15"],"a":2,"d":2,"topic":"playing cards"}
+{"cat":"gk","q":"A standard double-six domino set has how many tiles?","o":["28","24","32","36"],"a":0,"d":3,"topic":"games"}
+{"cat":"gk","q":"How many items are in a dozen?","o":["10","20","6","12"],"a":3,"d":1,"topic":"units"}
+{"cat":"gk","q":"How many items make a 'score'?","o":["12","50","20","100"],"a":2,"d":2,"topic":"units"}
+{"cat":"gk","q":"How many items are in a baker's dozen?","o":["12","13","14","24"],"a":1,"d":2,"topic":"units"}
+{"cat":"gk","q":"How many sheets of paper are in a ream?","o":["500","100","250","1000"],"a":0,"d":2,"topic":"units"}
+{"cat":"gk","q":"1 kilogram is about how many pounds?","o":["1.5","3.3","2.2","4.5"],"a":2,"d":2,"topic":"units"}
+{"cat":"gk","q":"At what temperature does water freeze?","o":["10 °C","0 °C","-10 °C","4 °C"],"a":1,"d":1,"topic":"units"}
+{"cat":"gk","q":"How many days does April have?","o":["31","28","29","30"],"a":3,"d":1,"topic":"calendar"}
+{"cat":"gk","q":"Which currency uses the sign '¥'?","o":["Won","Yen","Rouble","Euro"],"a":1,"d":2,"topic":"currency signs"}
+{"cat":"gk","q":"A road sign showing a red circle with a white bar means?","o":["Stop","Give way","No parking","No entry"],"a":3,"d":2,"topic":"signs"}
+{"cat":"gk","q":"A yellow sign with a lightning bolt warns of?","o":["Electric shock","Storms","Fire","Slippery floor"],"a":0,"d":1,"topic":"signs"}
+{"cat":"gk","q":"A pearl wedding anniversary marks how many years?","o":["20","35","45","30"],"a":3,"d":3,"topic":"anniversaries"}
+{"cat":"gk","q":"What number is 'D' in Roman numerals?","o":["50","500","100","1000"],"a":1,"d":2,"topic":"roman numerals"}

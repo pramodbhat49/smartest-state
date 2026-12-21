@@ -1,0 +1,100 @@
+{"cat": "india", "q": "Aurangzeb was the son of which emperor?", "o": ["Jahangir", "Akbar", "Shah Jahan", "Humayun"], "a": 2, "d": 1, "topic": "Aurangzeb"}
+{"cat": "india", "q": "Which Mughal took the title 'Alamgir'?", "o": ["Akbar", "Aurangzeb", "Shah Jahan", "Bahadur Shah I"], "a": 1, "d": 1, "topic": "Aurangzeb"}
+{"cat": "india", "q": "In which year was Aurangzeb crowned?", "o": ["1627", "1658", "1666", "1707"], "a": 1, "d": 2, "topic": "Aurangzeb"}
+{"cat": "india", "q": "Before becoming emperor, Aurangzeb governed the?", "o": ["Deccan", "Kabul", "Bengal", "Multan"], "a": 0, "d": 2, "topic": "Aurangzeb"}
+{"cat": "india", "q": "At Dharmat in 1658, Aurangzeb defeated which Rajput?", "o": ["Jai Singh I", "Jaswant Singh", "Durgadas", "Man Singh"], "a": 1, "d": 2, "topic": "Aurangzeb"}
+{"cat": "india", "q": "At Khajwa in 1659, Aurangzeb defeated his brother?", "o": ["Shah Shuja", "Dara Shikoh", "Murad Bakhsh", "Kam Bakhsh"], "a": 0, "d": 2, "topic": "Aurangzeb"}
+{"cat": "india", "q": "Under whom did the Mughal empire reach its largest size?", "o": ["Akbar", "Babur", "Aurangzeb", "Humayun"], "a": 2, "d": 1, "topic": "Aurangzeb"}
+{"cat": "india", "q": "Who is called the last of the 'Great Mughals'?", "o": ["Aurangzeb", "Bahadur Shah Zafar", "Shah Jahan", "Muhammad Shah"], "a": 0, "d": 1, "topic": "Aurangzeb"}
+{"cat": "india", "q": "In which year did Aurangzeb annex Golconda?", "o": ["1687", "1658", "1707", "1565"], "a": 0, "d": 3, "topic": "Aurangzeb"}
+{"cat": "india", "q": "Which daughter of Aurangzeb was a noted poet?", "o": ["Zeb-un-Nissa", "Jahanara", "Roshanara", "Gulbadan"], "a": 0, "d": 2, "topic": "Aurangzeb"}
+{"cat": "india", "q": "In which year did Aurangzeb die?", "o": ["1658", "1739", "1707", "1761"], "a": 2, "d": 1, "topic": "Aurangzeb"}
+{"cat": "india", "q": "Aurangzeb died at which Deccan city?", "o": ["Ahmednagar", "Aurangabad", "Bijapur", "Golconda"], "a": 0, "d": 3, "topic": "Aurangzeb"}
+{"cat": "india", "q": "Where is Aurangzeb buried?", "o": ["Agra", "Delhi", "Lahore", "Khuldabad"], "a": 3, "d": 2, "topic": "Aurangzeb"}
+{"cat": "india", "q": "In which city is the Bibi ka Maqbara?", "o": ["Agra", "Ahmednagar", "Aurangabad", "Burhanpur"], "a": 2, "d": 2, "topic": "Aurangzeb"}
+{"cat": "india", "q": "The Bibi ka Maqbara is modelled on the?", "o": ["Gol Gumbaz", "Qutub Minar", "Charminar", "Taj Mahal"], "a": 3, "d": 1, "topic": "Aurangzeb"}
+{"cat": "india", "q": "Which son of Aurangzeb built the Bibi ka Maqbara?", "o": ["Azam Shah", "Muazzam", "Akbar II", "Kam Bakhsh"], "a": 0, "d": 2, "topic": "Aurangzeb"}
+{"cat": "india", "q": "The Bibi ka Maqbara is the tomb of?", "o": ["Mumtaz Mahal", "Jahanara", "Dilras Banu Begum", "Nur Jahan"], "a": 2, "d": 3, "topic": "Aurangzeb"}
+{"cat": "india", "q": "Which son succeeded Aurangzeb?", "o": ["Azam Shah", "Kam Bakhsh", "Bahadur Shah I", "Farrukhsiyar"], "a": 2, "d": 2, "topic": "Aurangzeb"}
+{"cat": "india", "q": "What was Bahadur Shah I's original name?", "o": ["Muazzam", "Khurram", "Salim", "Akbar"], "a": 0, "d": 2, "topic": "Aurangzeb"}
+{"cat": "india", "q": "Aurangzeb fought long Deccan wars against the Marathas and the?", "o": ["Portuguese", "Ahoms", "Deccan sultanates", "Persians"], "a": 2, "d": 2, "topic": "Aurangzeb"}
+{"cat": "india", "q": "Farrukhsiyar's 1717 farman gave duty-free trade to the?", "o": ["Dutch Company", "French Company", "Portuguese", "English Company"], "a": 3, "d": 2, "topic": "Later Mughals"}
+{"cat": "india", "q": "The Sayyid brothers of the later Mughal era were called?", "o": ["Peacemakers", "Kingmakers", "Lawmakers", "Mapmakers"], "a": 1, "d": 2, "topic": "Later Mughals"}
+{"cat": "india", "q": "Who was the Mughal emperor when Nadir Shah invaded?", "o": ["Aurangzeb", "Shah Alam II", "Farrukhsiyar", "Muhammad Shah"], "a": 3, "d": 2, "topic": "Later Mughals"}
+{"cat": "india", "q": "Mughal emperor Muhammad Shah was nicknamed?", "o": ["Alamgir", "Zinda Pir", "Rangeela", "Jahanpanah"], "a": 2, "d": 2, "topic": "Later Mughals"}
+{"cat": "india", "q": "Nadir Shah defeated the Mughals in 1739 at?", "o": ["Panipat", "Karnal", "Buxar", "Plassey"], "a": 1, "d": 2, "topic": "Later Mughals"}
+{"cat": "india", "q": "Nadir Shah was the ruler of?", "o": ["Afghanistan", "Turkey", "Uzbekistan", "Persia"], "a": 3, "d": 1, "topic": "Later Mughals"}
+{"cat": "india", "q": "Which famous diamond did Nadir Shah take from Delhi?", "o": ["Hope", "Cullinan", "Regent", "Koh-i-Noor"], "a": 3, "d": 1, "topic": "Later Mughals"}
+{"cat": "india", "q": "Who invaded India many times from Afghanistan in the 1700s?", "o": ["Nadir Shah", "Ahmad Shah Abdali", "Timur", "Babur"], "a": 1, "d": 1, "topic": "Later Mughals"}
+{"cat": "india", "q": "Ahmad Shah Abdali founded which empire?", "o": ["Durrani", "Safavid", "Ghurid", "Ghaznavid"], "a": 0, "d": 2, "topic": "Later Mughals"}
+{"cat": "india", "q": "Ahmad Shah Abdali had earlier served as a general of?", "o": ["Aurangzeb", "Shah Abbas", "Nadir Shah", "Muhammad Shah"], "a": 2, "d": 2, "topic": "Later Mughals"}
+{"cat": "india", "q": "In which year was the Third Battle of Panipat fought?", "o": ["1761", "1556", "1526", "1739"], "a": 0, "d": 1, "topic": "Later Mughals"}
+{"cat": "india", "q": "Who won the Third Battle of Panipat?", "o": ["Marathas", "Ahmad Shah Abdali", "Mughals", "Nadir Shah"], "a": 1, "d": 1, "topic": "Later Mughals"}
+{"cat": "india", "q": "Who commanded the Maratha army at the Third Battle of Panipat?", "o": ["Sadashivrao Bhau", "Baji Rao I", "Mahadji Scindia", "Malhar Rao Holkar"], "a": 0, "d": 2, "topic": "Later Mughals"}
+{"cat": "india", "q": "Who was the Peshwa at the time of Third Panipat?", "o": ["Baji Rao I", "Balaji Baji Rao", "Madhav Rao I", "Balaji Vishwanath"], "a": 1, "d": 2, "topic": "Later Mughals"}
+{"cat": "india", "q": "Which Peshwa's son was killed at Third Panipat?", "o": ["Narayanrao", "Vishwasrao", "Raghunathrao", "Sawai Madhavrao"], "a": 1, "d": 2, "topic": "Later Mughals"}
+{"cat": "india", "q": "Which Rohilla chief allied with Abdali at Panipat in 1761?", "o": ["Shuja-ud-Daula", "Hafiz Rahmat", "Najib-ud-Daula", "Saadat Khan"], "a": 2, "d": 3, "topic": "Later Mughals"}
+{"cat": "india", "q": "Which Mughal emperor was blinded by Ghulam Qadir in 1788?", "o": ["Muhammad Shah", "Shah Alam II", "Akbar II", "Farrukhsiyar"], "a": 1, "d": 2, "topic": "Later Mughals"}
+{"cat": "india", "q": "Nizam-ul-Mulk founded which Deccan dynasty in 1724?", "o": ["Qutb Shahi", "Adil Shahi", "Asaf Jahi", "Nizam Shahi"], "a": 2, "d": 2, "topic": "Later Mughals"}
+{"cat": "india", "q": "Who founded the independent rule of Awadh?", "o": ["Murshid Quli Khan", "Alivardi Khan", "Shuja-ud-Daula", "Saadat Khan"], "a": 3, "d": 2, "topic": "Later Mughals"}
+{"cat": "india", "q": "Who was the last Mughal emperor?", "o": ["Bahadur Shah Zafar", "Shah Alam II", "Akbar II", "Aurangzeb"], "a": 0, "d": 1, "topic": "Later Mughals"}
+{"cat": "india", "q": "Bahadur Shah Zafar was exiled by the British to?", "o": ["Andamans", "Aden", "Ceylon", "Rangoon"], "a": 3, "d": 1, "topic": "Later Mughals"}
+{"cat": "india", "q": "Mughal rule formally ended after which year's revolt?", "o": ["1707", "1761", "1857", "1803"], "a": 2, "d": 1, "topic": "Later Mughals"}
+{"cat": "india", "q": "Bahadur Shah Zafar was also a noted Urdu?", "o": ["Painter", "Poet", "Architect", "Singer"], "a": 1, "d": 1, "topic": "Later Mughals"}
+{"cat": "india", "q": "Who founded the Maratha kingdom?", "o": ["Shivaji", "Baji Rao I", "Sambhaji", "Shahu"], "a": 0, "d": 1, "topic": "Marathas"}
+{"cat": "india", "q": "Shivaji was born at which fort?", "o": ["Raigad", "Shivneri", "Torna", "Sinhagad"], "a": 1, "d": 2, "topic": "Marathas"}
+{"cat": "india", "q": "Who was Shivaji's mother?", "o": ["Tarabai", "Ahilyabai", "Yesubai", "Jijabai"], "a": 3, "d": 1, "topic": "Marathas"}
+{"cat": "india", "q": "Who was Shivaji's father?", "o": ["Sambhaji", "Rajaram", "Shahaji", "Shahu"], "a": 2, "d": 1, "topic": "Marathas"}
+{"cat": "india", "q": "Who was Shivaji's guardian and early tutor?", "o": ["Moropant Pingle", "Tanaji Malusare", "Baji Prabhu", "Dadaji Konddev"], "a": 3, "d": 2, "topic": "Marathas"}
+{"cat": "india", "q": "Which was the first fort Shivaji captured?", "o": ["Raigad", "Purandar", "Sinhagad", "Torna"], "a": 3, "d": 2, "topic": "Marathas"}
+{"cat": "india", "q": "Which fort was Shivaji's capital before Raigad?", "o": ["Rajgad", "Torna", "Shivneri", "Pratapgarh"], "a": 0, "d": 3, "topic": "Marathas"}
+{"cat": "india", "q": "Shivaji's forts were mostly in which mountains?", "o": ["Aravalli", "Sahyadri", "Vindhya", "Nilgiri"], "a": 1, "d": 1, "topic": "Marathas"}
+{"cat": "india", "q": "Which Bijapur general did Shivaji kill at Pratapgarh?", "o": ["Afzal Khan", "Shaista Khan", "Mir Jumla", "Malik Ambar"], "a": 0, "d": 1, "topic": "Marathas"}
+{"cat": "india", "q": "Shivaji used which weapon against Afzal Khan?", "o": ["Katar", "Wagh nakh", "Talwar", "Chakram"], "a": 1, "d": 2, "topic": "Marathas"}
+{"cat": "india", "q": "The hero of the Battle of Pavan Khind in 1660 was?", "o": ["Tanaji Malusare", "Netaji Palkar", "Hambirrao Mohite", "Baji Prabhu Deshpande"], "a": 3, "d": 2, "topic": "Marathas"}
+{"cat": "india", "q": "Shivaji's night raid of 1663 targeted which Mughal governor?", "o": ["Afzal Khan", "Shaista Khan", "Jai Singh I", "Mahabat Khan"], "a": 1, "d": 2, "topic": "Marathas"}
+{"cat": "india", "q": "Shivaji sacked which rich Mughal port in 1664?", "o": ["Cambay", "Calicut", "Hooghly", "Surat"], "a": 3, "d": 1, "topic": "Marathas"}
+{"cat": "india", "q": "Shivaji signed the Treaty of Purandar in 1665 with?", "o": ["Aurangzeb", "Raja Jai Singh I", "Shaista Khan", "Jaswant Singh"], "a": 1, "d": 2, "topic": "Marathas"}
+{"cat": "india", "q": "How did Shivaji escape from Agra in 1666?", "o": ["Hidden in baskets", "Dressed as a guard", "Through a tunnel", "By river boat"], "a": 0, "d": 1, "topic": "Marathas"}
+{"cat": "india", "q": "Tanaji Malusare died capturing which fort in 1670?", "o": ["Sinhagad", "Raigad", "Torna", "Purandar"], "a": 0, "d": 2, "topic": "Marathas"}
+{"cat": "india", "q": "Shivaji's coronation in 1674 took place at?", "o": ["Raigad", "Shivneri", "Pune", "Satara"], "a": 0, "d": 1, "topic": "Marathas"}
+{"cat": "india", "q": "What title did Shivaji take at his coronation?", "o": ["Peshwa", "Maharajadhiraja", "Nizam", "Chhatrapati"], "a": 3, "d": 1, "topic": "Marathas"}
+{"cat": "india", "q": "Who was the Mughal emperor when Shivaji was crowned?", "o": ["Shah Jahan", "Bahadur Shah I", "Aurangzeb", "Jahangir"], "a": 2, "d": 1, "topic": "Marathas"}
+{"cat": "india", "q": "What was Shivaji's council of eight ministers called?", "o": ["Navaratna", "Panchayat", "Ashtapradhan", "Majlis"], "a": 2, "d": 2, "topic": "Marathas"}
+{"cat": "india", "q": "What title did Shivaji's prime minister hold?", "o": ["Wazir", "Diwan", "Peshwa", "Senapati"], "a": 2, "d": 1, "topic": "Marathas"}
+{"cat": "india", "q": "Chauth was what share of a region's revenue?", "o": ["One-tenth", "One-fourth", "One-half", "One-third"], "a": 1, "d": 2, "topic": "Marathas"}
+{"cat": "india", "q": "Sardeshmukhi was what extra share of revenue?", "o": ["One-fourth", "One-half", "One-sixth", "One-tenth"], "a": 3, "d": 2, "topic": "Marathas"}
+{"cat": "india", "q": "Who built the sea fort of Sindhudurg?", "o": ["Kanhoji Angre", "Baji Rao I", "Sambhaji", "Shivaji"], "a": 3, "d": 1, "topic": "Marathas"}
+{"cat": "india", "q": "Maratha guerrilla warfare was known as?", "o": ["Tulughma", "Dagh", "Chauth", "Ganimi kava"], "a": 3, "d": 2, "topic": "Marathas"}
+{"cat": "india", "q": "In which year did Shivaji die?", "o": ["1680", "1674", "1707", "1666"], "a": 0, "d": 2, "topic": "Marathas"}
+{"cat": "india", "q": "Who was Shivaji's son and successor?", "o": ["Rajaram", "Shahu", "Sambhaji", "Balaji Vishwanath"], "a": 2, "d": 1, "topic": "Marathas"}
+{"cat": "india", "q": "Rajaram held out against the Mughals at which fort?", "o": ["Raigad", "Jinji", "Golconda", "Daulatabad"], "a": 1, "d": 2, "topic": "Marathas"}
+{"cat": "india", "q": "Which Maratha queen led resistance after Rajaram's death?", "o": ["Jijabai", "Tarabai", "Ahilyabai", "Yesubai"], "a": 1, "d": 2, "topic": "Marathas"}
+{"cat": "india", "q": "Which Maratha king did the Mughals release in 1707?", "o": ["Sambhaji", "Shahu", "Rajaram", "Shivaji II"], "a": 1, "d": 2, "topic": "Marathas"}
+{"cat": "india", "q": "Who was the first of the hereditary Bhat Peshwas?", "o": ["Baji Rao I", "Balaji Baji Rao", "Balaji Vishwanath", "Madhav Rao I"], "a": 2, "d": 2, "topic": "Marathas"}
+{"cat": "india", "q": "What was the seat of the Peshwas?", "o": ["Satara", "Pune", "Raigad", "Kolhapur"], "a": 1, "d": 1, "topic": "Marathas"}
+{"cat": "india", "q": "The Shaniwar Wada was the palace of the?", "o": ["Holkars", "Peshwas", "Scindias", "Gaekwads"], "a": 1, "d": 2, "topic": "Marathas"}
+{"cat": "india", "q": "Bundela king Chhatrasal got help against the Mughals from?", "o": ["Shivaji", "Mahadji Scindia", "Baji Rao I", "Tarabai"], "a": 2, "d": 2, "topic": "Marathas"}
+{"cat": "india", "q": "In which year did Baji Rao I raid Delhi?", "o": ["1737", "1761", "1707", "1680"], "a": 0, "d": 3, "topic": "Marathas"}
+{"cat": "india", "q": "Which Maratha house ruled from Gwalior?", "o": ["Holkar", "Gaekwad", "Bhonsle", "Scindia"], "a": 3, "d": 2, "topic": "Marathas"}
+{"cat": "india", "q": "Which Maratha house ruled from Indore?", "o": ["Scindia", "Gaekwad", "Holkar", "Bhonsle"], "a": 2, "d": 2, "topic": "Marathas"}
+{"cat": "india", "q": "Which Maratha house ruled from Baroda?", "o": ["Gaekwad", "Holkar", "Scindia", "Bhonsle"], "a": 0, "d": 2, "topic": "Marathas"}
+{"cat": "india", "q": "Which Holkar queen is famed for her wise rule?", "o": ["Tarabai", "Ahilyabai", "Jijabai", "Lakshmibai"], "a": 1, "d": 1, "topic": "Marathas"}
+{"cat": "india", "q": "Ahilyabai Holkar ruled from which town?", "o": ["Indore", "Ujjain", "Mandu", "Maheshwar"], "a": 3, "d": 2, "topic": "Marathas"}
+{"cat": "india", "q": "Kanhoji Angre commanded the Maratha?", "o": ["Cavalry", "Artillery", "Navy", "Treasury"], "a": 2, "d": 2, "topic": "Marathas"}
+{"cat": "india", "q": "Durgadas Rathore defended which kingdom against Aurangzeb?", "o": ["Mewar", "Amber", "Bundelkhand", "Marwar"], "a": 3, "d": 2, "topic": "Rajputs"}
+{"cat": "india", "q": "Which Ahom general won the Battle of Saraighat in 1671?", "o": ["Sukaphaa", "Rudra Singha", "Lachit Borphukan", "Badan Chandra"], "a": 2, "d": 2, "topic": "Ahoms"}
+{"cat": "india", "q": "The Battle of Saraighat was fought on which river?", "o": ["Ganga", "Teesta", "Barak", "Brahmaputra"], "a": 3, "d": 2, "topic": "Ahoms"}
+{"cat": "india", "q": "Who led the Mughal army at Saraighat?", "o": ["Ram Singh I", "Mir Jumla", "Jai Singh I", "Shaista Khan"], "a": 0, "d": 3, "topic": "Ahoms"}
+{"cat": "india", "q": "The Ahom kingdom long resisted invasions by the?", "o": ["Marathas", "Cholas", "Mughals", "Portuguese"], "a": 2, "d": 1, "topic": "Ahoms"}
+{"cat": "india", "q": "For about how many years did the Ahom dynasty rule?", "o": ["200", "1000", "100", "600"], "a": 3, "d": 3, "topic": "Ahoms"}
+{"cat": "india", "q": "Which Jat ruler built the Lohagarh fort at Bharatpur?", "o": ["Churaman", "Badan Singh", "Jawahar Singh", "Suraj Mal"], "a": 3, "d": 2, "topic": "Jats"}
+{"cat": "india", "q": "Which city was Ahmad Shah Abdali's capital?", "o": ["Kandahar", "Herat", "Ghazni", "Balkh"], "a": 0, "d": 3, "topic": "Later Mughals"}
+{"cat": "india", "q": "Which Mughal emperor had Sambhaji executed in 1689?", "o": ["Aurangzeb", "Shah Jahan", "Bahadur Shah I", "Farrukhsiyar"], "a": 0, "d": 2, "topic": "Marathas"}
+{"cat": "india", "q": "Which Maratha house ruled from Nagpur?", "o": ["Holkar", "Bhonsle", "Scindia", "Gaekwad"], "a": 1, "d": 2, "topic": "Marathas"}
+{"cat": "india", "q": "In which year did Aurangzeb move to the Deccan for good?", "o": ["1658", "1707", "1681", "1666"], "a": 2, "d": 3, "topic": "Aurangzeb"}
+{"cat": "india", "q": "Who founded the Holkar house of Indore?", "o": ["Ranoji Scindia", "Pilaji Gaekwad", "Raghuji Bhonsle", "Malhar Rao Holkar"], "a": 3, "d": 2, "topic": "Marathas"}
+{"cat": "india", "q": "Who succeeded Bahadur Shah I as Mughal emperor?", "o": ["Jahandar Shah", "Farrukhsiyar", "Muhammad Shah", "Shah Alam II"], "a": 0, "d": 3, "topic": "Later Mughals"}
+{"cat": "india", "q": "Farrukhsiyar was deposed by the?", "o": ["Marathas", "Sayyid brothers", "British", "Afghans"], "a": 1, "d": 2, "topic": "Later Mughals"}
+{"cat": "india", "q": "What happened to the Mughal empire after Aurangzeb died?", "o": ["It expanded", "It moved to Kabul", "It declined", "It became a republic"], "a": 2, "d": 1, "topic": "Later Mughals"}
+{"cat": "india", "q": "Shivaji's capital Raigad is a?", "o": ["Sea fort", "Desert fort", "River island", "Hill fort"], "a": 3, "d": 1, "topic": "Marathas"}

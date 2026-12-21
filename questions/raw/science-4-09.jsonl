@@ -1,0 +1,100 @@
+{"cat": "science", "q": "How long does Earth take to spin once relative to the stars?", "o": ["23 h 56 min", "24 h 4 min", "23 h 30 min", "24 h 30 min"], "a": 0, "d": 3, "topic": "planets"}
+{"cat": "science", "q": "A hexagon-shaped storm sits at the north pole of which planet?", "o": ["Jupiter", "Neptune", "Uranus", "Saturn"], "a": 3, "d": 3, "topic": "planets"}
+{"cat": "science", "q": "The thick clouds of Venus are made mostly of?", "o": ["Water vapour", "Ammonia", "Sulphuric acid", "Methane"], "a": 2, "d": 3, "topic": "planets"}
+{"cat": "science", "q": "The atmosphere of Mars is made mostly of?", "o": ["Carbon dioxide", "Nitrogen", "Oxygen", "Methane"], "a": 0, "d": 2, "topic": "planets"}
+{"cat": "science", "q": "Jupiter is made mostly of which element?", "o": ["Helium", "Iron", "Carbon", "Hydrogen"], "a": 3, "d": 2, "topic": "planets"}
+{"cat": "science", "q": "Which planet has the strongest winds in the solar system?", "o": ["Jupiter", "Saturn", "Earth", "Neptune"], "a": 3, "d": 3, "topic": "planets"}
+{"cat": "science", "q": "Which is the only spacecraft to have visited Uranus and Neptune?", "o": ["Voyager 1", "Voyager 2", "Cassini", "New Horizons"], "a": 1, "d": 3, "topic": "planets"}
+{"cat": "science", "q": "Uranus's moons are mostly named after characters of?", "o": ["Homer", "Tolstoy", "Shakespeare", "Dickens"], "a": 2, "d": 3, "topic": "moons"}
+{"cat": "science", "q": "We always see the same face of the Moon because of?", "o": ["No rotation", "Earth's tilt", "Solar wind", "Tidal locking"], "a": 3, "d": 2, "topic": "moons"}
+{"cat": "science", "q": "The sky on the Moon looks black even by day because it has no?", "o": ["Atmosphere", "Sunlight", "Gravity", "Rocks"], "a": 0, "d": 2, "topic": "moons"}
+{"cat": "science", "q": "Comet Shoemaker–Levy 9 crashed into which planet in 1994?", "o": ["Jupiter", "Saturn", "Mars", "Neptune"], "a": 0, "d": 3, "topic": "comets"}
+{"cat": "science", "q": "Pluto lies in which region of the solar system?", "o": ["Kuiper belt", "Asteroid belt", "Oort cloud", "Rings of Uranus"], "a": 0, "d": 2, "topic": "dwarf planets"}
+{"cat": "science", "q": "The ISS goes round Earth about once every?", "o": ["24 hours", "12 hours", "90 minutes", "9 minutes"], "a": 2, "d": 2, "topic": "space science"}
+{"cat": "science", "q": "Who was the first India-born woman to go to space?", "o": ["Sunita Williams", "Sirisha Bandla", "Tessy Thomas", "Kalpana Chawla"], "a": 3, "d": 1, "topic": "space missions"}
+{"cat": "science", "q": "NASA's Cassini mission studied which planet?", "o": ["Saturn", "Jupiter", "Mars", "Venus"], "a": 0, "d": 2, "topic": "space missions"}
+{"cat": "science", "q": "NASA's Juno spacecraft was sent to study?", "o": ["Jupiter", "Saturn", "Mars", "Mercury"], "a": 0, "d": 2, "topic": "space missions"}
+{"cat": "science", "q": "Tiangong is the space station of which country?", "o": ["China", "Japan", "Russia", "India"], "a": 0, "d": 1, "topic": "space missions"}
+{"cat": "science", "q": "NavIC is India's own system for?", "o": ["Weather radar", "Space tourism", "Deep-sea mapping", "Satellite navigation"], "a": 3, "d": 2, "topic": "space missions"}
+{"cat": "science", "q": "AstroSat, launched in 2015, is India's first dedicated?", "o": ["Space observatory", "Moon lander", "Mars orbiter", "Navigation satellite"], "a": 0, "d": 2, "topic": "space missions"}
+{"cat": "science", "q": "ISRO's headquarters is in which city?", "o": ["New Delhi", "Chennai", "Hyderabad", "Bengaluru"], "a": 3, "d": 2, "topic": "space missions"}
+{"cat": "science", "q": "In which year did India's Mars Orbiter Mission reach Mars?", "o": ["2012", "2014", "2016", "2018"], "a": 1, "d": 2, "topic": "space missions"}
+{"cat": "science", "q": "What was the name of Yuri Gagarin's spacecraft?", "o": ["Soyuz 1", "Vostok 1", "Sputnik 2", "Mercury 7"], "a": 1, "d": 2, "topic": "space missions"}
+{"cat": "science", "q": "Which element was found in the Sun before it was found on Earth?", "o": ["Hydrogen", "Helium", "Neon", "Argon"], "a": 1, "d": 2, "topic": "stars"}
+{"cat": "science", "q": "The Sun is about how many times wider than Earth?", "o": ["10", "1,000", "109", "50"], "a": 2, "d": 2, "topic": "stars"}
+{"cat": "science", "q": "Sunspot activity rises and falls in a cycle of about?", "o": ["11 years", "3 years", "25 years", "76 years"], "a": 0, "d": 2, "topic": "stars"}
+{"cat": "science", "q": "Emerald is a green variety of which mineral?", "o": ["Corundum", "Quartz", "Beryl", "Topaz"], "a": 2, "d": 3, "topic": "minerals"}
+{"cat": "science", "q": "Amethyst is a purple variety of which mineral?", "o": ["Beryl", "Corundum", "Quartz", "Topaz"], "a": 2, "d": 3, "topic": "minerals"}
+{"cat": "science", "q": "Rock salt is the mineral called?", "o": ["Calcite", "Pyrite", "Gypsum", "Halite"], "a": 3, "d": 3, "topic": "minerals"}
+{"cat": "science", "q": "Peat is formed from partly decayed?", "o": ["Animal bones", "Volcanic ash", "Plant matter", "Sea shells"], "a": 2, "d": 2, "topic": "soil"}
+{"cat": "science", "q": "Washing of soil nutrients downwards by water is called?", "o": ["Erosion", "Weathering", "Silting", "Leaching"], "a": 3, "d": 3, "topic": "soil"}
+{"cat": "science", "q": "Chalk is a soft, white form of which rock?", "o": ["Sandstone", "Limestone", "Granite", "Shale"], "a": 1, "d": 3, "topic": "rocks"}
+{"cat": "science", "q": "Sandstone is made mostly of grains of which mineral?", "o": ["Mica", "Calcite", "Talc", "Quartz"], "a": 3, "d": 2, "topic": "rocks"}
+{"cat": "science", "q": "Mica is valued in electrical goods as a good?", "o": ["Conductor", "Magnet", "Insulator", "Fuel"], "a": 2, "d": 3, "topic": "minerals"}
+{"cat": "science", "q": "Which is the second most abundant element in Earth's crust?", "o": ["Silicon", "Aluminium", "Iron", "Calcium"], "a": 0, "d": 3, "topic": "minerals"}
+{"cat": "science", "q": "Which scale rates earthquakes by the damage they cause?", "o": ["Richter scale", "Mercalli scale", "Beaufort scale", "Mohs scale"], "a": 1, "d": 3, "topic": "earthquakes"}
+{"cat": "science", "q": "Mount St Helens erupted in 1980 in which country?", "o": ["Canada", "USA", "Mexico", "Chile"], "a": 1, "d": 2, "topic": "volcanoes"}
+{"cat": "science", "q": "Old Faithful, a famous geyser, is in which park?", "o": ["Yosemite", "Grand Canyon", "Banff", "Yellowstone"], "a": 3, "d": 3, "topic": "volcanoes"}
+{"cat": "science", "q": "Who mapped the ocean floor, revealing the Mid-Atlantic Ridge rift?", "o": ["Inge Lehmann", "Rachel Carson", "Jane Goodall", "Marie Tharp"], "a": 3, "d": 3, "topic": "plate tectonics"}
+{"cat": "science", "q": "The Indian plate is slowly moving in which direction?", "o": ["South", "East", "West", "North"], "a": 3, "d": 2, "topic": "plate tectonics"}
+{"cat": "science", "q": "The ancient sea between Laurasia and Gondwana was the?", "o": ["Tethys", "Panthalassa", "Iapetus", "Rheic"], "a": 0, "d": 3, "topic": "plate tectonics"}
+{"cat": "science", "q": "The scientific study of rocks is called?", "o": ["Pedology", "Palaeontology", "Seismology", "Petrology"], "a": 3, "d": 2, "topic": "geology"}
+{"cat": "science", "q": "Coal formed mainly from the remains of ancient?", "o": ["Plants", "Fish", "Dinosaurs", "Insects"], "a": 0, "d": 2, "topic": "geology"}
+{"cat": "science", "q": "Petroleum formed mainly from the remains of?", "o": ["Dinosaurs", "Tiny sea organisms", "Trees", "Volcanic ash"], "a": 1, "d": 2, "topic": "geology"}
+{"cat": "science", "q": "Amber is fossilised?", "o": ["Tree resin", "Seawater", "Bone", "Honey"], "a": 0, "d": 2, "topic": "geology"}
+{"cat": "science", "q": "Hailstones are made of?", "o": ["Sand", "Salt", "Ice", "Glass"], "a": 2, "d": 1, "topic": "weather"}
+{"cat": "science", "q": "Thunder is the sound caused by?", "o": ["Wind", "Rain", "Lightning", "Clouds bumping"], "a": 2, "d": 1, "topic": "weather"}
+{"cat": "science", "q": "A severe snowstorm with strong winds is a?", "o": ["Tornado", "Monsoon", "Heatwave", "Blizzard"], "a": 3, "d": 1, "topic": "weather"}
+{"cat": "science", "q": "Tiny water drops on grass on cool mornings are called?", "o": ["Frost", "Dew", "Mist", "Hail"], "a": 1, "d": 1, "topic": "weather"}
+{"cat": "science", "q": "The daily rise and fall of the sea level is called?", "o": ["Tides", "Waves", "Currents", "Tsunamis"], "a": 0, "d": 1, "topic": "oceans"}
+{"cat": "science", "q": "The layer of air around Earth is called the?", "o": ["Hydrosphere", "Lithosphere", "Atmosphere", "Biosphere"], "a": 2, "d": 1, "topic": "earth"}
+{"cat": "science", "q": "Who described the modern binary number system in 1703?", "o": ["Gottfried Leibniz", "Isaac Newton", "George Boole", "Blaise Pascal"], "a": 0, "d": 3, "topic": "number systems"}
+{"cat": "science", "q": "A standard single-layer DVD holds about?", "o": ["700 MB", "25 GB", "1.44 MB", "4.7 GB"], "a": 3, "d": 3, "topic": "units"}
+{"cat": "science", "q": "A standard CD holds about?", "o": ["4.7 GB", "700 MB", "25 GB", "1.44 MB"], "a": 1, "d": 2, "topic": "units"}
+{"cat": "science", "q": "A 3.5-inch floppy disk usually holds?", "o": ["700 MB", "4.7 GB", "1.44 MB", "100 MB"], "a": 2, "d": 3, "topic": "units"}
+{"cat": "science", "q": "The shortcut Ctrl+V is commonly used to?", "o": ["Copy", "Cut", "Paste", "Undo"], "a": 2, "d": 1, "topic": "terms"}
+{"cat": "science", "q": "Which key deletes the character to the left of the cursor?", "o": ["Delete", "Escape", "Backspace", "Tab"], "a": 2, "d": 1, "topic": "terms"}
+{"cat": "science", "q": "The Caps Lock key makes letters?", "o": ["Bold", "Capital", "Italic", "Underlined"], "a": 1, "d": 1, "topic": "terms"}
+{"cat": "science", "q": "The word 'blog' is short for?", "o": ["Big log", "Weblog", "Bulletin log", "Block log"], "a": 1, "d": 2, "topic": "terms"}
+{"cat": "science", "q": "The word 'bit' is short for?", "o": ["Basic item", "Byte increment", "Binary integer", "Binary digit"], "a": 3, "d": 2, "topic": "terms"}
+{"cat": "science", "q": "The '.org' domain was originally meant for?", "o": ["Operators", "Organisations", "Online shops", "Orchestras"], "a": 1, "d": 2, "topic": "internet"}
+{"cat": "science", "q": "Bluetooth is designed mainly for?", "o": ["Satellite links", "Short-range wireless", "Undersea cables", "Long-distance radio"], "a": 1, "d": 2, "topic": "internet"}
+{"cat": "science", "q": "What is the hexadecimal digit 'F' in decimal?", "o": ["16", "15", "14", "10"], "a": 1, "d": 2, "topic": "number systems"}
+{"cat": "science", "q": "What is the largest digit in the octal system?", "o": ["7", "8", "9", "6"], "a": 0, "d": 2, "topic": "number systems"}
+{"cat": "science", "q": "Who founded Amazon in 1994?", "o": ["Elon Musk", "Larry Page", "Bill Gates", "Jeff Bezos"], "a": 3, "d": 1, "topic": "history"}
+{"cat": "science", "q": "A spreadsheet organises data into?", "o": ["Rows and columns", "Slides", "Paragraphs", "Folders"], "a": 0, "d": 1, "topic": "terms"}
+{"cat": "science", "q": "In a spreadsheet, the box where a row meets a column is a?", "o": ["Tab", "Block", "Frame", "Cell"], "a": 3, "d": 2, "topic": "terms"}
+{"cat": "science", "q": "What does GUI stand for?", "o": ["General User Input", "Graphic Unit Interface", "Global User Index", "Graphical User Interface"], "a": 3, "d": 2, "topic": "terms"}
+{"cat": "science", "q": "What does CAD stand for?", "o": ["Computer Audio Device", "Computer-Aided Design", "Central Access Data", "Coded Art Drawing"], "a": 1, "d": 2, "topic": "terms"}
+{"cat": "science", "q": "A screen's refresh rate is measured in?", "o": ["Pixels", "Hertz", "Bytes", "dpi"], "a": 1, "d": 3, "topic": "terms"}
+{"cat": "science", "q": "Which part of the CPU directs the flow of instructions?", "o": ["ALU", "Control unit", "Cache", "Register"], "a": 1, "d": 3, "topic": "terms"}
+{"cat": "science", "q": "In computing, what does 'I/O' stand for?", "o": ["Input/Output", "Inside/Outside", "Internet/Offline", "Index/Order"], "a": 0, "d": 2, "topic": "terms"}
+{"cat": "science", "q": "In 'HD video', what does 'HD' stand for?", "o": ["Hard drive", "High definition", "High density", "Home display"], "a": 1, "d": 1, "topic": "terms"}
+{"cat": "science", "q": "The word 'app' is short for?", "o": ["Appliance", "Approval", "Application", "Apparatus"], "a": 2, "d": 1, "topic": "terms"}
+{"cat": "science", "q": "In 'CD-ROM', what does 'CD' stand for?", "o": ["Computer Disc", "Central Disk", "Compact Disc", "Coded Data"], "a": 2, "d": 1, "topic": "terms"}
+{"cat": "science", "q": "In an email address, the part after '@' is the?", "o": ["Password", "Domain name", "Subject", "Port number"], "a": 1, "d": 2, "topic": "internet"}
+{"cat": "science", "q": "Hot water from factories harms fish mainly by lowering?", "o": ["Dissolved oxygen", "Salt content", "Water depth", "Sunlight"], "a": 0, "d": 3, "topic": "pollution"}
+{"cat": "science", "q": "India's Air Quality Index runs on a scale of?", "o": ["0 to 100", "0 to 500", "0 to 10", "0 to 1000"], "a": 1, "d": 3, "topic": "pollution"}
+{"cat": "science", "q": "Using microbes to clean up pollution is called?", "o": ["Biomagnification", "Bioremediation", "Eutrophication", "Bioaccumulation"], "a": 1, "d": 3, "topic": "pollution"}
+{"cat": "science", "q": "Black lung disease is caused by breathing?", "o": ["Cotton dust", "Coal dust", "Flour dust", "Pollen"], "a": 1, "d": 2, "topic": "pollution"}
+{"cat": "science", "q": "In India, which bin colour is used for wet waste?", "o": ["Blue", "Red", "Green", "Black"], "a": 2, "d": 2, "topic": "waste"}
+{"cat": "science", "q": "Burning waste at very high temperature is called?", "o": ["Composting", "Landfilling", "Recycling", "Incineration"], "a": 3, "d": 2, "topic": "waste"}
+{"cat": "science", "q": "A site where waste is buried under layers of soil is a?", "o": ["Incinerator", "Recycling plant", "Landfill", "Sewage plant"], "a": 2, "d": 1, "topic": "waste"}
+{"cat": "science", "q": "Sewage treatment plants mainly clean?", "o": ["Air", "Soil", "Waste water", "Plastic"], "a": 2, "d": 1, "topic": "waste"}
+{"cat": "science", "q": "Which renewable energy uses the rise and fall of the sea?", "o": ["Geothermal energy", "Solar energy", "Tidal energy", "Biomass energy"], "a": 2, "d": 1, "topic": "energy"}
+{"cat": "science", "q": "Biogas forms when organic waste breaks down without?", "o": ["Water", "Oxygen", "Light", "Heat"], "a": 1, "d": 2, "topic": "energy"}
+{"cat": "science", "q": "Wind energy is turned into electricity using?", "o": ["Solar panels", "Boilers", "Batteries", "Wind turbines"], "a": 3, "d": 1, "topic": "energy"}
+{"cat": "science", "q": "Which energy source does not come from the Sun, even indirectly?", "o": ["Wind", "Coal", "Geothermal", "Hydro"], "a": 2, "d": 3, "topic": "energy"}
+{"cat": "science", "q": "Solar water heaters are usually painted which colour?", "o": ["White", "Silver", "Blue", "Black"], "a": 3, "d": 2, "topic": "energy"}
+{"cat": "science", "q": "The energy stored in coal and oil originally came from?", "o": ["The Sun", "Earth's core", "The Moon", "Volcanoes"], "a": 0, "d": 2, "topic": "energy"}
+{"cat": "science", "q": "Which bulb uses the least electricity for the same light?", "o": ["Incandescent", "Halogen", "LED", "CFL"], "a": 2, "d": 1, "topic": "energy"}
+{"cat": "science", "q": "In India, BEE star labels on appliances show their?", "o": ["Price", "Warranty", "Weight", "Energy efficiency"], "a": 3, "d": 2, "topic": "energy"}
+{"cat": "science", "q": "Ethanol blended with petrol in India is mainly made from?", "o": ["Coal", "Crude oil", "Sugarcane", "Rubber"], "a": 2, "d": 2, "topic": "energy"}
+{"cat": "science", "q": "The International Day of Forests is observed on?", "o": ["21 March", "22 March", "5 June", "22 April"], "a": 0, "d": 3, "topic": "days"}
+{"cat": "science", "q": "International Tiger Day is observed on?", "o": ["3 March", "29 July", "5 June", "22 May"], "a": 1, "d": 3, "topic": "days"}
+{"cat": "science", "q": "World Oceans Day is observed on?", "o": ["5 June", "22 March", "16 September", "8 June"], "a": 3, "d": 3, "topic": "days"}
+{"cat": "science", "q": "Earth Hour asks people to switch off lights for?", "o": ["One hour", "One day", "One minute", "One week"], "a": 0, "d": 1, "topic": "days"}
+{"cat": "science", "q": "The yearly UN climate change conference is called?", "o": ["IPCC", "G20", "COP", "UNGA"], "a": 2, "d": 2, "topic": "treaties"}
+{"cat": "science", "q": "The Basel Convention controls the movement of?", "o": ["Hazardous waste", "Endangered animals", "Greenhouse gases", "Ozone chemicals"], "a": 0, "d": 3, "topic": "treaties"}
+{"cat": "science", "q": "Dian Fossey is famous for studying which animals?", "o": ["Chimpanzees", "Orangutans", "Gorillas", "Lions"], "a": 2, "d": 3, "topic": "conservation"}
+{"cat": "science", "q": "Which bulb contains mercury and needs careful disposal?", "o": ["CFL", "LED", "Incandescent", "Halogen"], "a": 0, "d": 2, "topic": "pollution"}

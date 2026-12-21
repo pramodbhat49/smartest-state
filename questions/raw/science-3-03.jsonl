@@ -1,0 +1,100 @@
+{"cat": "science", "q": "Which gas do plants take in for photosynthesis?", "o": ["Oxygen", "Carbon dioxide", "Nitrogen", "Hydrogen"], "a": 1, "d": 1, "topic": "plants"}
+{"cat": "science", "q": "Which gas do plants give out during photosynthesis?", "o": ["Carbon dioxide", "Nitrogen", "Oxygen", "Methane"], "a": 2, "d": 1, "topic": "plants"}
+{"cat": "science", "q": "Which green pigment absorbs light for photosynthesis?", "o": ["Chlorophyll", "Carotene", "Melanin", "Haemoglobin"], "a": 0, "d": 1, "topic": "plants"}
+{"cat": "science", "q": "Photosynthesis mainly takes place in which part of a plant?", "o": ["Roots", "Flowers", "Seeds", "Leaves"], "a": 3, "d": 1, "topic": "plants"}
+{"cat": "science", "q": "The oxygen released in photosynthesis comes from?", "o": ["Carbon dioxide", "Water", "Glucose", "Chlorophyll"], "a": 1, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Which metal is at the centre of a chlorophyll molecule?", "o": ["Iron", "Calcium", "Magnesium", "Zinc"], "a": 2, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Plants store food mainly in the form of?", "o": ["Glycogen", "Protein", "Fat", "Starch"], "a": 3, "d": 1, "topic": "plants"}
+{"cat": "science", "q": "Which chemical is used to test a leaf for starch?", "o": ["Iodine", "Ammonia", "Lime water", "Alcohol"], "a": 0, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Tiny pores on leaves for gas exchange are called?", "o": ["Lenticels", "Stomata", "Xylem", "Root hairs"], "a": 1, "d": 1, "topic": "plants"}
+{"cat": "science", "q": "Which cells open and close the stomata?", "o": ["Root hairs", "Companion cells", "Guard cells", "Sieve cells"], "a": 2, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Loss of water vapour from leaves is called?", "o": ["Respiration", "Guttation", "Photosynthesis", "Transpiration"], "a": 3, "d": 1, "topic": "plants"}
+{"cat": "science", "q": "Which tissue carries water from roots to leaves?", "o": ["Xylem", "Phloem", "Cortex", "Epidermis"], "a": 0, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Which tissue carries food from leaves to other parts?", "o": ["Xylem", "Pith", "Cambium", "Phloem"], "a": 3, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Loss of water as droplets from leaf edges is called?", "o": ["Guttation", "Transpiration", "Bleeding", "Wilting"], "a": 0, "d": 3, "topic": "plants"}
+{"cat": "science", "q": "Growth of a plant towards light is called?", "o": ["Geotropism", "Phototropism", "Hydrotropism", "Thigmotropism"], "a": 1, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Roots growing downward in response to gravity show?", "o": ["Phototropism", "Chemotropism", "Geotropism", "Thigmotropism"], "a": 2, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "A tendril coiling around a support shows?", "o": ["Phototropism", "Hydrotropism", "Geotropism", "Thigmotropism"], "a": 3, "d": 3, "topic": "plants"}
+{"cat": "science", "q": "Which plant hormone makes stems bend toward light?", "o": ["Ethylene", "Abscisic acid", "Auxin", "Cytokinin"], "a": 2, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Which gaseous plant hormone helps fruits ripen?", "o": ["Auxin", "Ethylene", "Gibberellin", "Cytokinin"], "a": 1, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Which plant hormone closes stomata during water stress?", "o": ["Abscisic acid", "Auxin", "Gibberellin", "Cytokinin"], "a": 0, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Which plant hormone mainly promotes cell division?", "o": ["Ethylene", "Abscisic acid", "Cytokinin", "Florigen"], "a": 2, "d": 3, "topic": "plants"}
+{"cat": "science", "q": "Which plant hormone causes bolting, a sudden stem growth?", "o": ["Ethylene", "Gibberellin", "Abscisic acid", "Cytokinin"], "a": 1, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Which part of a plant absorbs water from the soil?", "o": ["Roots", "Leaves", "Flowers", "Stem"], "a": 0, "d": 1, "topic": "plants"}
+{"cat": "science", "q": "What is the male reproductive part of a flower called?", "o": ["Pistil", "Sepal", "Petal", "Stamen"], "a": 3, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "What is the female reproductive part of a flower called?", "o": ["Stamen", "Sepal", "Anther", "Pistil"], "a": 3, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Pollen grains are produced in which part of a flower?", "o": ["Anther", "Stigma", "Ovary", "Style"], "a": 0, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Which part of the pistil receives pollen?", "o": ["Style", "Ovary", "Stigma", "Anther"], "a": 2, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "After fertilisation, the ovary of a flower becomes the?", "o": ["Seed", "Fruit", "Flower", "Leaf"], "a": 1, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "After fertilisation, the ovule becomes the?", "o": ["Seed", "Fruit", "Petal", "Root"], "a": 0, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Transfer of pollen from anther to stigma is called?", "o": ["Fertilisation", "Pollination", "Germination", "Dispersal"], "a": 1, "d": 1, "topic": "plants"}
+{"cat": "science", "q": "Sprouting of a seed into a seedling is called?", "o": ["Pollination", "Transpiration", "Dormancy", "Germination"], "a": 3, "d": 1, "topic": "plants"}
+{"cat": "science", "q": "Pollination by wind is called?", "o": ["Entomophily", "Hydrophily", "Anemophily", "Zoophily"], "a": 2, "d": 3, "topic": "plants"}
+{"cat": "science", "q": "Triple fusion in flowering plants forms the?", "o": ["Embryo", "Seed coat", "Cotyledon", "Endosperm"], "a": 3, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Double fertilisation is a feature of which plants?", "o": ["Ferns", "Mosses", "Angiosperms", "Conifers"], "a": 2, "d": 3, "topic": "plants"}
+{"cat": "science", "q": "Plants whose seeds are enclosed in fruits are called?", "o": ["Gymnosperms", "Angiosperms", "Pteridophytes", "Bryophytes"], "a": 1, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Ferns belong to which plant group?", "o": ["Pteridophytes", "Bryophytes", "Gymnosperms", "Angiosperms"], "a": 0, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Which group is called the amphibians of the plant kingdom?", "o": ["Pteridophytes", "Algae", "Bryophytes", "Gymnosperms"], "a": 2, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "A seed with only one cotyledon belongs to a?", "o": ["Dicot", "Gymnosperm", "Fern", "Monocot"], "a": 3, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Which of these plants is a monocot?", "o": ["Maize", "Pea", "Mango", "Bean"], "a": 0, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Dicot leaves usually have which type of venation?", "o": ["Parallel", "Reticulate", "Radial", "Spiral"], "a": 1, "d": 3, "topic": "plants"}
+{"cat": "science", "q": "Which type of root does a carrot have?", "o": ["Fibrous root", "Prop root", "Aerial root", "Taproot"], "a": 3, "d": 1, "topic": "plants"}
+{"cat": "science", "q": "Wheat and grasses have which type of root system?", "o": ["Fibrous", "Taproot", "Prop roots", "Stilt roots"], "a": 0, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "A potato is a modified?", "o": ["Root", "Stem", "Leaf", "Fruit"], "a": 1, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "A sweet potato is a modified?", "o": ["Stem", "Leaf", "Root", "Bud"], "a": 2, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "An onion bulb is mainly made of fleshy?", "o": ["Leaves", "Roots", "Stems", "Flowers"], "a": 0, "d": 3, "topic": "plants"}
+{"cat": "science", "q": "Ginger is which type of underground stem?", "o": ["Tuber", "Bulb", "Rhizome", "Corm"], "a": 2, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Prop roots hanging from branches are seen in which tree?", "o": ["Mango", "Banyan", "Neem", "Coconut"], "a": 1, "d": 1, "topic": "plants"}
+{"cat": "science", "q": "Breathing roots called pneumatophores are found in?", "o": ["Cactus", "Banyan", "Wheat", "Mangroves"], "a": 3, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "In a cactus, the leaves are modified into?", "o": ["Spines", "Tendrils", "Scales", "Bulbs"], "a": 0, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Pea plants climb using which structures?", "o": ["Thorns", "Prop roots", "Spines", "Tendrils"], "a": 3, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Which plant traps insects in a jug-shaped leaf?", "o": ["Venus flytrap", "Pitcher plant", "Sundew", "Bladderwort"], "a": 1, "d": 1, "topic": "plants"}
+{"cat": "science", "q": "Insect-eating plants trap insects mainly to get?", "o": ["Water", "Oxygen", "Nitrogen", "Sunlight"], "a": 2, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Cuscuta (amarbel) is an example of a?", "o": ["Insectivorous plant", "Epiphyte", "Parasitic plant", "Saprophyte"], "a": 2, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Orchids that grow on tree branches are called?", "o": ["Parasites", "Saprophytes", "Hydrophytes", "Epiphytes"], "a": 3, "d": 3, "topic": "plants"}
+{"cat": "science", "q": "Plants adapted to dry desert conditions are called?", "o": ["Xerophytes", "Hydrophytes", "Mesophytes", "Halophytes"], "a": 0, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "The age of a tree can be found by counting its?", "o": ["Leaves", "Annual rings", "Branches", "Roots"], "a": 1, "d": 1, "topic": "plants"}
+{"cat": "science", "q": "Dating past events using tree rings is called?", "o": ["Palynology", "Phenology", "Carbon dating", "Dendrochronology"], "a": 3, "d": 3, "topic": "plants"}
+{"cat": "science", "q": "Which tissue makes a tree trunk grow thicker?", "o": ["Pith", "Cambium", "Cortex", "Epidermis"], "a": 1, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Growth tissue at the tips of roots and shoots is the?", "o": ["Cambium", "Cortex", "Apical meristem", "Epidermis"], "a": 2, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Which part of a seed's embryo grows into the root?", "o": ["Radicle", "Plumule", "Cotyledon", "Seed coat"], "a": 0, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "The seed leaves that store food are called?", "o": ["Stipules", "Bracts", "Sepals", "Cotyledons"], "a": 3, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "The green leaf-like parts that protect a flower bud are?", "o": ["Sepals", "Petals", "Stamens", "Bracts"], "a": 0, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Which part of a flower attracts insects with its colour?", "o": ["Sepals", "Petals", "Anther", "Ovary"], "a": 1, "d": 1, "topic": "plants"}
+{"cat": "science", "q": "The ripened ovary wall of a fruit is called the?", "o": ["Endosperm", "Testa", "Pericarp", "Embryo"], "a": 2, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Which part of a mango do we eat?", "o": ["Endocarp", "Mesocarp", "Epicarp", "Seed"], "a": 1, "d": 3, "topic": "plants"}
+{"cat": "science", "q": "The white flesh and water of a coconut are its?", "o": ["Mesocarp", "Pericarp", "Cotyledon", "Endosperm"], "a": 3, "d": 3, "topic": "plants"}
+{"cat": "science", "q": "Saffron comes from which part of the crocus flower?", "o": ["Stigma", "Petal", "Anther", "Ovary"], "a": 0, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Cloves are the dried?", "o": ["Seeds", "Fruits", "Flower buds", "Bark"], "a": 2, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Cinnamon comes from which part of the tree?", "o": ["Root", "Bark", "Seed", "Leaf"], "a": 1, "d": 1, "topic": "plants"}
+{"cat": "science", "q": "Jute fibre is obtained from which part of the plant?", "o": ["Seed", "Leaf", "Fruit", "Stem"], "a": 3, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Cotton fibre grows from which part of the cotton plant?", "o": ["Seed", "Stem", "Leaf", "Root"], "a": 0, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "The milky sap tapped from rubber trees is called?", "o": ["Resin", "Lac", "Latex", "Gum"], "a": 2, "d": 1, "topic": "plants"}
+{"cat": "science", "q": "Photosynthesis converts light energy into?", "o": ["Heat energy", "Electrical energy", "Sound energy", "Chemical energy"], "a": 3, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "The light reactions of photosynthesis occur in the?", "o": ["Stroma", "Thylakoids", "Cytoplasm", "Mitochondria"], "a": 1, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "The Calvin cycle of photosynthesis occurs in the?", "o": ["Thylakoids", "Stroma", "Nucleus", "Cytoplasm"], "a": 1, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Which enzyme fixes carbon dioxide in the Calvin cycle?", "o": ["Amylase", "Pepsin", "RuBisCO", "Catalase"], "a": 2, "d": 3, "topic": "plants"}
+{"cat": "science", "q": "Maize and sugarcane use which photosynthesis pathway?", "o": ["C3", "CAM", "C2", "C4"], "a": 3, "d": 3, "topic": "plants"}
+{"cat": "science", "q": "Pineapple and cacti use which photosynthesis pathway?", "o": ["CAM", "C3", "C4", "C2"], "a": 0, "d": 3, "topic": "plants"}
+{"cat": "science", "q": "Leaves look green because they mostly reflect?", "o": ["Green light", "Red light", "Blue light", "Violet light"], "a": 0, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Who showed in 1772 that plants restore air for a candle?", "o": ["Jan Ingenhousz", "Jean Senebier", "Joseph Priestley", "Antoine Lavoisier"], "a": 2, "d": 3, "topic": "plants"}
+{"cat": "science", "q": "Who showed that plants need sunlight to purify air?", "o": ["Joseph Priestley", "Julius von Sachs", "Melvin Calvin", "Jan Ingenhousz"], "a": 3, "d": 3, "topic": "plants"}
+{"cat": "science", "q": "Who traced the path of carbon in photosynthesis?", "o": ["Hans Krebs", "Melvin Calvin", "Jan Ingenhousz", "Robert Hill"], "a": 1, "d": 3, "topic": "plants"}
+{"cat": "science", "q": "Which Indian scientist invented the crescograph?", "o": ["C. V. Raman", "J. C. Bose", "Birbal Sahni", "P. C. Ray"], "a": 1, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Birbal Sahni is famous for his work in?", "o": ["Genetics", "Microbiology", "Palaeobotany", "Zoology"], "a": 2, "d": 3, "topic": "plants"}
+{"cat": "science", "q": "The scientific study of plants is called?", "o": ["Zoology", "Ecology", "Mycology", "Botany"], "a": 3, "d": 1, "topic": "plants"}
+{"cat": "science", "q": "Who is called the father of botany?", "o": ["Theophrastus", "Aristotle", "Linnaeus", "Hippocrates"], "a": 0, "d": 3, "topic": "plants"}
+{"cat": "science", "q": "Organisms that make their own food are called?", "o": ["Heterotrophs", "Autotrophs", "Saprophytes", "Parasites"], "a": 1, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Pine trees bear their seeds in?", "o": ["Cones", "Fruits", "Pods", "Capsules"], "a": 0, "d": 1, "topic": "plants"}
+{"cat": "science", "q": "Which plant has the largest single flower?", "o": ["Lotus", "Sunflower", "Magnolia", "Rafflesia"], "a": 3, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Which plant has the largest seed in the world?", "o": ["Coconut", "Avocado", "Coco de mer", "Mango"], "a": 2, "d": 3, "topic": "plants"}
+{"cat": "science", "q": "The stalk that joins a leaf to the stem is the?", "o": ["Lamina", "Node", "Pedicel", "Petiole"], "a": 3, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "The point on a stem where a leaf arises is called a?", "o": ["Internode", "Bud", "Node", "Axil"], "a": 2, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Yellowing of leaves due to lack of chlorophyll is?", "o": ["Chlorosis", "Necrosis", "Wilting", "Etiolation"], "a": 0, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Pale, spindly seedlings grown in darkness show?", "o": ["Chlorosis", "Etiolation", "Plasmolysis", "Vernalisation"], "a": 1, "d": 3, "topic": "plants"}
+{"cat": "science", "q": "Cold treatment that brings on flowering is called?", "o": ["Vernalisation", "Photoperiodism", "Stratification", "Etiolation"], "a": 0, "d": 3, "topic": "plants"}
+{"cat": "science", "q": "A plant's response to day length is called?", "o": ["Phototropism", "Photolysis", "Vernalisation", "Photoperiodism"], "a": 3, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Splitting of water by light in photosynthesis is called?", "o": ["Hydrolysis", "Electrolysis", "Photolysis", "Glycolysis"], "a": 2, "d": 3, "topic": "plants"}
+{"cat": "science", "q": "Wood is mainly made up of which tissue?", "o": ["Phloem", "Xylem", "Cortex", "Epidermis"], "a": 1, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Bottle cork comes from which part of the cork oak?", "o": ["Wood", "Root", "Seed", "Bark"], "a": 3, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Coconuts are mainly dispersed by?", "o": ["Water", "Wind", "Birds", "Explosion"], "a": 0, "d": 2, "topic": "plants"}

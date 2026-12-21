@@ -1,0 +1,100 @@
+{"cat": "sports", "q": "Which chess piece is shaped like a horse's head?", "o": ["Bishop", "Rook", "Knight", "Pawn"], "a": 2, "d": 1, "topic": "chess"}
+{"cat": "sports", "q": "Which chess piece looks like a castle tower?", "o": ["Knight", "Rook", "Bishop", "King"], "a": 1, "d": 1, "topic": "chess"}
+{"cat": "sports", "q": "Which chess piece usually has a cross on top of its crown?", "o": ["King", "Queen", "Bishop", "Rook"], "a": 0, "d": 1, "topic": "chess"}
+{"cat": "sports", "q": "Which chess piece has a slit cut into its rounded top?", "o": ["Pawn", "Queen", "Knight", "Bishop"], "a": 3, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "How many different first moves can White make in chess?", "o": ["16", "18", "20", "24"], "a": 2, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "How many positions are possible after one move by each side?", "o": ["200", "400", "64", "1000"], "a": 1, "d": 3, "topic": "chess"}
+{"cat": "sports", "q": "In which year did Deep Blue first beat Kasparov in a single game?", "o": ["1996", "1989", "1997", "2000"], "a": 0, "d": 3, "topic": "chess"}
+{"cat": "sports", "q": "Who was the first player to reach a 2800 chess rating?", "o": ["Anatoly Karpov", "Bobby Fischer", "Magnus Carlsen", "Garry Kasparov"], "a": 3, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "In chess notation, what does \"=Q\" after a pawn move mean?", "o": ["Queen captured", "Queen in danger", "Promoted to queen", "Queen exchange"], "a": 2, "d": 1, "topic": "chess"}
+{"cat": "sports", "q": "Which codebreaker wrote the early chess program \"Turochamp\"?", "o": ["Charles Babbage", "Alan Turing", "John von Neumann", "Claude Shannon"], "a": 1, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "Which opening begins 1.e4 e5 2.Nc3?", "o": ["Vienna Game", "Scotch Game", "Italian Game", "King's Gambit"], "a": 0, "d": 3, "topic": "chess openings"}
+{"cat": "sports", "q": "Which opening begins with 1.f4?", "o": ["Dutch Opening", "English Opening", "Larsen's Opening", "Bird's Opening"], "a": 3, "d": 3, "topic": "chess openings"}
+{"cat": "sports", "q": "Which jersey number did Michael Jordan make famous?", "o": ["32", "33", "23", "8"], "a": 2, "d": 1, "topic": "basketball"}
+{"cat": "sports", "q": "Basketball star Yao Ming comes from which country?", "o": ["Japan", "China", "South Korea", "Taiwan"], "a": 1, "d": 1, "topic": "basketball"}
+{"cat": "sports", "q": "NBA great Dirk Nowitzki comes from which country?", "o": ["Germany", "Serbia", "Lithuania", "Spain"], "a": 0, "d": 2, "topic": "basketball"}
+{"cat": "sports", "q": "Which NBA star is nicknamed the \"Greek Freak\"?", "o": ["Nikola Jokic", "Luka Doncic", "Kostas Papanikolaou", "Giannis Antetokounmpo"], "a": 3, "d": 2, "topic": "basketball"}
+{"cat": "sports", "q": "Which NBA great's real first name is Earvin?", "o": ["Larry Bird", "Isiah Thomas", "Magic Johnson", "Kevin Garnett"], "a": 2, "d": 2, "topic": "basketball"}
+{"cat": "sports", "q": "Larry Bird spent his whole NBA career with which team?", "o": ["LA Lakers", "Boston Celtics", "Indiana Pacers", "Chicago Bulls"], "a": 1, "d": 2, "topic": "basketball"}
+{"cat": "sports", "q": "Kobe Bryant played his entire NBA career for which team?", "o": ["LA Lakers", "Boston Celtics", "Chicago Bulls", "Miami Heat"], "a": 0, "d": 1, "topic": "basketball"}
+{"cat": "sports", "q": "Kareem Abdul-Jabbar was earlier known by which name?", "o": ["Cassius Clay", "Lloyd Free", "Chris Jackson", "Lew Alcindor"], "a": 3, "d": 2, "topic": "basketball"}
+{"cat": "sports", "q": "Blocking an opponent away from a rebound with your body is a what?", "o": ["Pick", "Post up", "Box out", "Press"], "a": 2, "d": 1, "topic": "basketball"}
+{"cat": "sports", "q": "Switching the dribble quickly from hand to hand is a what?", "o": ["Hook", "Crossover", "Alley-oop", "Pivot"], "a": 1, "d": 1, "topic": "basketball"}
+{"cat": "sports", "q": "A two-step move switching direction on the way to the hoop is a?", "o": ["Euro step", "Moonwalk", "Spin cycle", "Side shuffle"], "a": 0, "d": 2, "topic": "basketball"}
+{"cat": "sports", "q": "A jump shot taken while leaning back from a defender is a what?", "o": ["Layup", "Floater", "Dunk", "Fadeaway"], "a": 3, "d": 2, "topic": "basketball"}
+{"cat": "sports", "q": "Pressure defence applied across the whole court is called a what?", "o": ["Zone defence", "Box-and-one", "Full-court press", "Man-marking"], "a": 2, "d": 1, "topic": "basketball"}
+{"cat": "sports", "q": "In which year was the WNBA founded?", "o": ["1946", "1996", "1976", "2004"], "a": 1, "d": 3, "topic": "basketball"}
+{"cat": "sports", "q": "In which season did the NBA introduce the three-point line?", "o": ["1979-80", "1967-68", "1985-86", "1961-62"], "a": 0, "d": 3, "topic": "basketball"}
+{"cat": "sports", "q": "At most how many players can a FIBA team list for a game?", "o": ["10", "14", "15", "12"], "a": 3, "d": 2, "topic": "basketball"}
+{"cat": "sports", "q": "Who won Olympic gold in both indoor and beach volleyball?", "o": ["Giba", "Lang Ping", "Karch Kiraly", "Sinjin Smith"], "a": 2, "d": 3, "topic": "volleyball"}
+{"cat": "sports", "q": "Which country won women's volleyball gold at 2008 and 2012?", "o": ["USA", "Brazil", "China", "Russia"], "a": 1, "d": 2, "topic": "volleyball"}
+{"cat": "sports", "q": "Which country won men's volleyball gold at the Tokyo 2020 Olympics?", "o": ["France", "Brazil", "Russia", "Poland"], "a": 0, "d": 3, "topic": "volleyball"}
+{"cat": "sports", "q": "Spike, dig and set are terms in which sport?", "o": ["Basketball", "Tennis", "Badminton", "Volleyball"], "a": 3, "d": 1, "topic": "sports terms"}
+{"cat": "sports", "q": "Birdie, eagle and bogey are scores in which sport?", "o": ["Badminton", "Cricket", "Golf", "Tennis"], "a": 2, "d": 1, "topic": "sports terms"}
+{"cat": "sports", "q": "Scrum, lineout and try are terms in which sport?", "o": ["Football", "Rugby", "Hockey", "Basketball"], "a": 1, "d": 1, "topic": "sports terms"}
+{"cat": "sports", "q": "Home run, strike and inning are terms in which sport?", "o": ["Baseball", "Cricket", "Golf", "Basketball"], "a": 0, "d": 1, "topic": "sports terms"}
+{"cat": "sports", "q": "Raid, lobby and bonus line are terms in which sport?", "o": ["Kho-kho", "Volleyball", "Wrestling", "Kabaddi"], "a": 3, "d": 1, "topic": "sports terms"}
+{"cat": "sports", "q": "Pole position and pit stop are terms in which sport?", "o": ["Cycling", "Rowing", "Formula 1", "Golf"], "a": 2, "d": 1, "topic": "sports terms"}
+{"cat": "sports", "q": "Rebound, dribble and slam dunk are terms in which sport?", "o": ["Volleyball", "Basketball", "Handball", "Netball"], "a": 1, "d": 1, "topic": "sports terms"}
+{"cat": "sports", "q": "Castling, check and stalemate are terms in which game?", "o": ["Chess", "Carrom", "Ludo", "Snooker"], "a": 0, "d": 1, "topic": "sports terms"}
+{"cat": "sports", "q": "In which sport does the catcher wear a large padded mitt?", "o": ["Cricket", "Rugby", "Lacrosse", "Baseball"], "a": 3, "d": 1, "topic": "baseball"}
+{"cat": "sports", "q": "Who founded the Ferrari team?", "o": ["Ferruccio Lamborghini", "Bruce McLaren", "Enzo Ferrari", "Frank Williams"], "a": 2, "d": 1, "topic": "formula 1"}
+{"cat": "sports", "q": "Ferrari's F1 team is based in which Italian town?", "o": ["Monza", "Maranello", "Imola", "Turin"], "a": 1, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "The McLaren F1 team is based in which English town?", "o": ["Woking", "Silverstone", "Milton Keynes", "Brackley"], "a": 0, "d": 3, "topic": "formula 1"}
+{"cat": "sports", "q": "Red Bull used which engine maker for its 2010-13 titles?", "o": ["Honda", "Ferrari", "Mercedes", "Renault"], "a": 3, "d": 3, "topic": "formula 1"}
+{"cat": "sports", "q": "Brawn GP's title-winning 2009 car used which engine?", "o": ["Honda", "Ferrari", "Mercedes", "Renault"], "a": 2, "d": 3, "topic": "formula 1"}
+{"cat": "sports", "q": "Ayrton Senna won all three of his titles with which team?", "o": ["Williams", "McLaren", "Lotus", "Toleman"], "a": 1, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "By how many points did Niki Lauda beat Prost to the 1984 title?", "o": ["0.5", "1", "2", "3"], "a": 0, "d": 3, "topic": "formula 1"}
+{"cat": "sports", "q": "Lewis Hamilton won his first F1 race at which 2007 Grand Prix?", "o": ["British", "Monaco", "Hungarian", "Canadian"], "a": 3, "d": 3, "topic": "formula 1"}
+{"cat": "sports", "q": "Max Verstappen won his first F1 race at which 2016 Grand Prix?", "o": ["Dutch", "Austrian", "Spanish", "Brazilian"], "a": 2, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "Fernando Alonso comes from which country?", "o": ["Italy", "Spain", "Portugal", "Mexico"], "a": 1, "d": 1, "topic": "formula 1"}
+{"cat": "sports", "q": "Lewis Hamilton comes from which country?", "o": ["United Kingdom", "Australia", "Canada", "Ireland"], "a": 0, "d": 1, "topic": "formula 1"}
+{"cat": "sports", "q": "Sebastian Vettel comes from which country?", "o": ["Austria", "Switzerland", "Netherlands", "Germany"], "a": 3, "d": 1, "topic": "formula 1"}
+{"cat": "sports", "q": "Which F1 team is nicknamed the \"Silver Arrows\"?", "o": ["McLaren", "Williams", "Mercedes", "Alpine"], "a": 2, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "What do crews mainly change during an F1 pit stop?", "o": ["Engine", "Tyres", "Steering", "Fuel tank"], "a": 1, "d": 1, "topic": "formula 1"}
+{"cat": "sports", "q": "What colour are Ferrari's F1 cars traditionally?", "o": ["Red", "Yellow", "Blue", "Green"], "a": 0, "d": 1, "topic": "formula 1"}
+{"cat": "sports", "q": "Tiger Woods is a famous player of which sport?", "o": ["Tennis", "Baseball", "Cricket", "Golf"], "a": 3, "d": 1, "topic": "golf"}
+{"cat": "sports", "q": "Which golf club blends features of a wood and an iron?", "o": ["Wedge", "Putter", "Hybrid", "Driver"], "a": 2, "d": 1, "topic": "golf"}
+{"cat": "sports", "q": "Golf balls have dimples mainly to reduce what?", "o": ["Weight", "Drag", "Noise", "Cost"], "a": 1, "d": 2, "topic": "golf"}
+{"cat": "sports", "q": "Over how many days is the Ryder Cup played?", "o": ["3", "2", "4", "5"], "a": 0, "d": 2, "topic": "golf"}
+{"cat": "sports", "q": "How many players does each Ryder Cup team have?", "o": ["10", "8", "14", "12"], "a": 3, "d": 2, "topic": "golf"}
+{"cat": "sports", "q": "Golfer Rory McIlroy comes from which part of the UK?", "o": ["Scotland", "Wales", "Northern Ireland", "England"], "a": 2, "d": 2, "topic": "golf"}
+{"cat": "sports", "q": "The famous island-green 17th hole is at which course?", "o": ["Augusta National", "TPC Sawgrass", "Pebble Beach", "Oakmont"], "a": 1, "d": 3, "topic": "golf"}
+{"cat": "sports", "q": "The \"Postage Stamp\" is a famous short hole at which course?", "o": ["Royal Troon", "St Andrews", "Carnoustie", "Muirfield"], "a": 0, "d": 3, "topic": "golf"}
+{"cat": "sports", "q": "The shortest golf holes are usually par what?", "o": ["2", "4", "5", "3"], "a": 3, "d": 1, "topic": "golf"}
+{"cat": "sports", "q": "Pushing a raider out of bounds in kabaddi is called a what?", "o": ["Dubki", "Ankle hold", "Dash", "Frog jump"], "a": 2, "d": 2, "topic": "kabaddi"}
+{"cat": "sports", "q": "Which kabaddi raider move leaps over a diving defender?", "o": ["Dubki", "Frog jump", "Dash", "Scorpion"], "a": 1, "d": 2, "topic": "kabaddi"}
+{"cat": "sports", "q": "A raider stretching a foot to touch a defender makes a what?", "o": ["Toe touch", "Ankle hold", "Dash", "Thigh hold"], "a": 0, "d": 2, "topic": "kabaddi"}
+{"cat": "sports", "q": "A raider who scores nothing in a do-or-die raid is what?", "o": ["Given a warning", "Sent to lobby", "Allowed a re-raid", "Declared out"], "a": 3, "d": 1, "topic": "kabaddi"}
+{"cat": "sports", "q": "A raider who touches 3 defenders and returns safely scores how many?", "o": ["1", "2", "3", "4"], "a": 2, "d": 1, "topic": "kabaddi"}
+{"cat": "sports", "q": "Which part of a kabaddi court comes into play only after contact?", "o": ["Lobby", "Bonus zone", "Mid line", "End zone"], "a": 0, "d": 3, "topic": "kabaddi"}
+{"cat": "sports", "q": "In kho-kho, which part of the field may the active chaser not cross?", "o": ["Central lane", "End line", "Free zone", "Side line"], "a": 0, "d": 2, "topic": "kho-kho"}
+{"cat": "sports", "q": "How often is the Rugby World Cup held?", "o": ["Every 2 years", "Every 3 years", "Every 5 years", "Every 4 years"], "a": 3, "d": 1, "topic": "rugby"}
+{"cat": "sports", "q": "The British & Irish Lions tour once every how many years?", "o": ["2", "3", "4", "5"], "a": 2, "d": 2, "topic": "rugby"}
+{"cat": "sports", "q": "The first Rugby League World Cup in 1954 was held in which country?", "o": ["England", "France", "Australia", "New Zealand"], "a": 1, "d": 3, "topic": "rugby"}
+{"cat": "sports", "q": "In rugby league, who passes the ball from the play-the-ball?", "o": ["Dummy half", "Fly-half", "Hooker", "Prop"], "a": 0, "d": 3, "topic": "rugby"}
+{"cat": "sports", "q": "Which country's rugby team is called the \"Brave Blossoms\"?", "o": ["South Korea", "Fiji", "Samoa", "Japan"], "a": 3, "d": 2, "topic": "rugby"}
+{"cat": "sports", "q": "Which country's rugby team is called the \"Flying Fijians\"?", "o": ["Samoa", "Tonga", "Fiji", "Japan"], "a": 2, "d": 1, "topic": "rugby"}
+{"cat": "sports", "q": "A spell in rugby's sin bin follows which card?", "o": ["Red card", "Green card", "Yellow card", "Blue card"], "a": 2, "d": 1, "topic": "rugby"}
+{"cat": "sports", "q": "What shape is a rugby ball?", "o": ["Oval", "Round", "Square", "Cylindrical"], "a": 0, "d": 1, "topic": "rugby"}
+{"cat": "sports", "q": "A rugby union matchday squad has how many players in all?", "o": ["22", "20", "25", "23"], "a": 3, "d": 3, "topic": "players per side"}
+{"cat": "sports", "q": "Which team won the 2016 World Series, ending a 108-year wait?", "o": ["Cleveland Indians", "Boston Red Sox", "Chicago Cubs", "New York Mets"], "a": 2, "d": 2, "topic": "baseball"}
+{"cat": "sports", "q": "Which team broke the \"Curse of the Bambino\" in 2004?", "o": ["Chicago Cubs", "Boston Red Sox", "New York Yankees", "St Louis Cardinals"], "a": 1, "d": 2, "topic": "baseball"}
+{"cat": "sports", "q": "Baseball star Ichiro Suzuki comes from which country?", "o": ["Japan", "South Korea", "Taiwan", "USA"], "a": 0, "d": 1, "topic": "baseball"}
+{"cat": "sports", "q": "The World Series is played as a best of how many games?", "o": ["5", "9", "3", "7"], "a": 3, "d": 2, "topic": "baseball"}
+{"cat": "sports", "q": "A relief pitcher who protects a narrow lead to the end earns a?", "o": ["Hold", "Win", "Save", "Shutout"], "a": 2, "d": 2, "topic": "baseball"}
+{"cat": "sports", "q": "Which sport is called \"America's national pastime\"?", "o": ["American football", "Baseball", "Basketball", "Ice hockey"], "a": 1, "d": 1, "topic": "baseball"}
+{"cat": "sports", "q": "A pitch the batter swings at and misses counts as a what?", "o": ["Strike", "Ball", "Foul", "Walk"], "a": 0, "d": 1, "topic": "baseball"}
+{"cat": "sports", "q": "A fair hit over the outfield fence is called a what?", "o": ["Double", "Single", "Foul ball", "Home run"], "a": 3, "d": 1, "topic": "baseball"}
+{"cat": "sports", "q": "In baseball, which base is called the \"hot corner\"?", "o": ["First base", "Second base", "Third base", "Home plate"], "a": 2, "d": 2, "topic": "baseball"}
+{"cat": "sports", "q": "Baseball's \"Mendoza Line\" is a batting average of about what?", "o": [".300", ".200", ".100", ".250"], "a": 1, "d": 3, "topic": "baseball"}
+{"cat": "sports", "q": "Which baseball great was nicknamed the \"Say Hey Kid\"?", "o": ["Willie Mays", "Mickey Mantle", "Hank Aaron", "Ted Williams"], "a": 0, "d": 3, "topic": "baseball"}
+{"cat": "sports", "q": "Which football trophy is nicknamed \"Big Ears\"?", "o": ["FA Cup", "World Cup", "Europa League", "Champions League"], "a": 3, "d": 2, "topic": "trophies"}
+{"cat": "sports", "q": "The Conn Smythe Trophy goes to the playoff MVP in which sport?", "o": ["Basketball", "Baseball", "Ice hockey", "American football"], "a": 2, "d": 2, "topic": "trophies"}
+{"cat": "sports", "q": "Which shooter received the Khel Ratna in 2001 aged 18?", "o": ["Gagan Narang", "Abhinav Bindra", "Jaspal Rana", "Ronjan Sodhi"], "a": 1, "d": 2, "topic": "sports awards"}
+{"cat": "sports", "q": "Which badminton player received the Khel Ratna in 2010?", "o": ["Saina Nehwal", "P V Sindhu", "Jwala Gutta", "Aparna Popat"], "a": 0, "d": 1, "topic": "sports awards"}
+{"cat": "sports", "q": "Which hockey goalkeeper received the Khel Ratna in 2021?", "o": ["Savita Punia", "Adrian D'Souza", "Bharat Chettri", "P R Sreejesh"], "a": 3, "d": 1, "topic": "sports awards"}
+{"cat": "sports", "q": "Which wrestler received the Khel Ratna in 2016 after Rio bronze?", "o": ["Vinesh Phogat", "Geeta Phogat", "Sakshi Malik", "Babita Kumari"], "a": 2, "d": 1, "topic": "sports awards"}
+{"cat": "sports", "q": "Which gymnast received the Khel Ratna in 2016?", "o": ["Aruna Reddy", "Dipa Karmakar", "Pranati Nayak", "Ashish Kumar"], "a": 1, "d": 1, "topic": "sports awards"}
+{"cat": "sports", "q": "Which cricketer received the Khel Ratna for 2007-08?", "o": ["M S Dhoni", "Rahul Dravid", "Sourav Ganguly", "Anil Kumble"], "a": 0, "d": 1, "topic": "sports awards"}
+{"cat": "sports", "q": "Viswanathan Anand is a famous player of which game?", "o": ["Carrom", "Chess", "Snooker", "Badminton"], "a": 1, "d": 1, "topic": "chess"}

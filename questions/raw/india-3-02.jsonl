@@ -1,0 +1,100 @@
+{"cat": "india", "q": "In which town did the Revolt of 1857 begin?", "o": ["Delhi", "Kanpur", "Lucknow", "Meerut"], "a": 3, "d": 1, "topic": "1857"}
+{"cat": "india", "q": "On which date did the sepoys rise at Meerut in 1857?", "o": ["29 March 1857", "10 May 1857", "1 June 1857", "15 August 1857"], "a": 1, "d": 2, "topic": "1857"}
+{"cat": "india", "q": "Which sepoy attacked British officers at Barrackpore in 1857?", "o": ["Tantia Tope", "Mangal Pandey", "Kunwar Singh", "Bakht Khan"], "a": 1, "d": 1, "topic": "1857"}
+{"cat": "india", "q": "Mangal Pandey belonged to which regiment?", "o": ["3rd Light Cavalry", "19th Native Infantry", "34th Native Infantry", "10th Foot"], "a": 2, "d": 3, "topic": "1857"}
+{"cat": "india", "q": "Troopers of which regiment refused the new cartridges at Meerut?", "o": ["34th Native Infantry", "3rd Light Cavalry", "1st Madras Fusiliers", "10th Foot"], "a": 1, "d": 3, "topic": "1857"}
+{"cat": "india", "q": "Cartridges for which rifle sparked the 1857 revolt?", "o": ["Enfield", "Brown Bess", "Lee-Metford", "Martini-Henry"], "a": 0, "d": 1, "topic": "1857"}
+{"cat": "india", "q": "In which year did Bahadur Shah Zafar die in exile?", "o": ["1858", "1859", "1862", "1872"], "a": 2, "d": 3, "topic": "1857"}
+{"cat": "india", "q": "Who was the Mughal emperor during the 1857 revolt?", "o": ["Bahadur Shah Zafar", "Shah Alam II", "Akbar II", "Aurangzeb"], "a": 0, "d": 1, "topic": "1857"}
+{"cat": "india", "q": "Where was Bahadur Shah Zafar exiled after 1857?", "o": ["Rangoon", "Mandalay", "Colombo", "Aden"], "a": 0, "d": 2, "topic": "1857"}
+{"cat": "india", "q": "Which British officer captured Bahadur Shah Zafar?", "o": ["John Nicholson", "Colin Campbell", "Henry Havelock", "William Hodson"], "a": 3, "d": 3, "topic": "1857"}
+{"cat": "india", "q": "In which month of 1857 did the British retake Delhi?", "o": ["September", "June", "December", "March"], "a": 0, "d": 3, "topic": "1857"}
+{"cat": "india", "q": "Rani Lakshmibai was the queen of?", "o": ["Gwalior", "Awadh", "Kanpur", "Jhansi"], "a": 3, "d": 1, "topic": "1857"}
+{"cat": "india", "q": "What was Rani Lakshmibai's childhood name?", "o": ["Hazrat Mahal", "Ahilya", "Manikarnika", "Avantibai"], "a": 2, "d": 2, "topic": "1857"}
+{"cat": "india", "q": "Rani Lakshmibai was born in which city?", "o": ["Varanasi", "Jhansi", "Gwalior", "Pune"], "a": 0, "d": 2, "topic": "1857"}
+{"cat": "india", "q": "Jhansi was annexed under the Doctrine of Lapse in?", "o": ["1848", "1857", "1849", "1854"], "a": 3, "d": 3, "topic": "1857"}
+{"cat": "india", "q": "Rani Lakshmibai died fighting near which city?", "o": ["Jhansi", "Gwalior", "Kalpi", "Kanpur"], "a": 1, "d": 2, "topic": "1857"}
+{"cat": "india", "q": "Which British general defeated Rani Lakshmibai?", "o": ["Colin Campbell", "John Nicholson", "Hugh Rose", "Henry Lawrence"], "a": 2, "d": 2, "topic": "1857"}
+{"cat": "india", "q": "Who led the 1857 revolt in Lucknow?", "o": ["Rani Lakshmibai", "Zeenat Mahal", "Begum Hazrat Mahal", "Rani Avantibai"], "a": 2, "d": 2, "topic": "1857"}
+{"cat": "india", "q": "Begum Hazrat Mahal declared which son ruler of Awadh in 1857?", "o": ["Wajid Ali Shah", "Mirza Mughal", "Asaf-ud-Daula", "Birjis Qadr"], "a": 3, "d": 3, "topic": "1857"}
+{"cat": "india", "q": "Henry Lawrence was killed defending which city in 1857?", "o": ["Kanpur", "Delhi", "Lucknow", "Jhansi"], "a": 2, "d": 2, "topic": "1857"}
+{"cat": "india", "q": "Which commander relieved Lucknow in November 1857?", "o": ["Colin Campbell", "Hugh Rose", "John Nicholson", "William Hodson"], "a": 0, "d": 2, "topic": "1857"}
+{"cat": "india", "q": "Who led the 1857 revolt at Kanpur?", "o": ["Kunwar Singh", "Bakht Khan", "Khan Bahadur Khan", "Nana Saheb"], "a": 3, "d": 1, "topic": "1857"}
+{"cat": "india", "q": "Nana Saheb was the adopted son of which Peshwa?", "o": ["Madhav Rao I", "Baji Rao II", "Narayan Rao", "Balaji Baji Rao"], "a": 1, "d": 2, "topic": "1857"}
+{"cat": "india", "q": "What was Nana Saheb's original name?", "o": ["Ramchandra Pandurang", "Raghunath Rao", "Moropant Tambe", "Dhondu Pant"], "a": 3, "d": 3, "topic": "1857"}
+{"cat": "india", "q": "Who was Nana Saheb's trusted general in 1857?", "o": ["Bakht Khan", "Kunwar Singh", "Mangal Pandey", "Tantia Tope"], "a": 3, "d": 1, "topic": "1857"}
+{"cat": "india", "q": "What was Tantia Tope's real name?", "o": ["Dhondu Pant", "Balaji Vishwanath", "Raghunath Rao", "Ramchandra Pandurang"], "a": 3, "d": 2, "topic": "1857"}
+{"cat": "india", "q": "In which year was Tantia Tope executed?", "o": ["1857", "1859", "1858", "1862"], "a": 1, "d": 3, "topic": "1857"}
+{"cat": "india", "q": "Which British general surrendered at Kanpur in June 1857?", "o": ["Hugh Wheeler", "Hugh Rose", "Henry Havelock", "James Outram"], "a": 0, "d": 3, "topic": "1857"}
+{"cat": "india", "q": "Who recaptured Kanpur for the British in July 1857?", "o": ["Henry Havelock", "Hugh Wheeler", "John Nicholson", "William Hodson"], "a": 0, "d": 3, "topic": "1857"}
+{"cat": "india", "q": "Kunwar Singh led the 1857 revolt from?", "o": ["Jhansi", "Bareilly", "Jagdishpur", "Faizabad"], "a": 2, "d": 2, "topic": "1857"}
+{"cat": "india", "q": "Who led the 1857 rebels in Bareilly?", "o": ["Kunwar Singh", "Khan Bahadur Khan", "Tantia Tope", "Begum Hazrat Mahal"], "a": 1, "d": 3, "topic": "1857"}
+{"cat": "india", "q": "Maulvi Ahmadullah Shah led the 1857 revolt in?", "o": ["Jhansi", "Faizabad", "Kanpur", "Arrah"], "a": 1, "d": 3, "topic": "1857"}
+{"cat": "india", "q": "Who was the Governor-General during the 1857 revolt?", "o": ["Lord Dalhousie", "Lord Elgin", "Lord Lawrence", "Lord Canning"], "a": 3, "d": 2, "topic": "1857"}
+{"cat": "india", "q": "Which Governor-General was nicknamed 'Clemency'?", "o": ["Lord Canning", "Lord Dalhousie", "Lord Ripon", "Lord Mayo"], "a": 0, "d": 2, "topic": "1857"}
+{"cat": "india", "q": "Who was the first Viceroy of India?", "o": ["Lord Canning", "Lord Mayo", "Lord Lytton", "Lord Ripon"], "a": 0, "d": 1, "topic": "Crown"}
+{"cat": "india", "q": "Who called the 1857 revolt the 'First War of Independence'?", "o": ["B.G. Tilak", "Bipin Chandra Pal", "V.D. Savarkar", "Lala Lajpat Rai"], "a": 2, "d": 2, "topic": "1857"}
+{"cat": "india", "q": "Which Act ended Company rule and brought India under the Crown?", "o": ["Charter Act 1853", "Councils Act 1861", "Act of 1858", "Charter Act 1833"], "a": 2, "d": 2, "topic": "Crown"}
+{"cat": "india", "q": "Whose 1858 proclamation announced Crown rule in India?", "o": ["Queen Victoria", "King George V", "King Edward VII", "Lord Palmerston"], "a": 0, "d": 1, "topic": "Crown"}
+{"cat": "india", "q": "Who was the first Secretary of State for India?", "o": ["Lord Morley", "Lord Stanley", "Edwin Montagu", "Lord Salisbury"], "a": 1, "d": 3, "topic": "Crown"}
+{"cat": "india", "q": "The Secretary of State for India was advised by a council of?", "o": ["15 members", "5 members", "10 members", "25 members"], "a": 0, "d": 3, "topic": "Crown"}
+{"cat": "india", "q": "The Peel Commission of 1858-59 dealt with?", "o": ["Education", "Famine relief", "The army", "Railways"], "a": 2, "d": 3, "topic": "Crown"}
+{"cat": "india", "q": "In which year was the East India Company finally dissolved?", "o": ["1874", "1858", "1861", "1857"], "a": 0, "d": 3, "topic": "Crown"}
+{"cat": "india", "q": "The Indian Councils Act of 1861 introduced which system?", "o": ["Dyarchy", "Separate electorates", "Portfolio system", "Provincial autonomy"], "a": 2, "d": 2, "topic": "Acts"}
+{"cat": "india", "q": "In which year was the Indian Penal Code enacted?", "o": ["1860", "1857", "1872", "1882"], "a": 0, "d": 2, "topic": "Acts"}
+{"cat": "india", "q": "Who drafted the Indian Penal Code?", "o": ["Thomas Macaulay", "William Jones", "Charles Wood", "Henry Maine"], "a": 0, "d": 2, "topic": "Acts"}
+{"cat": "india", "q": "India's first High Court was set up at Calcutta in?", "o": ["1857", "1872", "1875", "1862"], "a": 3, "d": 3, "topic": "Acts"}
+{"cat": "india", "q": "In which year was the Indian Police Act passed?", "o": ["1858", "1872", "1905", "1861"], "a": 3, "d": 3, "topic": "Acts"}
+{"cat": "india", "q": "In which year was the Indian Evidence Act passed?", "o": ["1872", "1861", "1882", "1892"], "a": 0, "d": 3, "topic": "Acts"}
+{"cat": "india", "q": "Which Viceroy followed a policy of 'masterly inactivity' in Afghanistan?", "o": ["Lord Lawrence", "Lord Lytton", "Lord Curzon", "Lord Mayo"], "a": 0, "d": 3, "topic": "Lawrence"}
+{"cat": "india", "q": "Which Viceroy was assassinated in the Andaman Islands?", "o": ["Lord Elgin", "Lord Lytton", "Lord Mayo", "Lord Minto"], "a": 2, "d": 2, "topic": "Mayo"}
+{"cat": "india", "q": "India's first census was held under Lord Mayo in?", "o": ["1881", "1861", "1872", "1891"], "a": 2, "d": 2, "topic": "Census"}
+{"cat": "india", "q": "India's first synchronous census was held in?", "o": ["1872", "1891", "1901", "1881"], "a": 3, "d": 2, "topic": "Census"}
+{"cat": "india", "q": "Mayo College at Ajmer was set up to educate?", "o": ["Army officers", "Sons of princes", "Civil servants", "Village teachers"], "a": 1, "d": 3, "topic": "Mayo"}
+{"cat": "india", "q": "Which Viceroy passed the Vernacular Press Act?", "o": ["Lord Ripon", "Lord Lytton", "Lord Curzon", "Lord Mayo"], "a": 1, "d": 2, "topic": "Lytton"}
+{"cat": "india", "q": "In which year was the Vernacular Press Act passed?", "o": ["1882", "1867", "1878", "1905"], "a": 2, "d": 2, "topic": "Lytton"}
+{"cat": "india", "q": "Queen Victoria was proclaimed Empress of India at a Delhi Durbar in?", "o": ["1858", "1877", "1903", "1911"], "a": 1, "d": 3, "topic": "Lytton"}
+{"cat": "india", "q": "The Second Anglo-Afghan War began under which Viceroy?", "o": ["Lord Ripon", "Lord Dufferin", "Lord Mayo", "Lord Lytton"], "a": 3, "d": 2, "topic": "Lytton"}
+{"cat": "india", "q": "Who is called the father of local self-government in India?", "o": ["Lord Curzon", "Lord Mayo", "Lord Canning", "Lord Ripon"], "a": 3, "d": 2, "topic": "Ripon"}
+{"cat": "india", "q": "Which Viceroy repealed the Vernacular Press Act?", "o": ["Lord Dufferin", "Lord Ripon", "Lord Lytton", "Lord Elgin"], "a": 1, "d": 2, "topic": "Ripon"}
+{"cat": "india", "q": "In which year was the Ilbert Bill introduced?", "o": ["1883", "1878", "1892", "1905"], "a": 0, "d": 2, "topic": "Ripon"}
+{"cat": "india", "q": "The Ilbert Bill sought to let Indian judges try?", "o": ["Princes", "Soldiers", "Europeans", "Women"], "a": 2, "d": 2, "topic": "Ripon"}
+{"cat": "india", "q": "The Hunter Commission of 1882 dealt with?", "o": ["Famine", "Education", "Police", "Irrigation"], "a": 1, "d": 2, "topic": "Ripon"}
+{"cat": "india", "q": "India's first Factory Act was passed in?", "o": ["1872", "1881", "1891", "1911"], "a": 1, "d": 3, "topic": "Ripon"}
+{"cat": "india", "q": "Who headed India's first Famine Commission in 1880?", "o": ["William Hunter", "Andrew Fraser", "Richard Strachey", "Antony MacDonnell"], "a": 2, "d": 3, "topic": "Famine"}
+{"cat": "india", "q": "The Third Anglo-Burmese War of 1885 was fought under which Viceroy?", "o": ["Lord Ripon", "Lord Lansdowne", "Lord Curzon", "Lord Dufferin"], "a": 3, "d": 3, "topic": "Dufferin"}
+{"cat": "india", "q": "The Indian Councils Act of 1892 was passed under which Viceroy?", "o": ["Lord Dufferin", "Lord Elgin", "Lord Ripon", "Lord Lansdowne"], "a": 3, "d": 3, "topic": "Acts"}
+{"cat": "india", "q": "The Indian Councils Act of 1892 introduced?", "o": ["Dyarchy", "Indirect elections", "Provincial autonomy", "Universal franchise"], "a": 1, "d": 3, "topic": "Acts"}
+{"cat": "india", "q": "Bubonic plague broke out in Bombay in?", "o": ["1896", "1857", "1905", "1918"], "a": 0, "d": 3, "topic": "Plague"}
+{"cat": "india", "q": "Who shot plague commissioner W.C. Rand in Pune in 1897?", "o": ["Savarkar brothers", "Chapekar brothers", "Bose brothers", "Tilak brothers"], "a": 1, "d": 2, "topic": "Plague"}
+{"cat": "india", "q": "Who is called the father of armed rebellion in modern India?", "o": ["Khudiram Bose", "Vasudev Balwant Phadke", "Bhagat Singh", "Tantia Tope"], "a": 1, "d": 3, "topic": "Revolt"}
+{"cat": "india", "q": "In which year did the Indigo Revolt break out in Bengal?", "o": ["1857", "1875", "1905", "1859"], "a": 3, "d": 2, "topic": "Indigo"}
+{"cat": "india", "q": "Which play exposed the plight of indigo farmers?", "o": ["Anandamath", "Gitanjali", "Neel Darpan", "Durgeshnandini"], "a": 2, "d": 2, "topic": "Indigo"}
+{"cat": "india", "q": "Who led the Santhal rebellion of 1855?", "o": ["Sidhu and Kanhu", "Birsa Munda", "Tilka Manjhi", "Tantia Bhil"], "a": 0, "d": 2, "topic": "Santhal"}
+{"cat": "india", "q": "Who led the Munda rebellion known as 'Ulgulan'?", "o": ["Sidhu Murmu", "Tilka Manjhi", "Tantia Bhil", "Birsa Munda"], "a": 3, "d": 1, "topic": "Munda"}
+{"cat": "india", "q": "In which year did Birsa Munda die in jail?", "o": ["1895", "1908", "1900", "1857"], "a": 2, "d": 2, "topic": "Munda"}
+{"cat": "india", "q": "Who led the Rampa rebellion of 1922-24?", "o": ["Birsa Munda", "Kunwar Singh", "Alluri Sitarama Raju", "Tantia Bhil"], "a": 2, "d": 2, "topic": "Rampa"}
+{"cat": "india", "q": "The Pabna peasant revolt of 1873 was against?", "o": ["Zamindars", "Indigo planters", "Moneylenders", "Salt tax"], "a": 0, "d": 3, "topic": "Pabna"}
+{"cat": "india", "q": "The Deccan Riots of 1875 were mainly against?", "o": ["Zamindars", "Moneylenders", "Indigo planters", "Forest laws"], "a": 1, "d": 3, "topic": "Deccan"}
+{"cat": "india", "q": "Who was the first Indian to join the Indian Civil Service?", "o": ["Satyendranath Tagore", "Surendranath Banerjee", "R.C. Dutt", "W.C. Bonnerjee"], "a": 0, "d": 2, "topic": "ICS"}
+{"cat": "india", "q": "Who co-founded the Indian Association in 1876?", "o": ["Surendranath Banerjee", "Dadabhai Naoroji", "A.O. Hume", "Pherozeshah Mehta"], "a": 0, "d": 2, "topic": "Association"}
+{"cat": "india", "q": "Who was a founder of the Poona Sarvajanik Sabha in 1870?", "o": ["B.G. Tilak", "M.G. Ranade", "G.K. Gokhale", "Jyotirao Phule"], "a": 1, "d": 3, "topic": "Sabha"}
+{"cat": "india", "q": "The first train in eastern India ran from Howrah to?", "o": ["Burdwan", "Asansol", "Serampore", "Hooghly"], "a": 3, "d": 3, "topic": "Railways"}
+{"cat": "india", "q": "Who founded the Archaeological Survey of India in 1861?", "o": ["John Marshall", "James Prinsep", "Alexander Cunningham", "Mortimer Wheeler"], "a": 2, "d": 2, "topic": "ASI"}
+{"cat": "india", "q": "Which Viceroy partitioned Bengal in 1905?", "o": ["Lord Minto", "Lord Ripon", "Lord Curzon", "Lord Hardinge"], "a": 2, "d": 1, "topic": "Curzon"}
+{"cat": "india", "q": "The Ancient Monuments Preservation Act was passed under?", "o": ["Lord Ripon", "Lord Minto", "Lord Lytton", "Lord Curzon"], "a": 3, "d": 2, "topic": "Curzon"}
+{"cat": "india", "q": "In which year was the Indian Universities Act passed?", "o": ["1857", "1882", "1904", "1919"], "a": 2, "d": 3, "topic": "Curzon"}
+{"cat": "india", "q": "Which Viceroy conceived the Victoria Memorial in Calcutta?", "o": ["Lord Minto", "Lord Curzon", "Lord Elgin", "Lord Lansdowne"], "a": 1, "d": 2, "topic": "Curzon"}
+{"cat": "india", "q": "Lord Curzon resigned in 1905 after a clash with?", "o": ["Lord Kitchener", "Lord Minto", "Lord Morley", "Lord Roberts"], "a": 0, "d": 2, "topic": "Curzon"}
+{"cat": "india", "q": "Which Viceroy created the North-West Frontier Province?", "o": ["Lord Lytton", "Lord Curzon", "Lord Elgin", "Lord Minto"], "a": 1, "d": 3, "topic": "Curzon"}
+{"cat": "india", "q": "Where was the Imperial Agricultural Research Institute first set up?", "o": ["Kanpur", "Pusa", "Dehradun", "Coimbatore"], "a": 1, "d": 3, "topic": "Curzon"}
+{"cat": "india", "q": "The 1903 Delhi Durbar marked the coronation of?", "o": ["Edward VII", "George V", "Queen Victoria", "George VI"], "a": 0, "d": 3, "topic": "Durbar"}
+{"cat": "india", "q": "Which Governor-General ruled when Sindh was annexed?", "o": ["Lord Auckland", "Lord Dalhousie", "Lord Ellenborough", "Lord Hardinge"], "a": 2, "d": 3, "topic": "Dalhousie"}
+{"cat": "india", "q": "Lord Irwin was later known by which title?", "o": ["Lord Linlithgow", "Lord Reading", "Lord Wavell", "Lord Halifax"], "a": 3, "d": 3, "topic": "Irwin"}
+{"cat": "india", "q": "Who was Viceroy during the Third Round Table Conference?", "o": ["Lord Irwin", "Lord Linlithgow", "Lord Reading", "Lord Willingdon"], "a": 3, "d": 3, "topic": "Willingdon"}
+{"cat": "india", "q": "Who succeeded Lord Linlithgow as Viceroy in 1943?", "o": ["Lord Mountbatten", "Lord Willingdon", "Lord Irwin", "Lord Wavell"], "a": 3, "d": 2, "topic": "Wavell"}
+{"cat": "india", "q": "In which month of 1947 did Mountbatten become Viceroy?", "o": ["January", "March", "June", "August"], "a": 1, "d": 3, "topic": "Mountbatten"}
+{"cat": "india", "q": "In which year did Kittur Chennamma fight the British?", "o": ["1857", "1799", "1824", "1818"], "a": 2, "d": 3, "topic": "Kittur"}
+{"cat": "india", "q": "Which queen of Kittur fought the British in 1824?", "o": ["Lakshmibai", "Chennamma", "Avantibai", "Ahilyabai"], "a": 1, "d": 2, "topic": "Kittur"}
+{"cat": "india", "q": "After 1858, the Governor-General also held which title?", "o": ["High Commissioner", "Resident", "Viceroy", "Lord Protector"], "a": 2, "d": 1, "topic": "Crown"}
+{"cat": "india", "q": "Which British officer was killed leading the 1857 assault on Delhi?", "o": ["Hugh Rose", "Colin Campbell", "Henry Havelock", "John Nicholson"], "a": 3, "d": 3, "topic": "1857"}

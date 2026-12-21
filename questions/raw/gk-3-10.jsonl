@@ -1,0 +1,100 @@
+{"cat":"gk","q":"Which animal builds dams across rivers?","o":["Beaver","Otter","Badger","Muskrat"],"a":0,"d":1,"topic":"animal facts"}
+{"cat":"gk","q":"Which bird spreads a colourful fan of tail feathers?","o":["Parrot","Peacock","Flamingo","Toucan"],"a":1,"d":1,"topic":"birds"}
+{"cat":"gk","q":"A rhino's horn is made of?","o":["Bone","Ivory","Enamel","Keratin"],"a":3,"d":3,"topic":"animal facts"}
+{"cat":"gk","q":"Which animal is covered in sharp quills?","o":["Armadillo","Pangolin","Porcupine","Beaver"],"a":2,"d":1,"topic":"animal facts"}
+{"cat":"gk","q":"Giant pandas are native to which country?","o":["Japan","China","India","Nepal"],"a":1,"d":1,"topic":"animal facts"}
+{"cat":"gk","q":"Which of these animals is an ape?","o":["Baboon","Macaque","Capuchin","Gorilla"],"a":3,"d":2,"topic":"animal classes"}
+{"cat":"gk","q":"A banana plant is botanically a giant?","o":["Tree","Shrub","Herb","Vine"],"a":2,"d":3,"topic":"plants"}
+{"cat":"gk","q":"Ginger is which part of the plant?","o":["Rhizome","Bulb","Fruit","Leaf"],"a":0,"d":3,"topic":"plants"}
+{"cat":"gk","q":"What part of a cabbage do we mainly eat?","o":["Roots","Fruit","Seeds","Leaves"],"a":3,"d":1,"topic":"plants"}
+{"cat":"gk","q":"Which trees grow in salty coastal swamps?","o":["Mangroves","Cacti","Pines","Maples"],"a":0,"d":2,"topic":"plants"}
+{"cat":"gk","q":"How are dandelion seeds mainly spread?","o":["By birds","By wind","By water","By ants"],"a":1,"d":1,"topic":"plants"}
+{"cat":"gk","q":"Ferns reproduce using?","o":["Seeds","Bulbs","Spores","Cones"],"a":2,"d":2,"topic":"plants"}
+{"cat":"gk","q":"Jute is often called the?","o":["Golden fibre","Silver thread","Green gold","White gold"],"a":0,"d":2,"topic":"plants"}
+{"cat":"gk","q":"Which very light wood is used for model aircraft?","o":["Teak","Balsa","Oak","Ebony"],"a":1,"d":2,"topic":"plants"}
+{"cat":"gk","q":"Bonsai is the art of growing?","o":["Rice","Orchids","Mushrooms","Miniature trees"],"a":3,"d":2,"topic":"plants"}
+{"cat":"gk","q":"Ikebana is the Japanese art of?","o":["Folding paper","Making tea","Arranging flowers","Calligraphy"],"a":2,"d":2,"topic":"plants"}
+{"cat":"gk","q":"The baobab tree grows in Africa, Australia and?","o":["Madagascar","Brazil","Canada","Japan"],"a":0,"d":3,"topic":"plants"}
+{"cat":"gk","q":"The Venus flytrap grows wild in which country?","o":["Brazil","India","USA","Indonesia"],"a":2,"d":3,"topic":"plants"}
+{"cat":"gk","q":"What is the national flower of England?","o":["Daffodil","Thistle","Lily","Rose"],"a":3,"d":1,"topic":"plants"}
+{"cat":"gk","q":"The edelweiss is a famous flower of which mountains?","o":["Andes","Alps","Rockies","Atlas"],"a":1,"d":2,"topic":"plants"}
+{"cat":"gk","q":"Which palm produces the world's largest seed?","o":["Date palm","Coconut palm","Oil palm","Coco de mer"],"a":3,"d":3,"topic":"plants"}
+{"cat":"gk","q":"What is the green pigment in leaves called?","o":["Carotene","Chlorophyll","Melanin","Haemoglobin"],"a":1,"d":2,"topic":"plants"}
+{"cat":"gk","q":"The scientific study of plants is called?","o":["Zoology","Geology","Botany","Ecology"],"a":2,"d":1,"topic":"plants"}
+{"cat":"gk","q":"The study of birds is called?","o":["Ornithology","Entomology","Ichthyology","Herpetology"],"a":0,"d":2,"topic":"science words"}
+{"cat":"gk","q":"The study of insects is called?","o":["Etymology","Entomology","Ornithology","Mycology"],"a":1,"d":2,"topic":"science words"}
+{"cat":"gk","q":"Mace comes from the same fruit as which spice?","o":["Clove","Cinnamon","Pepper","Nutmeg"],"a":3,"d":3,"topic":"spices"}
+{"cat":"gk","q":"Paprika is a famous spice of which country?","o":["Hungary","Italy","Greece","Norway"],"a":0,"d":2,"topic":"spices"}
+{"cat":"gk","q":"The vanilla orchid is native to which country?","o":["Madagascar","India","Mexico","Indonesia"],"a":2,"d":3,"topic":"spices"}
+{"cat":"gk","q":"Wasabi is a plant closely related to?","o":["Ginger","Garlic","Horseradish","Onion"],"a":2,"d":3,"topic":"ingredients"}
+{"cat":"gk","q":"Where do peanuts grow?","o":["On trees","Underground","On bushes","On vines"],"a":1,"d":2,"topic":"food origins"}
+{"cat":"gk","q":"Besides sugarcane, sugar is mainly made from?","o":["Sugar beet","Carrots","Potatoes","Pumpkins"],"a":0,"d":2,"topic":"ingredients"}
+{"cat":"gk","q":"Mochi is a sweet rice cake from which country?","o":["India","Italy","Peru","Japan"],"a":3,"d":1,"topic":"world desserts"}
+{"cat":"gk","q":"The éclair is a pastry from which country?","o":["Italy","France","Austria","Belgium"],"a":1,"d":1,"topic":"world desserts"}
+{"cat":"gk","q":"Chilli crab is a famous dish of?","o":["Japan","Peru","Morocco","Singapore"],"a":3,"d":3,"topic":"world dishes"}
+{"cat":"gk","q":"Korean kimchi is most often made with?","o":["Cabbage","Cucumber","Carrot","Spinach"],"a":0,"d":2,"topic":"world dishes"}
+{"cat":"gk","q":"Dates grow on which kind of tree?","o":["Pine","Oak","Palm","Apple"],"a":2,"d":1,"topic":"fruits"}
+{"cat":"gk","q":"The word 'paella' originally refers to the?","o":["Rice","Pan","Fire","Sea"],"a":1,"d":3,"topic":"world dishes"}
+{"cat":"gk","q":"Bulgur is made from cracked?","o":["Rice","Maize","Lentils","Wheat"],"a":3,"d":3,"topic":"ingredients"}
+{"cat":"gk","q":"Ordering 'à la carte' means choosing?","o":["A set menu","Only desserts","Each dish separately","Only drinks"],"a":2,"d":3,"topic":"food words"}
+{"cat":"gk","q":"In a kitchen, the 'sous chef' is the?","o":["Second in command","Head chef","Pastry chef","Dishwasher"],"a":0,"d":2,"topic":"food words"}
+{"cat":"gk","q":"Food cut into thin matchstick strips is called?","o":["Diced","Minced","Julienne","Cubed"],"a":2,"d":3,"topic":"food words"}
+{"cat":"gk","q":"'Brunch' combines breakfast and?","o":["Dinner","Tea","Supper","Lunch"],"a":3,"d":1,"topic":"food words"}
+{"cat":"gk","q":"The wok is a round-bottomed pan from which country?","o":["Italy","China","Mexico","France"],"a":1,"d":2,"topic":"food words"}
+{"cat":"gk","q":"When are 'hors d'oeuvres' served?","o":["Before the main meal","After dessert","At breakfast","At midnight"],"a":0,"d":2,"topic":"food words"}
+{"cat":"gk","q":"Daikon is a large white?","o":["Carrot","Radish","Onion","Potato"],"a":1,"d":2,"topic":"vegetables"}
+{"cat":"gk","q":"Popcorn pops because water inside turns to?","o":["Ice","Sugar","Salt","Steam"],"a":3,"d":2,"topic":"food science"}
+{"cat":"gk","q":"Sushi rice is seasoned with?","o":["Vinegar","Soy sauce","Lemon juice","Honey"],"a":0,"d":2,"topic":"world dishes"}
+{"cat":"gk","q":"Kabsa is a rice dish from which country?","o":["Spain","Thailand","Saudi Arabia","Peru"],"a":2,"d":3,"topic":"world dishes"}
+{"cat":"gk","q":"Béchamel sauce is made with milk, butter and?","o":["Cheese","Flour","Eggs","Tomato"],"a":1,"d":3,"topic":"sauces"}
+{"cat":"gk","q":"A cappuccino is espresso topped with?","o":["Whipped cream","Chocolate","Ice","Milk foam"],"a":3,"d":1,"topic":"world drinks"}
+{"cat":"gk","q":"The prefix 'pseudo' means?","o":["False","Old","New","Large"],"a":0,"d":3,"topic":"word parts"}
+{"cat":"gk","q":"The prefix 'photo' means?","o":["Picture","Sound","Light","Heat"],"a":2,"d":2,"topic":"word parts"}
+{"cat":"gk","q":"Acrophobia is the fear of?","o":["Spiders","Heights","Crowds","Water"],"a":1,"d":2,"topic":"phobias"}
+{"cat":"gk","q":"To 'break the ice' means to?","o":["Start a conversation","Cause trouble","Go skating","Lose your temper"],"a":0,"d":1,"topic":"idioms"}
+{"cat":"gk","q":"To 'bite the bullet' means to?","o":["Eat quickly","Get hurt","Face a hard task","Keep quiet"],"a":2,"d":2,"topic":"idioms"}
+{"cat":"gk","q":"To 'hit the sack' means to?","o":["Get angry","Work hard","Go shopping","Go to bed"],"a":3,"d":1,"topic":"idioms"}
+{"cat":"gk","q":"Something that 'costs an arm and a leg' is?","o":["Dangerous","Painful","Cheap","Very expensive"],"a":3,"d":1,"topic":"idioms"}
+{"cat":"gk","q":"'When pigs fly' means something will?","o":["Never happen","Happen soon","Happen daily","Surely happen"],"a":0,"d":2,"topic":"idioms"}
+{"cat":"gk","q":"A 'fiesta' is a?","o":["Nap","Party","Market","Song"],"a":1,"d":1,"topic":"spanish words"}
+{"cat":"gk","q":"What does 'karate' mean in Japanese?","o":["Strong fist","Fast kick","Empty hand","Fighting way"],"a":2,"d":2,"topic":"japanese words"}
+{"cat":"gk","q":"What does 'sensei' mean in Japanese?","o":["Student","Warrior","Friend","Teacher"],"a":3,"d":2,"topic":"japanese words"}
+{"cat":"gk","q":"The word 'tattoo' comes from which region's languages?","o":["Africa","Polynesia","Scandinavia","Arctic"],"a":1,"d":3,"topic":"word origins"}
+{"cat":"gk","q":"The word 'thug' comes from which language?","o":["Arabic","Persian","Hindi","Turkish"],"a":2,"d":3,"topic":"word origins"}
+{"cat":"gk","q":"The word 'yoghurt' comes from which language?","o":["Turkish","Greek","Arabic","Bulgarian"],"a":0,"d":3,"topic":"word origins"}
+{"cat":"gk","q":"The three dots '…' are called an?","o":["Asterisk","Ellipsis","Ampersand","Apostrophe"],"a":1,"d":2,"topic":"punctuation"}
+{"cat":"gk","q":"The mark in \"don't\" is called an?","o":["Comma","Hyphen","Accent","Apostrophe"],"a":3,"d":1,"topic":"punctuation"}
+{"cat":"gk","q":"A 'lingua franca' is a?","o":["Dead language","Sign language","Shared common language","Secret code"],"a":2,"d":3,"topic":"language words"}
+{"cat":"gk","q":"'Esperanto' means 'one who'?","o":["Hopes","Speaks","Travels","Writes"],"a":0,"d":3,"topic":"world languages"}
+{"cat":"gk","q":"'Dinosaur' comes from Greek words meaning?","o":["Giant bird","Old dragon","Huge beast","Terrible lizard"],"a":3,"d":2,"topic":"word origins"}
+{"cat":"gk","q":"What is the official language of Liechtenstein?","o":["French","German","Italian","Romansh"],"a":1,"d":3,"topic":"official languages"}
+{"cat":"gk","q":"Standard Mandarin has how many main tones?","o":["4","2","6","9"],"a":0,"d":3,"topic":"world languages"}
+{"cat":"gk","q":"What number is 'cinco' in Spanish?","o":["4","6","5","7"],"a":2,"d":1,"topic":"counting"}
+{"cat":"gk","q":"What number is 'dix' in French?","o":["6","12","10","2"],"a":2,"d":2,"topic":"french words"}
+{"cat":"gk","q":"'Monsieur' is the French word for?","o":["Mrs","Mr","Miss","Doctor"],"a":1,"d":1,"topic":"titles"}
+{"cat":"gk","q":"Adding '-san' to a Japanese name makes it?","o":["Plural","Feminine","Past tense","Polite"],"a":3,"d":3,"topic":"japanese words"}
+{"cat":"gk","q":"Someone who is 'in the pink' is?","o":["In good health","Embarrassed","In love","In debt"],"a":0,"d":3,"topic":"idioms"}
+{"cat":"gk","q":"In painting, which of these is a secondary colour?","o":["Red","Blue","Yellow","Orange"],"a":3,"d":2,"topic":"colours"}
+{"cat":"gk","q":"Scarlet is a bright shade of which colour?","o":["Blue","Green","Red","Yellow"],"a":2,"d":1,"topic":"colours"}
+{"cat":"gk","q":"Charcoal is a dark shade of which colour?","o":["Grey","Blue","Green","Red"],"a":0,"d":1,"topic":"colours"}
+{"cat":"gk","q":"An egg is roughly which shape?","o":["Square","Oval","Triangle","Hexagon"],"a":1,"d":1,"topic":"shapes"}
+{"cat":"gk","q":"The diamond suit symbol is shaped like a?","o":["Rhombus","Circle","Pentagon","Star"],"a":0,"d":2,"topic":"playing cards"}
+{"cat":"gk","q":"A standard teaspoon holds about?","o":["1 ml","5 ml","15 ml","25 ml"],"a":1,"d":2,"topic":"units"}
+{"cat":"gk","q":"An A4 sheet measures 210 mm by?","o":["280 mm","300 mm","320 mm","297 mm"],"a":3,"d":3,"topic":"paper sizes"}
+{"cat":"gk","q":"How many minutes are in a day?","o":["1200","1240","1440","1640"],"a":2,"d":2,"topic":"units"}
+{"cat":"gk","q":"1 tonne equals how many kilograms?","o":["100","10000","500","1000"],"a":3,"d":1,"topic":"units"}
+{"cat":"gk","q":"The power button symbol combines which two digits?","o":["1 and 0","0 and 8","1 and 7","6 and 9"],"a":0,"d":3,"topic":"symbols"}
+{"cat":"gk","q":"The '♀' symbol comes from the sign of which planet?","o":["Mars","Mercury","Venus","Jupiter"],"a":2,"d":3,"topic":"symbols"}
+{"cat":"gk","q":"What does the sign '∞' stand for?","o":["Zero","Infinity","Loop","Eight"],"a":1,"d":1,"topic":"symbols"}
+{"cat":"gk","q":"What is the symbol '*' called?","o":["Ampersand","Asterisk","Caret","Obelus"],"a":1,"d":1,"topic":"symbols"}
+{"cat":"gk","q":"What is the symbol '^' called?","o":["Tilde","Hash","Slash","Caret"],"a":3,"d":3,"topic":"symbols"}
+{"cat":"gk","q":"What is the symbol '_' called?","o":["Hyphen","Dash","Underscore","Tilde"],"a":2,"d":2,"topic":"symbols"}
+{"cat":"gk","q":"The biohazard symbol warns of?","o":["Biological danger","Radiation","Electric shock","Fire"],"a":0,"d":2,"topic":"signs"}
+{"cat":"gk","q":"In motor racing, a chequered flag signals the?","o":["Start","Danger","Pit stop","End of the race"],"a":3,"d":1,"topic":"signs"}
+{"cat":"gk","q":"Blood pressure is measured in millimetres of?","o":["Mercury","Water","Oil","Alcohol"],"a":0,"d":2,"topic":"units"}
+{"cat":"gk","q":"Most keyboards start the top letter row with?","o":["ABCDEF","QWERTY","AZERTY","QWERTZ"],"a":1,"d":1,"topic":"keyboard"}
+{"cat":"gk","q":"In the radio alphabet, which word stands for 'H'?","o":["Harry","Hammer","Hotel","Henry"],"a":2,"d":2,"topic":"radio alphabet"}
+{"cat":"gk","q":"A wooden wedding anniversary marks how many years?","o":["1","5","3","10"],"a":1,"d":3,"topic":"anniversaries"}
+{"cat":"gk","q":"What number is 'IV' in Roman numerals?","o":["6","5","4","9"],"a":2,"d":1,"topic":"roman numerals"}
+{"cat":"gk","q":"What number is 'CD' in Roman numerals?","o":["400","600","150","900"],"a":0,"d":2,"topic":"roman numerals"}
+{"cat":"gk","q":"What number is 'LX' in Roman numerals?","o":["40","110","15","60"],"a":3,"d":2,"topic":"roman numerals"}

@@ -1,0 +1,100 @@
+{"cat": "india", "q": "Ustad Amir Khan founded which gharana?", "o": ["Kirana", "Indore", "Patiala", "Agra"], "a": 1, "d": 3, "topic": "vocal"}
+{"cat": "india", "q": "The \"mandra saptak\" is the?", "o": ["Upper octave", "Lower octave", "Fastest tempo", "Middle octave"], "a": 1, "d": 3, "topic": "swaras"}
+{"cat": "india", "q": "Kailash Satyarthi won the 2014 Nobel Peace Prize for work on?", "o": ["Microfinance", "Forest rights", "Clean water", "Child rights"], "a": 3, "d": 2, "topic": "nobel"}
+{"cat": "india", "q": "Rabindranath Tagore won the Nobel Prize in which year?", "o": ["1930", "1901", "1913", "1921"], "a": 2, "d": 2, "topic": "tagore"}
+{"cat": "india", "q": "A \"jugalbandi\" is a performance featuring?", "o": ["An orchestra", "Two lead musicians", "One solo singer", "A large choir"], "a": 1, "d": 2, "topic": "form"}
+{"cat": "india", "q": "Which body regulates India's insurance sector?", "o": ["PFRDA", "IRDAI", "SEBI", "RBI"], "a": 1, "d": 2, "topic": "insurance"}
+{"cat": "india", "q": "India's Atomic Energy Commission was set up in?", "o": ["1954", "1948", "1974", "1962"], "a": 1, "d": 3, "topic": "institutions"}
+{"cat": "india", "q": "Who is called the father of the Green Revolution in India?", "o": ["M. S. Swaminathan", "Salim Ali", "Birbal Sahni", "Verghese Kurien"], "a": 0, "d": 1, "topic": "scientists"}
+{"cat": "india", "q": "The IPKF's Operation Pawan (1987) took place in?", "o": ["Maldives", "Nepal", "Sri Lanka", "Bangladesh"], "a": 2, "d": 2, "topic": "operations"}
+{"cat": "india", "q": "India's first Antarctic research station was?", "o": ["Maitri", "Bharati", "Himadri", "Dakshin Gangotri"], "a": 3, "d": 2, "topic": "science"}
+{"cat": "india", "q": "India's White Revolution is linked to?", "o": ["Eggs", "Milk", "Oilseeds", "Fish"], "a": 1, "d": 1, "topic": "economy"}
+{"cat": "india", "q": "Which is the oldest surviving form of Hindustani vocal music?", "o": ["Ghazal", "Khayal", "Dhrupad", "Thumri"], "a": 2, "d": 2, "topic": "vocal"}
+{"cat": "india", "q": "Who was India's Army Chief during the 1971 war?", "o": ["G. G. Bewoor", "Sam Manekshaw", "K. M. Cariappa", "J. N. Chaudhuri"], "a": 1, "d": 1, "topic": "wars"}
+{"cat": "india", "q": "What is the motto of the NCC?", "o": ["Unity and Discipline", "Duty Honour Courage", "Service Before Self", "Valour and Faith"], "a": 0, "d": 2, "topic": "ncc"}
+{"cat": "india", "q": "Who wrote the story \"Usne Kaha Tha\"?", "o": ["C. S. Guleri", "Premchand", "Jainendra Kumar", "Yashpal"], "a": 0, "d": 3, "topic": "hindi fiction"}
+{"cat": "india", "q": "The \"Gagan\" in Gaganyaan means?", "o": ["Fire", "Moon", "Sky", "Sea"], "a": 2, "d": 1, "topic": "space"}
+{"cat": "india", "q": "In which year were India's airlines nationalised?", "o": ["1960", "1947", "1953", "1969"], "a": 2, "d": 3, "topic": "aviation"}
+{"cat": "india", "q": "The Indian Army's Northern Command is headquartered at?", "o": ["Udhampur", "Shimla", "Chandimandir", "Lucknow"], "a": 0, "d": 3, "topic": "army"}
+{"cat": "india", "q": "In IIM, what does the \"M\" stand for?", "o": ["Marketing", "Mathematics", "Management", "Medicine"], "a": 2, "d": 1, "topic": "iim"}
+{"cat": "india", "q": "INS Khukri was sunk in which war?", "o": ["1971", "1962", "1965", "1948"], "a": 0, "d": 2, "topic": "navy"}
+{"cat": "india", "q": "TRAI regulates which sector?", "o": ["Telecom", "Aviation", "Railways", "Insurance"], "a": 0, "d": 1, "topic": "standards"}
+{"cat": "india", "q": "All India Radio is also known as?", "o": ["Akashvani", "Doordarshan", "Prasar Bharati", "Vividh Bharati"], "a": 0, "d": 1, "topic": "broadcast"}
+{"cat": "india", "q": "The 1971 war ended with Pakistan's surrender in which city?", "o": ["Karachi", "Dhaka", "Chittagong", "Lahore"], "a": 1, "d": 1, "topic": "wars"}
+{"cat": "india", "q": "India's second-highest peacetime gallantry award is the?", "o": ["Vir Chakra", "Kirti Chakra", "Shaurya Chakra", "Ashoka Chakra"], "a": 1, "d": 2, "topic": "gallantry"}
+{"cat": "india", "q": "Which body issues India's ₹1 currency note?", "o": ["Reserve Bank of India", "State Bank of India", "Finance Commission", "Government of India"], "a": 3, "d": 2, "topic": "currency"}
+{"cat": "india", "q": "AIIMS New Delhi was established in which year?", "o": ["1956", "1947", "1969", "1961"], "a": 0, "d": 3, "topic": "aiims"}
+{"cat": "india", "q": "Who built the Jantar Mantar observatories?", "o": ["Shah Jahan", "Tipu Sultan", "Akbar", "Sawai Jai Singh II"], "a": 3, "d": 2, "topic": "science"}
+{"cat": "india", "q": "Which barrel drum traditionally accompanies dhrupad?", "o": ["Pakhawaj", "Mridangam", "Tabla", "Dholak"], "a": 0, "d": 3, "topic": "instruments"}
+{"cat": "india", "q": "Who wrote the classic \"Thirukkural\"?", "o": ["Kambar", "Avvaiyar", "Ilango Adigal", "Thiruvalluvar"], "a": 3, "d": 2, "topic": "tamil"}
+{"cat": "india", "q": "Who wrote \"The Glass Palace\"?", "o": ["Vikram Seth", "Amitav Ghosh", "Salman Rushdie", "Rohinton Mistry"], "a": 1, "d": 3, "topic": "english fiction"}
+{"cat": "india", "q": "A. P. J. Abdul Kalam's autobiography is titled?", "o": ["Malgudi Days", "Wings of Fire", "The Guide", "Ignited Minds"], "a": 1, "d": 2, "topic": "nonfiction"}
+{"cat": "india", "q": "The Tejas fighter first flew in which year?", "o": ["2001", "2008", "2011", "1995"], "a": 0, "d": 2, "topic": "air force"}
+{"cat": "india", "q": "Who is traditionally credited with the Panchatantra?", "o": ["Vishnu Sharma", "Narayana", "Somadeva", "Kalidasa"], "a": 0, "d": 2, "topic": "sanskrit"}
+{"cat": "india", "q": "What is the base year of the BSE Sensex?", "o": ["1950-51", "2000-01", "1978-79", "1991-92"], "a": 2, "d": 3, "topic": "stock market"}
+{"cat": "india", "q": "MCX in India is an exchange for trading?", "o": ["Commodities", "Shares", "Bonds", "Currencies"], "a": 0, "d": 2, "topic": "stock market"}
+{"cat": "india", "q": "Which ruler's army used iron-cased rockets against the British?", "o": ["Ranjit Singh", "Akbar", "Shivaji", "Tipu Sultan"], "a": 3, "d": 2, "topic": "science"}
+{"cat": "india", "q": "Mulk Raj Anand, Raja Rao and R. K. Narayan pioneered Indian?", "o": ["Urdu poetry", "Sanskrit drama", "English fiction", "Hindi theatre"], "a": 2, "d": 2, "topic": "english fiction"}
+{"cat": "india", "q": "Sarojini Naidu wrote her poems in which language?", "o": ["English", "Hindi", "Bengali", "Urdu"], "a": 0, "d": 2, "topic": "poetry"}
+{"cat": "india", "q": "Brahmagupta gave rules for arithmetic involving?", "o": ["Logarithms", "Zero", "Gravity", "Pi"], "a": 1, "d": 2, "topic": "ancient science"}
+{"cat": "india", "q": "Who was the first Indian Chief of the Air Staff?", "o": ["Aspy Engineer", "P. C. Lal", "Arjan Singh", "Subroto Mukerjee"], "a": 3, "d": 2, "topic": "air force"}
+{"cat": "india", "q": "India's own card payment network is called?", "o": ["Discover", "Visa", "Maestro", "RuPay"], "a": 3, "d": 1, "topic": "payments"}
+{"cat": "india", "q": "ISRO's SpaDeX mission demonstrated?", "o": ["Crewed flight", "Mars landing", "Moon landing", "Space docking"], "a": 3, "d": 2, "topic": "satellites"}
+{"cat": "india", "q": "A Field Marshal is a how-many-star rank?", "o": ["Three", "Four", "Five", "Six"], "a": 2, "d": 2, "topic": "ranks"}
+{"cat": "india", "q": "Rabindranath Tagore was born in which city?", "o": ["Kolkata", "Santiniketan", "Varanasi", "Dhaka"], "a": 0, "d": 2, "topic": "tagore"}
+{"cat": "india", "q": "Who was the first Indian Governor of the RBI?", "o": ["I. G. Patel", "Benegal Rama Rau", "C. D. Deshmukh", "Osborne Smith"], "a": 2, "d": 2, "topic": "rbi"}
+{"cat": "india", "q": "UPSC's forerunner, the Public Service Commission, began in?", "o": ["1919", "1935", "1950", "1926"], "a": 3, "d": 3, "topic": "upsc"}
+{"cat": "india", "q": "India's CISF was set up in which year?", "o": ["1965", "1984", "1969", "1949"], "a": 2, "d": 3, "topic": "forces"}
+{"cat": "india", "q": "The Kudankulam nuclear plant was built with which country's help?", "o": ["France", "USA", "Russia", "Canada"], "a": 2, "d": 2, "topic": "science"}
+{"cat": "india", "q": "India's Green Revolution first boosted which crop?", "o": ["Cotton", "Tea", "Pulses", "Wheat"], "a": 3, "d": 2, "topic": "economy"}
+{"cat": "india", "q": "Who was the first woman cadet to join the Indian Army in 1992?", "o": ["Divya Ajith Kumar", "Mitali Madhumita", "Priya Jhingan", "Punita Arora"], "a": 2, "d": 3, "topic": "women"}
+{"cat": "india", "q": "Which body insures bank deposits in India?", "o": ["NABARD", "IRDAI", "SEBI", "DICGC"], "a": 3, "d": 2, "topic": "banking"}
+{"cat": "india", "q": "Who wrote the \"Akbarnama\"?", "o": ["Badauni", "Birbal", "Abul Fazl", "Faizi"], "a": 2, "d": 2, "topic": "history writing"}
+{"cat": "india", "q": "Who was the first posthumous recipient of the Bharat Ratna?", "o": ["Subhas Chandra Bose", "Lal Bahadur Shastri", "Mahatma Gandhi", "Jawaharlal Nehru"], "a": 1, "d": 2, "topic": "bharat ratna"}
+{"cat": "india", "q": "ISRO's GSAT satellites are mainly used for?", "o": ["Communication", "Mapping", "Mars study", "Astronomy"], "a": 0, "d": 2, "topic": "satellites"}
+{"cat": "india", "q": "Who is known as the \"Moon Man of India\"?", "o": ["Satish Dhawan", "K. Sivan", "M. Annadurai", "G. Madhavan Nair"], "a": 2, "d": 3, "topic": "moon"}
+{"cat": "india", "q": "Where was India's first IIT set up?", "o": ["Kanpur", "Mumbai", "Kharagpur", "Chennai"], "a": 2, "d": 1, "topic": "iit"}
+{"cat": "india", "q": "Who founded the Indian Statistical Institute in 1931?", "o": ["Meghnad Saha", "Homi J. Bhabha", "C. V. Raman", "P. C. Mahalanobis"], "a": 3, "d": 2, "topic": "institutions"}
+{"cat": "india", "q": "Which aircraft did PVC winner N. J. S. Sekhon fly in 1971?", "o": ["Hawker Hunter", "Vampire", "MiG-21", "Folland Gnat"], "a": 3, "d": 3, "topic": "pvc"}
+{"cat": "india", "q": "Lalgudi Jayaraman was a master of the?", "o": ["Flute", "Veena", "Mridangam", "Violin"], "a": 3, "d": 2, "topic": "instruments"}
+{"cat": "india", "q": "Who founded the Asiatic Society in 1784?", "o": ["James Prinsep", "William Jones", "Warren Hastings", "Max Müller"], "a": 1, "d": 2, "topic": "institutions"}
+{"cat": "india", "q": "Air Force rank equal to an Army General?", "o": ["Air Marshal", "Air Vice Marshal", "Air Commodore", "Air Chief Marshal"], "a": 3, "d": 2, "topic": "ranks"}
+{"cat": "india", "q": "How many more banks were nationalised in 1980?", "o": ["10", "6", "8", "14"], "a": 1, "d": 2, "topic": "banking"}
+{"cat": "india", "q": "India's first decimal coins were called?", "o": ["Mohurs", "Naye paise", "Pice", "Annas"], "a": 1, "d": 2, "topic": "currency"}
+{"cat": "india", "q": "India's 2019 anti-satellite missile test was called?", "o": ["Operation Shakti", "Mission Shakti", "Operation Vijay", "Mission Divyastra"], "a": 1, "d": 2, "topic": "defence"}
+{"cat": "india", "q": "Who wrote \"Glimpses of World History\"?", "o": ["Jawaharlal Nehru", "Abul Kalam Azad", "Rajendra Prasad", "Mahatma Gandhi"], "a": 0, "d": 2, "topic": "nonfiction"}
+{"cat": "india", "q": "Vikram Sarabhai Space Centre is in which city?", "o": ["Bengaluru", "Ahmedabad", "Thiruvananthapuram", "Hyderabad"], "a": 2, "d": 2, "topic": "isro"}
+{"cat": "india", "q": "Which Indian general accepted Pakistan's surrender in 1971?", "o": ["Jagjit Singh Aurora", "J. F. R. Jacob", "Sam Manekshaw", "K. M. Cariappa"], "a": 0, "d": 2, "topic": "wars"}
+{"cat": "india", "q": "What was Firaq Gorakhpuri's real name?", "o": ["Dhanpat Rai", "Raghupati Sahay", "Shiv Prasad", "Raghunath Rai"], "a": 1, "d": 3, "topic": "urdu"}
+{"cat": "india", "q": "NISAR is an Earth-observation satellite built by ISRO and?", "o": ["CNES", "NASA", "JAXA", "ESA"], "a": 1, "d": 2, "topic": "satellites"}
+{"cat": "india", "q": "GST is which kind of tax?", "o": ["Indirect tax", "Direct tax", "Wealth tax", "Property tax"], "a": 0, "d": 2, "topic": "gst"}
+{"cat": "india", "q": "A Carnatic music concert is traditionally called a?", "o": ["Mehfil", "Kutcheri", "Jalsa", "Baithak"], "a": 1, "d": 3, "topic": "carnatic"}
+{"cat": "india", "q": "Rahul Sharma, son of Shivkumar Sharma, plays the?", "o": ["Sarod", "Sitar", "Bansuri", "Santoor"], "a": 3, "d": 2, "topic": "instruments"}
+{"cat": "india", "q": "Upendranath Brahmachari found a treatment for?", "o": ["Leprosy", "Tuberculosis", "Malaria", "Kala-azar"], "a": 3, "d": 3, "topic": "scientists"}
+{"cat": "india", "q": "India's first privately built rocket, launched in 2022, was?", "o": ["SSLV", "Pushpak", "Vikram-S", "Agnibaan"], "a": 2, "d": 2, "topic": "rockets"}
+{"cat": "india", "q": "Who was the Indian Navy's first woman pilot (2017)?", "o": ["Shubhangi Swaroop", "Shivangi Singh", "Bhawana Kanth", "Avani Chaturvedi"], "a": 0, "d": 3, "topic": "women"}
+{"cat": "india", "q": "The word \"khayal\" in Hindustani music means?", "o": ["Imagination", "Devotion", "Rhythm", "Silence"], "a": 0, "d": 3, "topic": "form"}
+{"cat": "india", "q": "Vijay Diwas, marking the 1971 victory, is observed on?", "o": ["26 July", "4 December", "16 December", "15 January"], "a": 2, "d": 1, "topic": "wars"}
+{"cat": "india", "q": "Premchand wrote mainly in which languages?", "o": ["Sanskrit and Pali", "Hindi and Urdu", "Bengali and Odia", "English and Hindi"], "a": 1, "d": 2, "topic": "premchand"}
+{"cat": "india", "q": "India's Republic Day parade is held in?", "o": ["Mumbai", "Kolkata", "Agra", "New Delhi"], "a": 3, "d": 1, "topic": "army"}
+{"cat": "india", "q": "ISRO's winged reusable launch vehicle prototype is named?", "o": ["Agnibaan", "Vikram-S", "Pushpak", "Vyommitra"], "a": 2, "d": 3, "topic": "space"}
+{"cat": "india", "q": "Kumar Gandharva was a famous?", "o": ["Flautist", "Tabla player", "Vocalist", "Sitarist"], "a": 2, "d": 2, "topic": "vocal"}
+{"cat": "india", "q": "India's final Five-Year Plan was the?", "o": ["10th", "11th", "12th", "13th"], "a": 2, "d": 2, "topic": "planning"}
+{"cat": "india", "q": "Tansen's tomb is located in which city?", "o": ["Gwalior", "Agra", "Delhi", "Fatehpur Sikri"], "a": 0, "d": 2, "topic": "tansen"}
+{"cat": "india", "q": "In a concert, the tanpura mainly provides a?", "o": ["Lead melody", "Drone", "Rhythm cycle", "Drum beat"], "a": 1, "d": 2, "topic": "instruments"}
+{"cat": "india", "q": "C. V. Raman won the Nobel Prize in which subject?", "o": ["Medicine", "Chemistry", "Physics", "Literature"], "a": 2, "d": 1, "topic": "scientists"}
+{"cat": "india", "q": "India's SLV-3 rocket used which kind of fuel?", "o": ["Solid", "Nuclear", "Liquid", "Cryogenic"], "a": 0, "d": 3, "topic": "rockets"}
+{"cat": "india", "q": "Whose recording of \"Jaat Kahan Ho\" is on the Voyager Golden Record?", "o": ["Bhimsen Joshi", "Begum Akhtar", "M. S. Subbulakshmi", "Kesarbai Kerkar"], "a": 3, "d": 3, "topic": "vocal"}
+{"cat": "india", "q": "India's Yellow Revolution is linked to?", "o": ["Fish", "Milk", "Eggs", "Oilseeds"], "a": 3, "d": 2, "topic": "economy"}
+{"cat": "india", "q": "Which philosopher received the Bharat Ratna in 1954?", "o": ["Rabindranath Tagore", "Zakir Husain", "S. Radhakrishnan", "Vinoba Bhave"], "a": 2, "d": 2, "topic": "bharat ratna"}
+{"cat": "india", "q": "Eastern India's first passenger train ran from Howrah to?", "o": ["Sealdah", "Burdwan", "Bandel", "Hooghly"], "a": 3, "d": 3, "topic": "railways"}
+{"cat": "india", "q": "HAL began in 1940 as Hindustan Aircraft, founded by?", "o": ["Jamsetji Tata", "Walchand Hirachand", "G. D. Birla", "J. R. D. Tata"], "a": 1, "d": 3, "topic": "aviation"}
+{"cat": "india", "q": "Who wrote \"A Suitable Boy\"?", "o": ["Rohinton Mistry", "Amitav Ghosh", "Vikram Seth", "Upamanyu Chatterjee"], "a": 2, "d": 2, "topic": "english fiction"}
+{"cat": "india", "q": "HAL's HJT-16 jet trainer is named?", "o": ["Kiran", "Deepak", "Ajeet", "Marut"], "a": 0, "d": 3, "topic": "air force"}
+{"cat": "india", "q": "Rakesh Sharma was an officer of which service?", "o": ["Indian Air Force", "Indian Navy", "Coast Guard", "Indian Army"], "a": 0, "d": 2, "topic": "astronauts"}
+{"cat": "india", "q": "\"Nirala\" was the pen name of which poet?", "o": ["Sumitranandan Pant", "Ramdhari Singh", "Jaishankar Prasad", "Suryakant Tripathi"], "a": 3, "d": 2, "topic": "hindi poetry"}
+{"cat": "india", "q": "SLV-3 placed which satellite in orbit in 1980?", "o": ["Aryabhata", "Rohini RS-1", "Bhaskara-I", "INSAT-1B"], "a": 1, "d": 3, "topic": "rockets"}
+{"cat": "india", "q": "Amjad Ali Khan's sons Amaan and Ayaan play the?", "o": ["Sarod", "Santoor", "Tabla", "Sitar"], "a": 0, "d": 2, "topic": "instruments"}
+{"cat": "india", "q": "The National Defence Academy is located at?", "o": ["Ezhimala", "Dundigal", "Dehradun", "Khadakwasla"], "a": 3, "d": 2, "topic": "training"}
+{"cat": "india", "q": "Birbal Sahni was a famous?", "o": ["Chemist", "Ornithologist", "Astronomer", "Palaeobotanist"], "a": 3, "d": 2, "topic": "scientists"}
+{"cat": "india", "q": "WHO declared India polio-free in which year?", "o": ["2018", "2014", "2010", "2005"], "a": 1, "d": 2, "topic": "health"}

@@ -1,0 +1,100 @@
+{"cat": "science", "q": "Who discovered penicillin in 1928?", "o": ["Louis Pasteur", "Edward Jenner", "Robert Koch", "Alexander Fleming"], "a": 3, "d": 1, "topic": "discoveries"}
+{"cat": "science", "q": "Who made the first vaccine, against smallpox, in 1796?", "o": ["Edward Jenner", "Louis Pasteur", "Jonas Salk", "Robert Koch"], "a": 0, "d": 1, "topic": "discoveries"}
+{"cat": "science", "q": "Jenner's smallpox vaccine used material from which disease?", "o": ["Chickenpox", "Cowpox", "Measles", "Rabies"], "a": 1, "d": 2, "topic": "discoveries"}
+{"cat": "science", "q": "The word \"vaccine\" comes from the Latin word for?", "o": ["Needle", "Life", "Cow", "Germ"], "a": 2, "d": 3, "topic": "discoveries"}
+{"cat": "science", "q": "Who developed the first rabies vaccine in 1885?", "o": ["Louis Pasteur", "Edward Jenner", "Robert Koch", "Jonas Salk"], "a": 0, "d": 2, "topic": "discoveries"}
+{"cat": "science", "q": "Pasteurisation is commonly used to make which food safe?", "o": ["Bread", "Rice", "Milk", "Sugar"], "a": 2, "d": 1, "topic": "discoveries"}
+{"cat": "science", "q": "Who used swan-neck flasks to disprove spontaneous generation?", "o": ["Robert Koch", "Francesco Redi", "Joseph Lister", "Louis Pasteur"], "a": 3, "d": 2, "topic": "discoveries"}
+{"cat": "science", "q": "Who showed that maggots come from fly eggs, not rotting meat?", "o": ["Louis Pasteur", "Francesco Redi", "Robert Hooke", "William Harvey"], "a": 1, "d": 3, "topic": "discoveries"}
+{"cat": "science", "q": "Who discovered the tuberculosis bacterium in 1882?", "o": ["Robert Koch", "Louis Pasteur", "Joseph Lister", "Alexander Fleming"], "a": 0, "d": 2, "topic": "discoveries"}
+{"cat": "science", "q": "Who introduced antiseptic surgery using carbolic acid?", "o": ["Louis Pasteur", "Ignaz Semmelweis", "Joseph Lister", "John Snow"], "a": 2, "d": 2, "topic": "discoveries"}
+{"cat": "science", "q": "Who urged doctors to wash hands to stop childbed fever?", "o": ["Joseph Lister", "Ignaz Semmelweis", "Robert Koch", "John Snow"], "a": 1, "d": 3, "topic": "discoveries"}
+{"cat": "science", "q": "Who traced an 1854 London cholera outbreak to a water pump?", "o": ["Robert Koch", "Joseph Lister", "Edward Jenner", "John Snow"], "a": 3, "d": 3, "topic": "discoveries"}
+{"cat": "science", "q": "Who is known as the Lady with the Lamp?", "o": ["Florence Nightingale", "Mother Teresa", "Marie Curie", "Clara Barton"], "a": 0, "d": 1, "topic": "discoveries"}
+{"cat": "science", "q": "Who is called the father of medicine?", "o": ["Galen", "Aristotle", "Charaka", "Hippocrates"], "a": 3, "d": 1, "topic": "discoveries"}
+{"cat": "science", "q": "Which ancient Indian is called the father of surgery?", "o": ["Charaka", "Sushruta", "Aryabhata", "Patanjali"], "a": 1, "d": 2, "topic": "discoveries"}
+{"cat": "science", "q": "The ancient Charaka Samhita is a text on?", "o": ["Astronomy", "Grammar", "Medicine", "Music"], "a": 2, "d": 2, "topic": "discoveries"}
+{"cat": "science", "q": "Who discovered insulin in 1921 along with Charles Best?", "o": ["Alexander Fleming", "Joseph Lister", "Paul Ehrlich", "Frederick Banting"], "a": 3, "d": 2, "topic": "discoveries"}
+{"cat": "science", "q": "Who discovered the ABO blood groups?", "o": ["William Harvey", "Paul Ehrlich", "Karl Landsteiner", "Robert Koch"], "a": 2, "d": 2, "topic": "discoveries"}
+{"cat": "science", "q": "Who described the circulation of blood in 1628?", "o": ["Andreas Vesalius", "William Harvey", "Galen", "Marcello Malpighi"], "a": 1, "d": 2, "topic": "discoveries"}
+{"cat": "science", "q": "Who is called the father of modern human anatomy?", "o": ["Andreas Vesalius", "William Harvey", "Galen", "Hippocrates"], "a": 0, "d": 3, "topic": "discoveries"}
+{"cat": "science", "q": "Who first saw capillaries through a microscope?", "o": ["Marcello Malpighi", "William Harvey", "Robert Hooke", "Galen"], "a": 0, "d": 3, "topic": "discoveries"}
+{"cat": "science", "q": "Who invented the stethoscope in 1816?", "o": ["Louis Pasteur", "René Laennec", "William Harvey", "Joseph Lister"], "a": 1, "d": 3, "topic": "discoveries"}
+{"cat": "science", "q": "Who performed the first human heart transplant in 1967?", "o": ["Michael DeBakey", "Denton Cooley", "Norman Shumway", "Christiaan Barnard"], "a": 3, "d": 2, "topic": "discoveries"}
+{"cat": "science", "q": "Who developed the first injected polio vaccine?", "o": ["Albert Sabin", "Edward Jenner", "Jonas Salk", "Louis Pasteur"], "a": 2, "d": 2, "topic": "discoveries"}
+{"cat": "science", "q": "Who developed the oral polio vaccine?", "o": ["Jonas Salk", "John Enders", "Albert Sabin", "Robert Koch"], "a": 2, "d": 2, "topic": "discoveries"}
+{"cat": "science", "q": "Who was the world's first IVF baby, born in 1978?", "o": ["Alice Brown", "Mary Smith", "Emma Jones", "Louise Brown"], "a": 3, "d": 3, "topic": "discoveries"}
+{"cat": "science", "q": "Who showed in India that mosquitoes transmit malaria?", "o": ["Ronald Ross", "Robert Koch", "Patrick Manson", "Louis Pasteur"], "a": 0, "d": 2, "topic": "discoveries"}
+{"cat": "science", "q": "Who first saw the malaria parasite in human blood in 1880?", "o": ["Ronald Ross", "Alphonse Laveran", "Robert Koch", "Louis Pasteur"], "a": 1, "d": 3, "topic": "discoveries"}
+{"cat": "science", "q": "Who discovered the bacterium that causes leprosy?", "o": ["Gerhard Hansen", "Robert Koch", "Louis Pasteur", "Joseph Lister"], "a": 0, "d": 3, "topic": "discoveries"}
+{"cat": "science", "q": "Which bacterium causes most stomach ulcers?", "o": ["E. coli", "H. pylori", "Salmonella", "Vibrio"], "a": 1, "d": 3, "topic": "discoveries"}
+{"cat": "science", "q": "Who led the team that purified penicillin as a drug?", "o": ["Alexander Fleming", "Paul Ehrlich", "Howard Florey", "Selman Waksman"], "a": 2, "d": 3, "topic": "discoveries"}
+{"cat": "science", "q": "Who made Salvarsan, an early drug for syphilis?", "o": ["Alexander Fleming", "Robert Koch", "Joseph Lister", "Paul Ehrlich"], "a": 3, "d": 3, "topic": "discoveries"}
+{"cat": "science", "q": "Fleming discovered which germ-killing enzyme in 1922?", "o": ["Lysozyme", "Pepsin", "Amylase", "Trypsin"], "a": 0, "d": 3, "topic": "discoveries"}
+{"cat": "science", "q": "Who proposed evolution by natural selection?", "o": ["Jean-Baptiste Lamarck", "Gregor Mendel", "Charles Darwin", "Hugo de Vries"], "a": 2, "d": 1, "topic": "biologists"}
+{"cat": "science", "q": "What is the title of Darwin's 1859 book on evolution?", "o": ["The Descent of Man", "The Selfish Gene", "Philosophie Zoologique", "On the Origin of Species"], "a": 3, "d": 1, "topic": "biologists"}
+{"cat": "science", "q": "On which ship did Darwin sail around the world?", "o": ["HMS Victory", "HMS Beagle", "Endeavour", "Bounty"], "a": 1, "d": 2, "topic": "biologists"}
+{"cat": "science", "q": "Darwin studied finches on which islands?", "o": ["Canary Islands", "Andaman Islands", "Galápagos Islands", "Hawaiian Islands"], "a": 2, "d": 2, "topic": "biologists"}
+{"cat": "science", "q": "Who proposed natural selection at the same time as Darwin?", "o": ["Alfred Russel Wallace", "Thomas Huxley", "Herbert Spencer", "Gregor Mendel"], "a": 0, "d": 2, "topic": "biologists"}
+{"cat": "science", "q": "Who proposed the inheritance of acquired characters?", "o": ["Charles Darwin", "Jean-Baptiste Lamarck", "Gregor Mendel", "Alfred Wallace"], "a": 1, "d": 2, "topic": "biologists"}
+{"cat": "science", "q": "Who coined the phrase \"survival of the fittest\"?", "o": ["Charles Darwin", "Thomas Huxley", "Alfred Wallace", "Herbert Spencer"], "a": 3, "d": 3, "topic": "biologists"}
+{"cat": "science", "q": "Who was nicknamed \"Darwin's bulldog\"?", "o": ["Thomas Huxley", "Herbert Spencer", "Joseph Hooker", "Alfred Wallace"], "a": 0, "d": 3, "topic": "biologists"}
+{"cat": "science", "q": "Who proposed the mutation theory of evolution?", "o": ["Charles Darwin", "Jean-Baptiste Lamarck", "Hugo de Vries", "Gregor Mendel"], "a": 2, "d": 3, "topic": "biologists"}
+{"cat": "science", "q": "Who made amino acids from simple gases in a 1953 experiment?", "o": ["Alexander Oparin", "Stanley Miller", "J. B. S. Haldane", "Louis Pasteur"], "a": 1, "d": 3, "topic": "biologists"}
+{"cat": "science", "q": "Who is called the father of zoology?", "o": ["Carl Linnaeus", "Charles Darwin", "Hippocrates", "Aristotle"], "a": 3, "d": 2, "topic": "biologists"}
+{"cat": "science", "q": "Who coined the word \"ecosystem\"?", "o": ["Ernst Haeckel", "Arthur Tansley", "Charles Elton", "Eugene Odum"], "a": 1, "d": 3, "topic": "biologists"}
+{"cat": "science", "q": "Who coined the word \"ecology\"?", "o": ["Arthur Tansley", "Charles Darwin", "Carl Linnaeus", "Ernst Haeckel"], "a": 3, "d": 3, "topic": "biologists"}
+{"cat": "science", "q": "Who wrote \"Silent Spring\", warning about pesticides?", "o": ["Rachel Carson", "Jane Goodall", "Dian Fossey", "Marie Curie"], "a": 0, "d": 2, "topic": "biologists"}
+{"cat": "science", "q": "Who studied wild chimpanzees in Gombe for decades?", "o": ["Dian Fossey", "Biruté Galdikas", "Jane Goodall", "Rachel Carson"], "a": 2, "d": 2, "topic": "biologists"}
+{"cat": "science", "q": "Who studied mountain gorillas in Rwanda?", "o": ["Jane Goodall", "Biruté Galdikas", "Dian Fossey", "Rachel Carson"], "a": 2, "d": 3, "topic": "biologists"}
+{"cat": "science", "q": "Who showed goslings imprint on the first moving thing they see?", "o": ["Ivan Pavlov", "Konrad Lorenz", "B. F. Skinner", "Karl von Frisch"], "a": 1, "d": 3, "topic": "biologists"}
+{"cat": "science", "q": "Who studied conditioned reflexes in dogs?", "o": ["Ivan Pavlov", "Konrad Lorenz", "Sigmund Freud", "Charles Darwin"], "a": 0, "d": 1, "topic": "biologists"}
+{"cat": "science", "q": "Who decoded the meaning of the honeybee dance?", "o": ["Konrad Lorenz", "Ivan Pavlov", "Jane Goodall", "Karl von Frisch"], "a": 3, "d": 3, "topic": "biologists"}
+{"cat": "science", "q": "Who is known as the Birdman of India?", "o": ["M. S. Swaminathan", "Salim Ali", "Verghese Kurien", "J. C. Bose"], "a": 1, "d": 1, "topic": "biologists"}
+{"cat": "science", "q": "Who is called the father of India's Green Revolution?", "o": ["Salim Ali", "Verghese Kurien", "Norman Borlaug", "M. S. Swaminathan"], "a": 3, "d": 1, "topic": "biologists"}
+{"cat": "science", "q": "Norman Borlaug bred high-yield varieties of which crop?", "o": ["Wheat", "Tea", "Jute", "Cotton"], "a": 0, "d": 2, "topic": "biologists"}
+{"cat": "science", "q": "Who first isolated DNA, calling it nuclein, in 1869?", "o": ["Gregor Mendel", "Francis Crick", "Friedrich Miescher", "Robert Brown"], "a": 2, "d": 3, "topic": "biologists"}
+{"cat": "science", "q": "Hershey and Chase proved DNA is genetic material using?", "o": ["Fruit flies", "Pea plants", "Bread mould", "Bacteriophages"], "a": 3, "d": 2, "topic": "biologists"}
+{"cat": "science", "q": "Griffith's 1928 transformation experiment used which germ?", "o": ["E. coli", "Salmonella", "Pneumococcus", "Vibrio"], "a": 2, "d": 3, "topic": "biologists"}
+{"cat": "science", "q": "Who discovered jumping genes in maize?", "o": ["Rosalind Franklin", "Barbara McClintock", "Rachel Carson", "Marie Curie"], "a": 1, "d": 3, "topic": "biologists"}
+{"cat": "science", "q": "Broca's area of the brain is linked to?", "o": ["Vision", "Speech", "Balance", "Hearing"], "a": 1, "d": 3, "topic": "biologists"}
+{"cat": "science", "q": "Who proposed that the nervous system is made of separate cells?", "o": ["Camillo Golgi", "Ivan Pavlov", "Charles Sherrington", "Santiago Ramón y Cajal"], "a": 3, "d": 3, "topic": "biologists"}
+{"cat": "science", "q": "Who won the first Nobel Prize in Medicine, in 1901?", "o": ["Robert Koch", "Ronald Ross", "Emil von Behring", "Ivan Pavlov"], "a": 2, "d": 3, "topic": "discoveries"}
+{"cat": "science", "q": "Who coined the word \"hormone\" in 1905?", "o": ["Ernest Starling", "Frederick Banting", "Claude Bernard", "Paul Ehrlich"], "a": 0, "d": 3, "topic": "discoveries"}
+{"cat": "science", "q": "Who invented the first practical ECG machine?", "o": ["René Laennec", "Wilhelm Röntgen", "Hans Berger", "Willem Einthoven"], "a": 3, "d": 3, "topic": "discoveries"}
+{"cat": "science", "q": "Who invented the CT scanner?", "o": ["Wilhelm Röntgen", "Willem Einthoven", "Godfrey Hounsfield", "Hans Berger"], "a": 2, "d": 3, "topic": "discoveries"}
+{"cat": "science", "q": "Who first used chloroform as an anaesthetic in 1847?", "o": ["Joseph Lister", "James Young Simpson", "William Morton", "John Snow"], "a": 1, "d": 3, "topic": "discoveries"}
+{"cat": "science", "q": "Who made early vaccines against cholera and plague in India?", "o": ["Ronald Ross", "Robert Koch", "Edward Jenner", "Waldemar Haffkine"], "a": 3, "d": 3, "topic": "discoveries"}
+{"cat": "science", "q": "Who proved in 1900 that mosquitoes spread yellow fever?", "o": ["Walter Reed", "Ronald Ross", "Robert Koch", "Patrick Manson"], "a": 0, "d": 3, "topic": "discoveries"}
+{"cat": "science", "q": "Whose team made the first measles vaccine?", "o": ["Jonas Salk", "Albert Sabin", "John Enders", "Edward Jenner"], "a": 2, "d": 3, "topic": "discoveries"}
+{"cat": "science", "q": "Which body led the campaign that wiped out smallpox?", "o": ["UNICEF", "WHO", "Red Cross", "UNESCO"], "a": 1, "d": 1, "topic": "discoveries"}
+{"cat": "science", "q": "Who showed that living yeast cells cause fermentation?", "o": ["Louis Pasteur", "Robert Koch", "Joseph Lister", "Edward Jenner"], "a": 0, "d": 2, "topic": "discoveries"}
+{"cat": "science", "q": "Who shared the 2023 Medicine Nobel for mRNA vaccine work?", "o": ["Jennifer Doudna", "Katalin Karikó", "Rosalind Franklin", "Tu Youyou"], "a": 1, "d": 3, "topic": "discoveries"}
+{"cat": "science", "q": "The CRISPR technique is used for?", "o": ["Blood testing", "Brain scans", "Gene editing", "Vaccine storage"], "a": 2, "d": 2, "topic": "discoveries"}
+{"cat": "science", "q": "Who shared the 2020 Chemistry Nobel for CRISPR gene editing?", "o": ["Katalin Karikó", "Barbara McClintock", "Tu Youyou", "Jennifer Doudna"], "a": 3, "d": 3, "topic": "discoveries"}
+{"cat": "science", "q": "Who first turned adult cells into stem cells (iPS cells)?", "o": ["Ian Wilmut", "Kary Mullis", "Shinya Yamanaka", "Tu Youyou"], "a": 2, "d": 3, "topic": "discoveries"}
+{"cat": "science", "q": "Who led the team that cloned Dolly the sheep?", "o": ["Shinya Yamanaka", "Alec Jeffreys", "James Watson", "Ian Wilmut"], "a": 3, "d": 3, "topic": "discoveries"}
+{"cat": "science", "q": "Tu Youyou won a Nobel for discovering which malaria drug?", "o": ["Quinine", "Artemisinin", "Chloroquine", "Penicillin"], "a": 1, "d": 3, "topic": "discoveries"}
+{"cat": "science", "q": "Quinine for malaria comes from the bark of which tree?", "o": ["Cinchona", "Neem", "Eucalyptus", "Willow"], "a": 0, "d": 2, "topic": "discoveries"}
+{"cat": "science", "q": "Aspirin was first developed from a compound found in?", "o": ["Willow bark", "Cinchona bark", "Neem leaves", "Poppy seeds"], "a": 0, "d": 3, "topic": "discoveries"}
+{"cat": "science", "q": "Who showed DNA copies itself semi-conservatively?", "o": ["Watson and Crick", "Hershey and Chase", "Jacob and Monod", "Meselson and Stahl"], "a": 3, "d": 3, "topic": "biologists"}
+{"cat": "science", "q": "Who explained gene control with the lac operon model?", "o": ["Beadle and Tatum", "Watson and Crick", "Jacob and Monod", "Meselson and Stahl"], "a": 2, "d": 3, "topic": "biologists"}
+{"cat": "science", "q": "Who proposed the \"one gene, one enzyme\" idea?", "o": ["Jacob and Monod", "Beadle and Tatum", "Watson and Crick", "Hershey and Chase"], "a": 1, "d": 3, "topic": "biologists"}
+{"cat": "science", "q": "Who cracked the first codon of the genetic code in 1961?", "o": ["Marshall Nirenberg", "Francis Crick", "James Watson", "Kary Mullis"], "a": 0, "d": 3, "topic": "biologists"}
+{"cat": "science", "q": "Who discovered phagocytes, the germ-eating cells?", "o": ["Paul Ehrlich", "Robert Koch", "Élie Metchnikoff", "Louis Pasteur"], "a": 2, "d": 3, "topic": "discoveries"}
+{"cat": "science", "q": "U. N. Brahmachari found a drug to treat which disease?", "o": ["Malaria", "Cholera", "Leprosy", "Kala-azar"], "a": 3, "d": 3, "topic": "discoveries"}
+{"cat": "science", "q": "Who wrote \"Systema Naturae\", the basis of naming species?", "o": ["Charles Darwin", "Carl Linnaeus", "Ernst Haeckel", "Gregor Mendel"], "a": 1, "d": 2, "topic": "biologists"}
+{"cat": "science", "q": "J. B. S. Haldane, who settled in India, was mainly a?", "o": ["Astronomer", "Chemist", "Physicist", "Geneticist"], "a": 3, "d": 3, "topic": "biologists"}
+{"cat": "science", "q": "E. K. Janaki Ammal was a famous Indian?", "o": ["Botanist", "Physicist", "Astronomer", "Mathematician"], "a": 0, "d": 3, "topic": "biologists"}
+{"cat": "science", "q": "Who developed the BCG vaccine?", "o": ["Salk and Sabin", "Calmette and Guérin", "Banting and Best", "Florey and Chain"], "a": 1, "d": 2, "topic": "discoveries"}
+{"cat": "science", "q": "Who wrote \"The Selfish Gene\" in 1976?", "o": ["Stephen Jay Gould", "E. O. Wilson", "Carl Sagan", "Richard Dawkins"], "a": 3, "d": 3, "topic": "biologists"}
+{"cat": "science", "q": "X-ray images are mainly used to see?", "o": ["Bones", "Blood", "Nerves", "Muscles"], "a": 0, "d": 1, "topic": "medicine"}
+{"cat": "science", "q": "Which instrument measures body temperature?", "o": ["Stethoscope", "Barometer", "Thermometer", "Sphygmomanometer"], "a": 2, "d": 1, "topic": "medicine"}
+{"cat": "science", "q": "Which device helps a weak heart keep a steady beat?", "o": ["Pacemaker", "Dialysis machine", "Ventilator", "Inhaler"], "a": 0, "d": 2, "topic": "medicine"}
+{"cat": "science", "q": "People with asthma often breathe in medicine using an?", "o": ["Ultrasound", "Inhaler", "Endoscope", "ECG"], "a": 1, "d": 1, "topic": "medicine"}
+{"cat": "science", "q": "A doctor who performs operations is called a?", "o": ["Physician", "Pharmacist", "Surgeon", "Radiologist"], "a": 2, "d": 1, "topic": "medicine"}
+{"cat": "science", "q": "Which scan uses sound waves to see a baby in the womb?", "o": ["Ultrasound", "X-ray", "CT scan", "MRI"], "a": 0, "d": 1, "topic": "medicine"}
+{"cat": "science", "q": "MRI scanners work using strong?", "o": ["X-rays", "Magnets", "Sound waves", "Lasers"], "a": 1, "d": 2, "topic": "medicine"}
+{"cat": "science", "q": "A medicine given to relieve pain is called an?", "o": ["Antibiotic", "Antiseptic", "Analgesic", "Antacid"], "a": 2, "d": 2, "topic": "medicine"}
+{"cat": "science", "q": "A medicine that neutralises excess stomach acid is an?", "o": ["Antibiotic", "Analgesic", "Antiseptic", "Antacid"], "a": 3, "d": 1, "topic": "medicine"}
+{"cat": "science", "q": "Chemicals applied to wounds on the skin to kill germs are?", "o": ["Antiseptics", "Antacids", "Analgesics", "Sedatives"], "a": 0, "d": 2, "topic": "medicine"}

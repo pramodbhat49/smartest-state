@@ -1,0 +1,320 @@
+16661	DROP	obscure 1988 Olympic tennis winner
+16662	DROP	obscure 1992 Olympic tennis winner
+16663	DROP	old Olympic tennis result
+16717	DROP	old Wimbledon winner
+16718	DROP	old Wimbledon winner
+16719	DROP	old Wimbledon winner
+16720	DROP	old Wimbledon winner
+16741	DROP	old minor career detail
+16759	DROP	old minor career detail
+16760	DROP	obscure 1992 Olympic tennis winner
+16761	DROP	obscure 1996 Olympic tennis winner
+16805	DROP	old doubles title detail
+16832	DROP	year of rule change, obscure
+16840	DROP	founding year of federation
+16844	DROP	obscure Olympic debut year
+16845	DROP	obscure Olympic debut year
+16846	DROP	obscure first-championship venue
+16853	DROP	obscure first Thomas Cup winner
+16854	DROP	obscure first Uber Cup winner
+16855	DROP	obscure first Sudirman Cup winner
+16859	KEEP	well-known oldest tournament
+16860	KEEP	Indian badminton landmark
+16878	DROP	obscure medal year
+16883	DROP	obscure 1992 Olympic winner
+16884	DROP	obscure 1992 Olympic winner
+16885	DROP	obscure 1996 Olympic winner
+16912	DROP	obscure demonstration-sport year
+16917	DROP	year of rule change, obscure
+16950	DROP	founding year of federation
+16952	DROP	obscure Olympic debut year
+16955	KEEP	famous ping-pong diplomacy
+16956	DROP	obscure venue detail
+16957	DROP	obscure old championship venue
+16958	DROP	obscure 1988 Olympic winner
+16959	DROP	obscure 1992 Olympic winner
+16960	DROP	obscure 1990s Olympic winner
+17016	KEEP	first modern Olympics landmark
+17017	DROP	old Olympic host city
+17018	DROP	old Olympic host city
+17019	DROP	old Olympic host city
+17020	DROP	obscure 1908 host history
+17021	DROP	old Olympic host city
+17022	DROP	old Olympic host city
+17023	DROP	old Olympic host city
+17024	DROP	old Olympic host city
+17025	DROP	old Olympic host city
+17026	DROP	old Olympic host city
+17027	DROP	old Olympic host city
+17028	DROP	old Olympic host city
+17029	DROP	old Olympic host city
+17030	DROP	old Olympic host city
+17031	DROP	old Olympic host city
+17032	DROP	old Olympic host city
+17033	DROP	old Olympic host city
+17034	DROP	old Olympic host city
+17035	DROP	old Olympic host city
+17036	DROP	old Olympic host city
+17037	DROP	old Olympic host city
+17038	DROP	old Olympic host city
+17039	DROP	old Olympic host city
+17048	DROP	obscure 1956 venue detail
+17049	DROP	old cancelled Games, outdated feel
+17055	KEEP	famous Cold War boycott
+17056	KEEP	famous Cold War boycott
+17059	KEEP	ancient Olympics, school GK
+17065	DROP	obscure founding venue
+17069	DROP	obscure 1896 champion
+17070	DROP	obscure 1896 champion
+17071	DROP	obscure old milestone year
+17072	DROP	obscure 1900 champion
+17073	DROP	obscure old Olympic first
+17076	DROP	obscure Games nickname
+17077	DROP	obscure old Olympic first
+17078	DROP	obscure old Olympic first
+17081	DROP	obscure old Olympic first
+17082	DROP	obscure old Olympic first
+17093	DROP	old mascot trivia
+17094	DROP	old mascot trivia
+17095	DROP	old mascot trivia
+17104	KEEP	famous perfect 10 landmark
+17110	DROP	old ceremony detail
+17112	DROP	obscure old Olympic year
+17113	DROP	obscure 1900 result
+17114	DROP	old discontinued event
+17115	DROP	old Winter Olympic host
+17116	DROP	old Winter Olympic host
+17117	DROP	old Winter Olympic host
+17118	DROP	old Winter Olympic host
+17119	DROP	old Winter Olympic host
+17120	DROP	old Winter Olympic host
+17121	DROP	old Winter Olympic host
+17122	DROP	old Winter Olympic host
+17123	DROP	old Winter Olympic host
+17124	DROP	old Winter Olympic host
+17131	DROP	obscure scheduling year
+17133	DROP	obscure old debut
+17137	DROP	obscure debut year, duplicate
+17138	DROP	obscure Olympic debut
+17139	DROP	obscure Olympic debut
+17140	DROP	obscure Olympic debut
+17141	DROP	obscure Olympic debut
+17147	DROP	obscure Olympic debut
+17148	DROP	obscure Olympic debut
+17149	DROP	obscure Olympic debut
+17150	DROP	obscure demonstration event
+17151	DROP	obscure first Paralympics host
+17165	DROP	obscure old Olympic first
+17168	DROP	obscure old year
+17169	DROP	founding year of association
+17172	KEEP	well-known Indian medal
+17208	DROP	host-count statistic
+17209	DROP	host-count statistic
+17214	KEEP	India's first hockey gold landmark
+17215	DROP	old final opponent
+17216	DROP	old score
+17217	DROP	old score
+17218	KEEP	Dhyan Chand, well known
+17219	KEEP	famous 1948 win over Britain
+17220	DROP	old captain, minor person
+17221	DROP	old scoring record
+17222	DROP	old captain, minor person
+17223	DROP	old final opponent
+17224	DROP	old captain, minor person
+17225	DROP	old medal result
+17226	DROP	old captain, minor person
+17227	DROP	old final opponent
+17228	DROP	old captain, minor person
+17229	DROP	old medal result
+17235	KEEP	recent notable Indian medal
+17238	DROP	old venue detail
+17239	DROP	old final opponent
+17240	DROP	old captain, minor person
+17241	DROP	minor person trivia
+17242	DROP	old final result
+17243	DROP	obscure first winner
+17244	DROP	obscure first venue
+17245	DROP	old host city
+17259	DROP	obscure old year
+17260	DROP	old captaincy detail
+17263	DROP	obscure old year
+17264	DROP	obscure old year
+17265	DROP	obscure debut year
+17283	DROP	founding year of federation
+17284	DROP	founding year of body
+17285	DROP	founding year of federation
+17287	DROP	obscure Olympic debut
+17288	DROP	obscure 1908 winner
+17289	DROP	obscure old first
+17290	DROP	obscure first venue
+17291	DROP	old Olympic winner
+17292	DROP	old Olympic winner
+17298	DROP	obscure 1980 winner
+17301	KEEP	India's hockey golden era
+17305	DROP	old medal count detail
+17306	DROP	old medal count detail
+17314	DROP	obscure old first
+17323	KEEP	timeless rules fact
+17331	KEEP	timeless rules fact
+17343	DROP	old event detail
+17355	KEEP	well-known term
+17365	KEEP	quick reasoning
+17373	KEEP	well-known term
+17374	KEEP	general knowledge
+17375	KEEP	quick reasoning
+17386	DROP	founding year of federation
+17388	DROP	obscure first venue
+17389	DROP	minor founding year
+17391	KEEP	famous Milkha Singh moment
+17392	DROP	old venue detail
+17394	KEEP	famous PT Usha moment
+17399	DROP	minor person, old result
+17413	KEEP	famous Jesse Owens feat
+17414	DROP	old record detail
+17416	DROP	old event detail
+17417	DROP	old Olympic winner
+17424	DROP	old Olympic winner
+17429	DROP	old Olympic winner
+17430	DROP	old nickname trivia
+17432	DROP	old Olympic winner
+17433	DROP	old Olympic winner
+17434	DROP	old Olympic year detail
+17439	DROP	old Olympic winner
+17440	KEEP	landmark four-minute mile
+17442	DROP	old record venue
+17446	DROP	old Olympic detail
+17447	DROP	old Olympic winner
+17448	DROP	old Olympic winner
+17455	DROP	athlete little known in India
+17456	DROP	obscure 1908 incident
+17457	DROP	obscure old year
+17458	KEEP	recent star
+17478	DROP	obscure Olympic debut
+17498	DROP	old Olympic detail
+17503	DROP	old venue detail
+17505	DROP	old fight detail
+17506	DROP	old fight result
+17507	DROP	old Olympic detail
+17508	DROP	old Olympic detail
+17514	DROP	old year detail
+17515	DROP	old Olympic detail
+17517	DROP	old nickname trivia
+17523	DROP	old fight result
+17524	DROP	minor year detail
+17527	DROP	minor year detail
+17539	DROP	obscure Olympic debut
+17552	DROP	obscure 1896 detail
+17553	DROP	obscure Olympic debut
+17568	DROP	obscure weight class detail
+17573	DROP	minor person
+17582	DROP	obscure old rule change
+17592	DROP	obscure Olympic debut
+17605	DROP	obscure Olympic debut
+17617	KEEP	Bindra gold landmark
+17667	DROP	obscure 1896 detail
+17668	DROP	old Olympic record
+17673	DROP	minor career detail
+17679	DROP	obscure 1875 first
+17680	DROP	obscure 1926 first
+17683	DROP	minor person, old year
+17692	KEEP	timeless rules fact
+17693	DROP	minor event debut
+17726	DROP	old ceremony detail
+17734	KEEP	Shinkansen well known
+17735	DROP	obscure old year
+17736	DROP	obscure old year
+17738	DROP	old medal detail
+17758	DROP	obscure event change
+17780	KEEP	timeless rules fact
+17781	KEEP	timeless rules fact
+17788	DROP	old event detail
+17789	DROP	old Olympic winner
+17821	DROP	old team count, like owner's example
+17828	DROP	minor year detail
+17831	DROP	old Olympic winner
+17833	DROP	old statistic
+17836	DROP	old tournament winner
+17837	DROP	old venue detail
+17843	DROP	old Olympic winner
+17875	DROP	old minor result
+17877	DROP	old fight result
+17897	DROP	obscure Olympic winner
+17943	DROP	old event detail
+17945	DROP	old event detail
+17949	DROP	old medal statistic
+17950	DROP	old medal statistic
+17953	DROP	old statistic
+17961	DROP	old Olympic winner
+17963	KEEP	recent Olympic champion
+17989	DROP	old mascot trivia
+17990	DROP	old mascot trivia
+18076	DROP	founding year of federation
+18101	DROP	obscure old year
+18114	DROP	obscure 1886 match
+18115	DROP	old champion, minor today
+18116	DROP	old champion, minor today
+18117	DROP	old venue detail
+18118	DROP	old venue detail
+18119	DROP	old champion trivia
+18120	DROP	old champion, minor today
+18124	KEEP	famous Fischer title
+18125	DROP	old match detail
+18126	DROP	old venue detail
+18127	DROP	old title detail
+18128	KEEP	Kasparov well known
+18129	DROP	old statistic
+18130	DROP	old statistic
+18133	KEEP	landmark Deep Blue match
+18136	KEEP	Anand first Indian GM landmark
+18137	DROP	minor person
+18138	DROP	minor person
+18140	DROP	ambiguous, 2000 FIDE or 2007 undisputed
+18147	DROP	old minor title
+18166	DROP	old minor champion
+18167	DROP	old minor champion
+18170	DROP	old game detail
+18171	DROP	obscure 1851 game
+18178	DROP	obscure first venue
+18179	DROP	obscure first winner
+18208	DROP	old title match detail
+18209	DROP	old title match detail
+18210	DROP	old title match detail
+18211	DROP	old title match detail
+18231	DROP	obscure debut year
+18239	DROP	founding year of federation
+18256	DROP	founding year of federation
+18309	DROP	obscure year of invention
+18339	DROP	obscure old name
+18340	DROP	founding year of federation
+18341	DROP	obscure Olympic debut
+18342	DROP	obscure Olympic debut
+18344	DROP	old event detail
+18345	DROP	old record, little known in India
+18346	DROP	old final result
+18363	DROP	obscure year of invention
+18383	DROP	founding year of federation
+18384	DROP	obscure Olympic debut
+18385	DROP	obscure Olympic debut
+18441	DROP	obscure old year
+18446	DROP	obscure old first
+18447	DROP	obscure first winner
+18452	DROP	obscure old year
+18459	DROP	obscure old year
+18465	DROP	obscure founding year
+18466	DROP	old minor year detail
+18475	DROP	obscure old first
+18476	DROP	obscure old first
+18494	DROP	old minor person story
+18508	DROP	obscure old year
+18509	DROP	obscure first venue
+18513	DROP	old champion, minor today
+18515	DROP	old team detail
+18520	DROP	old venue detail
+18525	DROP	old venue detail
+18526	DROP	old champion
+18528	DROP	old champion, minor today
+18529	DROP	old champion, minor today
+18530	DROP	old champion trivia
+18531	DROP	old champion, minor today
+18534	DROP	old champion, minor today
+18535	DROP	old champion, minor today

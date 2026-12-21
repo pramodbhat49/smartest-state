@@ -1,0 +1,100 @@
+{"cat": "sports", "q": "How many innings are there in a standard baseball game?", "o": ["7", "8", "10", "9"], "a": 3, "d": 1, "topic": "baseball"}
+{"cat": "sports", "q": "How many strikes make a strikeout in baseball?", "o": ["2", "4", "3", "5"], "a": 2, "d": 1, "topic": "baseball"}
+{"cat": "sports", "q": "How many balls give a baseball batter a walk?", "o": ["3", "4", "5", "2"], "a": 1, "d": 1, "topic": "baseball"}
+{"cat": "sports", "q": "How many outs end a half-inning in baseball?", "o": ["3", "2", "4", "5"], "a": 0, "d": 1, "topic": "baseball"}
+{"cat": "sports", "q": "How far apart are the bases on a baseball diamond?", "o": ["60 feet", "100 feet", "75 feet", "90 feet"], "a": 3, "d": 3, "topic": "baseball"}
+{"cat": "sports", "q": "How far is the pitcher's rubber from home plate in baseball?", "o": ["50 ft", "66 ft", "60 ft 6 in", "70 ft 6 in"], "a": 2, "d": 3, "topic": "baseball"}
+{"cat": "sports", "q": "The baseball infield is shaped like a what?", "o": ["Circle", "Diamond", "Triangle", "Hexagon"], "a": 1, "d": 1, "topic": "baseball"}
+{"cat": "sports", "q": "A home run hit with the bases loaded is called a what?", "o": ["Grand slam", "Triple play", "Walk-off", "Home stand"], "a": 0, "d": 1, "topic": "baseball"}
+{"cat": "sports", "q": "In baseball statistics, what does RBI stand for?", "o": ["Runs By Innings", "Run Base Index", "Runner Bonus Item", "Runs Batted In"], "a": 3, "d": 2, "topic": "baseball"}
+{"cat": "sports", "q": "In baseball, what does a pitcher's ERA stand for?", "o": ["Extra Run Allowed", "Error Rate Average", "Earned Run Average", "Early Relief Arm"], "a": 2, "d": 2, "topic": "baseball"}
+{"cat": "sports", "q": "Which letter is used to record a strikeout in baseball?", "o": ["S", "K", "X", "O"], "a": 1, "d": 2, "topic": "baseball"}
+{"cat": "sports", "q": "A game in which a pitcher allows no hits is called a what?", "o": ["No-hitter", "Shutout", "Perfect inning", "Clean sheet"], "a": 0, "d": 2, "topic": "baseball"}
+{"cat": "sports", "q": "A game in which no batter reaches base at all is called a what?", "o": ["No-hitter", "Shutout", "Clean game", "Perfect game"], "a": 3, "d": 2, "topic": "baseball"}
+{"cat": "sports", "q": "Getting two outs on one continuous play is called a what?", "o": ["Twin kill", "Triple play", "Double play", "Double steal"], "a": 2, "d": 2, "topic": "baseball"}
+{"cat": "sports", "q": "Tapping the ball softly without a full swing is called a what?", "o": ["Chop", "Bunt", "Dink", "Poke"], "a": 1, "d": 2, "topic": "baseball"}
+{"cat": "sports", "q": "Which baseball fielder plays between second and third base?", "o": ["Shortstop", "Catcher", "Centre fielder", "First baseman"], "a": 0, "d": 2, "topic": "baseball"}
+{"cat": "sports", "q": "Which baseball player crouches behind home plate?", "o": ["Pitcher", "Shortstop", "Umpire's aide", "Catcher"], "a": 3, "d": 1, "topic": "baseball"}
+{"cat": "sports", "q": "In baseball scoring, which position is number 6?", "o": ["Pitcher", "Catcher", "Shortstop", "Left fielder"], "a": 2, "d": 3, "topic": "baseball"}
+{"cat": "sports", "q": "In which year was the first World Series played?", "o": ["1876", "1903", "1920", "1890"], "a": 1, "d": 3, "topic": "baseball"}
+{"cat": "sports", "q": "MLB's two leagues are the American League and which other?", "o": ["National League", "Federal League", "Pacific League", "Union League"], "a": 0, "d": 2, "topic": "baseball"}
+{"cat": "sports", "q": "What is the trophy for winning baseball's World Series?", "o": ["Stanley Cup", "Lombardi Trophy", "Larry O'Brien Trophy", "Commissioner's Trophy"], "a": 3, "d": 3, "topic": "baseball"}
+{"cat": "sports", "q": "The World Series is often nicknamed the what?", "o": ["Big Dance", "Summer Showdown", "Fall Classic", "Grand Final"], "a": 2, "d": 2, "topic": "baseball"}
+{"cat": "sports", "q": "Who broke Major League Baseball's colour barrier in 1947?", "o": ["Hank Aaron", "Jackie Robinson", "Willie Mays", "Satchel Paige"], "a": 1, "d": 2, "topic": "baseball"}
+{"cat": "sports", "q": "Which baseball legend was nicknamed \"The Bambino\"?", "o": ["Babe Ruth", "Lou Gehrig", "Ty Cobb", "Joe DiMaggio"], "a": 0, "d": 1, "topic": "baseball"}
+{"cat": "sports", "q": "Which baseball player was nicknamed \"The Iron Horse\"?", "o": ["Babe Ruth", "Ty Cobb", "Cal Ripken Jr", "Lou Gehrig"], "a": 3, "d": 3, "topic": "baseball"}
+{"cat": "sports", "q": "In 1927, how many home runs did Babe Ruth hit in the season?", "o": ["50", "54", "60", "61"], "a": 2, "d": 3, "topic": "baseball"}
+{"cat": "sports", "q": "In which inning do baseball fans traditionally stand and stretch?", "o": ["Fifth", "Seventh", "Sixth", "Eighth"], "a": 1, "d": 2, "topic": "baseball"}
+{"cat": "sports", "q": "Where do relief pitchers warm up during a baseball game?", "o": ["Bullpen", "Dugout", "Batter's box", "On-deck circle"], "a": 0, "d": 2, "topic": "baseball"}
+{"cat": "sports", "q": "What is the sheltered team bench in baseball called?", "o": ["Bullpen", "Paddock", "Pavilion", "Dugout"], "a": 3, "d": 1, "topic": "baseball"}
+{"cat": "sports", "q": "The area over home plate where pitches count as strikes is the?", "o": ["Kill zone", "Batter's box", "Strike zone", "Hot zone"], "a": 2, "d": 1, "topic": "baseball"}
+{"cat": "sports", "q": "A fly ball that hits the foul pole is ruled what?", "o": ["Foul ball", "Home run", "Strike", "Ground-rule double"], "a": 1, "d": 3, "topic": "baseball"}
+{"cat": "sports", "q": "Baseball became a full Olympic medal sport in which year?", "o": ["1992", "1984", "1988", "1996"], "a": 0, "d": 2, "topic": "baseball"}
+{"cat": "sports", "q": "Which country won the first Olympic baseball gold in 1992?", "o": ["USA", "Japan", "South Korea", "Cuba"], "a": 3, "d": 2, "topic": "baseball"}
+{"cat": "sports", "q": "Which country won the first World Baseball Classic in 2006?", "o": ["Cuba", "USA", "Japan", "South Korea"], "a": 2, "d": 2, "topic": "baseball"}
+{"cat": "sports", "q": "The raised area a pitcher throws from is called the what?", "o": ["Plate", "Mound", "Hill", "Box"], "a": 1, "d": 1, "topic": "baseball"}
+{"cat": "sports", "q": "What shape is home plate in baseball?", "o": ["Pentagon", "Square", "Triangle", "Hexagon"], "a": 0, "d": 2, "topic": "baseball"}
+{"cat": "sports", "q": "How do pitchers deliver the ball in softball?", "o": ["Overarm", "Sidearm", "Bounced", "Underarm"], "a": 3, "d": 1, "topic": "baseball"}
+{"cat": "sports", "q": "A standard softball game lasts how many innings?", "o": ["9", "5", "7", "6"], "a": 2, "d": 2, "topic": "baseball"}
+{"cat": "sports", "q": "A player who bats in place of the pitcher is called the what?", "o": ["Pinch runner", "Designated hitter", "Utility player", "Closer"], "a": 1, "d": 2, "topic": "baseball"}
+{"cat": "sports", "q": "A runner advancing a base as the pitch is thrown makes a what?", "o": ["Stolen base", "Walk", "Bunt", "Balk"], "a": 0, "d": 2, "topic": "baseball"}
+{"cat": "sports", "q": "A fly-ball out that lets a runner score is called a what?", "o": ["Pop fly", "Line drive", "Bloop", "Sacrifice fly"], "a": 3, "d": 2, "topic": "baseball"}
+{"cat": "sports", "q": "A hit that wins the game in the home team's last inning is a what?", "o": ["Grand slam", "Bunt", "Walk-off", "Squeeze play"], "a": 2, "d": 2, "topic": "baseball"}
+{"cat": "sports", "q": "A substitute batter in baseball is called a what?", "o": ["Designated runner", "Pinch hitter", "Relief batter", "Utility hitter"], "a": 1, "d": 1, "topic": "baseball"}
+{"cat": "sports", "q": "A hit on which the batter safely reaches second base is a what?", "o": ["Double", "Single", "Triple", "Homer"], "a": 0, "d": 1, "topic": "baseball"}
+{"cat": "sports", "q": "Which award goes to the best pitcher in each MLB league?", "o": ["Gold Glove", "Silver Slugger", "Hank Aaron Award", "Cy Young Award"], "a": 3, "d": 2, "topic": "baseball"}
+{"cat": "sports", "q": "The National Baseball Hall of Fame is in which US town?", "o": ["Springfield", "Canton", "Cooperstown", "Hoboken"], "a": 2, "d": 3, "topic": "baseball"}
+{"cat": "sports", "q": "Which pitch, using saliva on the ball, was banned in 1920?", "o": ["Knuckleball", "Spitball", "Slider", "Screwball"], "a": 1, "d": 1, "topic": "baseball"}
+{"cat": "sports", "q": "Which pitch is thrown with almost no spin so it flutters?", "o": ["Knuckleball", "Curveball", "Slider", "Fastball"], "a": 0, "d": 2, "topic": "baseball"}
+{"cat": "sports", "q": "A batter hit by a pitch is awarded what?", "o": ["A strike", "A run", "Second base", "First base"], "a": 3, "d": 2, "topic": "baseball"}
+{"cat": "sports", "q": "An illegal deceptive motion by a pitcher is called a what?", "o": ["Bunt", "Bean", "Balk", "Blip"], "a": 2, "d": 3, "topic": "baseball"}
+{"cat": "sports", "q": "A fair ball bouncing over the outfield wall gives the batter what?", "o": ["One base", "Two bases", "Three bases", "A home run"], "a": 1, "d": 2, "topic": "baseball"}
+{"cat": "sports", "q": "How many points is a try worth in rugby union?", "o": ["5", "4", "3", "6"], "a": 0, "d": 1, "topic": "rugby"}
+{"cat": "sports", "q": "How many points is a conversion worth in rugby union?", "o": ["1", "3", "4", "2"], "a": 3, "d": 2, "topic": "rugby"}
+{"cat": "sports", "q": "How many points is a penalty goal worth in rugby union?", "o": ["2", "4", "3", "5"], "a": 2, "d": 2, "topic": "rugby"}
+{"cat": "sports", "q": "In rugby union, a ball dropped and kicked over the bar earns how many?", "o": ["1", "3", "2", "4"], "a": 1, "d": 2, "topic": "rugby"}
+{"cat": "sports", "q": "How many points is a try worth in rugby league?", "o": ["4", "5", "3", "6"], "a": 0, "d": 2, "topic": "rugby"}
+{"cat": "sports", "q": "How many points is a drop goal worth in rugby league?", "o": ["2", "3", "4", "1"], "a": 3, "d": 3, "topic": "rugby"}
+{"cat": "sports", "q": "How many points does a penalty kick at goal earn in rugby league?", "o": ["1", "3", "2", "4"], "a": 2, "d": 3, "topic": "rugby"}
+{"cat": "sports", "q": "How many points is a penalty try worth in rugby union?", "o": ["5", "7", "6", "8"], "a": 1, "d": 2, "topic": "rugby"}
+{"cat": "sports", "q": "In rugby, in which direction must the ball be passed?", "o": ["Backwards", "Forwards", "Any direction", "Only sideways"], "a": 0, "d": 1, "topic": "rugby"}
+{"cat": "sports", "q": "Dropping the ball forward in rugby is called a what?", "o": ["Fumble", "Drop-out", "Throw forward", "Knock-on"], "a": 3, "d": 2, "topic": "rugby"}
+{"cat": "sports", "q": "Forwards binding and pushing to restart rugby play form a what?", "o": ["Ruck", "Lineout", "Scrum", "Maul"], "a": 2, "d": 1, "topic": "rugby"}
+{"cat": "sports", "q": "A rugby restart with the ball thrown in from touch is a what?", "o": ["Scrum", "Lineout", "Drop-out", "Tap penalty"], "a": 1, "d": 2, "topic": "rugby"}
+{"cat": "sports", "q": "Bound players contesting a ball on the ground in rugby form a?", "o": ["Ruck", "Maul", "Scrum", "Lineout"], "a": 0, "d": 3, "topic": "rugby"}
+{"cat": "sports", "q": "Bound players around a ball carrier held on their feet form a?", "o": ["Ruck", "Scrum", "Lineout", "Maul"], "a": 3, "d": 3, "topic": "rugby"}
+{"cat": "sports", "q": "How long does a yellow-carded rugby player spend in the sin bin?", "o": ["5 minutes", "15 minutes", "10 minutes", "20 minutes"], "a": 2, "d": 2, "topic": "rugby"}
+{"cat": "sports", "q": "How long is a standard rugby union match?", "o": ["70 minutes", "80 minutes", "90 minutes", "60 minutes"], "a": 1, "d": 2, "topic": "rugby"}
+{"cat": "sports", "q": "How long is each half in a standard rugby sevens match?", "o": ["7 minutes", "10 minutes", "5 minutes", "15 minutes"], "a": 0, "d": 2, "topic": "rugby"}
+{"cat": "sports", "q": "Rugby goalposts are shaped like which letter?", "o": ["U", "Y", "T", "H"], "a": 3, "d": 1, "topic": "rugby"}
+{"cat": "sports", "q": "In rugby league, a team gets how many tackles before handing over?", "o": ["4", "5", "6", "8"], "a": 2, "d": 2, "topic": "rugby"}
+{"cat": "sports", "q": "Pushing away a tackler with an open hand in rugby is a what?", "o": ["Sidestep", "Hand-off", "Dummy", "Offload"], "a": 1, "d": 2, "topic": "rugby"}
+{"cat": "sports", "q": "Passing the ball while being tackled in rugby is called what?", "o": ["Offload", "Hand-off", "Knock-on", "Turnover"], "a": 0, "d": 2, "topic": "rugby"}
+{"cat": "sports", "q": "Pretending to pass to fool rugby defenders is called a what?", "o": ["Feint", "Sidestep", "Shimmy", "Dummy"], "a": 3, "d": 2, "topic": "rugby"}
+{"cat": "sports", "q": "A low rugby kick that bounces along the ground is called a what?", "o": ["Garryowen", "Drop-out", "Grubber", "Box kick"], "a": 2, "d": 3, "topic": "rugby"}
+{"cat": "sports", "q": "A high rugby kick that lets chasers contest the catch is a what?", "o": ["Grubber", "Garryowen", "Drop-out", "Penalty kick"], "a": 1, "d": 3, "topic": "rugby"}
+{"cat": "sports", "q": "Which rugby union forwards support the hooker on either side?", "o": ["Props", "Locks", "Flankers", "Centres"], "a": 0, "d": 2, "topic": "rugby"}
+{"cat": "sports", "q": "Second-row forwards in rugby union are called what?", "o": ["Props", "Flankers", "Hookers", "Locks"], "a": 3, "d": 3, "topic": "rugby"}
+{"cat": "sports", "q": "Which rugby union position is named after its shirt number?", "o": ["Number 10", "Number 9", "Number 8", "Number 15"], "a": 2, "d": 2, "topic": "rugby"}
+{"cat": "sports", "q": "Which rugby union player usually feeds the ball into the scrum?", "o": ["Fly-half", "Scrum-half", "Hooker", "Fullback"], "a": 1, "d": 2, "topic": "rugby"}
+{"cat": "sports", "q": "In rugby union, which shirt number does the fly-half wear?", "o": ["10", "9", "12", "15"], "a": 0, "d": 2, "topic": "rugby"}
+{"cat": "sports", "q": "In rugby union, which shirt number does the fullback wear?", "o": ["11", "14", "1", "15"], "a": 3, "d": 2, "topic": "rugby"}
+{"cat": "sports", "q": "Which rugby union forward usually throws in at the lineout?", "o": ["Prop", "Lock", "Hooker", "Number 8"], "a": 2, "d": 3, "topic": "rugby"}
+{"cat": "sports", "q": "Rugby football takes its name from a school in which country?", "o": ["Scotland", "England", "Ireland", "Wales"], "a": 1, "d": 1, "topic": "rugby"}
+{"cat": "sports", "q": "In which year did rugby league split from rugby union?", "o": ["1895", "1871", "1905", "1923"], "a": 0, "d": 3, "topic": "rugby"}
+{"cat": "sports", "q": "Which trophy goes to the Rugby World Cup winners?", "o": ["Calcutta Cup", "Bledisloe Cup", "Webb Ellis Cup", "Melrose Cup"], "a": 2, "d": 1, "topic": "rugby"}
+{"cat": "sports", "q": "In which year was the first Rugby World Cup held?", "o": ["1983", "1991", "1979", "1987"], "a": 3, "d": 2, "topic": "rugby"}
+{"cat": "sports", "q": "Which two countries co-hosted the first Rugby World Cup?", "o": ["NZ and Australia", "England and Wales", "France and Italy", "Ireland and Scotland"], "a": 0, "d": 2, "topic": "rugby"}
+{"cat": "sports", "q": "Which country won the first Rugby World Cup in 1987?", "o": ["Australia", "New Zealand", "France", "England"], "a": 1, "d": 2, "topic": "rugby"}
+{"cat": "sports", "q": "Which host nation won the 1995 Rugby World Cup?", "o": ["England", "Australia", "South Africa", "Wales"], "a": 2, "d": 2, "topic": "rugby"}
+{"cat": "sports", "q": "Which country won the 2003 Rugby World Cup?", "o": ["Australia", "France", "New Zealand", "England"], "a": 3, "d": 2, "topic": "rugby"}
+{"cat": "sports", "q": "Whose extra-time drop goal won the 2003 Rugby World Cup final?", "o": ["Jonny Wilkinson", "Mike Catt", "Matt Dawson", "Paul Grayson"], "a": 0, "d": 2, "topic": "rugby"}
+{"cat": "sports", "q": "Which country won the Rugby World Cups of 1991 and 1999?", "o": ["New Zealand", "Australia", "South Africa", "England"], "a": 1, "d": 3, "topic": "rugby"}
+{"cat": "sports", "q": "Which country won back-to-back Rugby World Cups in 2011 and 2015?", "o": ["South Africa", "Australia", "New Zealand", "England"], "a": 2, "d": 2, "topic": "rugby"}
+{"cat": "sports", "q": "Which country hosted the 2019 Rugby World Cup?", "o": ["England", "France", "Australia", "Japan"], "a": 3, "d": 2, "topic": "rugby"}
+{"cat": "sports", "q": "Which country hosted the 2023 Rugby World Cup?", "o": ["France", "Italy", "Ireland", "England"], "a": 0, "d": 2, "topic": "rugby"}
+{"cat": "sports", "q": "The All Blacks represent which country in rugby?", "o": ["Australia", "New Zealand", "South Africa", "Fiji"], "a": 1, "d": 1, "topic": "rugby"}
+{"cat": "sports", "q": "Which country's rugby team is called the Springboks?", "o": ["Australia", "Argentina", "South Africa", "Namibia"], "a": 2, "d": 1, "topic": "rugby"}
+{"cat": "sports", "q": "Which country's rugby team is called the Wallabies?", "o": ["New Zealand", "Fiji", "Samoa", "Australia"], "a": 3, "d": 1, "topic": "rugby"}
+{"cat": "sports", "q": "Which country's rugby team is called the Pumas?", "o": ["Argentina", "Uruguay", "Chile", "Brazil"], "a": 0, "d": 2, "topic": "rugby"}
+{"cat": "sports", "q": "The haka is a war dance performed by which rugby team?", "o": ["Wallabies", "All Blacks", "Springboks", "Lions"], "a": 1, "d": 1, "topic": "rugby"}

@@ -1,0 +1,20 @@
+{
+  "name": "smartest-state",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "questions:check": "node scripts/check-questions.mjs questions/bank.jsonl",
+    "questions:sql": "node scripts/build-seed-sql.mjs questions/bank.jsonl seed",
+    "questions:maths": "node scripts/gen-maths.mjs 3391 questions/maths.jsonl 1220"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20251201.0",
+    "typescript": "^5.6.0",
+    "vitest": "^3.2.0",
+    "wrangler": "^4.50.0"
+  }
+}

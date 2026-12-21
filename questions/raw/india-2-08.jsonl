@@ -1,0 +1,100 @@
+{"cat": "india", "q": "Which new capital did Akbar build near Agra?", "o": ["Fatehpur Sikri", "Shahjahanabad", "Sikandra", "Dinpanah"], "a": 0, "d": 1, "topic": "Akbar"}
+{"cat": "india", "q": "What is the giant gateway at Fatehpur Sikri called?", "o": ["Alai Darwaza", "Buland Darwaza", "India Gate", "Lahori Gate"], "a": 1, "d": 1, "topic": "Akbar"}
+{"cat": "india", "q": "Who was Akbar's famous revenue minister?", "o": ["Raja Todar Mal", "Birbal", "Abul Fazl", "Man Singh"], "a": 0, "d": 1, "topic": "Akbar"}
+{"cat": "india", "q": "Todar Mal's land revenue system was called?", "o": ["Iqta", "Dahsala", "Ryotwari", "Mahalwari"], "a": 1, "d": 2, "topic": "Akbar"}
+{"cat": "india", "q": "Akbar's system of ranking officers was called?", "o": ["Mansabdari", "Iqtadari", "Jagirdari", "Zamindari"], "a": 0, "d": 1, "topic": "Akbar"}
+{"cat": "india", "q": "A mansabdar's rank had two parts: zat and?", "o": ["Sawar", "Jagir", "Dam", "Pargana"], "a": 0, "d": 2, "topic": "Akbar"}
+{"cat": "india", "q": "Who wrote the Akbarnama?", "o": ["Abul Fazl", "Faizi", "Badauni", "Birbal"], "a": 0, "d": 1, "topic": "Akbar"}
+{"cat": "india", "q": "The Ain-i-Akbari forms part of which work?", "o": ["Baburnama", "Padshahnama", "Humayun-nama", "Akbarnama"], "a": 3, "d": 2, "topic": "Akbar"}
+{"cat": "india", "q": "Who was Abul Fazl's poet brother?", "o": ["Abdul Rahim", "Faizi", "Birbal", "Badauni"], "a": 1, "d": 2, "topic": "Akbar"}
+{"cat": "india", "q": "Who killed Abul Fazl in 1602 at Prince Salim's urging?", "o": ["Man Singh", "Bir Singh Bundela", "Mahabat Khan", "Asaf Khan"], "a": 1, "d": 3, "topic": "Akbar"}
+{"cat": "india", "q": "Which great musician sang at Akbar's court?", "o": ["Baiju Bawra", "Amir Khusrau", "Tansen", "Tyagaraja"], "a": 2, "d": 1, "topic": "Akbar"}
+{"cat": "india", "q": "What was Tansen's original name?", "o": ["Ramtanu", "Mahesh Das", "Hemchandra", "Ramdas"], "a": 0, "d": 2, "topic": "Akbar"}
+{"cat": "india", "q": "What was Birbal's original name?", "o": ["Ramtanu", "Todar Mal", "Mahesh Das", "Hemu"], "a": 2, "d": 2, "topic": "Akbar"}
+{"cat": "india", "q": "Birbal was killed fighting which tribe?", "o": ["Baloch", "Uzbeks", "Yusufzai", "Bundelas"], "a": 2, "d": 3, "topic": "Akbar"}
+{"cat": "india", "q": "In 1562 Akbar married a princess of which Rajput state?", "o": ["Amber", "Mewar", "Marwar", "Bikaner"], "a": 0, "d": 2, "topic": "Akbar"}
+{"cat": "india", "q": "Raja Man Singh belonged to which Rajput clan?", "o": ["Sisodia", "Rathore", "Kachhwaha", "Chauhan"], "a": 2, "d": 2, "topic": "Akbar"}
+{"cat": "india", "q": "In which year was the Battle of Haldighati fought?", "o": ["1556", "1565", "1576", "1526"], "a": 2, "d": 1, "topic": "Akbar"}
+{"cat": "india", "q": "Who fought Akbar's army at Haldighati?", "o": ["Maharana Pratap", "Rana Sanga", "Udai Singh II", "Amar Singh"], "a": 0, "d": 1, "topic": "Akbar"}
+{"cat": "india", "q": "Who led the Mughal army at Haldighati?", "o": ["Bairam Khan", "Todar Mal", "Raja Man Singh", "Asaf Khan"], "a": 2, "d": 2, "topic": "Akbar"}
+{"cat": "india", "q": "What was the name of Maharana Pratap's horse?", "o": ["Chetak", "Bucephalus", "Badal", "Shubrak"], "a": 0, "d": 1, "topic": "Akbar"}
+{"cat": "india", "q": "In which year did Akbar capture Chittorgarh?", "o": ["1568", "1576", "1556", "1303"], "a": 0, "d": 2, "topic": "Akbar"}
+{"cat": "india", "q": "Rani Durgavati of Gondwana fought which Mughal general?", "o": ["Man Singh", "Bairam Khan", "Mahabat Khan", "Asaf Khan"], "a": 3, "d": 2, "topic": "Akbar"}
+{"cat": "india", "q": "Akbar's last major conquest in 1601 was the fort of?", "o": ["Chittorgarh", "Ranthambore", "Asirgarh", "Kalinjar"], "a": 2, "d": 2, "topic": "Akbar"}
+{"cat": "india", "q": "The Persian translation of the Mahabharata for Akbar was?", "o": ["Hamzanama", "Tutinama", "Razmnama", "Shahnama"], "a": 2, "d": 2, "topic": "Akbar"}
+{"cat": "india", "q": "The illustrated adventure epic Hamzanama was made for?", "o": ["Babur", "Shah Jahan", "Aurangzeb", "Akbar"], "a": 3, "d": 1, "topic": "Akbar"}
+{"cat": "india", "q": "Akbar's translation bureau was called?", "o": ["Ibadat Khana", "Diwan-i-Khas", "Maktab Khana", "Naqqar Khana"], "a": 2, "d": 2, "topic": "Akbar"}
+{"cat": "india", "q": "Akbar's policy of 'Sulh-i-kul' means?", "o": ["Holy war", "Total conquest", "Universal peace", "Royal tax"], "a": 2, "d": 1, "topic": "Akbar"}
+{"cat": "india", "q": "Akbar first divided his empire into how many subahs?", "o": ["8", "15", "12", "21"], "a": 2, "d": 2, "topic": "Akbar"}
+{"cat": "india", "q": "A Mughal provincial governor was called?", "o": ["Kotwal", "Faujdar", "Amil", "Subahdar"], "a": 3, "d": 2, "topic": "Akbar"}
+{"cat": "india", "q": "Akbar began showing himself to the public daily at the?", "o": ["Minaret", "Jharokha", "Gateway", "Bazaar"], "a": 1, "d": 2, "topic": "Akbar"}
+{"cat": "india", "q": "Akbar's 'Tarikh-i-Ilahi' was a new?", "o": ["Calendar", "Coin", "Tax", "Army rank"], "a": 0, "d": 2, "topic": "Akbar"}
+{"cat": "india", "q": "Who rebuilt the Agra Fort in red sandstone?", "o": ["Babur", "Sikandar Lodi", "Akbar", "Aurangzeb"], "a": 2, "d": 1, "topic": "Akbar"}
+{"cat": "india", "q": "Who built the fort at Allahabad in 1583?", "o": ["Shah Jahan", "Sher Shah Suri", "Aurangzeb", "Akbar"], "a": 3, "d": 2, "topic": "Akbar"}
+{"cat": "india", "q": "Akbar's tomb is located at?", "o": ["Sikandra", "Fatehpur Sikri", "Delhi", "Lahore"], "a": 0, "d": 1, "topic": "Akbar"}
+{"cat": "india", "q": "In which year did Akbar die?", "o": ["1556", "1627", "1605", "1615"], "a": 2, "d": 2, "topic": "Akbar"}
+{"cat": "india", "q": "What was Jahangir's original name?", "o": ["Khurram", "Salim", "Khusrau", "Murad"], "a": 1, "d": 1, "topic": "Jahangir"}
+{"cat": "india", "q": "Jahangir's famous 'Chain of Justice' hung at?", "o": ["Red Fort", "Agra Fort", "Lahore Fort", "Fatehpur Sikri"], "a": 1, "d": 2, "topic": "Jahangir"}
+{"cat": "india", "q": "Which wife of Jahangir held great power at court?", "o": ["Mumtaz Mahal", "Jodha Bai", "Jahanara", "Nur Jahan"], "a": 3, "d": 1, "topic": "Jahangir"}
+{"cat": "india", "q": "What was Nur Jahan's original name?", "o": ["Mehr-un-Nissa", "Arjumand Banu", "Gulbadan", "Roshanara"], "a": 0, "d": 2, "topic": "Jahangir"}
+{"cat": "india", "q": "Before 'Nur Jahan', Jahangir called her?", "o": ["Nur Mahal", "Mumtaz Mahal", "Malika-i-Hind", "Padshah Begum"], "a": 0, "d": 2, "topic": "Jahangir"}
+{"cat": "india", "q": "Who was Nur Jahan's father?", "o": ["Asaf Khan", "Mahabat Khan", "Itimad-ud-Daulah", "Bairam Khan"], "a": 2, "d": 2, "topic": "Jahangir"}
+{"cat": "india", "q": "The tomb of Itimad-ud-Daulah, the 'Baby Taj', is in?", "o": ["Lahore", "Agra", "Delhi", "Aurangabad"], "a": 1, "d": 1, "topic": "Jahangir"}
+{"cat": "india", "q": "What is Jahangir's autobiography called?", "o": ["Baburnama", "Akbarnama", "Padshahnama", "Tuzuk-i-Jahangiri"], "a": 3, "d": 1, "topic": "Jahangir"}
+{"cat": "india", "q": "Which son of Jahangir rebelled in 1606?", "o": ["Khurram", "Parvez", "Khusrau", "Shahryar"], "a": 2, "d": 2, "topic": "Jahangir"}
+{"cat": "india", "q": "Where is Jahangir's tomb?", "o": ["Agra", "Delhi", "Sikandra", "Lahore"], "a": 3, "d": 2, "topic": "Jahangir"}
+{"cat": "india", "q": "Which painter was famed at Jahangir's court for birds?", "o": ["Abdus Samad", "Ustad Mansur", "Basawan", "Daswanth"], "a": 1, "d": 2, "topic": "Jahangir"}
+{"cat": "india", "q": "Which general briefly captured Jahangir in 1626?", "o": ["Asaf Khan", "Mahabat Khan", "Khan Jahan Lodi", "Man Singh"], "a": 1, "d": 2, "topic": "Jahangir"}
+{"cat": "india", "q": "Jahangir let the English open a factory at?", "o": ["Calcutta", "Madras", "Bombay", "Surat"], "a": 3, "d": 2, "topic": "Jahangir"}
+{"cat": "india", "q": "Who built the Shalimar Bagh in Srinagar?", "o": ["Akbar", "Jahangir", "Aurangzeb", "Babur"], "a": 1, "d": 2, "topic": "Jahangir"}
+{"cat": "india", "q": "In which year did Mewar make peace with Jahangir?", "o": ["1615", "1576", "1605", "1627"], "a": 0, "d": 3, "topic": "Jahangir"}
+{"cat": "india", "q": "Persian painters Mir Sayyid Ali and Abdus Samad came with?", "o": ["Babur", "Humayun", "Akbar", "Jahangir"], "a": 1, "d": 2, "topic": "Mughal art"}
+{"cat": "india", "q": "Who built the Taj Mahal?", "o": ["Akbar", "Shah Jahan", "Jahangir", "Aurangzeb"], "a": 1, "d": 1, "topic": "Shah Jahan"}
+{"cat": "india", "q": "The Taj Mahal was built in memory of?", "o": ["Nur Jahan", "Jahanara", "Mumtaz Mahal", "Hamida Banu"], "a": 2, "d": 1, "topic": "Shah Jahan"}
+{"cat": "india", "q": "What was Mumtaz Mahal's original name?", "o": ["Mehr-un-Nissa", "Arjumand Banu Begum", "Gulbadan Begum", "Roshanara Begum"], "a": 1, "d": 2, "topic": "Shah Jahan"}
+{"cat": "india", "q": "Mumtaz Mahal was the niece of?", "o": ["Jahanara", "Nur Jahan", "Hamida Banu", "Gulbadan Begum"], "a": 1, "d": 2, "topic": "Shah Jahan"}
+{"cat": "india", "q": "Mumtaz Mahal died in 1631 at?", "o": ["Agra", "Delhi", "Lahore", "Burhanpur"], "a": 3, "d": 2, "topic": "Shah Jahan"}
+{"cat": "india", "q": "Who was the chief architect of the Taj Mahal?", "o": ["Mirak Mirza Ghiyas", "Bahauddin", "Ustad Mansur", "Ustad Ahmad Lahori"], "a": 3, "d": 2, "topic": "Shah Jahan"}
+{"cat": "india", "q": "The Taj Mahal stands on the bank of which river?", "o": ["Yamuna", "Ganga", "Chambal", "Gomti"], "a": 0, "d": 1, "topic": "Shah Jahan"}
+{"cat": "india", "q": "The Taj Mahal is built mainly of?", "o": ["Red sandstone", "Granite", "White marble", "Limestone"], "a": 2, "d": 1, "topic": "Shah Jahan"}
+{"cat": "india", "q": "The Taj Mahal's white marble came from?", "o": ["Chunar", "Jaisalmer", "Dholpur", "Makrana"], "a": 3, "d": 2, "topic": "Shah Jahan"}
+{"cat": "india", "q": "The Taj Mahal became a World Heritage Site in?", "o": ["1993", "1986", "2007", "1983"], "a": 3, "d": 2, "topic": "Shah Jahan"}
+{"cat": "india", "q": "What was Shah Jahan's original name?", "o": ["Salim", "Khurram", "Khusrau", "Parvez"], "a": 1, "d": 1, "topic": "Shah Jahan"}
+{"cat": "india", "q": "Which walled city in Delhi did Shah Jahan found?", "o": ["Firozabad", "Dinpanah", "Jahanpanah", "Shahjahanabad"], "a": 3, "d": 2, "topic": "Shah Jahan"}
+{"cat": "india", "q": "Who built the Red Fort in Delhi?", "o": ["Shah Jahan", "Akbar", "Aurangzeb", "Humayun"], "a": 0, "d": 1, "topic": "Shah Jahan"}
+{"cat": "india", "q": "In which year was Delhi's Red Fort completed?", "o": ["1648", "1565", "1707", "1611"], "a": 0, "d": 2, "topic": "Shah Jahan"}
+{"cat": "india", "q": "What is the Red Fort's main gate called?", "o": ["Delhi Gate", "Buland Darwaza", "Kashmiri Gate", "Lahori Gate"], "a": 3, "d": 2, "topic": "Shah Jahan"}
+{"cat": "india", "q": "Delhi's Red Fort became a World Heritage Site in?", "o": ["1983", "1993", "2014", "2007"], "a": 3, "d": 3, "topic": "Shah Jahan"}
+{"cat": "india", "q": "The Peacock Throne was made for which emperor?", "o": ["Akbar", "Shah Jahan", "Jahangir", "Aurangzeb"], "a": 1, "d": 1, "topic": "Shah Jahan"}
+{"cat": "india", "q": "Who carried the Peacock Throne off to Persia in 1739?", "o": ["Nadir Shah", "Ahmad Shah Abdali", "Timur", "Shah Abbas"], "a": 0, "d": 1, "topic": "Shah Jahan"}
+{"cat": "india", "q": "Who imprisoned Shah Jahan?", "o": ["Dara Shikoh", "Shah Shuja", "Aurangzeb", "Murad Bakhsh"], "a": 2, "d": 1, "topic": "Shah Jahan"}
+{"cat": "india", "q": "Where was Shah Jahan kept prisoner?", "o": ["Red Fort", "Gwalior Fort", "Lahore Fort", "Agra Fort"], "a": 3, "d": 1, "topic": "Shah Jahan"}
+{"cat": "india", "q": "In which year did Shah Jahan die?", "o": ["1658", "1707", "1666", "1648"], "a": 2, "d": 3, "topic": "Shah Jahan"}
+{"cat": "india", "q": "Where is Shah Jahan buried?", "o": ["Red Fort", "Taj Mahal", "Sikandra", "Lahore"], "a": 1, "d": 1, "topic": "Shah Jahan"}
+{"cat": "india", "q": "Who was Shah Jahan's eldest son?", "o": ["Aurangzeb", "Shah Shuja", "Murad Bakhsh", "Dara Shikoh"], "a": 3, "d": 1, "topic": "Shah Jahan"}
+{"cat": "india", "q": "Which daughter of Shah Jahan was 'Padshah Begum'?", "o": ["Jahanara", "Roshanara", "Zeb-un-Nissa", "Gauhara"], "a": 0, "d": 2, "topic": "Shah Jahan"}
+{"cat": "india", "q": "Shah Jahan's reign is called the golden age of Mughal?", "o": ["Navy", "Science", "Trade", "Architecture"], "a": 3, "d": 1, "topic": "Shah Jahan"}
+{"cat": "india", "q": "Who won the Battle of Samugarh in 1658?", "o": ["Dara Shikoh", "Aurangzeb", "Shah Jahan", "Shah Shuja"], "a": 1, "d": 1, "topic": "Shah Jahan"}
+{"cat": "india", "q": "Who built the Shalimar Gardens in Lahore?", "o": ["Jahangir", "Akbar", "Shah Jahan", "Babur"], "a": 2, "d": 2, "topic": "Shah Jahan"}
+{"cat": "india", "q": "The Padshahnama chronicles the reign of?", "o": ["Akbar", "Jahangir", "Babur", "Shah Jahan"], "a": 3, "d": 2, "topic": "Shah Jahan"}
+{"cat": "india", "q": "The Mughal hall of public audience was the?", "o": ["Diwan-i-Khas", "Diwan-i-Am", "Rang Mahal", "Moti Mahal"], "a": 1, "d": 1, "topic": "Mughals"}
+{"cat": "india", "q": "The Mughal hall of private audience was the?", "o": ["Diwan-i-Am", "Naqqar Khana", "Hammam", "Diwan-i-Khas"], "a": 3, "d": 2, "topic": "Mughals"}
+{"cat": "india", "q": "The Mughal official in charge of army pay was the?", "o": ["Wazir", "Mir Bakshi", "Sadr", "Qazi"], "a": 1, "d": 2, "topic": "Mughals"}
+{"cat": "india", "q": "Land given to Mughal officers in place of salary was?", "o": ["Jagir", "Iqta", "Inam", "Amaram"], "a": 0, "d": 2, "topic": "Mughals"}
+{"cat": "india", "q": "What was the Mughal gold coin called?", "o": ["Rupiya", "Dam", "Mohur", "Tanka"], "a": 2, "d": 2, "topic": "Mughals"}
+{"cat": "india", "q": "The Mughal official in charge of a city's order was the?", "o": ["Kotwal", "Subahdar", "Mir Bakshi", "Diwan"], "a": 0, "d": 2, "topic": "Mughals"}
+{"cat": "india", "q": "The five-storeyed Panch Mahal stands at?", "o": ["Agra Fort", "Fatehpur Sikri", "Red Fort", "Lahore Fort"], "a": 1, "d": 2, "topic": "Akbar"}
+{"cat": "india", "q": "Which historian critical of Akbar wrote Muntakhab-ut-Tawarikh?", "o": ["Abul Fazl", "Faizi", "Badauni", "Nizamuddin Ahmad"], "a": 2, "d": 2, "topic": "Akbar"}
+{"cat": "india", "q": "In 1585 Akbar moved his court from Fatehpur Sikri to?", "o": ["Agra", "Delhi", "Kabul", "Lahore"], "a": 3, "d": 2, "topic": "Akbar"}
+{"cat": "india", "q": "Akbar is widely known by which epithet?", "o": ["The Great", "The Just", "The Pious", "The Builder"], "a": 0, "d": 1, "topic": "Akbar"}
+{"cat": "india", "q": "For about how many years did Akbar reign?", "o": ["35", "49", "25", "60"], "a": 1, "d": 2, "topic": "Akbar"}
+{"cat": "india", "q": "Which Mughal empress had coins struck in her name?", "o": ["Mumtaz Mahal", "Hamida Banu", "Nur Jahan", "Jahanara"], "a": 2, "d": 2, "topic": "Jahangir"}
+{"cat": "india", "q": "In which year did Jahangir die?", "o": ["1605", "1658", "1615", "1627"], "a": 3, "d": 3, "topic": "Jahangir"}
+{"cat": "india", "q": "In which year did Shah Jahan become emperor?", "o": ["1628", "1605", "1658", "1648"], "a": 0, "d": 2, "topic": "Shah Jahan"}
+{"cat": "india", "q": "Which son of Shah Jahan governed Bengal?", "o": ["Dara Shikoh", "Shah Shuja", "Murad Bakhsh", "Aurangzeb"], "a": 1, "d": 2, "topic": "Shah Jahan"}
+{"cat": "india", "q": "After Samugarh, Dara Shikoh was beaten again in 1659 at?", "o": ["Dharmat", "Khajwa", "Deorai", "Panipat"], "a": 2, "d": 2, "topic": "Shah Jahan"}
+{"cat": "india", "q": "Who was Mumtaz Mahal's father?", "o": ["Itimad-ud-Daulah", "Mahabat Khan", "Bairam Khan", "Asaf Khan"], "a": 3, "d": 2, "topic": "Shah Jahan"}
+{"cat": "india", "q": "A Mughal officer for law and order in a district was the?", "o": ["Faujdar", "Kotwal", "Mir Bakshi", "Wazir"], "a": 0, "d": 2, "topic": "Mughals"}
+{"cat": "india", "q": "The cotton cloth 'calico' is named after which port?", "o": ["Surat", "Calicut", "Cochin", "Masulipatnam"], "a": 1, "d": 2, "topic": "Mughals"}
+{"cat": "india", "q": "Mughal miniature painting blended Persian and which style?", "o": ["Chinese", "Greek", "Indian", "Roman"], "a": 2, "d": 1, "topic": "Mughals"}
+{"cat": "india", "q": "In which city is the Taj Mahal?", "o": ["Delhi", "Lahore", "Fatehpur Sikri", "Agra"], "a": 3, "d": 1, "topic": "Shah Jahan"}

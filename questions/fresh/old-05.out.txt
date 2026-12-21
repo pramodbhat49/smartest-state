@@ -1,0 +1,320 @@
+10542	DROP	obscure satellite launch
+10543	DROP	minor ISRO tenure
+10574	KEEP	Aryabhata, school GK
+10578	KEEP	famous Nobel winner
+10579	DROP	obscure date
+10591	DROP	obscure 1975 programme
+10593	DROP	obscure founding year
+10606	KEEP	landmark 1971 war
+10618	DROP	obscure renaming year
+10625	DROP	minor award detail
+10626	DROP	obscure body founding
+10632	DROP	minor award year
+10637	KEEP	Tagore Nobel, landmark
+10640	DROP	obscure founding year
+10641	DROP	minor military operation
+10649	DROP	minor war detail
+10652	KEEP	landmark 1971 surrender
+10655	DROP	obscure founding year
+10660	DROP	obscure first-flight year
+10661	DROP	obscure index base year
+10671	DROP	obscure founding year
+10672	DROP	obscure founding year
+10675	DROP	minor person
+10681	DROP	minor war detail
+10697	KEEP	known national day
+10709	KEEP	famous first Bharat Ratna
+10710	DROP	obscure founder
+10714	DROP	obscure satellite launch
+10719	DROP	obscure founding year
+10722	DROP	minor award year
+10725	DROP	obscure start year
+10731	DROP	obscure founding year
+10733	DROP	obscure agency
+10736	KEEP	famous 1971 fact
+10746	DROP	obscure Nobel year
+10747	DROP	obscure dedication year
+10754	KEEP	landmark Pokhran test
+10770	DROP	obscure 1860 date
+10772	DROP	minor award detail
+10790	KEEP	well-known Saragarhi
+10793	DROP	minor award year
+10797	KEEP	well-known BSE fact
+10798	DROP	obscure rocket name
+10800	DROP	minor act year
+10802	KEEP	famous malaria discovery
+10809	DROP	obscure date
+10817	DROP	minor old novel
+10831	DROP	obscure date
+10843	DROP	obscure date
+10846	DROP	obscure date
+10848	KEEP	famous person, easy
+10851	DROP	obscure expedition year
+10854	DROP	obscure founding year
+10855	KEEP	PARAM, school GK
+10857	DROP	obscure old date
+10860	DROP	obscure launch year
+10861	DROP	obscure founding year
+10867	KEEP	well-known battle
+10883	DROP	obscure 1940 trivia
+10888	KEEP	known memorial
+10890	KEEP	famous Kargil hero
+10905	DROP	obscure date
+10906	DROP	obscure start year
+10910	DROP	minor award year
+10913	DROP	minor person
+10915	DROP	obscure date
+10921	KEEP	Raman effect, taught
+10926	DROP	minor award winner
+10928	DROP	obscure founding year
+10936	DROP	minor award year
+10939	DROP	minor award year
+10955	DROP	minor person
+10958	DROP	obscure founding year
+10960	DROP	obscure date
+10965	DROP	minor war trivia
+10972	DROP	obscure start year
+10974	KEEP	Gandhi book, syllabus
+11001	DROP	minor award year
+11013	DROP	obscure aircraft
+11015	DROP	obscure start year
+11027	DROP	obscure 1789 trivia
+11028	DROP	obscure founding year
+11030	KEEP	famous 1729 fact
+11031	DROP	minor old institution
+11034	DROP	minor person
+11036	DROP	minor person
+11039	DROP	obscure birth year
+11052	DROP	obscure founding year
+11053	DROP	obscure start year
+11060	DROP	obscure start year
+11064	DROP	minor award year
+11067	DROP	minor person
+11068	KEEP	famous Bose-Einstein link
+11072	KEEP	Constitution milestone
+11077	DROP	obscure launch year
+11089	DROP	obscure founding year
+11090	DROP	obscure ship name
+11095	KEEP	famous person, easy
+11098	DROP	obscure plan years
+11127	DROP	minor award year
+11129	DROP	obscure founding year
+11138	DROP	minor person
+11140	KEEP	C.V. Raman, first Bharat Ratna
+11151	DROP	obscure maths trivia
+11157	KEEP	freedom-struggle milestone
+11160	DROP	minor person
+11170	DROP	minor person
+11171	DROP	minor operation name
+11176	DROP	minor war detail
+11184	DROP	obscure founding year
+11199	DROP	obscure date
+11201	DROP	obscure old date
+11209	DROP	obscure launch year
+11212	DROP	minor award year
+11216	KEEP	famous Nobel discovery
+11220	DROP	minor act year
+11223	DROP	obscure company
+11224	KEEP	Kalam, famous
+11227	DROP	obscure death year
+11230	DROP	obscure founding year
+11234	DROP	obscure incident year
+11239	KEEP	famous Booker win
+11241	DROP	obscure date
+11456	DROP	obscure adoption year
+11507	DROP	minor person for most
+11617	DROP	minor scientist
+11676	KEEP	landmark Sputnik
+11693	KEEP	famous invention
+11702	KEEP	famous Einstein year
+11803	KEEP	famous first flight
+11903	DROP	old publication date
+12001	KEEP	recent landmark
+12271	KEEP	science fact
+12394	DROP	minor discovery
+12515	DROP	obscure 1669 trivia
+12547	KEEP	taught, current
+12548	KEEP	famous discovery
+12602	DROP	minor scientist
+12642	KEEP	famous, taught
+12740	DROP	minor discovery
+12745	KEEP	science fact
+12760	KEEP	taught in school
+12772	DROP	minor person
+12955	DROP	obscure patent year
+13032	KEEP	taught in school
+13037	DROP	minor inventor
+13120	KEEP	science fact
+13130	KEEP	famous Nobel winner
+13162	DROP	minor discovery
+13179	KEEP	taught in school
+13200	DROP	minor discovery
+13209	KEEP	taught in school
+13210	KEEP	taught in school
+13218	KEEP	taught in school
+13264	DROP	minor cell part discovery
+13304	KEEP	landmark eradication
+13350	KEEP	DNA structure, landmark
+13378	DROP	minor coinage
+13393	KEEP	landmark, recent
+13395	DROP	minor inventor
+13398	KEEP	famous Indian Nobel
+13484	DROP	obscure 1772 experiment
+13724	DROP	minor coinage
+13726	DROP	obscure 1747 trial
+13799	KEEP	taught in school
+13892	KEEP	famous discovery
+13965	KEEP	penicillin, landmark
+13966	KEEP	famous first vaccine
+13969	KEEP	famous discovery
+13973	KEEP	famous discovery
+13976	DROP	minor for most
+13979	KEEP	famous discovery
+13981	KEEP	famous discovery
+13984	KEEP	landmark first
+13987	KEEP	landmark first, easy
+13989	DROP	minor scientist
+13994	DROP	minor discovery
+13996	KEEP	famous book
+14004	KEEP	taught in school
+14015	DROP	minor scientist
+14017	DROP	obscure experiment detail
+14021	DROP	minor coinage
+14024	DROP	minor first
+14026	DROP	minor scientist
+14040	DROP	minor scientist
+14047	KEEP	famous book
+14207	KEEP	famous landmark
+14216	KEEP	taught, current (dup of 12547)
+14220	KEEP	current relevance
+14224	KEEP	landmark Indian event
+14235	KEEP	famous discovery
+14236	KEEP	famous discovery
+14240	KEEP	famous discovery
+14248	KEEP	landmark (dup of 11676)
+14254	DROP	minor scientist
+14278	DROP	minor person
+14283	KEEP	basic fact
+14344	DROP	old disaster, obscure
+14360	KEEP	basic fact
+14363	DROP	old tech trivia
+14389	DROP	minor conference venue
+14392	DROP	obscure satellite launch
+14395	KEEP	big world event
+14397	KEEP	famous telescope
+14401	DROP	obscure launch year
+14402	KEEP	common GK
+14434	KEEP	science fact
+14449	KEEP	modern, well-known
+14466	KEEP	big world event
+14468	DROP	old spill location
+14479	KEEP	recent cheetah news
+14507	KEEP	famous eruption
+14536	KEEP	telephone, landmark
+14537	KEEP	modern tech fact
+14538	KEEP	modern Indian milestone
+14539	DROP	old date
+14578	DROP	minor scientist
+14595	KEEP	science fact
+14663	DROP	minor person
+14713	DROP	obscure tech trivia
+14714	KEEP	well-known
+14717	KEEP	quick maths
+14725	DROP	obscure extinction year
+14738	DROP	minor Nobel winner
+14739	DROP	minor old discovery
+14749	DROP	obscure date
+14783	KEEP	major Indian event
+14842	DROP	obscure 1994 event
+14863	DROP	old eruption
+14877	DROP	minor old fact
+14889	KEEP	modern, well-known
+14902	KEEP	current, useful
+14947	DROP	old obscure event
+14991	DROP	old tech date
+15026	DROP	old WC trivia
+15034	DROP	old WC statistic
+15036	DROP	old venue
+15040	DROP	old series result
+15042	DROP	old record detail
+15051	DROP	obscure 1900 match
+15056	DROP	old WC trivia
+15066	DROP	old WC statistic
+15070	DROP	old runner-up
+15088	DROP	old semi-final opponent
+15094	KEEP	iconic 1983 moment
+15095	DROP	old WC statistic
+15103	KEEP	famous record
+15114	DROP	old obscure first
+15116	DROP	old award
+15123	DROP	old margin
+15124	DROP	old minor event
+15132	DROP	old nickname
+15136	DROP	old first opponent
+15137	DROP	old venue date
+15143	DROP	old trivia
+15144	DROP	old founding year
+15147	DROP	old final scorer
+15150	DROP	old venue date
+15151	DROP	old start season
+15153	DROP	old opponent detail
+15155	DROP	old bowling figures
+15166	DROP	old county detail
+15170	DROP	old venue
+15178	DROP	minor person
+15182	DROP	old record detail
+15184	DROP	old award
+15186	DROP	old bowling figures
+15213	DROP	old founding year
+15219	DROP	old minor moment
+15222	DROP	old runner-up
+15224	DROP	old WC statistic
+15227	KEEP	famous Indian debut
+15230	DROP	old margin
+15232	KEEP	famous Indian moment
+15244	DROP	old record
+15255	DROP	old record detail
+15259	DROP	old incident detail
+15266	DROP	old date
+15271	DROP	old record
+15278	DROP	old venue
+15284	KEEP	famous WC captain
+15289	DROP	old record
+15292	DROP	old incident
+15294	DROP	old record
+15298	DROP	old record
+15301	DROP	old final scorer
+15304	DROP	old format detail
+15307	DROP	old first opponent
+15309	DROP	old WC statistic
+15315	DROP	old date
+15316	DROP	old result detail
+15318	DROP	obscure 1844 match
+15320	DROP	old record
+15321	DROP	old venue
+15328	DROP	old award
+15329	KEEP	famous Tendulkar trivia
+15335	DROP	old captain
+15338	KEEP	landmark 1983 final
+15343	DROP	minor person
+15359	DROP	old minor captaincy
+15360	DROP	old minor person
+15361	KEEP	famous Kumble feat
+15362	DROP	old first opponent
+15382	KEEP	iconic 183 total
+15388	KEEP	landmark first Test
+15392	DROP	old margin
+15395	DROP	old record detail
+15396	DROP	old venue
+15397	DROP	old debut opponent
+15406	DROP	minor record
+15413	KEEP	famous Sachin debut
+15416	KEEP	famous Sachin innings
+15419	DROP	old minor innings
+15421	DROP	old minor figures
+15426	DROP	old opponent detail
+15430	KEEP	iconic Kapil innings
+15436	DROP	old bowling figures
+15437	DROP	old venue
+15440	KEEP	famous Azhar record
+15442	DROP	old series statistic

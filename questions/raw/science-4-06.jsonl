@@ -1,0 +1,100 @@
+{"cat": "science", "q": "Which is the nearest star to Earth after the Sun?", "o": ["Sirius", "Polaris", "Vega", "Proxima Centauri"], "a": 3, "d": 2, "topic": "stars"}
+{"cat": "science", "q": "Proxima Centauri is about how far from Earth?", "o": ["42 light-years", "4.2 light-years", "0.42 light-years", "420 light-years"], "a": 1, "d": 3, "topic": "stars"}
+{"cat": "science", "q": "In which constellation is Sirius, the Dog Star?", "o": ["Orion", "Taurus", "Canis Major", "Lyra"], "a": 2, "d": 3, "topic": "stars"}
+{"cat": "science", "q": "The Pleiades star cluster lies in which constellation?", "o": ["Orion", "Taurus", "Gemini", "Leo"], "a": 1, "d": 3, "topic": "stars"}
+{"cat": "science", "q": "How many bright stars form Orion's Belt?", "o": ["3", "5", "4", "7"], "a": 0, "d": 2, "topic": "stars"}
+{"cat": "science", "q": "How many constellations does the IAU officially recognise?", "o": ["88", "72", "108", "64"], "a": 0, "d": 2, "topic": "stars"}
+{"cat": "science", "q": "What colour are the hottest stars?", "o": ["Red", "Yellow", "Orange", "Blue"], "a": 3, "d": 2, "topic": "stars"}
+{"cat": "science", "q": "When the Sun runs out of core hydrogen, it will become a?", "o": ["Black hole", "Neutron star", "Supernova", "Red giant"], "a": 3, "d": 2, "topic": "stars"}
+{"cat": "science", "q": "The Chandrasekhar limit is the maximum mass of a?", "o": ["Red giant", "Main-sequence star", "White dwarf", "Brown dwarf"], "a": 2, "d": 3, "topic": "stars"}
+{"cat": "science", "q": "In which year did S. Chandrasekhar win the Nobel Prize?", "o": ["1971", "1930", "1990", "1983"], "a": 3, "d": 3, "topic": "stars"}
+{"cat": "science", "q": "Who discovered the first pulsar, in 1967?", "o": ["Vera Rubin", "Henrietta Leavitt", "Jocelyn Bell Burnell", "Cecilia Payne"], "a": 2, "d": 3, "topic": "stars"}
+{"cat": "science", "q": "Vera Rubin's work gave key evidence for?", "o": ["Black holes", "Dark matter", "Exoplanets", "Pulsars"], "a": 1, "d": 3, "topic": "astronomers"}
+{"cat": "science", "q": "A cloud of gas and dust in space where stars form is a?", "o": ["Galaxy", "Comet", "Quasar", "Nebula"], "a": 3, "d": 1, "topic": "stars"}
+{"cat": "science", "q": "The temperature at the Sun's core is about?", "o": ["15,000 °C", "15 million °C", "1.5 million °C", "150 million °C"], "a": 1, "d": 2, "topic": "stars"}
+{"cat": "science", "q": "Auroras are caused by charged particles coming from?", "o": ["The Sun", "The Moon", "Jupiter", "Earth's core"], "a": 0, "d": 2, "topic": "stars"}
+{"cat": "science", "q": "Sunlight takes about how long to reach Earth?", "o": ["8 minutes", "8 seconds", "8 hours", "80 minutes"], "a": 0, "d": 2, "topic": "light"}
+{"cat": "science", "q": "The speed of light is about?", "o": ["30,000 km/s", "3 lakh km/s", "3 crore km/s", "3,000 km/s"], "a": 1, "d": 2, "topic": "light"}
+{"cat": "science", "q": "One astronomical unit is the average distance between?", "o": ["Earth and Sun", "Earth and Moon", "Sun and Neptune", "Earth and Mars"], "a": 0, "d": 2, "topic": "units"}
+{"cat": "science", "q": "The average distance between Earth and the Moon is about?", "o": ["38,400 km", "3.84 million km", "384,000 km", "150,000 km"], "a": 2, "d": 3, "topic": "units"}
+{"cat": "science", "q": "Which force keeps the planets in orbit around the Sun?", "o": ["Magnetism", "Friction", "Air pressure", "Gravity"], "a": 3, "d": 1, "topic": "universe"}
+{"cat": "science", "q": "How many natural satellites does Earth have?", "o": ["2", "0", "1", "3"], "a": 2, "d": 1, "topic": "moon"}
+{"cat": "science", "q": "Which planet is often called the 'Evening Star'?", "o": ["Mars", "Jupiter", "Mercury", "Venus"], "a": 3, "d": 1, "topic": "planets"}
+{"cat": "science", "q": "Which country launched Sputnik 1?", "o": ["USA", "Soviet Union", "UK", "France"], "a": 1, "d": 1, "topic": "space missions"}
+{"cat": "science", "q": "Which country first landed humans on the Moon?", "o": ["Soviet Union", "USA", "China", "UK"], "a": 1, "d": 1, "topic": "space missions"}
+{"cat": "science", "q": "Which rocket is known as ISRO's workhorse?", "o": ["GSLV", "SLV-3", "ASLV", "PSLV"], "a": 3, "d": 2, "topic": "space missions"}
+{"cat": "science", "q": "About what % of the air is oxygen?", "o": ["78%", "21%", "50%", "1%"], "a": 1, "d": 1, "topic": "atmosphere"}
+{"cat": "science", "q": "In which layer of the atmosphere does the ISS orbit?", "o": ["Stratosphere", "Mesosphere", "Troposphere", "Thermosphere"], "a": 3, "d": 3, "topic": "atmosphere"}
+{"cat": "science", "q": "Which is the coldest layer of the atmosphere?", "o": ["Thermosphere", "Stratosphere", "Exosphere", "Mesosphere"], "a": 3, "d": 3, "topic": "atmosphere"}
+{"cat": "science", "q": "The boundary between troposphere and stratosphere is the?", "o": ["Stratopause", "Tropopause", "Mesopause", "Ionopause"], "a": 1, "d": 2, "topic": "atmosphere"}
+{"cat": "science", "q": "In the troposphere, temperature falls by about how much per km?", "o": ["1 °C", "15 °C", "6.5 °C", "30 °C"], "a": 2, "d": 3, "topic": "atmosphere"}
+{"cat": "science", "q": "Standard air pressure at sea level is about?", "o": ["101 hPa", "1013 hPa", "500 hPa", "2000 hPa"], "a": 1, "d": 3, "topic": "weather"}
+{"cat": "science", "q": "A sudden fall in barometer reading usually signals?", "o": ["Clear skies", "An earthquake", "Stormy weather", "A cold wave"], "a": 2, "d": 2, "topic": "weather"}
+{"cat": "science", "q": "Which instrument shows wind direction?", "o": ["Wind vane", "Anemometer", "Barometer", "Rain gauge"], "a": 0, "d": 1, "topic": "weather"}
+{"cat": "science", "q": "Lines on a map joining places of equal pressure are?", "o": ["Isotherms", "Isohyets", "Isobars", "Contours"], "a": 2, "d": 2, "topic": "weather"}
+{"cat": "science", "q": "Lines on a map joining places of equal temperature are?", "o": ["Isobars", "Isohyets", "Isobaths", "Isotherms"], "a": 3, "d": 2, "topic": "weather"}
+{"cat": "science", "q": "Lines on a map joining places of equal rainfall are?", "o": ["Isobars", "Isohyets", "Isotherms", "Isohalines"], "a": 1, "d": 3, "topic": "weather"}
+{"cat": "science", "q": "The scientific study of weather is called?", "o": ["Seismology", "Geology", "Astronomy", "Meteorology"], "a": 3, "d": 1, "topic": "weather"}
+{"cat": "science", "q": "The India Meteorological Department was set up in?", "o": ["1905", "1947", "1950", "1875"], "a": 3, "d": 3, "topic": "weather"}
+{"cat": "science", "q": "Low, grey, sheet-like clouds covering the sky are?", "o": ["Cirrus", "Stratus", "Cumulus", "Cirrocumulus"], "a": 1, "d": 2, "topic": "weather"}
+{"cat": "science", "q": "Fog is essentially a cloud that forms?", "o": ["Over mountains only", "At ground level", "Above 10 km", "Only over seas"], "a": 1, "d": 2, "topic": "weather"}
+{"cat": "science", "q": "The fraction of sunlight a surface reflects is its?", "o": ["Insolation", "Humidity", "Emissivity", "Albedo"], "a": 3, "d": 3, "topic": "weather"}
+{"cat": "science", "q": "A cyclone forms around an area of?", "o": ["High pressure", "Cold sea", "Calm wind", "Low pressure"], "a": 3, "d": 2, "topic": "weather"}
+{"cat": "science", "q": "A violent, funnel-shaped column of spinning air over land is a?", "o": ["Tornado", "Typhoon", "Hurricane", "Monsoon"], "a": 0, "d": 1, "topic": "weather"}
+{"cat": "science", "q": "Rain caused by moist air rising over mountains is called?", "o": ["Convectional rain", "Cyclonic rain", "Orographic rain", "Acid rain"], "a": 2, "d": 2, "topic": "weather"}
+{"cat": "science", "q": "The dry side of a mountain range that gets little rain is the?", "o": ["Windward side", "Flood plain", "Rain-shadow area", "Delta"], "a": 2, "d": 2, "topic": "weather"}
+{"cat": "science", "q": "Water turning into vapour when heated is called?", "o": ["Evaporation", "Condensation", "Precipitation", "Freezing"], "a": 0, "d": 1, "topic": "water cycle"}
+{"cat": "science", "q": "Rain, snow, sleet and hail are all forms of?", "o": ["Condensation", "Precipitation", "Evaporation", "Transpiration"], "a": 1, "d": 1, "topic": "water cycle"}
+{"cat": "science", "q": "A large, slow-moving mass of ice on land is a?", "o": ["Glacier", "Iceberg", "Avalanche", "Ice floe"], "a": 0, "d": 1, "topic": "glaciers"}
+{"cat": "science", "q": "Most of Earth's fresh water is locked up in?", "o": ["Rivers", "Ice caps and glaciers", "Lakes", "Groundwater"], "a": 1, "d": 2, "topic": "glaciers"}
+{"cat": "science", "q": "Roughly what share of Earth's surface is covered by water?", "o": ["About 50%", "About 71%", "About 90%", "About 31%"], "a": 1, "d": 2, "topic": "oceans"}
+{"cat": "science", "q": "The physical parts of a computer are called?", "o": ["Hardware", "Software", "Firmware", "Malware"], "a": 0, "d": 1, "topic": "terms"}
+{"cat": "science", "q": "Software stored permanently on a device's chip is called?", "o": ["Freeware", "Shareware", "Malware", "Firmware"], "a": 3, "d": 2, "topic": "terms"}
+{"cat": "science", "q": "Software whose source code anyone can see and change is?", "o": ["Open source", "Freeware", "Shareware", "Proprietary"], "a": 0, "d": 2, "topic": "terms"}
+{"cat": "science", "q": "A step-by-step procedure for solving a problem is an?", "o": ["Antivirus", "Archive", "Algorithm", "Applet"], "a": 2, "d": 1, "topic": "terms"}
+{"cat": "science", "q": "The word 'algorithm' comes from the name of?", "o": ["Al-Khwarizmi", "Archimedes", "Al-Biruni", "Aryabhata"], "a": 0, "d": 3, "topic": "terms"}
+{"cat": "science", "q": "In a flowchart, which shape shows a decision?", "o": ["Rectangle", "Diamond", "Oval", "Circle"], "a": 1, "d": 2, "topic": "terms"}
+{"cat": "science", "q": "In a flowchart, which shape marks the start or end?", "o": ["Diamond", "Rectangle", "Oval", "Parallelogram"], "a": 2, "d": 3, "topic": "terms"}
+{"cat": "science", "q": "A set of rules for exchanging data between computers is a?", "o": ["Protocol", "Compiler", "Kernel", "Driver"], "a": 0, "d": 2, "topic": "terms"}
+{"cat": "science", "q": "The core part of an operating system is called the?", "o": ["Shell", "Cache", "Kernel", "Browser"], "a": 2, "d": 2, "topic": "terms"}
+{"cat": "science", "q": "Software that lets the OS control a device like a printer is a?", "o": ["Compiler", "Browser", "Cookie", "Driver"], "a": 3, "d": 2, "topic": "terms"}
+{"cat": "science", "q": "Which of these is an operating system?", "o": ["Python", "HTML", "Unix", "SQL"], "a": 2, "d": 1, "topic": "terms"}
+{"cat": "science", "q": "Which operating system has a penguin named Tux as its mascot?", "o": ["Linux", "Windows", "macOS", "Android"], "a": 0, "d": 2, "topic": "terms"}
+{"cat": "science", "q": "A spare copy of data kept in case the original is lost is a?", "o": ["Cache", "Cookie", "Backup", "Patch"], "a": 2, "d": 1, "topic": "terms"}
+{"cat": "science", "q": "A small software update that fixes a problem is a?", "o": ["Plug-in", "Patch", "Port", "Proxy"], "a": 1, "d": 2, "topic": "terms"}
+{"cat": "science", "q": "Small, fast memory between the CPU and main RAM is?", "o": ["ROM", "Hard disk", "Cache", "Flash drive"], "a": 2, "d": 2, "topic": "terms"}
+{"cat": "science", "q": "Malware disguised as useful software is called a?", "o": ["Worm", "Trojan horse", "Firewall", "Cookie"], "a": 1, "d": 2, "topic": "security"}
+{"cat": "science", "q": "Malware that locks your files and demands payment is?", "o": ["Ransomware", "Spyware", "Adware", "Freeware"], "a": 0, "d": 2, "topic": "security"}
+{"cat": "science", "q": "Malware that secretly records what you do is called?", "o": ["Spyware", "Ransomware", "Firmware", "Shareware"], "a": 0, "d": 2, "topic": "security"}
+{"cat": "science", "q": "Turning data into a secret code to protect it is called?", "o": ["Compression", "Formatting", "Encryption", "Compilation"], "a": 2, "d": 2, "topic": "security"}
+{"cat": "science", "q": "Making a file smaller to save space is called?", "o": ["Encryption", "Defragmentation", "Compression", "Formatting"], "a": 2, "d": 2, "topic": "terms"}
+{"cat": "science", "q": "Preparing a disk for use by erasing all its data is called?", "o": ["Formatting", "Booting", "Compiling", "Encrypting"], "a": 0, "d": 2, "topic": "terms"}
+{"cat": "science", "q": "Copying a file from the internet to your device is called?", "o": ["Downloading", "Uploading", "Streaming", "Browsing"], "a": 0, "d": 1, "topic": "terms"}
+{"cat": "science", "q": "Saving files on remote servers over the internet is called?", "o": ["Cloud storage", "Local storage", "Cache memory", "Firmware"], "a": 0, "d": 1, "topic": "terms"}
+{"cat": "science", "q": "The web address you type into a browser is called a?", "o": ["URL", "ISP", "CPU", "LAN"], "a": 0, "d": 2, "topic": "internet"}
+{"cat": "science", "q": "A company that provides internet access is called an?", "o": ["URL", "ISP", "LAN", "USB"], "a": 1, "d": 2, "topic": "internet"}
+{"cat": "science", "q": "A group of one species living in an area is a?", "o": ["Community", "Ecosystem", "Biome", "Population"], "a": 3, "d": 2, "topic": "ecology"}
+{"cat": "science", "q": "All the populations of different species in an area form a?", "o": ["Community", "Population", "Habitat", "Niche"], "a": 0, "d": 2, "topic": "ecology"}
+{"cat": "science", "q": "One organism living on and harming another is called?", "o": ["Parasitism", "Mutualism", "Commensalism", "Competition"], "a": 0, "d": 2, "topic": "ecology"}
+{"cat": "science", "q": "An animal that hunts and kills other animals for food is a?", "o": ["Parasite", "Scavenger", "Decomposer", "Predator"], "a": 3, "d": 1, "topic": "ecology"}
+{"cat": "science", "q": "An animal that feeds on dead animals it did not kill is a?", "o": ["Predator", "Producer", "Scavenger", "Parasite"], "a": 2, "d": 1, "topic": "ecology"}
+{"cat": "science", "q": "A species whose loss greatly changes its ecosystem is a?", "o": ["Keystone species", "Endemic species", "Exotic species", "Pioneer species"], "a": 0, "d": 3, "topic": "ecology"}
+{"cat": "science", "q": "A non-native species that spreads and harms ecosystems is?", "o": ["Endemic", "Invasive", "Keystone", "Native"], "a": 1, "d": 2, "topic": "ecology"}
+{"cat": "science", "q": "Water hyacinth is a well-known invasive?", "o": ["Tree", "Insect", "Aquatic weed", "Fish"], "a": 2, "d": 2, "topic": "ecology"}
+{"cat": "science", "q": "Gradual replacement of one community by another over time is?", "o": ["Biomagnification", "Ecological succession", "Adaptation", "Migration"], "a": 1, "d": 3, "topic": "ecology"}
+{"cat": "science", "q": "The final, stable community in a succession is the?", "o": ["Pioneer community", "Founder group", "Seed bank", "Climax community"], "a": 3, "d": 3, "topic": "ecology"}
+{"cat": "science", "q": "Which ecological pyramid is always upright?", "o": ["Pyramid of biomass", "Pyramid of numbers", "Pyramid of energy", "Pyramid of age"], "a": 2, "d": 3, "topic": "ecology"}
+{"cat": "science", "q": "Bacteria that turn nitrates back into nitrogen gas are?", "o": ["Nitrifying bacteria", "Nitrogen-fixing bacteria", "Denitrifying bacteria", "Lactic acid bacteria"], "a": 2, "d": 3, "topic": "cycles"}
+{"cat": "science", "q": "Plants take in nitrogen from the soil mainly as?", "o": ["Nitrates", "Nitrogen gas", "Ammonia gas", "Nitric acid"], "a": 0, "d": 2, "topic": "cycles"}
+{"cat": "science", "q": "In the carbon cycle, plants take CO2 from the air through?", "o": ["Respiration", "Combustion", "Decomposition", "Photosynthesis"], "a": 3, "d": 1, "topic": "cycles"}
+{"cat": "science", "q": "Lightning helps fix which element into the soil?", "o": ["Carbon", "Nitrogen", "Oxygen", "Phosphorus"], "a": 1, "d": 2, "topic": "cycles"}
+{"cat": "science", "q": "Which land biome has the greatest variety of life?", "o": ["Desert", "Tundra", "Tropical rainforest", "Taiga"], "a": 2, "d": 1, "topic": "biomes"}
+{"cat": "science", "q": "Tropical grasslands with scattered trees, as in Africa, are?", "o": ["Prairie", "Steppe", "Savanna", "Pampas"], "a": 2, "d": 2, "topic": "biomes"}
+{"cat": "science", "q": "The temperate grasslands of North America are called?", "o": ["Pampas", "Steppes", "Savannas", "Prairies"], "a": 3, "d": 2, "topic": "biomes"}
+{"cat": "science", "q": "The temperate grasslands of South America are called?", "o": ["Pampas", "Prairies", "Steppes", "Veld"], "a": 0, "d": 3, "topic": "biomes"}
+{"cat": "science", "q": "Trees that shed all their leaves in one season are called?", "o": ["Evergreen", "Deciduous", "Coniferous", "Succulent"], "a": 1, "d": 1, "topic": "biomes"}
+{"cat": "science", "q": "Forests of salt-tolerant trees along tropical coasts are?", "o": ["Taiga", "Mangroves", "Savanna", "Chaparral"], "a": 1, "d": 1, "topic": "biomes"}
+{"cat": "science", "q": "Corals turning white because of warm water is called?", "o": ["Eutrophication", "Calcification", "Biomagnification", "Coral bleaching"], "a": 3, "d": 2, "topic": "biomes"}
+{"cat": "science", "q": "Most of the Amazon rainforest lies in which country?", "o": ["Peru", "Colombia", "Venezuela", "Brazil"], "a": 3, "d": 1, "topic": "biomes"}
+{"cat": "science", "q": "A camel's hump mainly stores?", "o": ["Water", "Blood", "Air", "Fat"], "a": 3, "d": 1, "topic": "adaptation"}
+{"cat": "science", "q": "Animals that are active mainly at night are called?", "o": ["Diurnal", "Aquatic", "Nocturnal", "Arboreal"], "a": 2, "d": 1, "topic": "adaptation"}

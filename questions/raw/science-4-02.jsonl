@@ -1,0 +1,100 @@
+{"cat": "science", "q": "Which planet has the shortest day?", "o": ["Mercury", "Earth", "Jupiter", "Mars"], "a": 2, "d": 3, "topic": "planets"}
+{"cat": "science", "q": "Which planet takes the longest to orbit the Sun?", "o": ["Neptune", "Uranus", "Saturn", "Jupiter"], "a": 0, "d": 2, "topic": "planets"}
+{"cat": "science", "q": "On which planet is a day longer than its year?", "o": ["Mercury", "Venus", "Mars", "Uranus"], "a": 1, "d": 3, "topic": "planets"}
+{"cat": "science", "q": "Which planet is often called Earth's twin?", "o": ["Mars", "Mercury", "Neptune", "Venus"], "a": 3, "d": 1, "topic": "planets"}
+{"cat": "science", "q": "Which planet is less dense than water?", "o": ["Jupiter", "Saturn", "Uranus", "Neptune"], "a": 1, "d": 2, "topic": "planets"}
+{"cat": "science", "q": "Which of these planets has no natural moon?", "o": ["Earth", "Mars", "Jupiter", "Mercury"], "a": 3, "d": 2, "topic": "planets"}
+{"cat": "science", "q": "Olympus Mons, the tallest known volcano, is on which planet?", "o": ["Venus", "Jupiter", "Mars", "Mercury"], "a": 2, "d": 2, "topic": "planets"}
+{"cat": "science", "q": "Valles Marineris, a huge canyon system, is on which planet?", "o": ["Venus", "Mercury", "Neptune", "Mars"], "a": 3, "d": 3, "topic": "planets"}
+{"cat": "science", "q": "Uranus was discovered in 1781 by?", "o": ["Galileo Galilei", "William Herschel", "Edmond Halley", "Johannes Kepler"], "a": 1, "d": 2, "topic": "planets"}
+{"cat": "science", "q": "Which planet was found in 1846 using mathematical prediction?", "o": ["Neptune", "Uranus", "Pluto", "Saturn"], "a": 0, "d": 3, "topic": "planets"}
+{"cat": "science", "q": "Phobos and Deimos are moons of which planet?", "o": ["Mars", "Jupiter", "Saturn", "Neptune"], "a": 0, "d": 2, "topic": "moons"}
+{"cat": "science", "q": "Triton is the largest moon of which planet?", "o": ["Uranus", "Saturn", "Jupiter", "Neptune"], "a": 3, "d": 3, "topic": "moons"}
+{"cat": "science", "q": "Charon is the largest moon of which body?", "o": ["Uranus", "Neptune", "Pluto", "Eris"], "a": 2, "d": 3, "topic": "moons"}
+{"cat": "science", "q": "Who discovered Jupiter's four largest moons in 1610?", "o": ["Galileo Galilei", "Johannes Kepler", "Isaac Newton", "Christiaan Huygens"], "a": 0, "d": 2, "topic": "moons"}
+{"cat": "science", "q": "Which star is known as the Pole Star?", "o": ["Polaris", "Sirius", "Vega", "Canopus"], "a": 0, "d": 2, "topic": "stars"}
+{"cat": "science", "q": "Betelgeuse is a red supergiant in which constellation?", "o": ["Orion", "Ursa Major", "Leo", "Scorpius"], "a": 0, "d": 2, "topic": "stars"}
+{"cat": "science", "q": "The Saptarishi of Indian astronomy are in which constellation?", "o": ["Ursa Major", "Orion", "Cassiopeia", "Leo"], "a": 0, "d": 2, "topic": "stars"}
+{"cat": "science", "q": "What is the visible surface of the Sun called?", "o": ["Corona", "Chromosphere", "Photosphere", "Core"], "a": 2, "d": 2, "topic": "stars"}
+{"cat": "science", "q": "Dark, cooler patches on the Sun's surface are called?", "o": ["Craters", "Flares", "Sunspots", "Nebulae"], "a": 2, "d": 1, "topic": "stars"}
+{"cat": "science", "q": "What is a collapsed star whose gravity traps even light?", "o": ["White dwarf", "Black hole", "Red giant", "Nebula"], "a": 1, "d": 1, "topic": "stars"}
+{"cat": "science", "q": "Which is the nearest spiral galaxy to the Milky Way?", "o": ["Andromeda", "Whirlpool", "Sombrero", "Pinwheel"], "a": 0, "d": 2, "topic": "galaxies"}
+{"cat": "science", "q": "In which year was Sputnik 1 launched?", "o": ["1961", "1949", "1965", "1957"], "a": 3, "d": 2, "topic": "space missions"}
+{"cat": "science", "q": "In which year did Yuri Gagarin fly into space?", "o": ["1957", "1965", "1961", "1969"], "a": 2, "d": 2, "topic": "space missions"}
+{"cat": "science", "q": "In which year did humans first land on the Moon?", "o": ["1965", "1972", "1969", "1975"], "a": 2, "d": 1, "topic": "space missions"}
+{"cat": "science", "q": "Who was the first woman to travel into space?", "o": ["Valentina Tereshkova", "Sally Ride", "Kalpana Chawla", "Svetlana Savitskaya"], "a": 0, "d": 2, "topic": "space missions"}
+{"cat": "science", "q": "The boundary between Earth's crust and mantle is called?", "o": ["Gutenberg", "Moho", "Lehmann", "Conrad"], "a": 1, "d": 3, "topic": "earth layers"}
+{"cat": "science", "q": "The mantle–core boundary is called which discontinuity?", "o": ["Moho", "Lehmann", "Gutenberg", "Conrad"], "a": 2, "d": 3, "topic": "earth layers"}
+{"cat": "science", "q": "The weak, partly molten layer on which plates move is the?", "o": ["Lithosphere", "Stratosphere", "Hydrosphere", "Asthenosphere"], "a": 3, "d": 2, "topic": "earth layers"}
+{"cat": "science", "q": "The crust plus the rigid upper mantle is called the?", "o": ["Asthenosphere", "Hydrosphere", "Lithosphere", "Biosphere"], "a": 2, "d": 2, "topic": "earth layers"}
+{"cat": "science", "q": "Who discovered Earth's solid inner core in 1936?", "o": ["Marie Tharp", "Alfred Wegener", "Charles Richter", "Inge Lehmann"], "a": 3, "d": 3, "topic": "earth layers"}
+{"cat": "science", "q": "Pangaea split into Laurasia and which southern landmass?", "o": ["Lemuria", "Atlantis", "Rodinia", "Gondwana"], "a": 3, "d": 2, "topic": "plate tectonics"}
+{"cat": "science", "q": "What was the vast ocean surrounding Pangaea called?", "o": ["Panthalassa", "Tethys", "Iapetus", "Rheic"], "a": 0, "d": 3, "topic": "plate tectonics"}
+{"cat": "science", "q": "Where one plate sinks beneath another is called a?", "o": ["Rift valley", "Hotspot", "Subduction zone", "Transform fault"], "a": 2, "d": 2, "topic": "plate tectonics"}
+{"cat": "science", "q": "The 'Ring of Fire' circles which ocean?", "o": ["Pacific", "Atlantic", "Indian", "Arctic"], "a": 0, "d": 1, "topic": "plate tectonics"}
+{"cat": "science", "q": "The San Andreas Fault lies on which type of plate boundary?", "o": ["Convergent", "Transform", "Divergent", "Subduction"], "a": 1, "d": 3, "topic": "plate tectonics"}
+{"cat": "science", "q": "The Deccan Traps are made mainly of which rock?", "o": ["Granite", "Marble", "Basalt", "Sandstone"], "a": 2, "d": 2, "topic": "rocks"}
+{"cat": "science", "q": "Limestone is mainly made of which compound?", "o": ["Calcium sulphate", "Sodium chloride", "Silicon dioxide", "Calcium carbonate"], "a": 3, "d": 2, "topic": "rocks"}
+{"cat": "science", "q": "Coal is which type of rock?", "o": ["Igneous", "Sedimentary", "Metamorphic", "Volcanic"], "a": 1, "d": 2, "topic": "rocks"}
+{"cat": "science", "q": "Which volcanic rock is light enough to float on water?", "o": ["Basalt", "Granite", "Pumice", "Obsidian"], "a": 2, "d": 2, "topic": "rocks"}
+{"cat": "science", "q": "Quartzite is formed from which rock?", "o": ["Limestone", "Shale", "Granite", "Sandstone"], "a": 3, "d": 3, "topic": "rocks"}
+{"cat": "science", "q": "What is diamond's hardness on the Mohs scale?", "o": ["7", "10", "8", "9"], "a": 1, "d": 2, "topic": "minerals"}
+{"cat": "science", "q": "Galena is the main ore of which metal?", "o": ["Zinc", "Tin", "Lead", "Copper"], "a": 2, "d": 2, "topic": "minerals"}
+{"cat": "science", "q": "Which is the most abundant metal in Earth's crust?", "o": ["Iron", "Aluminium", "Copper", "Calcium"], "a": 1, "d": 2, "topic": "minerals"}
+{"cat": "science", "q": "Which scale is commonly used for earthquake magnitude?", "o": ["Beaufort scale", "Richter scale", "Mohs scale", "Kelvin scale"], "a": 1, "d": 1, "topic": "earthquakes"}
+{"cat": "science", "q": "Which seismic waves cannot pass through liquids?", "o": ["P-waves", "Sound waves", "Radio waves", "S-waves"], "a": 3, "d": 2, "topic": "earthquakes"}
+{"cat": "science", "q": "The 2004 Indian Ocean tsunami began off which island?", "o": ["Java", "Sri Lanka", "Borneo", "Sumatra"], "a": 3, "d": 2, "topic": "earthquakes"}
+{"cat": "science", "q": "In which layer of the atmosphere do most meteors burn up?", "o": ["Troposphere", "Stratosphere", "Mesosphere", "Exosphere"], "a": 2, "d": 2, "topic": "atmosphere"}
+{"cat": "science", "q": "Which atmospheric region reflects radio waves back to Earth?", "o": ["Troposphere", "Ionosphere", "Ozonosphere", "Biosphere"], "a": 1, "d": 2, "topic": "atmosphere"}
+{"cat": "science", "q": "About what % of the air is nitrogen?", "o": ["21%", "50%", "78%", "90%"], "a": 2, "d": 1, "topic": "atmosphere"}
+{"cat": "science", "q": "Which instrument measures wind speed?", "o": ["Barometer", "Anemometer", "Hygrometer", "Altimeter"], "a": 1, "d": 1, "topic": "weather"}
+{"cat": "science", "q": "Charles Babbage designed which general-purpose machine?", "o": ["Difference Engine", "Turing Machine", "Pascaline", "Analytical Engine"], "a": 3, "d": 2, "topic": "inventors"}
+{"cat": "science", "q": "Who created the Python programming language?", "o": ["Dennis Ritchie", "Guido van Rossum", "James Gosling", "Larry Wall"], "a": 1, "d": 2, "topic": "inventors"}
+{"cat": "science", "q": "Who created the Java programming language?", "o": ["Dennis Ritchie", "Bjarne Stroustrup", "Guido van Rossum", "James Gosling"], "a": 3, "d": 3, "topic": "inventors"}
+{"cat": "science", "q": "Who created the C++ programming language?", "o": ["Dennis Ritchie", "James Gosling", "Bjarne Stroustrup", "Ken Thompson"], "a": 2, "d": 3, "topic": "inventors"}
+{"cat": "science", "q": "Who invented the computer mouse?", "o": ["Steve Jobs", "Bill Gates", "Douglas Engelbart", "Alan Kay"], "a": 2, "d": 3, "topic": "inventors"}
+{"cat": "science", "q": "Who co-founded Microsoft with Bill Gates?", "o": ["Steve Wozniak", "Paul Allen", "Larry Ellison", "Steve Ballmer"], "a": 1, "d": 2, "topic": "inventors"}
+{"cat": "science", "q": "Who co-founded Apple and designed the Apple I computer?", "o": ["Paul Allen", "Bill Gates", "Larry Page", "Steve Wozniak"], "a": 3, "d": 2, "topic": "inventors"}
+{"cat": "science", "q": "Which mathematician helped break the Enigma code in WWII?", "o": ["John von Neumann", "Charles Babbage", "Claude Shannon", "Alan Turing"], "a": 3, "d": 2, "topic": "inventors"}
+{"cat": "science", "q": "Ray Tomlinson is credited with inventing what in 1971?", "o": ["The mouse", "Networked email", "The web browser", "The microchip"], "a": 1, "d": 3, "topic": "inventors"}
+{"cat": "science", "q": "What does ROM stand for?", "o": ["Read Only Memory", "Random Only Memory", "Rapid Output Memory", "Read Output Memory"], "a": 0, "d": 1, "topic": "terms"}
+{"cat": "science", "q": "What does GPU stand for?", "o": ["General Processing Unit", "Graphics Processing Unit", "Graphics Program Unit", "General Power Unit"], "a": 1, "d": 2, "topic": "terms"}
+{"cat": "science", "q": "What does SSD stand for in computer storage?", "o": ["Solid State Drive", "Super Speed Disk", "Solid Storage Device", "System Storage Drive"], "a": 0, "d": 2, "topic": "terms"}
+{"cat": "science", "q": "Which is the smallest unit of digital data?", "o": ["Byte", "Bit", "Nibble", "Kilobyte"], "a": 1, "d": 1, "topic": "units"}
+{"cat": "science", "q": "How many bytes make one kilobyte in computing?", "o": ["1024", "512", "2048", "100"], "a": 0, "d": 2, "topic": "units"}
+{"cat": "science", "q": "What is the base of the octal number system?", "o": ["2", "8", "6", "16"], "a": 1, "d": 2, "topic": "number systems"}
+{"cat": "science", "q": "A file with the .jpg extension usually holds a?", "o": ["Song", "Video", "Spreadsheet", "Photo"], "a": 3, "d": 2, "topic": "file formats"}
+{"cat": "science", "q": "A file with the .mp4 extension usually holds a?", "o": ["Spreadsheet", "Video", "Font", "Text document"], "a": 1, "d": 1, "topic": "file formats"}
+{"cat": "science", "q": "A file with the .zip extension is usually a?", "o": ["Video clip", "Web page", "Compressed archive", "Font file"], "a": 2, "d": 2, "topic": "file formats"}
+{"cat": "science", "q": "Second-generation computers replaced vacuum tubes with?", "o": ["Microchips", "Valves", "Transistors", "Relays"], "a": 2, "d": 2, "topic": "history"}
+{"cat": "science", "q": "Which was the first general-purpose electronic digital computer?", "o": ["ENIAC", "UNIVAC", "EDSAC", "IBM PC"], "a": 0, "d": 2, "topic": "history"}
+{"cat": "science", "q": "In GPS, what does the 'P' stand for?", "o": ["Positioning", "Planetary", "Personal", "Processing"], "a": 0, "d": 2, "topic": "networks"}
+{"cat": "science", "q": "Where did Tim Berners-Lee invent the World Wide Web?", "o": ["MIT", "CERN", "NASA", "Bell Labs"], "a": 1, "d": 2, "topic": "internet"}
+{"cat": "science", "q": "Software that blocks unauthorised network access is a?", "o": ["Firewall", "Compiler", "Browser", "Spreadsheet"], "a": 0, "d": 2, "topic": "security"}
+{"cat": "science", "q": "Keyboard shortcut Ctrl+Z usually does what?", "o": ["Undo", "Copy", "Paste", "Save"], "a": 0, "d": 1, "topic": "terms"}
+{"cat": "science", "q": "Which logic gate inverts its single input?", "o": ["AND", "OR", "NOT", "NAND"], "a": 2, "d": 2, "topic": "logic"}
+{"cat": "science", "q": "Who gave the 10% law of energy flow in ecosystems?", "o": ["Charles Darwin", "Ernst Haeckel", "Arthur Tansley", "Raymond Lindeman"], "a": 3, "d": 2, "topic": "ecology"}
+{"cat": "science", "q": "Who coined the term 'ecosystem'?", "o": ["Ernst Haeckel", "Arthur Tansley", "Charles Darwin", "Eugene Odum"], "a": 1, "d": 3, "topic": "ecology"}
+{"cat": "science", "q": "Who coined the term 'ecology'?", "o": ["Arthur Tansley", "Charles Darwin", "Gregor Mendel", "Ernst Haeckel"], "a": 3, "d": 3, "topic": "ecology"}
+{"cat": "science", "q": "The study of living things and their environment is?", "o": ["Geology", "Zoology", "Botany", "Ecology"], "a": 3, "d": 1, "topic": "ecology"}
+{"cat": "science", "q": "Sunlight, water and soil are which kind of ecosystem parts?", "o": ["Biotic", "Abiotic", "Organic", "Living"], "a": 1, "d": 2, "topic": "ecology"}
+{"cat": "science", "q": "The natural home of an animal or plant is its?", "o": ["Niche", "Biome", "Habitat", "Population"], "a": 2, "d": 1, "topic": "ecology"}
+{"cat": "science", "q": "The role an organism plays in its ecosystem is its?", "o": ["Niche", "Habitat", "Biome", "Community"], "a": 0, "d": 3, "topic": "ecology"}
+{"cat": "science", "q": "Species found naturally in only one region are called?", "o": ["Endemic", "Exotic", "Invasive", "Migratory"], "a": 0, "d": 2, "topic": "ecology"}
+{"cat": "science", "q": "Which body publishes the Red List of threatened species?", "o": ["IUCN", "WWF", "UNEP", "WHO"], "a": 0, "d": 2, "topic": "conservation"}
+{"cat": "science", "q": "The dodo, an extinct bird, lived on which island?", "o": ["Mauritius", "Madagascar", "Sri Lanka", "New Zealand"], "a": 0, "d": 1, "topic": "conservation"}
+{"cat": "science", "q": "In which year was Project Elephant launched in India?", "o": ["1992", "1973", "1982", "2002"], "a": 0, "d": 3, "topic": "conservation"}
+{"cat": "science", "q": "Who developed the idea of biodiversity hotspots?", "o": ["E.O. Wilson", "Rachel Carson", "David Attenborough", "Norman Myers"], "a": 3, "d": 3, "topic": "conservation"}
+{"cat": "science", "q": "The Chipko movement was mainly aimed at saving?", "o": ["Rivers", "Tigers", "Wetlands", "Trees"], "a": 3, "d": 1, "topic": "conservation"}
+{"cat": "science", "q": "Earth Day is observed every year on which date?", "o": ["22 April", "5 June", "16 September", "22 March"], "a": 0, "d": 2, "topic": "days"}
+{"cat": "science", "q": "World Water Day is observed on which date?", "o": ["22 April", "22 March", "5 June", "16 September"], "a": 1, "d": 2, "topic": "days"}
+{"cat": "science", "q": "Which is the most abundant greenhouse gas in the atmosphere?", "o": ["Carbon dioxide", "Water vapour", "Methane", "Ozone"], "a": 1, "d": 3, "topic": "greenhouse"}
+{"cat": "science", "q": "The 2015 Paris Agreement aims to keep warming well below?", "o": ["2°C", "5°C", "1°C", "4°C"], "a": 0, "d": 2, "topic": "greenhouse"}
+{"cat": "science", "q": "Greenhouse gases warm Earth by trapping which radiation?", "o": ["Ultraviolet", "X-rays", "Gamma rays", "Infrared"], "a": 3, "d": 2, "topic": "greenhouse"}
+{"cat": "science", "q": "The thickness of the ozone layer is measured in?", "o": ["Decibels", "Lux", "Dobson units", "Pascals"], "a": 2, "d": 3, "topic": "ozone"}
+{"cat": "science", "q": "Itai-itai disease is caused by poisoning from?", "o": ["Mercury", "Lead", "Cadmium", "Arsenic"], "a": 2, "d": 3, "topic": "pollution"}
+{"cat": "science", "q": "Excess fluoride in drinking water causes?", "o": ["Rickets", "Goitre", "Scurvy", "Fluorosis"], "a": 3, "d": 2, "topic": "pollution"}
+{"cat": "science", "q": "Excess nitrates in drinking water can cause?", "o": ["Fluorosis", "Goitre", "Blue baby syndrome", "Night blindness"], "a": 2, "d": 3, "topic": "pollution"}
+{"cat": "science", "q": "Rise of toxins at each higher level of a food chain is?", "o": ["Eutrophication", "Bioremediation", "Biomagnification", "Succession"], "a": 2, "d": 3, "topic": "pollution"}
+{"cat": "science", "q": "Algae overgrowth in a lake from excess nutrients is called?", "o": ["Biomagnification", "Eutrophication", "Desertification", "Salinisation"], "a": 1, "d": 2, "topic": "pollution"}
+{"cat": "science", "q": "Which of these is a renewable source of energy?", "o": ["Coal", "Petrol", "Natural gas", "Wind"], "a": 3, "d": 1, "topic": "energy"}

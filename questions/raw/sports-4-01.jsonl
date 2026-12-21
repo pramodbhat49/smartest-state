@@ -1,0 +1,100 @@
+{"cat": "sports", "q": "How many squares are there on a chessboard?", "o": ["48", "64", "72", "81"], "a": 1, "d": 1, "topic": "chess"}
+{"cat": "sports", "q": "How many pieces does each chess player start with?", "o": ["16", "12", "14", "18"], "a": 0, "d": 1, "topic": "chess"}
+{"cat": "sports", "q": "How many pawns does each chess player start with?", "o": ["6", "7", "10", "8"], "a": 3, "d": 1, "topic": "chess"}
+{"cat": "sports", "q": "Which chess piece moves in an L shape?", "o": ["Bishop", "Rook", "Knight", "Queen"], "a": 2, "d": 1, "topic": "chess"}
+{"cat": "sports", "q": "Which chess piece moves only diagonally?", "o": ["Rook", "Bishop", "Knight", "King"], "a": 1, "d": 1, "topic": "chess"}
+{"cat": "sports", "q": "Which side always makes the first move in chess?", "o": ["White", "Black", "Whoever wins the toss", "Higher-rated player"], "a": 0, "d": 1, "topic": "chess"}
+{"cat": "sports", "q": "Which chess piece can jump over other pieces?", "o": ["Bishop", "Queen", "Rook", "Knight"], "a": 3, "d": 1, "topic": "chess"}
+{"cat": "sports", "q": "What ends a chess game when the king is attacked and cannot escape?", "o": ["Stalemate", "Castling", "Checkmate", "En passant"], "a": 2, "d": 1, "topic": "chess"}
+{"cat": "sports", "q": "A player not in check but with no legal move is in what?", "o": ["Checkmate", "Stalemate", "Zugzwang", "Perpetual check"], "a": 1, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "What is the result of a stalemate in chess?", "o": ["Draw", "Win for attacker", "Loss for attacker", "Game is replayed"], "a": 0, "d": 1, "topic": "chess"}
+{"cat": "sports", "q": "Which is the most powerful piece in chess?", "o": ["Rook", "Bishop", "Knight", "Queen"], "a": 3, "d": 1, "topic": "chess"}
+{"cat": "sports", "q": "How many rooks does each chess player start with?", "o": ["1", "3", "2", "4"], "a": 2, "d": 1, "topic": "chess"}
+{"cat": "sports", "q": "On which square does the White queen start?", "o": ["e1", "d1", "c1", "f1"], "a": 1, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "On which square does the White king start?", "o": ["e1", "d1", "e8", "f1"], "a": 0, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "Which chess move lets the king and a rook move in one turn?", "o": ["En passant", "Promotion", "Fianchetto", "Castling"], "a": 3, "d": 1, "topic": "chess"}
+{"cat": "sports", "q": "While castling, how many squares does the king move?", "o": ["1", "3", "2", "4"], "a": 2, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "Which special capture in chess can only be made by a pawn?", "o": ["Castling", "En passant", "Fianchetto", "Zwischenzug"], "a": 1, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "What does a pawn get on reaching the far end of the board?", "o": ["Promotion", "Castling", "En passant", "Check"], "a": 0, "d": 1, "topic": "chess"}
+{"cat": "sports", "q": "Promoting a pawn to a piece other than a queen is called what?", "o": ["Overpromotion", "Demotion", "Fianchetto", "Underpromotion"], "a": 3, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "What is it called when a king is under direct attack?", "o": ["Fork", "Pin", "Check", "Skewer"], "a": 2, "d": 1, "topic": "chess"}
+{"cat": "sports", "q": "In which direction do pawns capture?", "o": ["Straight forward", "Diagonally forward", "Sideways", "Backwards"], "a": 1, "d": 1, "topic": "chess"}
+{"cat": "sports", "q": "At most how many squares can a pawn advance on its first move?", "o": ["2", "1", "3", "4"], "a": 0, "d": 1, "topic": "chess"}
+{"cat": "sports", "q": "Which chess piece moves any distance along ranks and files?", "o": ["Bishop", "Knight", "King", "Rook"], "a": 3, "d": 1, "topic": "chess"}
+{"cat": "sports", "q": "How many squares can a king move in one normal turn?", "o": ["2", "3", "1", "Any number"], "a": 2, "d": 1, "topic": "chess"}
+{"cat": "sports", "q": "What is the usual point value of a rook in chess?", "o": ["3", "5", "9", "4"], "a": 1, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "What is the usual point value of a queen in chess?", "o": ["9", "5", "7", "10"], "a": 0, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "What is the usual point value of a knight in chess?", "o": ["2", "4", "5", "3"], "a": 3, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "In how many moves does Fool's Mate end a chess game?", "o": ["3", "4", "2", "1"], "a": 2, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "Scholar's Mate delivers checkmate in how many moves?", "o": ["2", "4", "3", "6"], "a": 1, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "A knight mating a king hemmed in by its own pieces is called what?", "o": ["Smothered mate", "Fool's mate", "Back-rank mate", "Epaulette mate"], "a": 0, "d": 3, "topic": "chess"}
+{"cat": "sports", "q": "A draw can be claimed after how many moves with no capture or pawn move?", "o": ["30", "40", "100", "50"], "a": 3, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "Repeating a position how many times lets a player claim a draw?", "o": ["2", "4", "3", "6"], "a": 2, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "A move attacking two enemy pieces at once is called what?", "o": ["Pin", "Fork", "Skewer", "Gambit"], "a": 1, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "A piece that cannot move without exposing its king is under a what?", "o": ["Pin", "Fork", "Skewer", "Zugzwang"], "a": 0, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "Attacking a big piece so it moves and exposes one behind is a what?", "o": ["Pin", "Fork", "Decoy", "Skewer"], "a": 3, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "Which German chess term means being forced to move to your harm?", "o": ["Zwischenzug", "Blitzkrieg", "Zugzwang", "Fianchetto"], "a": 2, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "An unexpected in-between move in a sequence is called what?", "o": ["Zugzwang", "Zwischenzug", "Fianchetto", "Kibitz"], "a": 1, "d": 3, "topic": "chess"}
+{"cat": "sports", "q": "Developing a bishop to b2 or g2 is called what?", "o": ["Fianchetto", "Gambit", "Castling", "Outpost"], "a": 0, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "An opening that gives up a pawn for an advantage is called a what?", "o": ["Defence", "Variation", "Endgame", "Gambit"], "a": 3, "d": 1, "topic": "chess"}
+{"cat": "sports", "q": "What do players say when adjusting a piece without moving it?", "o": ["Check", "En garde", "J'adoube", "Gardez"], "a": 2, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "In chess notation, which piece does the letter N stand for?", "o": ["King", "Knight", "Bishop", "Pawn"], "a": 1, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "In chess notation, what does \"O-O\" mean?", "o": ["Kingside castling", "Queenside castling", "Draw offer", "Checkmate"], "a": 0, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "Which symbol marks checkmate in chess notation?", "o": ["+", "x", "!!", "#"], "a": 3, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "In chess notation, what does \"x\" indicate?", "o": ["A check", "A blunder", "A capture", "Castling"], "a": 2, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "In chess annotation, what does \"??\" mean?", "o": ["Brilliant move", "Blunder", "Dubious move", "Good move"], "a": 1, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "In chess annotation, what does \"!!\" mean?", "o": ["Brilliant move", "Blunder", "Forced move", "Draw offer"], "a": 0, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "Chessboard files are labelled with which letters?", "o": ["a to j", "a to f", "a to l", "a to h"], "a": 3, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "Which chess piece can never move backwards?", "o": ["Knight", "Bishop", "Pawn", "King"], "a": 2, "d": 1, "topic": "chess"}
+{"cat": "sports", "q": "Each player's two bishops start on squares of what colours?", "o": ["Same colour", "Opposite colours", "Light only", "Dark only"], "a": 1, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "Checks repeated endlessly that cannot be escaped are called what?", "o": ["Perpetual check", "Double check", "Cross-check", "Discovered check"], "a": 0, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "Which chess piece is never actually captured?", "o": ["Queen", "Rook", "Pawn", "King"], "a": 3, "d": 1, "topic": "chess"}
+{"cat": "sports", "q": "What is the final phase of a chess game called?", "o": ["Middlegame", "Opening", "Endgame", "Overtime"], "a": 2, "d": 1, "topic": "chess"}
+{"cat": "sports", "q": "Which device times both players in a chess game?", "o": ["Stopwatch", "Chess clock", "Hourglass", "Metronome"], "a": 1, "d": 1, "topic": "chess"}
+{"cat": "sports", "q": "Which chess time control is faster than blitz?", "o": ["Bullet", "Rapid", "Classical", "Correspondence"], "a": 0, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "In which form of chess are moves sent over days or weeks?", "o": ["Blitz", "Bullet", "Armageddon", "Correspondence"], "a": 3, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "In Armageddon chess, a draw counts as a win for which side?", "o": ["White", "Higher seed", "Black", "Neither"], "a": 2, "d": 3, "topic": "chess"}
+{"cat": "sports", "q": "A pawn with no enemy pawns able to stop it is called what?", "o": ["Isolated pawn", "Passed pawn", "Doubled pawn", "Backward pawn"], "a": 1, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "A pawn with no friendly pawns on adjacent files is called what?", "o": ["Isolated pawn", "Passed pawn", "Doubled pawn", "Hanging pawn"], "a": 0, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "Two pawns of the same colour on one file are called what?", "o": ["Isolated pawns", "Passed pawns", "Connected pawns", "Doubled pawns"], "a": 3, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "Which French term describes a piece left free to be captured?", "o": ["En passant", "J'adoube", "En prise", "En garde"], "a": 2, "d": 3, "topic": "chess"}
+{"cat": "sports", "q": "What mate traps a king on its first rank behind its own pawns?", "o": ["Smothered mate", "Back-rank mate", "Fool's mate", "Scholar's mate"], "a": 1, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "Who devised the rating system used by FIDE for chess players?", "o": ["Arpad Elo", "Emanuel Lasker", "Max Euwe", "Mark Glickman"], "a": 0, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "FIDE is the world governing body of which sport?", "o": ["Fencing", "Football", "Golf", "Chess"], "a": 3, "d": 1, "topic": "chess"}
+{"cat": "sports", "q": "In which year was FIDE founded?", "o": ["1886", "1946", "1924", "1951"], "a": 2, "d": 3, "topic": "chess"}
+{"cat": "sports", "q": "In which city was FIDE founded?", "o": ["London", "Paris", "Moscow", "Zurich"], "a": 1, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "What is the Latin motto of FIDE?", "o": ["Gens una sumus", "Citius altius fortius", "Veni vidi vici", "Carpe diem"], "a": 0, "d": 3, "topic": "chess"}
+{"cat": "sports", "q": "Chess developed from which ancient Indian game?", "o": ["Pachisi", "Chaupar", "Moksha Patam", "Chaturanga"], "a": 3, "d": 1, "topic": "chess"}
+{"cat": "sports", "q": "The word \"checkmate\" comes from which language?", "o": ["Latin", "Greek", "Persian", "Sanskrit"], "a": 2, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "The Persian form of chess was known as what?", "o": ["Chaturanga", "Shatranj", "Xiangqi", "Shogi"], "a": 1, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "What is the Chinese form of chess called?", "o": ["Xiangqi", "Shogi", "Janggi", "Makruk"], "a": 0, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "What is the Japanese form of chess called?", "o": ["Xiangqi", "Janggi", "Makruk", "Shogi"], "a": 3, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "Chaturanga's army had infantry, cavalry, elephants and what?", "o": ["Archers", "Navy", "Chariots", "Camels"], "a": 2, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "The rook descends from which chaturanga piece?", "o": ["Elephant", "Chariot", "Horse", "Soldier"], "a": 1, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "Under which rule must you move a piece you deliberately touch?", "o": ["Touch-move", "Hand-off", "Fair play", "Touch-and-go"], "a": 0, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "In theory, how many queens can one player have at once?", "o": ["8", "2", "16", "9"], "a": 3, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "What is the square in White's bottom-left corner called?", "o": ["h1", "a8", "a1", "h8"], "a": 2, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "Which pieces start the game on b1 and g1?", "o": ["Bishops", "Knights", "Rooks", "Pawns"], "a": 1, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "Which pieces start in the four corners of the chessboard?", "o": ["Rooks", "Knights", "Bishops", "Kings"], "a": 0, "d": 1, "topic": "chess"}
+{"cat": "sports", "q": "Moving one piece to unmask an attack by another is called what?", "o": ["Double attack", "Fork", "Overloading", "Discovered attack"], "a": 3, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "A check given by two pieces at the same time is called what?", "o": ["Discovered check", "Perpetual check", "Double check", "Cross-check"], "a": 2, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "When facing a double check, which piece must move?", "o": ["Queen", "King", "Any piece", "Nearest pawn"], "a": 1, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "Which design is standard for tournament chess pieces?", "o": ["Staunton", "Lewis", "Selenus", "Regence"], "a": 0, "d": 3, "topic": "chess"}
+{"cat": "sports", "q": "The Lewis chessmen were mostly carved from what?", "o": ["Jade", "Ebony", "Marble", "Walrus ivory"], "a": 3, "d": 3, "topic": "chess"}
+{"cat": "sports", "q": "A spectator who comments on others' chess games is called what?", "o": ["Patzer", "Arbiter", "Kibitzer", "Second"], "a": 2, "d": 3, "topic": "chess"}
+{"cat": "sports", "q": "What is a weak chess player jokingly called?", "o": ["Kibitzer", "Patzer", "Arbiter", "Grandmaster"], "a": 1, "d": 3, "topic": "chess"}
+{"cat": "sports", "q": "Who is the official who enforces the rules at a chess event?", "o": ["Arbiter", "Second", "Kibitzer", "Captain"], "a": 0, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "A grandmaster's helper who prepares openings is called a what?", "o": ["Arbiter", "Caddie", "Kibitzer", "Second"], "a": 3, "d": 3, "topic": "chess"}
+{"cat": "sports", "q": "What is the highest title FIDE awards to chess players?", "o": ["International Master", "FIDE Master", "Grandmaster", "Candidate Master"], "a": 2, "d": 1, "topic": "chess"}
+{"cat": "sports", "q": "In which year did FIDE first award the Grandmaster title?", "o": ["1924", "1950", "1938", "1962"], "a": 1, "d": 3, "topic": "chess"}
+{"cat": "sports", "q": "Which chess title ranks just below Grandmaster?", "o": ["International Master", "FIDE Master", "Candidate Master", "National Master"], "a": 0, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "What rating must a player reach, among other norms, to be a GM?", "o": ["2400", "2300", "2700", "2500"], "a": 3, "d": 3, "topic": "chess"}
+{"cat": "sports", "q": "Which tournament format pairs players on similar scores each round?", "o": ["Round robin", "Knockout", "Swiss system", "Scheveningen"], "a": 2, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "In standard chess scoring, how many points is a draw worth?", "o": ["1", "0.5", "0", "2"], "a": 1, "d": 1, "topic": "chess"}
+{"cat": "sports", "q": "Fischer Random chess is also known as what?", "o": ["Chess960", "Chess64", "Blitz960", "Crazyhouse"], "a": 0, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "From a corner square, how many squares can a knight move to?", "o": ["3", "4", "1", "2"], "a": 3, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "At most how many squares can a knight attack in one move?", "o": ["6", "4", "8", "10"], "a": 2, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "On an empty board, at most how many squares can a queen attack?", "o": ["21", "27", "28", "32"], "a": 1, "d": 3, "topic": "chess"}
+{"cat": "sports", "q": "On an empty board, a rook always attacks how many squares?", "o": ["14", "16", "12", "15"], "a": 0, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "A bishop can only ever stand on how many of the 64 squares?", "o": ["16", "48", "64", "32"], "a": 3, "d": 2, "topic": "chess"}
+{"cat": "sports", "q": "How many players take part in a standard game of chess?", "o": ["1", "3", "2", "4"], "a": 2, "d": 1, "topic": "chess"}

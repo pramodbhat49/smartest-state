@@ -1,0 +1,100 @@
+{"cat": "india", "q": "Bhagat Singh was hanged along with Rajguru and?", "o": ["Chandra Shekhar Azad", "Sukhdev", "Batukeshwar Dutt", "Ashfaqulla Khan"], "a": 1, "d": 1, "topic": "Bhagat Singh"}
+{"cat": "india", "q": "On which date were Bhagat Singh, Rajguru and Sukhdev hanged?", "o": ["23 March 1931", "23 March 1929", "30 January 1931", "13 April 1931"], "a": 0, "d": 2, "topic": "Bhagat Singh"}
+{"cat": "india", "q": "Who threw bombs in the Central Legislative Assembly with Bhagat Singh?", "o": ["Batukeshwar Dutt", "Sukhdev", "Rajguru", "Chandra Shekhar Azad"], "a": 0, "d": 1, "topic": "Bhagat Singh"}
+{"cat": "india", "q": "In which year were bombs thrown in the Central Legislative Assembly?", "o": ["1928", "1931", "1926", "1929"], "a": 3, "d": 2, "topic": "Bhagat Singh"}
+{"cat": "india", "q": "Which police officer did Bhagat Singh and Rajguru shoot in 1928?", "o": ["J.P. Saunders", "James Scott", "Michael O'Dwyer", "Reginald Dyer"], "a": 0, "d": 2, "topic": "Bhagat Singh"}
+{"cat": "india", "q": "Bhagat Singh is honoured with which title?", "o": ["Netaji", "Lokmanya", "Shaheed-e-Azam", "Deshbandhu"], "a": 2, "d": 1, "topic": "Bhagat Singh"}
+{"cat": "india", "q": "In which year was Bhagat Singh born?", "o": ["1897", "1911", "1907", "1915"], "a": 2, "d": 2, "topic": "Bhagat Singh"}
+{"cat": "india", "q": "Which youth group did Bhagat Singh found in 1926?", "o": ["Naujawan Bharat Sabha", "Anushilan Samiti", "Abhinav Bharat", "Yugantar"], "a": 0, "d": 2, "topic": "Bhagat Singh"}
+{"cat": "india", "q": "In which case were Bhagat Singh, Rajguru and Sukhdev tried?", "o": ["Kakori Case", "Alipore Bomb Case", "Meerut Conspiracy Case", "Lahore Conspiracy Case"], "a": 3, "d": 2, "topic": "Bhagat Singh"}
+{"cat": "india", "q": "Who disguised herself as Bhagat Singh's wife to help him escape in 1928?", "o": ["Pritilata Waddedar", "Bina Das", "Durgawati Devi", "Kalpana Dutt"], "a": 2, "d": 3, "topic": "Bhagat Singh"}
+{"cat": "india", "q": "Who wrote 'The Philosophy of the Bomb' in 1930?", "o": ["Bhagat Singh", "Sukhdev", "Yashpal", "Bhagwati Charan Vohra"], "a": 3, "d": 3, "topic": "HSRA"}
+{"cat": "india", "q": "Which revolutionary died after a 63-day hunger strike in 1929?", "o": ["Bhagat Singh", "Sukhdev", "Jatin Das", "Batukeshwar Dutt"], "a": 2, "d": 2, "topic": "HSRA"}
+{"cat": "india", "q": "Who founded the Hindustan Republican Association in 1924?", "o": ["Sachindra Nath Sanyal", "Bhagat Singh", "Surya Sen", "Khudiram Bose"], "a": 0, "d": 3, "topic": "HRA"}
+{"cat": "india", "q": "Who coined the slogan 'Inquilab Zindabad'?", "o": ["Bhagat Singh", "Mahatma Gandhi", "Hasrat Mohani", "Subhas Chandra Bose"], "a": 2, "d": 2, "topic": "Slogans"}
+{"cat": "india", "q": "What does 'Inquilab Zindabad' mean?", "o": ["Victory to India", "Long live revolution", "Freedom is ours", "Glory to the martyrs"], "a": 1, "d": 1, "topic": "Slogans"}
+{"cat": "india", "q": "In which city did Chandra Shekhar Azad die in 1931?", "o": ["Lahore", "Kanpur", "Allahabad", "Delhi"], "a": 2, "d": 1, "topic": "Azad"}
+{"cat": "india", "q": "What was Chandra Shekhar Azad's original surname?", "o": ["Tiwari", "Sharma", "Mishra", "Pandey"], "a": 0, "d": 3, "topic": "Azad"}
+{"cat": "india", "q": "In which year did the Kakori train action take place?", "o": ["1925", "1922", "1929", "1931"], "a": 0, "d": 2, "topic": "Kakori"}
+{"cat": "india", "q": "Who led the Kakori train action?", "o": ["Bhagat Singh", "Ram Prasad Bismil", "Sukhdev", "Surya Sen"], "a": 1, "d": 1, "topic": "Kakori"}
+{"cat": "india", "q": "Ram Prasad Bismil was hanged in which jail?", "o": ["Gorakhpur", "Lahore", "Faizabad", "Gonda"], "a": 0, "d": 3, "topic": "Kakori"}
+{"cat": "india", "q": "Who led the Chittagong Armoury Raid?", "o": ["Jatin Das", "Khudiram Bose", "Rash Behari Bose", "Surya Sen"], "a": 3, "d": 1, "topic": "Chittagong"}
+{"cat": "india", "q": "In which year did the Chittagong Armoury Raid take place?", "o": ["1925", "1932", "1942", "1930"], "a": 3, "d": 2, "topic": "Chittagong"}
+{"cat": "india", "q": "Surya Sen was popularly known as?", "o": ["Bagha Jatin", "Netaji", "Deshbandhu", "Masterda"], "a": 3, "d": 2, "topic": "Chittagong"}
+{"cat": "india", "q": "Which woman led the 1932 attack on the Pahartali European Club?", "o": ["Pritilata Waddedar", "Bina Das", "Kalpana Dutt", "Matangini Hazra"], "a": 0, "d": 2, "topic": "Chittagong"}
+{"cat": "india", "q": "Who shot at the Bengal Governor at a university convocation in 1932?", "o": ["Pritilata Waddedar", "Kalpana Dutt", "Bina Das", "Durgawati Devi"], "a": 2, "d": 2, "topic": "Bina Das"}
+{"cat": "india", "q": "Which young revolutionary was hanged in 1908 at the age of 18?", "o": ["Bhagat Singh", "Khudiram Bose", "Kartar Singh Sarabha", "Madan Lal Dhingra"], "a": 1, "d": 1, "topic": "Khudiram"}
+{"cat": "india", "q": "Khudiram Bose's 1908 bomb attack took place at?", "o": ["Alipore", "Muzaffarpur", "Midnapore", "Chittagong"], "a": 1, "d": 2, "topic": "Khudiram"}
+{"cat": "india", "q": "Who was Khudiram Bose's partner in the 1908 bomb attack?", "o": ["Barindra Ghosh", "Prafulla Chaki", "Ullaskar Dutt", "Jatin Das"], "a": 1, "d": 2, "topic": "Khudiram"}
+{"cat": "india", "q": "Who shot Curzon Wyllie in London in 1909?", "o": ["Udham Singh", "V.D. Savarkar", "Madan Lal Dhingra", "Shyamji Krishna Varma"], "a": 2, "d": 2, "topic": "Dhingra"}
+{"cat": "india", "q": "Who founded India House in London?", "o": ["V.D. Savarkar", "Madan Lal Dhingra", "Shyamji Krishna Varma", "Bhikaiji Cama"], "a": 2, "d": 2, "topic": "London"}
+{"cat": "india", "q": "Which secret society did V.D. Savarkar found?", "o": ["Anushilan Samiti", "Yugantar", "Naujawan Bharat Sabha", "Abhinav Bharat"], "a": 3, "d": 2, "topic": "Savarkar"}
+{"cat": "india", "q": "The Cellular Jail is located in?", "o": ["Mandalay", "Rangoon", "Port Blair", "Yerwada"], "a": 2, "d": 1, "topic": "Jail"}
+{"cat": "india", "q": "The Cellular Jail was commonly called?", "o": ["Black Hole", "Lal Qila", "Kala Pani", "Kaal Kothri"], "a": 2, "d": 1, "topic": "Jail"}
+{"cat": "india", "q": "Which revolutionary was called 'Bagha Jatin'?", "o": ["Jatindranath Mukherjee", "Jatin Das", "Jatindra Mohan Sengupta", "Jatin Bhattacharya"], "a": 0, "d": 2, "topic": "Jatin"}
+{"cat": "india", "q": "Bagha Jatin died in a gunfight in which year?", "o": ["1908", "1915", "1919", "1930"], "a": 1, "d": 3, "topic": "Jatin"}
+{"cat": "india", "q": "The Ghadar movement was founded in which country?", "o": ["Canada", "USA", "UK", "Germany"], "a": 1, "d": 2, "topic": "Ghadar"}
+{"cat": "india", "q": "Which young Ghadar hero, hanged at 19, inspired Bhagat Singh?", "o": ["Udham Singh", "Madan Lal Dhingra", "Kartar Singh Sarabha", "Khudiram Bose"], "a": 2, "d": 2, "topic": "Ghadar"}
+{"cat": "india", "q": "The Komagata Maru ship was turned away by which country?", "o": ["USA", "UK", "Australia", "Canada"], "a": 3, "d": 2, "topic": "Komagata"}
+{"cat": "india", "q": "In which year did the Komagata Maru incident take place?", "o": ["1919", "1907", "1921", "1914"], "a": 3, "d": 2, "topic": "Komagata"}
+{"cat": "india", "q": "Who headed the Provisional Government of India set up in Kabul in 1915?", "o": ["Lala Har Dayal", "Rash Behari Bose", "Mahendra Pratap", "Ajit Singh"], "a": 2, "d": 3, "topic": "Kabul"}
+{"cat": "india", "q": "In which year did Rash Behari Bose escape to Japan?", "o": ["1915", "1912", "1921", "1941"], "a": 0, "d": 3, "topic": "Rash Behari"}
+{"cat": "india", "q": "Which Naga freedom fighter was given the title 'Rani' by Nehru?", "o": ["Gaidinliu", "Lakshmibai", "Chennamma", "Avantibai"], "a": 0, "d": 2, "topic": "Gaidinliu"}
+{"cat": "india", "q": "Who gave the slogan 'Do or Die'?", "o": ["Subhas Chandra Bose", "Mahatma Gandhi", "Jawaharlal Nehru", "Bhagat Singh"], "a": 1, "d": 1, "topic": "Slogans"}
+{"cat": "india", "q": "Who said 'Give me blood and I will give you freedom'?", "o": ["Bhagat Singh", "Mahatma Gandhi", "Subhas Chandra Bose", "B.G. Tilak"], "a": 2, "d": 1, "topic": "Slogans"}
+{"cat": "india", "q": "Who gave the call 'Delhi Chalo' to his soldiers?", "o": ["Mohan Singh", "Subhas Chandra Bose", "Rash Behari Bose", "Bhagat Singh"], "a": 1, "d": 1, "topic": "Slogans"}
+{"cat": "india", "q": "Who gave the slogan 'Jai Jawan Jai Kisan'?", "o": ["Jawaharlal Nehru", "Indira Gandhi", "Morarji Desai", "Lal Bahadur Shastri"], "a": 3, "d": 1, "topic": "Slogans"}
+{"cat": "india", "q": "Who coined the phrase 'Quit India'?", "o": ["Mahatma Gandhi", "Yusuf Meherally", "Jawaharlal Nehru", "Aruna Asaf Ali"], "a": 1, "d": 2, "topic": "Slogans"}
+{"cat": "india", "q": "What does 'Vande Mataram' mean?", "o": ["Long live revolution", "I bow to thee, Mother", "Victory to India", "Truth alone triumphs"], "a": 1, "d": 1, "topic": "Slogans"}
+{"cat": "india", "q": "Who wrote 'The Discovery of India'?", "o": ["Mahatma Gandhi", "Jawaharlal Nehru", "Maulana Azad", "Rajendra Prasad"], "a": 1, "d": 1, "topic": "Books"}
+{"cat": "india", "q": "Nehru wrote 'The Discovery of India' while jailed at?", "o": ["Yerwada Jail", "Naini Jail", "Ahmednagar Fort", "Mandalay Jail"], "a": 2, "d": 2, "topic": "Books"}
+{"cat": "india", "q": "Nehru's 'Glimpses of World History' was written as letters to?", "o": ["Kamala Nehru", "Motilal Nehru", "Mahatma Gandhi", "Indira Gandhi"], "a": 3, "d": 1, "topic": "Books"}
+{"cat": "india", "q": "Who wrote 'India Wins Freedom'?", "o": ["Maulana Azad", "Jawaharlal Nehru", "Rajendra Prasad", "Sardar Patel"], "a": 0, "d": 2, "topic": "Books"}
+{"cat": "india", "q": "Who wrote 'The Indian Struggle'?", "o": ["Subhas Chandra Bose", "Bipin Chandra", "Jawaharlal Nehru", "Lala Lajpat Rai"], "a": 0, "d": 2, "topic": "Books"}
+{"cat": "india", "q": "Who wrote the book 'Mother India' in 1927, which drew Indian protests?", "o": ["Annie Besant", "Margaret Noble", "Madeleine Slade", "Katherine Mayo"], "a": 3, "d": 3, "topic": "Books"}
+{"cat": "india", "q": "Who wrote 'Gitanjali'?", "o": ["Sarojini Naidu", "Bankim Chandra", "Rabindranath Tagore", "Muhammad Iqbal"], "a": 2, "d": 1, "topic": "Books"}
+{"cat": "india", "q": "In which year did Rabindranath Tagore win the Nobel Prize?", "o": ["1905", "1913", "1921", "1930"], "a": 1, "d": 1, "topic": "Books"}
+{"cat": "india", "q": "Who wrote the poetry collection 'The Golden Threshold'?", "o": ["Toru Dutt", "Rabindranath Tagore", "Kamala Das", "Sarojini Naidu"], "a": 3, "d": 2, "topic": "Books"}
+{"cat": "india", "q": "Who wrote 'The Story of the Integration of the Indian States'?", "o": ["Sardar Patel", "V.P. Menon", "Jawaharlal Nehru", "K.M. Munshi"], "a": 1, "d": 2, "topic": "Books"}
+{"cat": "india", "q": "Who was called the 'Nightingale of India'?", "o": ["Kamala Nehru", "Aruna Asaf Ali", "Annie Besant", "Sarojini Naidu"], "a": 3, "d": 1, "topic": "Titles"}
+{"cat": "india", "q": "Which British missionary was called 'Deenabandhu'?", "o": ["C.F. Andrews", "Allan Octavian Hume", "William Wedderburn", "Annie Besant"], "a": 0, "d": 2, "topic": "Titles"}
+{"cat": "india", "q": "Who is called the 'Grand Old Lady' of the freedom movement?", "o": ["Aruna Asaf Ali", "Sarojini Naidu", "Annie Besant", "Kasturba Gandhi"], "a": 0, "d": 2, "topic": "Titles"}
+{"cat": "india", "q": "What was Sister Nivedita's original name?", "o": ["Madeleine Slade", "Margaret Noble", "Annie Besant", "Katherine Mayo"], "a": 1, "d": 2, "topic": "Titles"}
+{"cat": "india", "q": "Which Gandhi follower was born Madeleine Slade?", "o": ["Sister Nivedita", "Sarala Behn", "Sucheta Kripalani", "Mirabehn"], "a": 3, "d": 2, "topic": "Titles"}
+{"cat": "india", "q": "After the Assembly bomb case, Batukeshwar Dutt was sent to?", "o": ["Mandalay Jail", "Yerwada Jail", "Tihar Jail", "Cellular Jail"], "a": 3, "d": 3, "topic": "Dutt"}
+{"cat": "india", "q": "Kakori revolutionary Ashfaqulla Khan was hanged in which jail?", "o": ["Faizabad", "Gorakhpur", "Lahore", "Gonda"], "a": 0, "d": 3, "topic": "Kakori"}
+{"cat": "india", "q": "Kakori, site of the 1925 train action, is near which city?", "o": ["Kanpur", "Lucknow", "Allahabad", "Agra"], "a": 1, "d": 2, "topic": "Kakori"}
+{"cat": "india", "q": "How many Kakori revolutionaries were hanged?", "o": ["2", "3", "4", "6"], "a": 2, "d": 3, "topic": "Kakori"}
+{"cat": "india", "q": "The Kakori action of 1925 targeted a train carrying?", "o": ["Soldiers", "Weapons", "Prisoners", "Government money"], "a": 3, "d": 2, "topic": "Kakori"}
+{"cat": "india", "q": "In which year was Surya Sen hanged?", "o": ["1934", "1930", "1931", "1942"], "a": 0, "d": 3, "topic": "Chittagong"}
+{"cat": "india", "q": "At which hill did Chittagong rebels fight British troops in 1930?", "o": ["Malabar Hill", "Jalalabad Hill", "Raisina Hill", "Shamla Hill"], "a": 1, "d": 3, "topic": "Chittagong"}
+{"cat": "india", "q": "In which year was the Anushilan Samiti founded?", "o": ["1857", "1919", "1902", "1925"], "a": 2, "d": 3, "topic": "Bengal"}
+{"cat": "india", "q": "Which British magistrate was Khudiram Bose's target in 1908?", "o": ["Michael O'Dwyer", "J.P. Saunders", "Charles Tegart", "Douglas Kingsford"], "a": 3, "d": 3, "topic": "Khudiram"}
+{"cat": "india", "q": "Who shot Nasik collector A.M.T. Jackson in 1909?", "o": ["Anant Kanhere", "Madan Lal Dhingra", "Vanchinathan", "Khudiram Bose"], "a": 0, "d": 3, "topic": "Nasik"}
+{"cat": "india", "q": "Who shot Tirunelveli collector Robert Ashe in 1911?", "o": ["Anant Kanhere", "Vanchinathan", "Prafulla Chaki", "Madan Lal Dhingra"], "a": 1, "d": 3, "topic": "Ashe"}
+{"cat": "india", "q": "What was M.N. Roy's original name?", "o": ["Narendra Nath Datta", "Nalini Gupta", "Narendra N. Bhattacharya", "Abani Mukherjee"], "a": 2, "d": 3, "topic": "Roy"}
+{"cat": "india", "q": "Bhagat Singh was born in a village now in which country?", "o": ["India", "Bangladesh", "Afghanistan", "Pakistan"], "a": 3, "d": 1, "topic": "Bhagat Singh"}
+{"cat": "india", "q": "Bhagat Singh, Rajguru and Sukhdev were cremated near?", "o": ["Hussainiwala", "Amritsar", "Lahore", "Jalandhar"], "a": 0, "d": 3, "topic": "Bhagat Singh"}
+{"cat": "india", "q": "Rajguru's birthplace Khed is now named?", "o": ["Shivajinagar", "Rajgurunagar", "Azadnagar", "Bhagatpura"], "a": 1, "d": 3, "topic": "Rajguru"}
+{"cat": "india", "q": "Komagata Maru passengers were fired upon on return at?", "o": ["Diamond Harbour", "Howrah", "Budge Budge", "Kidderpore"], "a": 2, "d": 3, "topic": "Komagata"}
+{"cat": "india", "q": "The slogan 'Aaram Haram Hai' is linked with?", "o": ["Mahatma Gandhi", "Lal Bahadur Shastri", "Subhas Chandra Bose", "Jawaharlal Nehru"], "a": 3, "d": 3, "topic": "Slogans"}
+{"cat": "india", "q": "Which army adopted 'Jai Hind' as its greeting?", "o": ["Indian National Army", "British Indian Army", "Royal Indian Navy", "Ghadar Army"], "a": 0, "d": 1, "topic": "Slogans"}
+{"cat": "india", "q": "What does 'Satyameva Jayate' mean?", "o": ["Victory to India", "Truth alone triumphs", "Long live revolution", "Service before self"], "a": 1, "d": 1, "topic": "Motto"}
+{"cat": "india", "q": "'Satyameva Jayate' is inscribed below the?", "o": ["National flag", "India Gate", "National emblem", "Red Fort"], "a": 2, "d": 1, "topic": "Motto"}
+{"cat": "india", "q": "Who wrote 'The Story of My Experiments with Truth'?", "o": ["Jawaharlal Nehru", "Rabindranath Tagore", "Vinoba Bhave", "Mahatma Gandhi"], "a": 3, "d": 1, "topic": "Books"}
+{"cat": "india", "q": "Who wrote the Partition novel 'Train to Pakistan'?", "o": ["Khushwant Singh", "Bhisham Sahni", "Mulk Raj Anand", "R.K. Narayan"], "a": 0, "d": 1, "topic": "Books"}
+{"cat": "india", "q": "Who wrote the Partition novel 'Tamas'?", "o": ["Khushwant Singh", "Bhisham Sahni", "Yashpal", "Premchand"], "a": 1, "d": 2, "topic": "Books"}
+{"cat": "india", "q": "Whose story collection 'Soz-e-Watan' was banned by the British?", "o": ["Bhisham Sahni", "Yashpal", "Premchand", "Jaishankar Prasad"], "a": 2, "d": 2, "topic": "Books"}
+{"cat": "india", "q": "Who painted 'Bharat Mata' in 1905?", "o": ["Raja Ravi Varma", "Nandalal Bose", "Amrita Sher-Gil", "Abanindranath Tagore"], "a": 3, "d": 2, "topic": "Art"}
+{"cat": "india", "q": "Which leader was known as 'Netaji'?", "o": ["Subhas Chandra Bose", "Jawaharlal Nehru", "Sardar Patel", "B.G. Tilak"], "a": 0, "d": 1, "topic": "Titles"}
+{"cat": "india", "q": "Who was known as 'Gurudev'?", "o": ["Mahatma Gandhi", "Rabindranath Tagore", "Vinoba Bhave", "Aurobindo Ghosh"], "a": 1, "d": 1, "topic": "Titles"}
+{"cat": "india", "q": "Who was called 'Deshpriya'?", "o": ["C.R. Das", "Subhas Chandra Bose", "J.M. Sengupta", "B.C. Roy"], "a": 2, "d": 3, "topic": "Titles"}
+{"cat": "india", "q": "Which British leader called Gandhi a 'half-naked fakir'?", "o": ["Clement Attlee", "Lord Irwin", "Ramsay MacDonald", "Winston Churchill"], "a": 3, "d": 1, "topic": "Titles"}
+{"cat": "india", "q": "Which poet was given the title 'Rashtrakavi' by Gandhi?", "o": ["Maithili Sharan Gupt", "Subramania Bharati", "Jaishankar Prasad", "Ramdhari Singh Dinkar"], "a": 0, "d": 2, "topic": "Titles"}
+{"cat": "india", "q": "Who is called the 'Mother of Indian Revolution'?", "o": ["Annie Besant", "Bhikaiji Cama", "Sarojini Naidu", "Aruna Asaf Ali"], "a": 1, "d": 2, "topic": "Titles"}
+{"cat": "india", "q": "Which scholar was a key founder of the Ghadar movement?", "o": ["Lala Lajpat Rai", "Rash Behari Bose", "Lala Har Dayal", "Bhagat Singh"], "a": 2, "d": 2, "topic": "Ghadar"}
+{"cat": "india", "q": "In which year was the Ghadar movement founded?", "o": ["1905", "1919", "1925", "1913"], "a": 3, "d": 2, "topic": "Ghadar"}
+{"cat": "india", "q": "Along with bombs, what did Bhagat Singh throw in the Assembly?", "o": ["Leaflets", "Flags", "Stones", "Flowers"], "a": 0, "d": 1, "topic": "Assembly"}
+{"cat": "india", "q": "The 1929 Assembly bombs protested the Trade Disputes Bill and the?", "o": ["Rowlatt Bill", "Public Safety Bill", "Ilbert Bill", "Press Bill"], "a": 1, "d": 3, "topic": "Assembly"}
+{"cat": "india", "q": "Where did Udham Singh shoot Michael O'Dwyer in 1940?", "o": ["Albert Hall", "India House", "Caxton Hall", "Westminster Hall"], "a": 2, "d": 3, "topic": "Udham"}
+{"cat": "india", "q": "Where did V.D. Savarkar attempt a dramatic escape in 1910?", "o": ["Lisbon", "Port Said", "Aden", "Marseilles"], "a": 3, "d": 3, "topic": "Savarkar"}

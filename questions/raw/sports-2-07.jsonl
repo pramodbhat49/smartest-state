@@ -1,0 +1,100 @@
+{"cat": "sports", "q": "Who won the 1980 Wimbledon men's final against John McEnroe?", "o": ["Jimmy Connors", "Ivan Lendl", "Guillermo Vilas", "Björn Borg"], "a": 3, "d": 2, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who beat Björn Borg in the 1981 Wimbledon men's final?", "o": ["Jimmy Connors", "John McEnroe", "Ivan Lendl", "Vitas Gerulaitis"], "a": 1, "d": 2, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 1982 Wimbledon men's singles title?", "o": ["John McEnroe", "Björn Borg", "Ivan Lendl", "Jimmy Connors"], "a": 3, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won Wimbledon in 1985 at the age of 17?", "o": ["Stefan Edberg", "Michael Chang", "Boris Becker", "Mats Wilander"], "a": 2, "d": 2, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 1987 Wimbledon men's singles title?", "o": ["Ivan Lendl", "Stefan Edberg", "Boris Becker", "Pat Cash"], "a": 3, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 1988 Wimbledon men's singles title?", "o": ["Boris Becker", "Ivan Lendl", "Stefan Edberg", "Mats Wilander"], "a": 2, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 1991 Wimbledon men's singles title?", "o": ["Boris Becker", "Stefan Edberg", "Michael Stich", "Jim Courier"], "a": 2, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 1992 Wimbledon men's singles title?", "o": ["Pete Sampras", "Goran Ivanišević", "Andre Agassi", "Jim Courier"], "a": 2, "d": 2, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 1996 Wimbledon men's singles title?", "o": ["Pete Sampras", "Boris Becker", "Goran Ivanišević", "Richard Krajicek"], "a": 3, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won Wimbledon in 2001 as a wildcard entry?", "o": ["Pat Rafter", "Goran Ivanišević", "Tim Henman", "Lleyton Hewitt"], "a": 1, "d": 2, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2002 Wimbledon men's singles title?", "o": ["Lleyton Hewitt", "David Nalbandian", "Roger Federer", "Tim Henman"], "a": 0, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "At which event did Roger Federer win his first Grand Slam in 2003?", "o": ["Wimbledon", "US Open", "Australian Open", "French Open"], "a": 0, "d": 2, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the epic 2008 Wimbledon men's final?", "o": ["Roger Federer", "Novak Djokovic", "Andy Murray", "Rafael Nadal"], "a": 3, "d": 1, "topic": "tennis champions"}
+{"cat": "sports", "q": "In 2013, who became the first British man since 1936 to win Wimbledon?", "o": ["Tim Henman", "Greg Rusedski", "Andy Murray", "Kyle Edmund"], "a": 2, "d": 1, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who beat Roger Federer in the 2019 Wimbledon final?", "o": ["Rafael Nadal", "Andy Murray", "Marin Čilić", "Novak Djokovic"], "a": 3, "d": 1, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2023 Wimbledon men's singles title?", "o": ["Novak Djokovic", "Carlos Alcaraz", "Jannik Sinner", "Daniil Medvedev"], "a": 1, "d": 1, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 1989 French Open men's title at the age of 17?", "o": ["Michael Chang", "Andre Agassi", "Jim Courier", "Pete Sampras"], "a": 0, "d": 2, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 1997 French Open men's singles title?", "o": ["Sergi Bruguera", "Carlos Moyá", "Gustavo Kuerten", "Àlex Corretja"], "a": 2, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "Agassi completed his career Grand Slam at which 1999 event?", "o": ["French Open", "Wimbledon", "US Open", "Australian Open"], "a": 0, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2004 French Open men's singles title?", "o": ["Guillermo Coria", "Carlos Moyá", "Gastón Gaudio", "Juan Carlos Ferrero"], "a": 2, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "In which year did Rafael Nadal win his first French Open?", "o": ["2004", "2005", "2006", "2007"], "a": 1, "d": 2, "topic": "tennis champions"}
+{"cat": "sports", "q": "In which year did Roger Federer win his only French Open?", "o": ["2008", "2009", "2010", "2011"], "a": 1, "d": 2, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who beat Novak Djokovic in the 2015 French Open final?", "o": ["Rafael Nadal", "Andy Murray", "Roger Federer", "Stan Wawrinka"], "a": 3, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "In which year did Novak Djokovic first win the French Open?", "o": ["2016", "2015", "2014", "2017"], "a": 0, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2024 French Open men's singles title?", "o": ["Jannik Sinner", "Alexander Zverev", "Casper Ruud", "Carlos Alcaraz"], "a": 3, "d": 2, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2003 French Open men's singles title?", "o": ["Carlos Moyá", "Gastón Gaudio", "Juan Carlos Ferrero", "Albert Costa"], "a": 2, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 1990 French Open men's singles title?", "o": ["Andrés Gómez", "Andre Agassi", "Thomas Muster", "Michael Chang"], "a": 0, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 1991 French Open men's singles title?", "o": ["Andre Agassi", "Jim Courier", "Pete Sampras", "Michael Chang"], "a": 1, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 1990 US Open men's title aged 19?", "o": ["Andre Agassi", "Michael Chang", "Pete Sampras", "Jim Courier"], "a": 2, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2003 US Open men's singles title?", "o": ["Roger Federer", "Andy Roddick", "Lleyton Hewitt", "Andre Agassi"], "a": 1, "d": 2, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2009 US Open men's singles title?", "o": ["Roger Federer", "Rafael Nadal", "Andy Murray", "Juan Martín del Potro"], "a": 3, "d": 2, "topic": "tennis champions"}
+{"cat": "sports", "q": "At which event did Andy Murray win his first Grand Slam, in 2012?", "o": ["Wimbledon", "Australian Open", "French Open", "US Open"], "a": 3, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2014 US Open men's singles title?", "o": ["Kei Nishikori", "Stan Wawrinka", "Novak Djokovic", "Marin Čilić"], "a": 3, "d": 2, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2016 US Open men's singles title?", "o": ["Stan Wawrinka", "Novak Djokovic", "Andy Murray", "Kei Nishikori"], "a": 0, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2020 US Open men's singles title?", "o": ["Alexander Zverev", "Dominic Thiem", "Daniil Medvedev", "Novak Djokovic"], "a": 1, "d": 2, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2021 US Open men's singles title?", "o": ["Daniil Medvedev", "Novak Djokovic", "Alexander Zverev", "Matteo Berrettini"], "a": 0, "d": 2, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2022 US Open men's singles title?", "o": ["Casper Ruud", "Jannik Sinner", "Carlos Alcaraz", "Daniil Medvedev"], "a": 2, "d": 2, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2024 US Open men's singles title?", "o": ["Jannik Sinner", "Carlos Alcaraz", "Taylor Fritz", "Novak Djokovic"], "a": 0, "d": 2, "topic": "tennis champions"}
+{"cat": "sports", "q": "Pete Sampras won his last Grand Slam at the 2002 US Open by beating?", "o": ["Lleyton Hewitt", "Andy Roddick", "Andre Agassi", "Marat Safin"], "a": 2, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2003 Australian Open men's singles title?", "o": ["Andre Agassi", "Marat Safin", "Roger Federer", "Lleyton Hewitt"], "a": 0, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2005 Australian Open men's singles title?", "o": ["Marat Safin", "Lleyton Hewitt", "Roger Federer", "Andy Roddick"], "a": 0, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "At which event did Novak Djokovic win his first Grand Slam, in 2008?", "o": ["US Open", "French Open", "Wimbledon", "Australian Open"], "a": 3, "d": 2, "topic": "tennis champions"}
+{"cat": "sports", "q": "Whom did Roger Federer beat in the 2017 Australian Open final?", "o": ["Novak Djokovic", "Stan Wawrinka", "Rafael Nadal", "Marin Čilić"], "a": 2, "d": 2, "topic": "tennis champions"}
+{"cat": "sports", "q": "Nadal came from two sets down in the 2022 Australian Open final to beat?", "o": ["Novak Djokovic", "Daniil Medvedev", "Stefanos Tsitsipas", "Dominic Thiem"], "a": 1, "d": 2, "topic": "tennis champions"}
+{"cat": "sports", "q": "At which event did Jannik Sinner win his first Grand Slam, in 2024?", "o": ["US Open", "Australian Open", "Wimbledon", "French Open"], "a": 1, "d": 2, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won Olympic men's singles tennis gold in 1988?", "o": ["Miloslav Mečíř", "Stefan Edberg", "Tim Mayotte", "Boris Becker"], "a": 0, "d": 3, "topic": "tennis Olympics"}
+{"cat": "sports", "q": "Who won Olympic men's singles tennis gold in 1992?", "o": ["Jordi Arrese", "Goran Ivanišević", "Marc Rosset", "Andre Agassi"], "a": 2, "d": 3, "topic": "tennis Olympics"}
+{"cat": "sports", "q": "Who won Olympic men's singles tennis gold in 1996?", "o": ["Pete Sampras", "Sergi Bruguera", "Andre Agassi", "Leander Paes"], "a": 2, "d": 2, "topic": "tennis Olympics"}
+{"cat": "sports", "q": "Who won Olympic men's singles tennis gold in 2000?", "o": ["Yevgeny Kafelnikov", "Tommy Haas", "Marat Safin", "Roger Federer"], "a": 0, "d": 3, "topic": "tennis Olympics"}
+{"cat": "sports", "q": "Who won Olympic men's singles tennis gold in 2004?", "o": ["Mardy Fish", "Nicolás Massú", "Fernando González", "Roger Federer"], "a": 1, "d": 3, "topic": "tennis Olympics"}
+{"cat": "sports", "q": "Who won Olympic men's singles tennis gold in 2008?", "o": ["Roger Federer", "Novak Djokovic", "Fernando González", "Rafael Nadal"], "a": 3, "d": 2, "topic": "tennis Olympics"}
+{"cat": "sports", "q": "Who won Olympic men's singles tennis gold in both 2012 and 2016?", "o": ["Roger Federer", "Andy Murray", "Rafael Nadal", "Novak Djokovic"], "a": 1, "d": 1, "topic": "tennis Olympics"}
+{"cat": "sports", "q": "Who won Olympic men's singles tennis gold in 2020?", "o": ["Novak Djokovic", "Alexander Zverev", "Karen Khachanov", "Daniil Medvedev"], "a": 1, "d": 2, "topic": "tennis Olympics"}
+{"cat": "sports", "q": "Who won Olympic men's singles tennis gold in 2024?", "o": ["Carlos Alcaraz", "Novak Djokovic", "Lorenzo Musetti", "Jannik Sinner"], "a": 1, "d": 1, "topic": "tennis Olympics"}
+{"cat": "sports", "q": "Björn Borg represented which country?", "o": ["Norway", "Sweden", "Denmark", "Finland"], "a": 1, "d": 1, "topic": "tennis players"}
+{"cat": "sports", "q": "Stefan Edberg represented which country?", "o": ["Denmark", "Netherlands", "Sweden", "Norway"], "a": 2, "d": 2, "topic": "tennis players"}
+{"cat": "sports", "q": "Mats Wilander represented which country?", "o": ["Norway", "Sweden", "Germany", "Denmark"], "a": 1, "d": 3, "topic": "tennis players"}
+{"cat": "sports", "q": "Boris Becker represented which country?", "o": ["Austria", "Switzerland", "Germany", "Netherlands"], "a": 2, "d": 1, "topic": "tennis players"}
+{"cat": "sports", "q": "Rod Laver represented which country?", "o": ["Australia", "New Zealand", "South Africa", "England"], "a": 0, "d": 1, "topic": "tennis players"}
+{"cat": "sports", "q": "Ken Rosewall represented which country?", "o": ["USA", "Australia", "Great Britain", "South Africa"], "a": 1, "d": 3, "topic": "tennis players"}
+{"cat": "sports", "q": "Lleyton Hewitt represented which country?", "o": ["New Zealand", "Great Britain", "USA", "Australia"], "a": 3, "d": 1, "topic": "tennis players"}
+{"cat": "sports", "q": "Ilie Năstase represented which country?", "o": ["Bulgaria", "Hungary", "Yugoslavia", "Romania"], "a": 3, "d": 2, "topic": "tennis players"}
+{"cat": "sports", "q": "Guillermo Vilas represented which country?", "o": ["Argentina", "Spain", "Chile", "Uruguay"], "a": 0, "d": 2, "topic": "tennis players"}
+{"cat": "sports", "q": "Gustavo Kuerten represented which country?", "o": ["Argentina", "Portugal", "Chile", "Brazil"], "a": 3, "d": 2, "topic": "tennis players"}
+{"cat": "sports", "q": "Goran Ivanišević represented which country?", "o": ["Serbia", "Croatia", "Slovenia", "Bosnia"], "a": 1, "d": 2, "topic": "tennis players"}
+{"cat": "sports", "q": "Marat Safin represented which country?", "o": ["Russia", "Ukraine", "Kazakhstan", "Belarus"], "a": 0, "d": 2, "topic": "tennis players"}
+{"cat": "sports", "q": "Andre Agassi represented which country?", "o": ["Canada", "USA", "Australia", "South Africa"], "a": 1, "d": 1, "topic": "tennis players"}
+{"cat": "sports", "q": "Pete Sampras represented which country?", "o": ["Australia", "Canada", "USA", "Great Britain"], "a": 2, "d": 1, "topic": "tennis players"}
+{"cat": "sports", "q": "John McEnroe represented which country?", "o": ["USA", "Australia", "Great Britain", "Canada"], "a": 0, "d": 1, "topic": "tennis players"}
+{"cat": "sports", "q": "Fred Perry represented which country?", "o": ["Australia", "Great Britain", "USA", "France"], "a": 1, "d": 2, "topic": "tennis players"}
+{"cat": "sports", "q": "Roger Federer represented which country?", "o": ["Austria", "Germany", "Switzerland", "Sweden"], "a": 2, "d": 1, "topic": "tennis players"}
+{"cat": "sports", "q": "Stan Wawrinka has represented which country?", "o": ["Austria", "Belgium", "Germany", "Switzerland"], "a": 3, "d": 2, "topic": "tennis players"}
+{"cat": "sports", "q": "Rafael Nadal represented which country?", "o": ["Argentina", "Portugal", "Italy", "Spain"], "a": 3, "d": 1, "topic": "tennis players"}
+{"cat": "sports", "q": "Carlos Moyá represented which country?", "o": ["Spain", "Chile", "Argentina", "Mexico"], "a": 0, "d": 3, "topic": "tennis players"}
+{"cat": "sports", "q": "Novak Djokovic has represented which country?", "o": ["Croatia", "Montenegro", "Slovenia", "Serbia"], "a": 3, "d": 1, "topic": "tennis players"}
+{"cat": "sports", "q": "Juan Martín del Potro represented which country?", "o": ["Spain", "Chile", "Argentina", "Uruguay"], "a": 2, "d": 2, "topic": "tennis players"}
+{"cat": "sports", "q": "Dominic Thiem represented which country?", "o": ["Germany", "Switzerland", "Austria", "Czech Republic"], "a": 2, "d": 2, "topic": "tennis players"}
+{"cat": "sports", "q": "Thomas Muster represented which country?", "o": ["Germany", "Switzerland", "Austria", "Netherlands"], "a": 2, "d": 3, "topic": "tennis players"}
+{"cat": "sports", "q": "Marcelo Ríos represented which country?", "o": ["Argentina", "Peru", "Chile", "Colombia"], "a": 2, "d": 3, "topic": "tennis players"}
+{"cat": "sports", "q": "Yannick Noah represented which country?", "o": ["France", "Belgium", "Switzerland", "Canada"], "a": 0, "d": 2, "topic": "tennis players"}
+{"cat": "sports", "q": "Kei Nishikori has represented which country?", "o": ["South Korea", "China", "Thailand", "Japan"], "a": 3, "d": 2, "topic": "tennis players"}
+{"cat": "sports", "q": "Jannik Sinner has represented which country?", "o": ["Austria", "Italy", "Germany", "Switzerland"], "a": 1, "d": 1, "topic": "tennis players"}
+{"cat": "sports", "q": "Carlos Alcaraz has represented which country?", "o": ["Spain", "Argentina", "Portugal", "Italy"], "a": 0, "d": 1, "topic": "tennis players"}
+{"cat": "sports", "q": "Daniil Medvedev has represented which country?", "o": ["Ukraine", "Russia", "Belarus", "Kazakhstan"], "a": 1, "d": 2, "topic": "tennis players"}
+{"cat": "sports", "q": "Alexander Zverev has represented which country?", "o": ["Germany", "Russia", "Austria", "Netherlands"], "a": 0, "d": 2, "topic": "tennis players"}
+{"cat": "sports", "q": "Tomáš Berdych represented which country?", "o": ["Slovakia", "Poland", "Croatia", "Czech Republic"], "a": 3, "d": 2, "topic": "tennis players"}
+{"cat": "sports", "q": "Milos Raonic represented which country?", "o": ["Croatia", "USA", "Canada", "Australia"], "a": 2, "d": 2, "topic": "tennis players"}
+{"cat": "sports", "q": "Pat Rafter represented which country?", "o": ["New Zealand", "Australia", "Ireland", "Canada"], "a": 1, "d": 2, "topic": "tennis players"}
+{"cat": "sports", "q": "How many French Open singles titles did Björn Borg win?", "o": ["5", "4", "7", "6"], "a": 3, "d": 3, "topic": "tennis players"}
+{"cat": "sports", "q": "How many Grand Slam singles titles did Pete Sampras win?", "o": ["12", "13", "15", "14"], "a": 3, "d": 2, "topic": "tennis players"}
+{"cat": "sports", "q": "How many Grand Slam singles titles did Andre Agassi win?", "o": ["6", "7", "8", "10"], "a": 2, "d": 3, "topic": "tennis players"}
+{"cat": "sports", "q": "How many Grand Slam singles titles did Rod Laver win?", "o": ["11", "9", "12", "10"], "a": 0, "d": 3, "topic": "tennis players"}
+{"cat": "sports", "q": "How many Grand Slam singles titles did Andy Murray win?", "o": ["3", "2", "4", "5"], "a": 0, "d": 2, "topic": "tennis players"}
+{"cat": "sports", "q": "Who won the 2010 US Open to complete his career Grand Slam?", "o": ["Rafael Nadal", "Novak Djokovic", "Roger Federer", "Andy Murray"], "a": 0, "d": 2, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2016 Wimbledon men's singles title?", "o": ["Milos Raonic", "Andy Murray", "Roger Federer", "Novak Djokovic"], "a": 1, "d": 2, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2014 Australian Open men's singles title?", "o": ["Rafael Nadal", "Novak Djokovic", "Stan Wawrinka", "Tomáš Berdych"], "a": 2, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "Whom did Novak Djokovic beat in the 2011 Wimbledon final?", "o": ["Roger Federer", "Andy Murray", "Jo-Wilfried Tsonga", "Rafael Nadal"], "a": 3, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who beat Rafael Nadal in the 2012 Australian Open final?", "o": ["Roger Federer", "Novak Djokovic", "Andy Murray", "Stan Wawrinka"], "a": 1, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "Sunil Chhetri has played for which national football team?", "o": ["India", "Nepal", "Bangladesh", "Sri Lanka"], "a": 0, "d": 1, "topic": "India football"}
+{"cat": "sports", "q": "Andy Murray represented which country?", "o": ["Australia", "Canada", "Ireland", "Great Britain"], "a": 3, "d": 1, "topic": "tennis players"}

@@ -1,0 +1,58 @@
+{"cat": "geography", "q": "The Bay of Bengal lies on which side of peninsular India?", "o": ["West", "South", "North", "East"], "a": 3, "d": 1, "topic": "location"}
+{"cat": "geography", "q": "The Northern Plains are mainly made of?", "o": ["Alluvium", "Laterite", "Granite", "Basalt"], "a": 0, "d": 1, "topic": "plains"}
+{"cat": "geography", "q": "Nathu La pass links India with?", "o": ["Bhutan", "Myanmar", "China", "Nepal"], "a": 2, "d": 2, "topic": "passes"}
+{"cat": "geography", "q": "Which city was Myanmar's capital before Naypyidaw?", "o": ["Bagan", "Mandalay", "Yangon", "Mawlamyine"], "a": 2, "d": 2, "topic": "neighbours"}
+{"cat": "geography", "q": "The Ghaghara is a tributary of which river?", "o": ["Son", "Yamuna", "Ganga", "Chambal"], "a": 2, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "Lhasa is the main city of which region?", "o": ["Nepal", "Tibet", "Myanmar", "Bhutan"], "a": 1, "d": 1, "topic": "neighbours"}
+{"cat": "geography", "q": "The Sutlej rises from which lake in Tibet?", "o": ["Mansarovar", "Nam Co", "Rakshastal", "Tso Moriri"], "a": 2, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "The 2004 Indian Ocean tsunami began with a quake off?", "o": ["Java", "Sumatra", "Myanmar", "Sri Lanka"], "a": 1, "d": 2, "topic": "islands"}
+{"cat": "geography", "q": "Nepal shares land borders with how many countries?", "o": ["2", "4", "3", "1"], "a": 0, "d": 2, "topic": "borders"}
+{"cat": "geography", "q": "The Chambal valley is famous for its?", "o": ["Glaciers", "Delta", "Waterfalls", "Ravines"], "a": 3, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "The Annapurna massif lies in which country?", "o": ["Nepal", "Bhutan", "India", "Myanmar"], "a": 0, "d": 2, "topic": "peaks"}
+{"cat": "geography", "q": "Which city has a more equable climate?", "o": ["Jaipur", "Mumbai", "Delhi", "Lucknow"], "a": 1, "d": 2, "topic": "climate"}
+{"cat": "geography", "q": "Calcium-rich nodules in old alluvium are called?", "o": ["Regur", "Bhur", "Reh", "Kankar"], "a": 3, "d": 3, "topic": "plains"}
+{"cat": "geography", "q": "Through how many Indian states does the Tropic of Cancer pass?", "o": ["8", "5", "10", "6"], "a": 0, "d": 2, "topic": "tropic"}
+{"cat": "geography", "q": "Streams flowing into a central basin form which pattern?", "o": ["Centripetal", "Trellis", "Radial", "Dendritic"], "a": 0, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "The core of the Great Himalaya is made of?", "o": ["Limestone", "Granite", "Sandstone", "Basalt"], "a": 1, "d": 3, "topic": "himalayas"}
+{"cat": "geography", "q": "In which direction does the Satpura range run?", "o": ["NE-SW", "N-S", "E-W", "NW-SE"], "a": 2, "d": 2, "topic": "ranges"}
+{"cat": "geography", "q": "A narrow sea passage between two landmasses, like Palk, is a?", "o": ["Lagoon", "Gulf", "Bay", "Strait"], "a": 3, "d": 1, "topic": "seas"}
+{"cat": "geography", "q": "Which is added to reduce soil acidity?", "o": ["Lime", "Sand", "Sulphur", "Salt"], "a": 0, "d": 2, "topic": "soils"}
+{"cat": "geography", "q": "The Himalayan foothill plains of north Bengal and Assam are?", "o": ["Karewas", "Doabs", "Duars", "Kayals"], "a": 2, "d": 3, "topic": "plains"}
+{"cat": "geography", "q": "The Sundarbans are famous for which type of forest?", "o": ["Pine", "Teak", "Bamboo", "Mangrove"], "a": 3, "d": 1, "topic": "rivers"}
+{"cat": "geography", "q": "Annual rainfall in much of the Thar is below?", "o": ["1,000 mm", "2,000 mm", "500 mm", "150 mm"], "a": 3, "d": 3, "topic": "desert"}
+{"cat": "geography", "q": "The retreating monsoon season covers which months?", "o": ["December-January", "October-November", "June-July", "March-April"], "a": 1, "d": 2, "topic": "monsoon"}
+{"cat": "geography", "q": "Amarkantak lies in which hill range?", "o": ["Maikal", "Mahadeo", "Rajmahal", "Kaimur"], "a": 0, "d": 3, "topic": "ranges"}
+{"cat": "geography", "q": "Mount Everest lies on Nepal's border with?", "o": ["China", "Bhutan", "India", "Pakistan"], "a": 0, "d": 2, "topic": "peaks"}
+{"cat": "geography", "q": "In which direction does the Narmada flow?", "o": ["North", "South", "East", "West"], "a": 3, "d": 1, "topic": "rivers"}
+{"cat": "geography", "q": "Athirappilly Falls are on which river?", "o": ["Bharathapuzha", "Periyar", "Pamba", "Chalakudy"], "a": 3, "d": 3, "topic": "waterfalls"}
+{"cat": "geography", "q": "The Satpura range lies between the Narmada and?", "o": ["Mahi", "Chambal", "Tapi", "Godavari"], "a": 2, "d": 3, "topic": "ranges"}
+{"cat": "geography", "q": "In Tibet, the Indus is known as?", "o": ["Singi Khamban", "Karnali", "Narayani", "Tsangpo"], "a": 0, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "The southernmost island of Lakshadweep is?", "o": ["Agatti", "Minicoy", "Kavaratti", "Andrott"], "a": 1, "d": 3, "topic": "islands"}
+{"cat": "geography", "q": "Pune lies at the meeting of which rivers?", "o": ["Krishna and Koyna", "Mula and Mutha", "Bhima and Nira", "Tapi and Purna"], "a": 1, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "The Teesta is a tributary of which river?", "o": ["Ganga", "Brahmaputra", "Hooghly", "Mahananda"], "a": 1, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "Which is the longest river of peninsular India?", "o": ["Krishna", "Kaveri", "Godavari", "Narmada"], "a": 2, "d": 1, "topic": "rivers"}
+{"cat": "geography", "q": "The hottest months in north India are?", "o": ["May-June", "August-September", "October-November", "December-January"], "a": 0, "d": 1, "topic": "climate"}
+{"cat": "geography", "q": "The Manas river flows into India from?", "o": ["Nepal", "Bhutan", "Myanmar", "China"], "a": 1, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "Highest peak of the Aravalli range?", "o": ["Doddabetta", "Dhupgarh", "Anamudi", "Guru Shikhar"], "a": 3, "d": 2, "topic": "peaks"}
+{"cat": "geography", "q": "The Deccan Traps are made mainly of which rock?", "o": ["Sandstone", "Basalt", "Marble", "Granite"], "a": 1, "d": 2, "topic": "plateaus"}
+{"cat": "geography", "q": "Which river carries the largest volume of water in India?", "o": ["Ganga", "Brahmaputra", "Indus", "Godavari"], "a": 1, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "The ancient Indian prime meridian passed through which city?", "o": ["Kanchipuram", "Varanasi", "Ujjain", "Pataliputra"], "a": 2, "d": 3, "topic": "tropic"}
+{"cat": "geography", "q": "How many seasons does the IMD recognise in India?", "o": ["5", "3", "6", "4"], "a": 3, "d": 2, "topic": "climate"}
+{"cat": "geography", "q": "Which two island nations are India's southern sea neighbours?", "o": ["Sri Lanka and Maldives", "Maldives and Mauritius", "Sri Lanka and Mauritius", "Seychelles and Maldives"], "a": 0, "d": 2, "topic": "borders"}
+{"cat": "geography", "q": "Which neighbour is surrounded by India on three sides?", "o": ["Bangladesh", "Nepal", "Bhutan", "Myanmar"], "a": 0, "d": 2, "topic": "borders"}
+{"cat": "geography", "q": "Highest peak of peninsular India?", "o": ["Mahendragiri", "Doddabetta", "Anamudi", "Guru Shikhar"], "a": 2, "d": 2, "topic": "peaks"}
+{"cat": "geography", "q": "The Andaman islands are an extension of which range?", "o": ["Patkai", "Eastern Ghats", "Arakan Yoma", "Aravalli"], "a": 2, "d": 3, "topic": "islands"}
+{"cat": "geography", "q": "Which is the longest tributary of the Ganga?", "o": ["Gandak", "Yamuna", "Kosi", "Ghaghara"], "a": 1, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "The northern part of India's east coast is called?", "o": ["Konkan", "Coromandel", "Northern Circars", "Malabar"], "a": 2, "d": 2, "topic": "coasts"}
+{"cat": "geography", "q": "In summer, which jet stream blows over peninsular India?", "o": ["Subtropical westerly", "Arctic jet", "Polar jet", "Tropical easterly"], "a": 3, "d": 3, "topic": "monsoon"}
+{"cat": "geography", "q": "Which channel separates the Andaman and Nicobar groups?", "o": ["Coco Channel", "Ten Degree Channel", "Eight Degree Channel", "Nine Degree Channel"], "a": 1, "d": 2, "topic": "islands"}
+{"cat": "geography", "q": "Which is the second longest river of peninsular India?", "o": ["Krishna", "Narmada", "Kaveri", "Mahanadi"], "a": 0, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "India lies entirely in which hemispheres?", "o": ["Northern and Western", "Southern and Eastern", "Southern and Western", "Northern and Eastern"], "a": 3, "d": 1, "topic": "location"}
+{"cat": "geography", "q": "The Milam glacier feeds which river?", "o": ["Goriganga", "Pindar", "Alaknanda", "Mandakini"], "a": 0, "d": 3, "topic": "glaciers"}
+{"cat": "geography", "q": "Which is the oldest landmass of India?", "o": ["Northern plains", "Thar Desert", "Peninsular plateau", "Himalayas"], "a": 2, "d": 2, "topic": "plateaus"}
+{"cat": "geography", "q": "The Manjra is a tributary of which river?", "o": ["Tapi", "Krishna", "Godavari", "Kaveri"], "a": 2, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "Which is the smallest of India's neighbours by area?", "o": ["Nepal", "Bhutan", "Maldives", "Sri Lanka"], "a": 2, "d": 2, "topic": "neighbours"}
+{"cat": "geography", "q": "In which year were the Western Ghats made a World Heritage Site?", "o": ["2012", "2016", "2004", "2008"], "a": 0, "d": 3, "topic": "ranges"}
+{"cat": "geography", "q": "The Indus flows through China, India and?", "o": ["Iran", "Pakistan", "Nepal", "Afghanistan"], "a": 1, "d": 1, "topic": "neighbours"}
+{"cat": "geography", "q": "The Hindon is a tributary of which river?", "o": ["Ganga", "Gomti", "Chambal", "Yamuna"], "a": 3, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "A small stream that joins a larger river is a?", "o": ["Estuary", "Tributary", "Distributary", "Delta"], "a": 1, "d": 1, "topic": "rivers"}

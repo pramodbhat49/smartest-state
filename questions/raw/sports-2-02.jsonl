@@ -1,0 +1,100 @@
+{"cat": "sports", "q": "Which country hosted the first FIFA World Cup in 1930?", "o": ["Brazil", "Italy", "Uruguay", "France"], "a": 2, "d": 1, "topic": "World Cup"}
+{"cat": "sports", "q": "Which team became football's first world champion in 1930?", "o": ["Argentina", "Brazil", "Uruguay", "USA"], "a": 2, "d": 1, "topic": "World Cup"}
+{"cat": "sports", "q": "Whom did Uruguay beat in the 1930 World Cup final?", "o": ["Brazil", "USA", "Argentina", "Yugoslavia"], "a": 2, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "What was the score in the 1930 World Cup final?", "o": ["3-1", "2-1", "5-3", "4-2"], "a": 3, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "How many teams played at the 1930 World Cup?", "o": ["16", "13", "12", "24"], "a": 1, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Who scored the first-ever World Cup goal in 1930?", "o": ["Guillermo Stábile", "Héctor Castro", "Bert Patenaude", "Lucien Laurent"], "a": 3, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Who was top scorer at the 1930 World Cup?", "o": ["Pedro Cea", "Lucien Laurent", "Héctor Scarone", "Guillermo Stábile"], "a": 3, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "In which city was the 1930 World Cup final played?", "o": ["Montevideo", "Buenos Aires", "Rio de Janeiro", "Santiago"], "a": 0, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "The first World Cup trophy was named after which FIFA president?", "o": ["Sepp Blatter", "João Havelange", "Stanley Rous", "Jules Rimet"], "a": 3, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "USA reached which stage at the 1930 World Cup?", "o": ["Final", "Semi-final", "Quarter-final", "Group stage"], "a": 1, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Which country hosted the 1934 World Cup?", "o": ["Italy", "France", "Germany", "Spain"], "a": 0, "d": 1, "topic": "World Cup"}
+{"cat": "sports", "q": "Who won the 1934 World Cup?", "o": ["Italy", "Czechoslovakia", "Germany", "Austria"], "a": 0, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Which team lost the 1934 World Cup final?", "o": ["Germany", "Hungary", "Austria", "Czechoslovakia"], "a": 3, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Which 1930 champion did not enter the 1934 World Cup?", "o": ["Uruguay", "Argentina", "Brazil", "USA"], "a": 0, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Which was the first World Cup to need qualifying rounds?", "o": ["1930", "1938", "1950", "1934"], "a": 3, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Which country hosted the 1938 World Cup?", "o": ["France", "Italy", "Switzerland", "Belgium"], "a": 0, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Which team won the 1938 World Cup?", "o": ["Hungary", "Italy", "France", "Brazil"], "a": 1, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Whom did Italy beat in the 1938 World Cup final?", "o": ["France", "Hungary", "Brazil", "Sweden"], "a": 1, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Who coached Italy to the 1934 and 1938 World Cup titles?", "o": ["Enzo Bearzot", "Vittorio Pozzo", "Helenio Herrera", "Nereo Rocco"], "a": 1, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Which became the first Asian team at a World Cup, in 1938?", "o": ["Japan", "India", "Korea", "Dutch East Indies"], "a": 3, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Who was top scorer at the 1938 World Cup?", "o": ["Silvio Piola", "Leônidas", "György Sárosi", "Gino Colaussi"], "a": 1, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Which country hosted the 1950 World Cup?", "o": ["Brazil", "Uruguay", "Argentina", "Mexico"], "a": 0, "d": 1, "topic": "World Cup"}
+{"cat": "sports", "q": "Which team won the 1950 World Cup?", "o": ["Brazil", "Sweden", "Spain", "Uruguay"], "a": 3, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Uruguay's shock 1950 win over Brazil is known as the?", "o": ["Miracle of Bern", "Hand of God", "Battle of Santiago", "Maracanazo"], "a": 3, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "England suffered a 1-0 upset to which team at the 1950 World Cup?", "o": ["USA", "Chile", "Spain", "Uruguay"], "a": 0, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Which World Cup did India qualify for but not play in?", "o": ["1954", "1938", "1962", "1950"], "a": 3, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Who was top scorer at the 1950 World Cup?", "o": ["Zizinho", "Juan Schiaffino", "Ademir", "Alcides Ghiggia"], "a": 2, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Who scored Uruguay's winning goal against Brazil in 1950?", "o": ["Juan Schiaffino", "Obdulio Varela", "Alcides Ghiggia", "Óscar Míguez"], "a": 2, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Which stadium hosted the decisive 1950 World Cup match?", "o": ["Maracanã", "Centenario", "Pacaembu", "Azteca"], "a": 0, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Which country hosted the 1954 World Cup?", "o": ["Sweden", "West Germany", "Austria", "Switzerland"], "a": 3, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Which team won the 1954 World Cup?", "o": ["Hungary", "West Germany", "Austria", "Uruguay"], "a": 1, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "West Germany's 1954 World Cup final win is known as the?", "o": ["Miracle of Bern", "Maracanazo", "Game of the Century", "Battle of Santiago"], "a": 0, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Whom did West Germany beat in the 1954 World Cup final?", "o": ["Austria", "Hungary", "Uruguay", "Brazil"], "a": 1, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Who was top scorer at the 1954 World Cup?", "o": ["Ferenc Puskás", "Helmut Rahn", "Sándor Kocsis", "Max Morlock"], "a": 2, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "What was the score in the 1954 World Cup final?", "o": ["2-1", "3-2", "4-2", "3-1"], "a": 1, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Who scored West Germany's winner in the 1954 final?", "o": ["Max Morlock", "Fritz Walter", "Ottmar Walter", "Helmut Rahn"], "a": 3, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Which country hosted the 1958 World Cup?", "o": ["Switzerland", "Denmark", "Norway", "Sweden"], "a": 3, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Which team won the 1958 World Cup?", "o": ["Sweden", "France", "Brazil", "West Germany"], "a": 2, "d": 1, "topic": "World Cup"}
+{"cat": "sports", "q": "Whom did Brazil beat in the 1958 World Cup final?", "o": ["France", "West Germany", "Wales", "Sweden"], "a": 3, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "What was the score in the 1958 World Cup final?", "o": ["3-1", "5-2", "4-2", "2-0"], "a": 1, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "How old was Pelé when he won the 1958 World Cup?", "o": ["19", "21", "17", "16"], "a": 2, "d": 1, "topic": "World Cup"}
+{"cat": "sports", "q": "How many goals did Just Fontaine score at the 1958 World Cup?", "o": ["13", "11", "9", "10"], "a": 0, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "In which year did all four UK nations play at one World Cup?", "o": ["1966", "1954", "1958", "1982"], "a": 2, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Which country hosted the 1962 World Cup?", "o": ["Chile", "Peru", "Argentina", "Colombia"], "a": 0, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Who won the 1962 World Cup?", "o": ["Czechoslovakia", "Chile", "Brazil", "Yugoslavia"], "a": 2, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Whom did Brazil beat in the 1962 World Cup final?", "o": ["Chile", "Czechoslovakia", "Yugoslavia", "Hungary"], "a": 1, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Which Brazil star led them in 1962 after Pelé was injured?", "o": ["Garrincha", "Didi", "Vavá", "Zagallo"], "a": 0, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "The violent 1962 Chile vs Italy match is called the?", "o": ["Battle of Berlin", "Miracle of Lima", "Battle of Santiago", "Clash of Titans"], "a": 2, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Which country hosted the 1966 World Cup?", "o": ["West Germany", "Italy", "England", "France"], "a": 2, "d": 1, "topic": "World Cup"}
+{"cat": "sports", "q": "Which team won the 1966 World Cup?", "o": ["West Germany", "Portugal", "England", "Brazil"], "a": 2, "d": 1, "topic": "World Cup"}
+{"cat": "sports", "q": "Whom did England beat in the 1966 World Cup final?", "o": ["West Germany", "Portugal", "Argentina", "USSR"], "a": 0, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Who scored a hat-trick in the 1966 World Cup final?", "o": ["Bobby Charlton", "Martin Peters", "Roger Hunt", "Geoff Hurst"], "a": 3, "d": 1, "topic": "World Cup"}
+{"cat": "sports", "q": "Who captained England to the 1966 World Cup title?", "o": ["Bobby Charlton", "Gordon Banks", "Jack Charlton", "Bobby Moore"], "a": 3, "d": 1, "topic": "World Cup"}
+{"cat": "sports", "q": "Who managed England to the 1966 World Cup title?", "o": ["Walter Winterbottom", "Bobby Robson", "Alf Ramsey", "Don Revie"], "a": 2, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Which stadium hosted the 1966 World Cup final?", "o": ["Old Trafford", "Anfield", "Wembley", "Hampden Park"], "a": 2, "d": 1, "topic": "World Cup"}
+{"cat": "sports", "q": "What was the score in the 1966 World Cup final?", "o": ["4-2", "3-1", "2-1", "3-2"], "a": 0, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Who was top scorer at the 1966 World Cup?", "o": ["Geoff Hurst", "Helmut Haller", "Uwe Seeler", "Eusébio"], "a": 3, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Which Asian team beat Italy at the 1966 World Cup?", "o": ["South Korea", "Japan", "North Korea", "Iran"], "a": 2, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Which dog found the stolen Jules Rimet Trophy in 1966?", "o": ["Pickles", "Rex", "Buster", "Rover"], "a": 0, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Which was the first World Cup to have an official mascot?", "o": ["1970", "1974", "1962", "1966"], "a": 3, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Which team finished third at the 1966 World Cup?", "o": ["USSR", "Brazil", "Portugal", "Italy"], "a": 2, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Which country hosted the 1970 World Cup?", "o": ["Brazil", "Argentina", "Mexico", "Spain"], "a": 2, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Which team won the 1970 World Cup in Mexico?", "o": ["Italy", "West Germany", "Brazil", "Uruguay"], "a": 2, "d": 1, "topic": "World Cup"}
+{"cat": "sports", "q": "Whom did Brazil beat in the 1970 World Cup final?", "o": ["West Germany", "Uruguay", "England", "Italy"], "a": 3, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "What was the score in the 1970 World Cup final?", "o": ["3-1", "2-0", "3-2", "4-1"], "a": 3, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Brazil kept which trophy for good after winning in 1970?", "o": ["FIFA World Cup Trophy", "Henri Delaunay Cup", "Copa América Trophy", "Jules Rimet Trophy"], "a": 3, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Who was top scorer at the 1970 World Cup?", "o": ["Pelé", "Jairzinho", "Gerd Müller", "Teófilo Cubillas"], "a": 2, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Which stadium hosted the 1970 World Cup final?", "o": ["Estadio Jalisco", "Estadio Azteca", "Maracanã", "Centenario"], "a": 1, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Italy's 4-3 semi-final win over West Germany in 1970 is called?", "o": ["Miracle of Bern", "Game of the Century", "Night of Mexico", "Battle of Puebla"], "a": 1, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Which Brazilian scored in every game of the 1970 World Cup?", "o": ["Pelé", "Jairzinho", "Tostão", "Rivelino"], "a": 1, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Who coached Brazil to the 1970 World Cup title?", "o": ["Telê Santana", "Mário Zagallo", "Vicente Feola", "Carlos Parreira"], "a": 1, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Who captained Brazil to the 1970 World Cup title?", "o": ["Carlos Alberto", "Pelé", "Gérson", "Clodoaldo"], "a": 0, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Which country hosted the 1974 World Cup?", "o": ["Netherlands", "Sweden", "Spain", "West Germany"], "a": 3, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Which team won the 1974 World Cup?", "o": ["Netherlands", "West Germany", "Poland", "Brazil"], "a": 1, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Whom did West Germany beat in the 1974 World Cup final?", "o": ["Poland", "Netherlands", "Brazil", "Sweden"], "a": 1, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Who was top scorer at the 1974 World Cup?", "o": ["Johan Cruyff", "Gerd Müller", "Grzegorz Lato", "Johan Neeskens"], "a": 2, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Who captained West Germany to the 1974 World Cup title?", "o": ["Franz Beckenbauer", "Gerd Müller", "Sepp Maier", "Paul Breitner"], "a": 0, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "The trophy that replaced the Jules Rimet was first awarded in?", "o": ["1974", "1970", "1978", "1966"], "a": 0, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Who scored West Germany's winner in the 1974 final?", "o": ["Paul Breitner", "Gerd Müller", "Uli Hoeneß", "Jürgen Grabowski"], "a": 1, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Which team beat Brazil for third place at the 1974 World Cup?", "o": ["Poland", "Sweden", "Netherlands", "Yugoslavia"], "a": 0, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Which country hosted the 1978 World Cup?", "o": ["Brazil", "Uruguay", "Chile", "Argentina"], "a": 3, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Which team won the 1978 World Cup?", "o": ["Netherlands", "Argentina", "Brazil", "Italy"], "a": 1, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Whom did Argentina beat in the 1978 World Cup final?", "o": ["Brazil", "Netherlands", "Italy", "Poland"], "a": 1, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Who was top scorer at the 1978 World Cup?", "o": ["Daniel Passarella", "Mario Kempes", "Osvaldo Ardiles", "Leopoldo Luque"], "a": 1, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Who captained Argentina to the 1978 World Cup title?", "o": ["Daniel Passarella", "Mario Kempes", "Ubaldo Fillol", "Osvaldo Ardiles"], "a": 0, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Who coached Argentina to the 1978 World Cup title?", "o": ["César Luis Menotti", "Carlos Bilardo", "Alfio Basile", "Marcelo Bielsa"], "a": 0, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Which team finished third at the 1978 World Cup?", "o": ["Brazil", "Italy", "Poland", "Peru"], "a": 0, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Which country hosted the 1982 World Cup?", "o": ["Italy", "Portugal", "Spain", "France"], "a": 2, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Which team won the 1982 World Cup?", "o": ["West Germany", "Brazil", "Poland", "Italy"], "a": 3, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Whom did Italy beat in the 1982 World Cup final?", "o": ["Brazil", "Poland", "West Germany", "France"], "a": 2, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "What was the score in the 1982 World Cup final?", "o": ["3-1", "2-1", "2-0", "4-2"], "a": 0, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Who was top scorer at the 1982 World Cup?", "o": ["Zico", "Paolo Rossi", "Karl-Heinz Rummenigge", "Zbigniew Boniek"], "a": 1, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "How many teams played at the 1982 World Cup?", "o": ["16", "32", "20", "24"], "a": 3, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Which 40-year-old goalkeeper captained Italy to the 1982 title?", "o": ["Walter Zenga", "Enrico Albertosi", "Dino Zoff", "Ivano Bordon"], "a": 2, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Who coached Italy to the 1982 World Cup title?", "o": ["Arrigo Sacchi", "Enzo Bearzot", "Azeglio Vicini", "Giovanni Trapattoni"], "a": 1, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "The first World Cup shootout, in 1982, was West Germany vs?", "o": ["Spain", "England", "France", "Brazil"], "a": 2, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Paolo Rossi hit a hat-trick against which team at the 1982 World Cup?", "o": ["Brazil", "Argentina", "Poland", "West Germany"], "a": 0, "d": 2, "topic": "World Cup"}
+{"cat": "sports", "q": "Who beat France in the 1982 World Cup third-place match?", "o": ["Brazil", "Poland", "Belgium", "Austria"], "a": 1, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Which African team beat West Germany at the 1982 World Cup?", "o": ["Algeria", "Cameroon", "Morocco", "Nigeria"], "a": 0, "d": 3, "topic": "World Cup"}
+{"cat": "sports", "q": "Hungary beat which team 10-1 at the 1982 World Cup?", "o": ["Honduras", "El Salvador", "Kuwait", "New Zealand"], "a": 1, "d": 3, "topic": "World Cup"}

@@ -1,0 +1,100 @@
+{"cat": "sports", "q": "Who was the first official world chess champion?", "o": ["Emanuel Lasker", "Paul Morphy", "Wilhelm Steinitz", "Jose Capablanca"], "a": 2, "d": 2, "topic": "chess history"}
+{"cat": "sports", "q": "Whom did Steinitz beat in the first world title match of 1886?", "o": ["Emanuel Lasker", "Johannes Zukertort", "Paul Morphy", "Mikhail Chigorin"], "a": 1, "d": 3, "topic": "chess history"}
+{"cat": "sports", "q": "Who was world chess champion from 1894 to 1921?", "o": ["Emanuel Lasker", "Wilhelm Steinitz", "Jose Capablanca", "Max Euwe"], "a": 0, "d": 3, "topic": "chess history"}
+{"cat": "sports", "q": "Which Cuban became world chess champion in 1921?", "o": ["Alexander Alekhine", "Emanuel Lasker", "Mikhail Tal", "Jose Capablanca"], "a": 3, "d": 2, "topic": "chess history"}
+{"cat": "sports", "q": "In which city did Capablanca win the 1921 world title match?", "o": ["Madrid", "Buenos Aires", "Havana", "New York"], "a": 2, "d": 3, "topic": "chess history"}
+{"cat": "sports", "q": "Where did Alekhine beat Capablanca for the 1927 world title?", "o": ["Havana", "Buenos Aires", "Paris", "London"], "a": 1, "d": 3, "topic": "chess history"}
+{"cat": "sports", "q": "Which world chess champion died while holding the title in 1946?", "o": ["Alexander Alekhine", "Jose Capablanca", "Max Euwe", "Emanuel Lasker"], "a": 0, "d": 3, "topic": "chess history"}
+{"cat": "sports", "q": "Which Dutchman won the world chess title in 1935?", "o": ["Jan Timman", "Anish Giri", "Loek van Wely", "Max Euwe"], "a": 3, "d": 2, "topic": "chess history"}
+{"cat": "sports", "q": "Who was the first Soviet world chess champion?", "o": ["Mikhail Tal", "Vasily Smyslov", "Mikhail Botvinnik", "Boris Spassky"], "a": 2, "d": 2, "topic": "chess history"}
+{"cat": "sports", "q": "Which world champion was nicknamed the \"Magician from Riga\"?", "o": ["Tigran Petrosian", "Mikhail Tal", "Boris Spassky", "Anatoly Karpov"], "a": 1, "d": 2, "topic": "chess history"}
+{"cat": "sports", "q": "Which world chess champion was nicknamed \"Iron Tigran\"?", "o": ["Tigran Petrosian", "Mikhail Tal", "Vasily Smyslov", "Garry Kasparov"], "a": 0, "d": 1, "topic": "chess history"}
+{"cat": "sports", "q": "Which American won the world chess title in 1972?", "o": ["Paul Morphy", "Hikaru Nakamura", "Fabiano Caruana", "Bobby Fischer"], "a": 3, "d": 1, "topic": "chess history"}
+{"cat": "sports", "q": "Whom did Bobby Fischer beat for the world title in 1972?", "o": ["Anatoly Karpov", "Mikhail Tal", "Boris Spassky", "Viktor Korchnoi"], "a": 2, "d": 2, "topic": "chess history"}
+{"cat": "sports", "q": "In which city was the 1972 Fischer-Spassky match played?", "o": ["Moscow", "Reykjavik", "New York", "Helsinki"], "a": 1, "d": 2, "topic": "chess history"}
+{"cat": "sports", "q": "Who became world champion in 1975 when Fischer did not defend?", "o": ["Anatoly Karpov", "Boris Spassky", "Garry Kasparov", "Viktor Korchnoi"], "a": 0, "d": 2, "topic": "chess history"}
+{"cat": "sports", "q": "Who beat Anatoly Karpov in 1985 to become world chess champion?", "o": ["Vladimir Kramnik", "Viktor Korchnoi", "Nigel Short", "Garry Kasparov"], "a": 3, "d": 1, "topic": "chess history"}
+{"cat": "sports", "q": "At what age did Garry Kasparov become world champion in 1985?", "o": ["19", "25", "22", "28"], "a": 2, "d": 3, "topic": "chess history"}
+{"cat": "sports", "q": "The 1984 Karpov-Kasparov title match was stopped after how many games?", "o": ["24", "48", "36", "60"], "a": 1, "d": 3, "topic": "chess history"}
+{"cat": "sports", "q": "In which city was Garry Kasparov born?", "o": ["Baku", "Moscow", "Tbilisi", "Yerevan"], "a": 0, "d": 2, "topic": "chess history"}
+{"cat": "sports", "q": "Who beat Garry Kasparov for the world chess title in 2000?", "o": ["Viswanathan Anand", "Anatoly Karpov", "Veselin Topalov", "Vladimir Kramnik"], "a": 3, "d": 2, "topic": "chess history"}
+{"cat": "sports", "q": "Which IBM computer beat Garry Kasparov in a 1997 match?", "o": ["Watson", "Deep Thought", "Deep Blue", "AlphaZero"], "a": 2, "d": 1, "topic": "chess history"}
+{"cat": "sports", "q": "Which DeepMind program taught itself chess in 2017?", "o": ["Deep Blue", "AlphaZero", "Stockfish", "Fritz"], "a": 1, "d": 2, "topic": "chess history"}
+{"cat": "sports", "q": "Stockfish is a well-known what?", "o": ["Chess engine", "Chess opening", "Chess clock", "Chess title"], "a": 0, "d": 1, "topic": "chess history"}
+{"cat": "sports", "q": "Who became India's first chess grandmaster in 1988?", "o": ["Pentala Harikrishna", "Dibyendu Barua", "Pravin Thipsay", "Viswanathan Anand"], "a": 3, "d": 1, "topic": "chess india"}
+{"cat": "sports", "q": "Who became India's second chess grandmaster in 1991?", "o": ["Pravin Thipsay", "Pentala Harikrishna", "Dibyendu Barua", "Koneru Humpy"], "a": 2, "d": 3, "topic": "chess india"}
+{"cat": "sports", "q": "Who became India's first International Master in 1961?", "o": ["Dibyendu Barua", "Manuel Aaron", "Pravin Thipsay", "Viswanathan Anand"], "a": 1, "d": 3, "topic": "chess india"}
+{"cat": "sports", "q": "Who became India's first woman grandmaster?", "o": ["S Vijayalakshmi", "Koneru Humpy", "Harika Dronavalli", "Tania Sachdev"], "a": 0, "d": 3, "topic": "chess india"}
+{"cat": "sports", "q": "In which year did Viswanathan Anand first become world champion?", "o": ["1995", "2007", "1988", "2000"], "a": 3, "d": 2, "topic": "chess india"}
+{"cat": "sports", "q": "Whom did Anand beat in the 2000 FIDE World Championship final?", "o": ["Vladimir Kramnik", "Veselin Topalov", "Alexei Shirov", "Boris Gelfand"], "a": 2, "d": 3, "topic": "chess india"}
+{"cat": "sports", "q": "In 2007, Anand won the world title at a tournament in which city?", "o": ["Madrid", "Mexico City", "Moscow", "Sofia"], "a": 1, "d": 3, "topic": "chess india"}
+{"cat": "sports", "q": "Whom did Anand beat in the 2008 world title match in Bonn?", "o": ["Vladimir Kramnik", "Veselin Topalov", "Boris Gelfand", "Magnus Carlsen"], "a": 0, "d": 2, "topic": "chess india"}
+{"cat": "sports", "q": "Anand beat which Bulgarian in the 2010 world title match?", "o": ["Boris Gelfand", "Kiril Georgiev", "Ivan Cheparinov", "Veselin Topalov"], "a": 3, "d": 3, "topic": "chess india"}
+{"cat": "sports", "q": "In 2012, Anand defended his title against which Israeli GM?", "o": ["Veselin Topalov", "Emil Sutovsky", "Boris Gelfand", "Ilia Smirin"], "a": 2, "d": 3, "topic": "chess india"}
+{"cat": "sports", "q": "How many times did Viswanathan Anand win the world title?", "o": ["3", "5", "4", "6"], "a": 1, "d": 2, "topic": "chess india"}
+{"cat": "sports", "q": "In 1987, Anand became the first Asian to win which title?", "o": ["World Junior", "World Rapid", "World Blitz", "World Cadet"], "a": 0, "d": 2, "topic": "chess india"}
+{"cat": "sports", "q": "In which Indian city did Carlsen beat Anand for the 2013 title?", "o": ["New Delhi", "Mumbai", "Kolkata", "Chennai"], "a": 3, "d": 1, "topic": "chess history"}
+{"cat": "sports", "q": "Magnus Carlsen represents which country?", "o": ["Sweden", "Denmark", "Norway", "Finland"], "a": 2, "d": 1, "topic": "chess history"}
+{"cat": "sports", "q": "Carlsen defended his title in New York in 2016 against whom?", "o": ["Fabiano Caruana", "Sergey Karjakin", "Viswanathan Anand", "Levon Aronian"], "a": 1, "d": 3, "topic": "chess history"}
+{"cat": "sports", "q": "All 12 classical games of the 2018 title match were draws against whom?", "o": ["Fabiano Caruana", "Sergey Karjakin", "Ian Nepomniachtchi", "Ding Liren"], "a": 0, "d": 2, "topic": "chess history"}
+{"cat": "sports", "q": "Carlsen beat whom in the 2021 world title match in Dubai?", "o": ["Fabiano Caruana", "Sergey Karjakin", "Ding Liren", "Ian Nepomniachtchi"], "a": 3, "d": 2, "topic": "chess history"}
+{"cat": "sports", "q": "In 2023, who became the first Chinese men's world chess champion?", "o": ["Wei Yi", "Yu Yangyi", "Ding Liren", "Wang Hao"], "a": 2, "d": 2, "topic": "chess history"}
+{"cat": "sports", "q": "The 2023 World Chess Championship match was held in which city?", "o": ["Dubai", "Astana", "Singapore", "Chennai"], "a": 1, "d": 3, "topic": "chess history"}
+{"cat": "sports", "q": "Where was the 2024 World Chess Championship match played?", "o": ["Singapore", "Dubai", "Chennai", "London"], "a": 0, "d": 2, "topic": "chess india"}
+{"cat": "sports", "q": "Whom did D Gukesh beat to win the 2024 world chess title?", "o": ["Magnus Carlsen", "Ian Nepomniachtchi", "Fabiano Caruana", "Ding Liren"], "a": 3, "d": 2, "topic": "chess india"}
+{"cat": "sports", "q": "At what age did D Gukesh win the world chess title in 2024?", "o": ["17", "19", "18", "21"], "a": 2, "d": 2, "topic": "chess india"}
+{"cat": "sports", "q": "In which city did Gukesh win the 2024 Candidates Tournament?", "o": ["Madrid", "Toronto", "Berlin", "Chennai"], "a": 1, "d": 2, "topic": "chess india"}
+{"cat": "sports", "q": "Before Gukesh, which Indian had won the classical world chess title?", "o": ["Viswanathan Anand", "Koneru Humpy", "Pentala Harikrishna", "Vidit Gujrathi"], "a": 0, "d": 1, "topic": "chess india"}
+{"cat": "sports", "q": "Whom did Carlsen beat in the 2023 Chess World Cup final?", "o": ["D Gukesh", "Arjun Erigaisi", "Fabiano Caruana", "R Praggnanandhaa"], "a": 3, "d": 2, "topic": "chess india"}
+{"cat": "sports", "q": "Grandmaster R Vaishali is the sister of which Indian GM?", "o": ["D Gukesh", "Nihal Sarin", "R Praggnanandhaa", "Arjun Erigaisi"], "a": 2, "d": 2, "topic": "chess india"}
+{"cat": "sports", "q": "Which Indian won the Women's World Rapid title in 2019?", "o": ["Harika Dronavalli", "Koneru Humpy", "Tania Sachdev", "R Vaishali"], "a": 1, "d": 2, "topic": "chess india"}
+{"cat": "sports", "q": "Who won the 2025 FIDE Women's World Cup?", "o": ["Divya Deshmukh", "Koneru Humpy", "R Vaishali", "Harika Dronavalli"], "a": 0, "d": 2, "topic": "chess india"}
+{"cat": "sports", "q": "Who was the first women's world chess champion?", "o": ["Nona Gaprindashvili", "Maia Chiburdanidze", "Judit Polgar", "Vera Menchik"], "a": 3, "d": 3, "topic": "chess history"}
+{"cat": "sports", "q": "Who was the first woman to earn the Grandmaster title?", "o": ["Vera Menchik", "Judit Polgar", "Nona Gaprindashvili", "Susan Polgar"], "a": 2, "d": 3, "topic": "chess history"}
+{"cat": "sports", "q": "Which Georgian won the women's world chess title in 1978?", "o": ["Nona Gaprindashvili", "Maia Chiburdanidze", "Nana Ioseliani", "Nana Dzagnidze"], "a": 1, "d": 3, "topic": "chess history"}
+{"cat": "sports", "q": "Who became the first Chinese women's world champion in 1991?", "o": ["Xie Jun", "Hou Yifan", "Zhu Chen", "Ju Wenjun"], "a": 0, "d": 3, "topic": "chess history"}
+{"cat": "sports", "q": "Who won the women's world chess title in 2010 aged 16?", "o": ["Xie Jun", "Zhu Chen", "Koneru Humpy", "Hou Yifan"], "a": 3, "d": 2, "topic": "chess history"}
+{"cat": "sports", "q": "Susan, Sofia and Judit are which famous chess sisters?", "o": ["Muzychuk", "Kosintseva", "Polgar", "Kosteniuk"], "a": 2, "d": 2, "topic": "chess history"}
+{"cat": "sports", "q": "Fischer's \"Game of the Century\" in 1956 was against whom?", "o": ["Boris Spassky", "Donald Byrne", "Mikhail Tal", "Samuel Reshevsky"], "a": 1, "d": 3, "topic": "chess history"}
+{"cat": "sports", "q": "Who won the \"Immortal Game\" of 1851?", "o": ["Adolf Anderssen", "Paul Morphy", "Howard Staunton", "Wilhelm Steinitz"], "a": 0, "d": 3, "topic": "chess history"}
+{"cat": "sports", "q": "Which 19th-century American is called \"The Pride and Sorrow of Chess\"?", "o": ["Bobby Fischer", "Frank Marshall", "Harry Pillsbury", "Paul Morphy"], "a": 3, "d": 2, "topic": "chess history"}
+{"cat": "sports", "q": "Paul Morphy's famous \"Opera Game\" was played in which city?", "o": ["Vienna", "London", "Paris", "New Orleans"], "a": 2, "d": 2, "topic": "chess history"}
+{"cat": "sports", "q": "Which chess player and composer said \"Pawns are the soul of chess\"?", "o": ["Steinitz", "Philidor", "Morphy", "Nimzowitsch"], "a": 1, "d": 2, "topic": "chess history"}
+{"cat": "sports", "q": "Which grandmaster wrote the classic book \"My System\"?", "o": ["Aron Nimzowitsch", "Jose Capablanca", "Emanuel Lasker", "Mikhail Tal"], "a": 0, "d": 3, "topic": "chess history"}
+{"cat": "sports", "q": "Which world champion wrote \"My 60 Memorable Games\"?", "o": ["Garry Kasparov", "Mikhail Tal", "Anatoly Karpov", "Bobby Fischer"], "a": 3, "d": 2, "topic": "chess history"}
+{"cat": "sports", "q": "Fischer Random chess was devised by which world champion?", "o": ["Garry Kasparov", "Magnus Carlsen", "Bobby Fischer", "Mikhail Tal"], "a": 2, "d": 1, "topic": "chess history"}
+{"cat": "sports", "q": "In which city was the first official Chess Olympiad held in 1927?", "o": ["Paris", "London", "Budapest", "Moscow"], "a": 1, "d": 2, "topic": "chess history"}
+{"cat": "sports", "q": "Which country won the first official Chess Olympiad in 1927?", "o": ["Hungary", "Soviet Union", "Germany", "England"], "a": 0, "d": 3, "topic": "chess history"}
+{"cat": "sports", "q": "The 2022 Chess Olympiad was held near which Indian city?", "o": ["Kolkata", "Mumbai", "Hyderabad", "Chennai"], "a": 3, "d": 1, "topic": "chess india"}
+{"cat": "sports", "q": "In which city did India win both Chess Olympiad golds in 2024?", "o": ["Chennai", "Baku", "Budapest", "Batumi"], "a": 2, "d": 2, "topic": "chess india"}
+{"cat": "sports", "q": "Which trophy goes to the open section winners of the Chess Olympiad?", "o": ["Vera Menchik Cup", "Hamilton-Russell Cup", "Steinitz Cup", "Lasker Cup"], "a": 1, "d": 3, "topic": "chess history"}
+{"cat": "sports", "q": "Which trophy goes to the women's winners of the Chess Olympiad?", "o": ["Vera Menchik Cup", "Hamilton-Russell Cup", "Nona Cup", "Polgar Cup"], "a": 0, "d": 2, "topic": "chess history"}
+{"cat": "sports", "q": "Which event decides the challenger for the world chess title?", "o": ["Grand Swiss", "Chess Olympiad", "World Cup", "Candidates Tournament"], "a": 3, "d": 2, "topic": "chess history"}
+{"cat": "sports", "q": "International Chess Day is marked on which date?", "o": ["29 August", "5 May", "20 July", "1 June"], "a": 2, "d": 2, "topic": "chess history"}
+{"cat": "sports", "q": "In the wheat and chessboard legend, the grains on each square do what?", "o": ["Triple", "Double", "Increase by one", "Halve"], "a": 1, "d": 2, "topic": "chess history"}
+{"cat": "sports", "q": "The bishop evolved from which chaturanga piece?", "o": ["Elephant", "Chariot", "Horse", "Soldier"], "a": 0, "d": 2, "topic": "chess history"}
+{"cat": "sports", "q": "In which century did the queen gain its modern long-range move?", "o": ["12th", "17th", "19th", "15th"], "a": 3, "d": 3, "topic": "chess history"}
+{"cat": "sports", "q": "Which defence begins with 1.e4 c5?", "o": ["French Defence", "Caro-Kann Defence", "Sicilian Defence", "Pirc Defence"], "a": 2, "d": 2, "topic": "chess openings"}
+{"cat": "sports", "q": "Which defence begins with 1.e4 e6?", "o": ["Sicilian Defence", "French Defence", "Dutch Defence", "Caro-Kann Defence"], "a": 1, "d": 2, "topic": "chess openings"}
+{"cat": "sports", "q": "Which defence begins with 1.e4 c6?", "o": ["Caro-Kann Defence", "Sicilian Defence", "French Defence", "Scandinavian"], "a": 0, "d": 2, "topic": "chess openings"}
+{"cat": "sports", "q": "Which defence begins with 1.e4 d5?", "o": ["Alekhine's Defence", "Pirc Defence", "French Defence", "Scandinavian"], "a": 3, "d": 3, "topic": "chess openings"}
+{"cat": "sports", "q": "Which defence begins with 1.e4 Nf6?", "o": ["Pirc Defence", "Scandinavian", "Alekhine's Defence", "Petrov's Defence"], "a": 2, "d": 3, "topic": "chess openings"}
+{"cat": "sports", "q": "Which defence begins with 1.d4 f5?", "o": ["French Defence", "Dutch Defence", "Slav Defence", "Benoni Defence"], "a": 1, "d": 3, "topic": "chess openings"}
+{"cat": "sports", "q": "The Ruy Lopez is also known as which opening?", "o": ["Spanish Opening", "Italian Game", "Scotch Game", "Vienna Game"], "a": 0, "d": 2, "topic": "chess openings"}
+{"cat": "sports", "q": "Which opening begins 1.d4 d5 2.c4?", "o": ["King's Gambit", "English Opening", "London System", "Queen's Gambit"], "a": 3, "d": 2, "topic": "chess openings"}
+{"cat": "sports", "q": "Which opening begins 1.e4 e5 2.f4?", "o": ["Queen's Gambit", "Vienna Game", "King's Gambit", "Scotch Game"], "a": 2, "d": 2, "topic": "chess openings"}
+{"cat": "sports", "q": "Which opening begins with 1.c4?", "o": ["Reti Opening", "English Opening", "Bird's Opening", "Dutch Opening"], "a": 1, "d": 2, "topic": "chess openings"}
+{"cat": "sports", "q": "Which opening follows 1.e4 e5 2.Nf3 Nc6 with 3.Bc4?", "o": ["Ruy Lopez", "Scotch Game", "Four Knights", "Italian Game"], "a": 3, "d": 2, "topic": "chess openings"}
+{"cat": "sports", "q": "Defences starting 1.d4 Nf6 are grouped under what name?", "o": ["Slav Defences", "Open Games", "Indian Defences", "Gambits"], "a": 2, "d": 2, "topic": "chess openings"}
+{"cat": "sports", "q": "Which opening starts with 1.e4?", "o": ["Queen's Pawn Opening", "King's Pawn Opening", "English Opening", "Reti Opening"], "a": 1, "d": 2, "topic": "chess openings"}
+{"cat": "sports", "q": "In the Queen's Gambit, accepting the pawn is called what?", "o": ["Queen's Gambit Accepted", "Slav Defence", "Queen's Gambit Declined", "Albin Countergambit"], "a": 0, "d": 1, "topic": "chess openings"}
+{"cat": "sports", "q": "\"Building a bridge\" wins which rook endgame position?", "o": ["Philidor position", "Vancura position", "Saavedra position", "Lucena position"], "a": 3, "d": 3, "topic": "chess endgame"}
+{"cat": "sports", "q": "The Philidor position is a key drawing method in which endgame?", "o": ["Queen endgame", "Knight endgame", "Rook endgame", "Bishop endgame"], "a": 2, "d": 2, "topic": "chess endgame"}
+{"cat": "sports", "q": "What is moving the king to face the enemy king with one square between?", "o": ["Triangulation", "Opposition", "Zugzwang", "Fianchetto"], "a": 1, "d": 2, "topic": "chess endgame"}
+{"cat": "sports", "q": "Which system features an early Bf4 after 1.d4?", "o": ["London System", "Colle System", "Stonewall Attack", "Torre Attack"], "a": 0, "d": 3, "topic": "chess openings"}
+{"cat": "sports", "q": "Which defence begins 1.d4 d5 2.c4 c6?", "o": ["Dutch Defence", "Slav Defence", "Tarrasch Defence", "Benoni Defence"], "a": 1, "d": 3, "topic": "chess openings"}
+{"cat": "sports", "q": "Who regained the world title from Tal in a 1961 rematch?", "o": ["Vasily Smyslov", "Tigran Petrosian", "Mikhail Botvinnik", "Boris Spassky"], "a": 2, "d": 3, "topic": "chess history"}
+{"cat": "sports", "q": "Who challenged Karpov for the world title in 1978 and 1981?", "o": ["Garry Kasparov", "Boris Spassky", "Jan Timman", "Viktor Korchnoi"], "a": 3, "d": 3, "topic": "chess history"}
+{"cat": "sports", "q": "Who beat Botvinnik for the world title in 1957?", "o": ["Vasily Smyslov", "Mikhail Tal", "Tigran Petrosian", "David Bronstein"], "a": 0, "d": 3, "topic": "chess history"}
+{"cat": "sports", "q": "Who beat Petrosian for the world chess title in 1969?", "o": ["Mikhail Tal", "Boris Spassky", "Viktor Korchnoi", "Bobby Fischer"], "a": 1, "d": 2, "topic": "chess history"}
+{"cat": "sports", "q": "Who won the 2023 Women's World Chess Championship match?", "o": ["Lei Tingjie", "Hou Yifan", "Ju Wenjun", "Tan Zhongyi"], "a": 2, "d": 3, "topic": "chess history"}

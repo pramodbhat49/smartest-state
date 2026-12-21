@@ -1,0 +1,100 @@
+{"cat": "india", "q": "Which Act introduced provincial autonomy in British India?", "o": ["GoI Act 1919", "Councils Act 1909", "Independence Act", "GoI Act 1935"], "a": 3, "d": 2, "topic": "1935"}
+{"cat": "india", "q": "Which country was separated from British India by the 1935 Act?", "o": ["Ceylon", "Nepal", "Burma", "Afghanistan"], "a": 2, "d": 2, "topic": "1935"}
+{"cat": "india", "q": "How many Governor's provinces did the 1935 Act set up?", "o": ["9", "11", "14", "17"], "a": 1, "d": 3, "topic": "1935"}
+{"cat": "india", "q": "In which year was the Federal Court of India set up?", "o": ["1935", "1947", "1937", "1950"], "a": 2, "d": 3, "topic": "1935"}
+{"cat": "india", "q": "Provincial elections under the 1935 Act were held in?", "o": ["1937", "1935", "1939", "1946"], "a": 0, "d": 3, "topic": "1935"}
+{"cat": "india", "q": "In which year was the Reserve Bank of India set up?", "o": ["1947", "1949", "1921", "1935"], "a": 3, "d": 2, "topic": "RBI"}
+{"cat": "india", "q": "The RBI was set up on the advice of which commission?", "o": ["Hilton Young Commission", "Simon Commission", "Hunter Commission", "Lee Commission"], "a": 0, "d": 2, "topic": "RBI"}
+{"cat": "india", "q": "In which city was the RBI first headquartered?", "o": ["Bombay", "Delhi", "Madras", "Calcutta"], "a": 3, "d": 3, "topic": "RBI"}
+{"cat": "india", "q": "Who was the first Governor of the Reserve Bank of India?", "o": ["James Taylor", "Osborne Smith", "C.D. Deshmukh", "Benegal Rama Rau"], "a": 1, "d": 3, "topic": "RBI"}
+{"cat": "india", "q": "Who was the first Indian Governor of the RBI?", "o": ["Osborne Smith", "Benegal Rama Rau", "C.D. Deshmukh", "I.G. Patel"], "a": 2, "d": 2, "topic": "RBI"}
+{"cat": "india", "q": "In which year was India's Public Service Commission first set up?", "o": ["1919", "1935", "1926", "1947"], "a": 2, "d": 3, "topic": "Services"}
+{"cat": "india", "q": "The Lee Commission of 1924 dealt with?", "o": ["Civil services", "Education", "Famine", "Railways"], "a": 0, "d": 3, "topic": "Services"}
+{"cat": "india", "q": "The Butler Committee of 1927 studied relations with the?", "o": ["Provinces", "Army", "Railways", "Princely states"], "a": 3, "d": 3, "topic": "Services"}
+{"cat": "india", "q": "In which year was the ICS exam first held in India as well?", "o": ["1909", "1922", "1935", "1947"], "a": 1, "d": 3, "topic": "Services"}
+{"cat": "india", "q": "The Indian Military Academy at Dehradun was set up in?", "o": ["1922", "1947", "1950", "1932"], "a": 3, "d": 3, "topic": "Army"}
+{"cat": "india", "q": "In which year was the Indian Air Force founded?", "o": ["1932", "1947", "1919", "1940"], "a": 0, "d": 2, "topic": "Air Force"}
+{"cat": "india", "q": "In which year was the Defence of India Act passed?", "o": ["1919", "1915", "1909", "1939"], "a": 1, "d": 3, "topic": "WWI"}
+{"cat": "india", "q": "Which was the first Congress session held in a village?", "o": ["Faizpur", "Haripura", "Tripuri", "Ramgarh"], "a": 0, "d": 2, "topic": "INC"}
+{"cat": "india", "q": "Subhas Chandra Bose presided over which 1938 Congress session?", "o": ["Tripuri", "Faizpur", "Ramgarh", "Haripura"], "a": 3, "d": 2, "topic": "INC"}
+{"cat": "india", "q": "Whom did Bose defeat in the 1939 Congress presidential election?", "o": ["Maulana Azad", "Pattabhi Sitaramayya", "Rajendra Prasad", "J.B. Kripalani"], "a": 1, "d": 2, "topic": "INC"}
+{"cat": "india", "q": "Who presided over the 1940 Ramgarh session of the Congress?", "o": ["Subhas Chandra Bose", "Jawaharlal Nehru", "Rajendra Prasad", "Maulana Azad"], "a": 3, "d": 2, "topic": "INC"}
+{"cat": "india", "q": "Who was the Congress president at Independence in 1947?", "o": ["Maulana Azad", "J.B. Kripalani", "Jawaharlal Nehru", "Rajendra Prasad"], "a": 1, "d": 2, "topic": "INC"}
+{"cat": "india", "q": "Who chaired the National Planning Committee set up in 1938?", "o": ["Jawaharlal Nehru", "Subhas Chandra Bose", "M. Visvesvaraya", "P.C. Mahalanobis"], "a": 0, "d": 2, "topic": "Planning"}
+{"cat": "india", "q": "The 1944 'Bombay Plan' was drafted by?", "o": ["Industrialists", "Congress leaders", "British officials", "Economists of RBI"], "a": 0, "d": 3, "topic": "Planning"}
+{"cat": "india", "q": "In which year did Subhas Chandra Bose pass the ICS exam?", "o": ["1915", "1924", "1920", "1930"], "a": 2, "d": 2, "topic": "Bose"}
+{"cat": "india", "q": "Whom did Subhas Bose regard as his political guru?", "o": ["B.G. Tilak", "Mahatma Gandhi", "C.R. Das", "Lala Lajpat Rai"], "a": 2, "d": 2, "topic": "Bose"}
+{"cat": "india", "q": "In which year did Bose escape from house arrest in Calcutta?", "o": ["1939", "1943", "1941", "1945"], "a": 2, "d": 2, "topic": "Bose"}
+{"cat": "india", "q": "How did Bose travel from Germany to South-East Asia in 1943?", "o": ["By submarine", "By airship", "By train", "By cargo ship"], "a": 0, "d": 3, "topic": "Bose"}
+{"cat": "india", "q": "The August Offer of 1940 was made by which Viceroy?", "o": ["Lord Wavell", "Lord Willingdon", "Lord Irwin", "Lord Linlithgow"], "a": 3, "d": 2, "topic": "August Offer"}
+{"cat": "india", "q": "Who was the longest-serving Viceroy of India?", "o": ["Lord Linlithgow", "Lord Curzon", "Lord Dalhousie", "Lord Irwin"], "a": 0, "d": 2, "topic": "Linlithgow"}
+{"cat": "india", "q": "Who was the first individual satyagrahi in 1940?", "o": ["Jawaharlal Nehru", "Sardar Patel", "Vinoba Bhave", "C. Rajagopalachari"], "a": 2, "d": 1, "topic": "Satyagraha"}
+{"cat": "india", "q": "Who was the second individual satyagrahi in 1940?", "o": ["Vinoba Bhave", "Sardar Patel", "Jawaharlal Nehru", "Rajendra Prasad"], "a": 2, "d": 2, "topic": "Satyagraha"}
+{"cat": "india", "q": "In which year did the Cripps Mission come to India?", "o": ["1942", "1940", "1945", "1946"], "a": 0, "d": 1, "topic": "Cripps"}
+{"cat": "india", "q": "Who described the Cripps offer as a 'post-dated cheque'?", "o": ["Jawaharlal Nehru", "Subhas Chandra Bose", "Maulana Azad", "Mahatma Gandhi"], "a": 3, "d": 2, "topic": "Cripps"}
+{"cat": "india", "q": "In which year was the Quit India Movement launched?", "o": ["1940", "1945", "1930", "1942"], "a": 3, "d": 1, "topic": "Quit India"}
+{"cat": "india", "q": "On which date was the Quit India resolution passed?", "o": ["15 August 1942", "26 January 1942", "8 August 1942", "2 October 1942"], "a": 2, "d": 2, "topic": "Quit India"}
+{"cat": "india", "q": "At which Bombay ground was Quit India launched?", "o": ["Azad Maidan", "Shivaji Park", "Oval Maidan", "Gowalia Tank Maidan"], "a": 3, "d": 1, "topic": "Quit India"}
+{"cat": "india", "q": "Who hoisted the tricolour at Gowalia Tank as Quit India began?", "o": ["Sarojini Naidu", "Usha Mehta", "Aruna Asaf Ali", "Sucheta Kripalani"], "a": 2, "d": 1, "topic": "Quit India"}
+{"cat": "india", "q": "Who ran the secret Congress Radio during Quit India?", "o": ["Usha Mehta", "Aruna Asaf Ali", "Sucheta Kripalani", "Kamala Nehru"], "a": 0, "d": 2, "topic": "Quit India"}
+{"cat": "india", "q": "Where was Gandhi detained after August 1942?", "o": ["Yerwada Jail", "Ahmednagar Fort", "Aga Khan Palace", "Sabarmati Jail"], "a": 2, "d": 2, "topic": "Quit India"}
+{"cat": "india", "q": "In which year did Kasturba Gandhi die in detention?", "o": ["1942", "1944", "1943", "1946"], "a": 1, "d": 2, "topic": "Quit India"}
+{"cat": "india", "q": "Which close aide of Gandhi died at the Aga Khan Palace in 1942?", "o": ["Pyarelal", "J.B. Kripalani", "Mahadev Desai", "Rajkumari Amrit Kaur"], "a": 2, "d": 2, "topic": "Quit India"}
+{"cat": "india", "q": "Chittu Pandey set up a parallel government in 1942 at?", "o": ["Satara", "Ballia", "Tamluk", "Midnapore"], "a": 1, "d": 3, "topic": "Quit India"}
+{"cat": "india", "q": "Who headed the 'Prati Sarkar' parallel government in Satara?", "o": ["Nana Patil", "Chittu Pandey", "Achyut Patwardhan", "Y.B. Chavan"], "a": 0, "d": 3, "topic": "Quit India"}
+{"cat": "india", "q": "Matangini Hazra was shot leading a 1942 march at?", "o": ["Ballia", "Tamluk", "Satara", "Chittagong"], "a": 1, "d": 3, "topic": "Quit India"}
+{"cat": "india", "q": "Which leader escaped from Hazaribagh jail in 1942?", "o": ["Ram Manohar Lohia", "Aruna Asaf Ali", "Jayaprakash Narayan", "Achyut Patwardhan"], "a": 2, "d": 2, "topic": "Quit India"}
+{"cat": "india", "q": "In which year did the great Bengal famine of WWII strike?", "o": ["1947", "1939", "1943", "1905"], "a": 2, "d": 2, "topic": "Famine"}
+{"cat": "india", "q": "Who led the Azad Hind Fauj?", "o": ["Rash Behari Bose", "Mohan Singh", "Shah Nawaz Khan", "Subhas Chandra Bose"], "a": 3, "d": 1, "topic": "INA"}
+{"cat": "india", "q": "Who first formed the Indian National Army in 1942?", "o": ["Subhas Chandra Bose", "Mohan Singh", "Shah Nawaz Khan", "Prem Sahgal"], "a": 1, "d": 2, "topic": "INA"}
+{"cat": "india", "q": "In which city did Bose proclaim the Azad Hind government?", "o": ["Tokyo", "Rangoon", "Berlin", "Singapore"], "a": 3, "d": 2, "topic": "INA"}
+{"cat": "india", "q": "In which year was the Azad Hind government proclaimed?", "o": ["1941", "1943", "1944", "1945"], "a": 1, "d": 2, "topic": "INA"}
+{"cat": "india", "q": "After whom was the INA's women's regiment named?", "o": ["Rani Lakshmibai", "Rani Durgavati", "Ahilyabai Holkar", "Chand Bibi"], "a": 0, "d": 1, "topic": "INA"}
+{"cat": "india", "q": "Who commanded the INA's women's regiment?", "o": ["Lakshmi Sahgal", "Aruna Asaf Ali", "Sucheta Kripalani", "Usha Mehta"], "a": 0, "d": 2, "topic": "INA"}
+{"cat": "india", "q": "Where were the INA officers put on trial in 1945?", "o": ["Lahore Fort", "Cellular Jail", "Red Fort", "Fort William"], "a": 2, "d": 1, "topic": "INA"}
+{"cat": "india", "q": "Who led the defence of INA officers at the Red Fort trials?", "o": ["Motilal Nehru", "C.R. Das", "Bhulabhai Desai", "B.R. Ambedkar"], "a": 2, "d": 2, "topic": "INA"}
+{"cat": "india", "q": "In which year did the Royal Indian Navy mutiny break out?", "o": ["1946", "1942", "1945", "1947"], "a": 0, "d": 2, "topic": "RIN"}
+{"cat": "india", "q": "The 1946 naval mutiny began on which ship?", "o": ["HMIS Talwar", "HMIS Hindustan", "HMIS Narbada", "HMIS Kumaon"], "a": 0, "d": 2, "topic": "RIN"}
+{"cat": "india", "q": "In which city did the 1946 naval mutiny begin?", "o": ["Karachi", "Calcutta", "Madras", "Bombay"], "a": 3, "d": 2, "topic": "RIN"}
+{"cat": "india", "q": "The Shimla Conference of 1945 was called by which Viceroy?", "o": ["Lord Linlithgow", "Lord Mountbatten", "Lord Willingdon", "Lord Wavell"], "a": 3, "d": 2, "topic": "Shimla"}
+{"cat": "india", "q": "In which year did the Cabinet Mission come to India?", "o": ["1946", "1942", "1945", "1947"], "a": 0, "d": 2, "topic": "Cabinet"}
+{"cat": "india", "q": "Who headed the Cabinet Mission?", "o": ["Lord Wavell", "Lord Pethick-Lawrence", "Lord Mountbatten", "Clement Attlee"], "a": 1, "d": 2, "topic": "Cabinet"}
+{"cat": "india", "q": "The Constituent Assembly was formed under which plan?", "o": ["Cripps Plan", "Cabinet Mission Plan", "Mountbatten Plan", "Wavell Plan"], "a": 1, "d": 2, "topic": "Cabinet"}
+{"cat": "india", "q": "In which year was the Interim Government formed?", "o": ["1945", "1947", "1946", "1944"], "a": 2, "d": 2, "topic": "Interim"}
+{"cat": "india", "q": "Who headed the Interim Government of 1946?", "o": ["Sardar Patel", "Jawaharlal Nehru", "Rajendra Prasad", "Maulana Azad"], "a": 1, "d": 1, "topic": "Interim"}
+{"cat": "india", "q": "Who was the British PM when India became independent?", "o": ["Winston Churchill", "Clement Attlee", "Ramsay MacDonald", "Harold Wilson"], "a": 1, "d": 1, "topic": "Attlee"}
+{"cat": "india", "q": "In Feb 1947, Attlee said Britain would leave India by?", "o": ["August 1947", "January 1950", "June 1948", "December 1947"], "a": 2, "d": 3, "topic": "Attlee"}
+{"cat": "india", "q": "Who was the last Viceroy of India?", "o": ["Lord Mountbatten", "Lord Wavell", "Lord Linlithgow", "Lord Irwin"], "a": 0, "d": 1, "topic": "Mountbatten"}
+{"cat": "india", "q": "On which date was the Mountbatten Plan announced?", "o": ["15 August 1947", "3 June 1947", "20 February 1947", "18 July 1947"], "a": 1, "d": 2, "topic": "Mountbatten"}
+{"cat": "india", "q": "On which date did India become independent?", "o": ["26 January 1950", "26 November 1949", "30 January 1948", "15 August 1947"], "a": 3, "d": 1, "topic": "Independence"}
+{"cat": "india", "q": "Nehru's 'Tryst with Destiny' speech was given on the eve of?", "o": ["Republic Day", "Independence", "Gandhi's funeral", "First election"], "a": 1, "d": 1, "topic": "Independence"}
+{"cat": "india", "q": "What is the India-Pakistan boundary drawn in 1947 called?", "o": ["Radcliffe Line", "Durand Line", "McMahon Line", "Maginot Line"], "a": 0, "d": 1, "topic": "Partition"}
+{"cat": "india", "q": "Who chaired the boundary commissions of 1947?", "o": ["Cyril Radcliffe", "Stafford Cripps", "Lord Ismay", "Pethick-Lawrence"], "a": 0, "d": 2, "topic": "Partition"}
+{"cat": "india", "q": "On which date was the Radcliffe Line made public?", "o": ["15 August 1947", "3 June 1947", "17 August 1947", "14 August 1947"], "a": 2, "d": 3, "topic": "Partition"}
+{"cat": "india", "q": "Which UK law of 1947 made India independent?", "o": ["GoI Act 1935", "Indian Councils Act", "Statute of Westminster", "Indian Independence Act"], "a": 3, "d": 1, "topic": "Independence"}
+{"cat": "india", "q": "In which month of 1947 did the Indian Independence Act get royal assent?", "o": ["June", "July", "August", "May"], "a": 1, "d": 3, "topic": "Independence"}
+{"cat": "india", "q": "Who was the first Governor-General of independent India?", "o": ["C. Rajagopalachari", "Lord Mountbatten", "Lord Wavell", "Rajendra Prasad"], "a": 1, "d": 1, "topic": "Independence"}
+{"cat": "india", "q": "Who was the first Indian Governor-General of India?", "o": ["Rajendra Prasad", "C. Rajagopalachari", "Jawaharlal Nehru", "Sardar Patel"], "a": 1, "d": 1, "topic": "Independence"}
+{"cat": "india", "q": "Where was Gandhi on 15 August 1947?", "o": ["Calcutta", "Delhi", "Noakhali", "Wardha"], "a": 0, "d": 2, "topic": "Independence"}
+{"cat": "india", "q": "On which date does Pakistan mark its independence?", "o": ["15 August", "23 March", "16 December", "14 August"], "a": 3, "d": 1, "topic": "Partition"}
+{"cat": "india", "q": "Martyrs' Day on 30 January marks whose death?", "o": ["Bhagat Singh", "Subhas Chandra Bose", "Lal Bahadur Shastri", "Mahatma Gandhi"], "a": 3, "d": 1, "topic": "Gandhi"}
+{"cat": "india", "q": "Where in Delhi was Gandhi assassinated?", "o": ["Raj Ghat", "Teen Murti", "Red Fort", "Birla House"], "a": 3, "d": 1, "topic": "Gandhi"}
+{"cat": "india", "q": "What is Gandhi's memorial in Delhi called?", "o": ["Shanti Van", "Vijay Ghat", "Raj Ghat", "Shakti Sthal"], "a": 2, "d": 1, "topic": "Gandhi"}
+{"cat": "india", "q": "Who assassinated Mahatma Gandhi?", "o": ["Narayan Apte", "Nathuram Godse", "Gopal Godse", "Madanlal Pahwa"], "a": 1, "d": 1, "topic": "Gandhi"}
+{"cat": "india", "q": "The Cripps Mission offered India what after the war?", "o": ["Full independence", "Provincial autonomy", "Dyarchy", "Dominion status"], "a": 3, "d": 2, "topic": "Cripps"}
+{"cat": "india", "q": "Bose first set up his Azad Hind Radio in which country?", "o": ["Germany", "Japan", "Singapore", "Burma"], "a": 0, "d": 3, "topic": "INA"}
+{"cat": "india", "q": "The INA fought alongside which country's forces in WWII?", "o": ["Germany", "Japan", "Italy", "Soviet Union"], "a": 1, "d": 1, "topic": "INA"}
+{"cat": "india", "q": "In 1944, the INA joined the Japanese campaign at which town?", "o": ["Shillong", "Darjeeling", "Imphal", "Siliguri"], "a": 2, "d": 2, "topic": "INA"}
+{"cat": "india", "q": "In which year did Congress provincial ministries resign over WWII?", "o": ["1937", "1942", "1945", "1939"], "a": 3, "d": 2, "topic": "WWII"}
+{"cat": "india", "q": "How many members did the Cabinet Mission have?", "o": ["3", "2", "4", "5"], "a": 0, "d": 2, "topic": "Cabinet"}
+{"cat": "india", "q": "Which Cabinet Mission member had also led the 1942 mission?", "o": ["A.V. Alexander", "Stafford Cripps", "Pethick-Lawrence", "Lord Wavell"], "a": 1, "d": 2, "topic": "Cabinet"}
+{"cat": "india", "q": "15 August was picked as it marked the anniversary of?", "o": ["Victoria's coronation", "Queen's birthday", "Japan's surrender", "End of WWI"], "a": 2, "d": 3, "topic": "Independence"}
+{"cat": "india", "q": "In which month of 1942 did the Cripps Mission reach India?", "o": ["January", "August", "October", "March"], "a": 3, "d": 3, "topic": "Cripps"}
+{"cat": "india", "q": "In which year did Bose resign as Congress president?", "o": ["1939", "1938", "1941", "1936"], "a": 0, "d": 2, "topic": "Bose"}
+{"cat": "india", "q": "August Kranti Din, marking Quit India, falls on?", "o": ["15 August", "9 August", "8 September", "2 October"], "a": 1, "d": 2, "topic": "Quit India"}
+{"cat": "india", "q": "The GoI Act 1935 proposed an All-India?", "o": ["Republic", "Dominion", "Federation", "Confederacy"], "a": 2, "d": 2, "topic": "1935"}
+{"cat": "india", "q": "Under the 1935 Act, dyarchy was proposed at which level?", "o": ["Provinces", "Districts", "Villages", "Centre"], "a": 3, "d": 3, "topic": "1935"}
+{"cat": "india", "q": "Who held Home Affairs in the 1946 Interim Government?", "o": ["Sardar Patel", "Jawaharlal Nehru", "Rajendra Prasad", "C. Rajagopalachari"], "a": 0, "d": 2, "topic": "Interim"}
+{"cat": "india", "q": "What was the INA's motto?", "o": ["Truth, Peace, Freedom", "Unity, Faith, Sacrifice", "Duty, Honour, Country", "Service before Self"], "a": 1, "d": 3, "topic": "INA"}
+{"cat": "india", "q": "Who handed over INA leadership to Subhas Bose in 1943?", "o": ["Mohan Singh", "Shah Nawaz Khan", "Rash Behari Bose", "Prem Sahgal"], "a": 2, "d": 2, "topic": "INA"}
+{"cat": "india", "q": "Where did the Congress Working Committee first pass the Quit India resolution?", "o": ["Bombay", "Allahabad", "Delhi", "Wardha"], "a": 3, "d": 3, "topic": "Quit India"}

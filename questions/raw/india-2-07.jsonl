@@ -1,0 +1,100 @@
+{"cat": "india", "q": "Vijayanagara was founded by Harihara and his brother?", "o": ["Deva Raya", "Bukka", "Achyuta", "Narasimha"], "a": 1, "d": 2, "topic": "Vijayanagara"}
+{"cat": "india", "q": "In which year was the Vijayanagara empire founded?", "o": ["1336", "1347", "1206", "1526"], "a": 0, "d": 2, "topic": "Vijayanagara"}
+{"cat": "india", "q": "What does 'Vijayanagara' mean?", "o": ["City of Gold", "City of Kings", "City of Temples", "City of Victory"], "a": 3, "d": 1, "topic": "Vijayanagara"}
+{"cat": "india", "q": "In which part of India was the Vijayanagara empire?", "o": ["South", "North", "East", "North-west"], "a": 0, "d": 1, "topic": "Vijayanagara"}
+{"cat": "india", "q": "Which was the first dynasty of Vijayanagara?", "o": ["Tuluva", "Saluva", "Aravidu", "Sangama"], "a": 3, "d": 2, "topic": "Vijayanagara"}
+{"cat": "india", "q": "Sangama, Saluva, Tuluva and which was the fourth Vijayanagara dynasty?", "o": ["Bahmani", "Kakatiya", "Aravidu", "Hoysala"], "a": 2, "d": 2, "topic": "Vijayanagara"}
+{"cat": "india", "q": "Which Vijayanagara king wrote 'Amuktamalyada'?", "o": ["Deva Raya II", "Harihara II", "Krishnadevaraya", "Rama Raya"], "a": 2, "d": 1, "topic": "Vijayanagara"}
+{"cat": "india", "q": "Krishnadevaraya belonged to which dynasty?", "o": ["Sangama", "Saluva", "Tuluva", "Aravidu"], "a": 2, "d": 2, "topic": "Vijayanagara"}
+{"cat": "india", "q": "Amuktamalyada is written in which language?", "o": ["Tamil", "Telugu", "Kannada", "Sanskrit"], "a": 1, "d": 2, "topic": "Vijayanagara"}
+{"cat": "india", "q": "The eight poets of Krishnadevaraya's court were called?", "o": ["Navaratnas", "Alvars", "Nayanars", "Ashtadiggajas"], "a": 3, "d": 2, "topic": "Vijayanagara"}
+{"cat": "india", "q": "Which witty poet is linked to Krishnadevaraya's court?", "o": ["Birbal", "Tenali Rama", "Kalidasa", "Gonu Jha"], "a": 1, "d": 1, "topic": "Vijayanagara"}
+{"cat": "india", "q": "Which poet is called 'Andhra Kavita Pitamaha'?", "o": ["Tenali Rama", "Nandi Timmana", "Allasani Peddana", "Pingali Surana"], "a": 2, "d": 2, "topic": "Vijayanagara"}
+{"cat": "india", "q": "In which year did Krishnadevaraya begin his reign?", "o": ["1509", "1526", "1485", "1542"], "a": 0, "d": 3, "topic": "Vijayanagara"}
+{"cat": "india", "q": "Krishnadevaraya captured Raichur in which year?", "o": ["1520", "1565", "1509", "1336"], "a": 0, "d": 3, "topic": "Vijayanagara"}
+{"cat": "india", "q": "Krishnadevaraya built which suburb named after his mother?", "o": ["Penukonda", "Chandragiri", "Nagalapura", "Anegondi"], "a": 2, "d": 3, "topic": "Vijayanagara"}
+{"cat": "india", "q": "Krishnadevaraya fought which eastern dynasty?", "o": ["Kakatiyas", "Gajapatis", "Palas", "Senas"], "a": 1, "d": 2, "topic": "Vijayanagara"}
+{"cat": "india", "q": "The ruins of the Vijayanagara capital are at?", "o": ["Hampi", "Badami", "Aihole", "Belur"], "a": 0, "d": 1, "topic": "Vijayanagara"}
+{"cat": "india", "q": "Hampi lies on the banks of which river?", "o": ["Tungabhadra", "Kaveri", "Krishna", "Godavari"], "a": 0, "d": 2, "topic": "Vijayanagara"}
+{"cat": "india", "q": "Hampi became a World Heritage Site in?", "o": ["1993", "2004", "1986", "1979"], "a": 2, "d": 3, "topic": "Vijayanagara"}
+{"cat": "india", "q": "The famous stone chariot at Hampi is in which temple?", "o": ["Virupaksha", "Hazara Rama", "Achyutaraya", "Vittala"], "a": 3, "d": 2, "topic": "Vijayanagara"}
+{"cat": "india", "q": "Which battle ended Vijayanagara's glory?", "o": ["Battle of Panipat", "Battle of Talikota", "Battle of Khanwa", "Battle of Haldighati"], "a": 1, "d": 1, "topic": "Vijayanagara"}
+{"cat": "india", "q": "In which year was the Battle of Talikota fought?", "o": ["1526", "1576", "1556", "1565"], "a": 3, "d": 1, "topic": "Vijayanagara"}
+{"cat": "india", "q": "Which Vijayanagara regent was killed at Talikota?", "o": ["Krishnadevaraya", "Achyuta Raya", "Sadashiva Raya", "Rama Raya"], "a": 3, "d": 2, "topic": "Vijayanagara"}
+{"cat": "india", "q": "The Battle of Talikota is also called the battle of?", "o": ["Rakshasi-Tangadi", "Raichur", "Bidar", "Kalinjar"], "a": 0, "d": 3, "topic": "Vijayanagara"}
+{"cat": "india", "q": "What happened to Hampi after Talikota?", "o": ["It became the capital", "It was renamed", "It was sold", "It was sacked"], "a": 3, "d": 1, "topic": "Vijayanagara"}
+{"cat": "india", "q": "After Talikota, the Aravidu rulers moved the capital to?", "o": ["Hampi", "Bidar", "Penukonda", "Mysore"], "a": 2, "d": 2, "topic": "Vijayanagara"}
+{"cat": "india", "q": "Vijayanagara military chiefs holding land were called?", "o": ["Nayakas", "Mansabdars", "Iqtadars", "Zamindars"], "a": 0, "d": 2, "topic": "Vijayanagara"}
+{"cat": "india", "q": "The land a Vijayanagara nayaka held was called?", "o": ["Iqta", "Jagir", "Inam", "Amaram"], "a": 3, "d": 3, "topic": "Vijayanagara"}
+{"cat": "india", "q": "Vijayanagara's gold coin was called?", "o": ["Tanka", "Mohur", "Dinara", "Varaha"], "a": 3, "d": 2, "topic": "Vijayanagara"}
+{"cat": "india", "q": "Who wrote Madhura Vijayam on Kumara Kampana's campaign?", "o": ["Tirumalamba", "Gangadevi", "Molla", "Avvaiyar"], "a": 1, "d": 3, "topic": "Vijayanagara"}
+{"cat": "india", "q": "Kumara Kampana overthrew which sultanate?", "o": ["Bijapur", "Bidar", "Madurai", "Golconda"], "a": 2, "d": 3, "topic": "Vijayanagara"}
+{"cat": "india", "q": "Who founded the Mughal Empire in India?", "o": ["Babur", "Akbar", "Humayun", "Sher Shah Suri"], "a": 0, "d": 1, "topic": "Mughals"}
+{"cat": "india", "q": "In which year was the First Battle of Panipat fought?", "o": ["1556", "1526", "1761", "1527"], "a": 1, "d": 1, "topic": "Mughals"}
+{"cat": "india", "q": "Babur defeated Rana Sanga in which battle?", "o": ["Battle of Panipat", "Battle of Khanwa", "Battle of Chausa", "Battle of Ghaghra"], "a": 1, "d": 1, "topic": "Mughals"}
+{"cat": "india", "q": "In which year was the Battle of Khanwa fought?", "o": ["1526", "1527", "1529", "1539"], "a": 1, "d": 2, "topic": "Mughals"}
+{"cat": "india", "q": "In which year did Babur win the Battle of Ghaghra?", "o": ["1527", "1529", "1539", "1526"], "a": 1, "d": 2, "topic": "Mughals"}
+{"cat": "india", "q": "Babur took Chanderi in 1528 from?", "o": ["Medini Rai", "Rana Sanga", "Hemu", "Ibrahim Lodi"], "a": 0, "d": 2, "topic": "Mughals"}
+{"cat": "india", "q": "What is Babur's autobiography called?", "o": ["Akbarnama", "Humayun-nama", "Baburnama", "Ain-i-Akbari"], "a": 2, "d": 1, "topic": "Mughals"}
+{"cat": "india", "q": "Babur wrote his memoirs in which language?", "o": ["Persian", "Chagatai Turkish", "Arabic", "Urdu"], "a": 1, "d": 2, "topic": "Mughals"}
+{"cat": "india", "q": "Babur was the ruler of which Central Asian region?", "o": ["Fergana", "Bukhara", "Khiva", "Herat"], "a": 0, "d": 2, "topic": "Mughals"}
+{"cat": "india", "q": "Babur was descended from Timur and?", "o": ["Alexander", "Mahmud of Ghazni", "Hulagu", "Genghis Khan"], "a": 3, "d": 1, "topic": "Mughals"}
+{"cat": "india", "q": "The Mughals were a branch of which dynasty?", "o": ["Safavid", "Ottoman", "Abbasid", "Timurid"], "a": 3, "d": 2, "topic": "Mughals"}
+{"cat": "india", "q": "The word 'Mughal' comes from?", "o": ["Mongol", "Mughalistan", "Magadha", "Mughni"], "a": 0, "d": 1, "topic": "Mughals"}
+{"cat": "india", "q": "Babur's flanking tactic at Panipat was called?", "o": ["Chehra", "Dagh", "Zabt", "Tulughma"], "a": 3, "d": 2, "topic": "Mughals"}
+{"cat": "india", "q": "Who was Babur's artillery master at Panipat?", "o": ["Bairam Khan", "Ustad Ali", "Mir Jumla", "Todar Mal"], "a": 1, "d": 3, "topic": "Mughals"}
+{"cat": "india", "q": "Babur's victory at Panipat owed much to his?", "o": ["War elephants", "Field artillery", "Navy", "Camel corps"], "a": 1, "d": 1, "topic": "Mughals"}
+{"cat": "india", "q": "In which year did Babur capture Kabul?", "o": ["1526", "1494", "1504", "1519"], "a": 2, "d": 3, "topic": "Mughals"}
+{"cat": "india", "q": "Babur ruled in India for about how many years?", "o": ["10", "20", "4", "1"], "a": 2, "d": 2, "topic": "Mughals"}
+{"cat": "india", "q": "Where is Babur buried?", "o": ["Agra", "Delhi", "Samarkand", "Kabul"], "a": 3, "d": 2, "topic": "Mughals"}
+{"cat": "india", "q": "In which year did Babur die?", "o": ["1530", "1526", "1540", "1556"], "a": 0, "d": 2, "topic": "Mughals"}
+{"cat": "india", "q": "Who succeeded Babur as Mughal emperor?", "o": ["Akbar", "Kamran", "Jahangir", "Humayun"], "a": 3, "d": 1, "topic": "Mughals"}
+{"cat": "india", "q": "Which Mughal emperor lost his throne and won it back?", "o": ["Babur", "Akbar", "Aurangzeb", "Humayun"], "a": 3, "d": 1, "topic": "Mughals"}
+{"cat": "india", "q": "Sher Shah defeated Humayun at Chausa in which year?", "o": ["1529", "1555", "1545", "1539"], "a": 3, "d": 2, "topic": "Mughals"}
+{"cat": "india", "q": "In which year did Sher Shah defeat Humayun at Kannauj?", "o": ["1540", "1527", "1556", "1539"], "a": 0, "d": 2, "topic": "Mughals"}
+{"cat": "india", "q": "In which year did Humayun regain Delhi?", "o": ["1545", "1540", "1555", "1565"], "a": 2, "d": 2, "topic": "Mughals"}
+{"cat": "india", "q": "Which Persian Shah helped Humayun in exile?", "o": ["Shah Abbas", "Shah Ismail", "Shah Tahmasp", "Nadir Shah"], "a": 2, "d": 2, "topic": "Mughals"}
+{"cat": "india", "q": "Humayun's brother who held Kabul was?", "o": ["Kamran", "Hindal", "Askari", "Murad"], "a": 0, "d": 2, "topic": "Mughals"}
+{"cat": "india", "q": "Who wrote the Humayun-nama?", "o": ["Gulbadan Begum", "Abul Fazl", "Nur Jahan", "Jahanara"], "a": 0, "d": 1, "topic": "Mughals"}
+{"cat": "india", "q": "Gulbadan Begum was the daughter of?", "o": ["Humayun", "Babur", "Akbar", "Jahangir"], "a": 1, "d": 2, "topic": "Mughals"}
+{"cat": "india", "q": "Humayun died after a fall from the stairs of his?", "o": ["Palace roof", "Horse", "Boat", "Library"], "a": 3, "d": 1, "topic": "Mughals"}
+{"cat": "india", "q": "Humayun's library, the Sher Mandal, is in?", "o": ["Red Fort", "Agra Fort", "Fatehpur Sikri", "Purana Qila"], "a": 3, "d": 2, "topic": "Mughals"}
+{"cat": "india", "q": "Which walled city did Humayun found in Delhi?", "o": ["Dinpanah", "Siri", "Firozabad", "Shahjahanabad"], "a": 0, "d": 2, "topic": "Mughals"}
+{"cat": "india", "q": "Akbar was born in 1542 at?", "o": ["Agra", "Amarkot", "Kabul", "Lahore"], "a": 1, "d": 2, "topic": "Mughals"}
+{"cat": "india", "q": "Who was the architect of Humayun's Tomb?", "o": ["Ustad Ahmad Lahori", "Ustad Isa", "Bahauddin", "Mirak Mirza Ghiyas"], "a": 3, "d": 2, "topic": "Mughals"}
+{"cat": "india", "q": "Humayun's Tomb is seen as a forerunner of the?", "o": ["Qutub Minar", "Red Fort", "Taj Mahal", "Charminar"], "a": 2, "d": 1, "topic": "Mughals"}
+{"cat": "india", "q": "Humayun's Tomb is set in which style of garden?", "o": ["Charbagh", "Rock garden", "Zen garden", "Terrace garden"], "a": 0, "d": 2, "topic": "Mughals"}
+{"cat": "india", "q": "Humayun's Tomb became a World Heritage Site in?", "o": ["1983", "1993", "2004", "1986"], "a": 1, "d": 3, "topic": "Mughals"}
+{"cat": "india", "q": "Who founded the Sur dynasty?", "o": ["Islam Shah", "Hemu", "Adil Shah", "Sher Shah Suri"], "a": 3, "d": 1, "topic": "Sur"}
+{"cat": "india", "q": "What was Sher Shah Suri's original name?", "o": ["Hasan Khan", "Jalal Khan", "Farid Khan", "Daulat Khan"], "a": 2, "d": 2, "topic": "Sur"}
+{"cat": "india", "q": "Sher Shah got the name 'Sher Khan' for killing a?", "o": ["Lion", "Bear", "Tiger", "Wolf"], "a": 2, "d": 1, "topic": "Sur"}
+{"cat": "india", "q": "Sher Shah Suri was of which origin?", "o": ["Afghan", "Turkish", "Mongol", "Persian"], "a": 0, "d": 1, "topic": "Sur"}
+{"cat": "india", "q": "Which silver coin did Sher Shah Suri introduce?", "o": ["Tanka", "Dinara", "Rupiya", "Varaha"], "a": 2, "d": 1, "topic": "Sur"}
+{"cat": "india", "q": "What was Sher Shah Suri's copper coin called?", "o": ["Dam", "Jital", "Paisa", "Cowrie"], "a": 0, "d": 2, "topic": "Sur"}
+{"cat": "india", "q": "Which great road did Sher Shah Suri rebuild?", "o": ["Silk Road", "Uttarapatha", "Grand Trunk Road", "Royal Road"], "a": 2, "d": 1, "topic": "Sur"}
+{"cat": "india", "q": "Sher Shah built roadside rest houses called?", "o": ["Dharamshalas", "Chowkis", "Thanas", "Sarais"], "a": 3, "d": 1, "topic": "Sur"}
+{"cat": "india", "q": "Where is Sher Shah Suri's tomb?", "o": ["Agra", "Sasaram", "Delhi", "Lahore"], "a": 1, "d": 2, "topic": "Sur"}
+{"cat": "india", "q": "Sher Shah Suri's tomb stands in the middle of a?", "o": ["Garden", "Fort", "Lake", "Desert"], "a": 2, "d": 2, "topic": "Sur"}
+{"cat": "india", "q": "Sher Shah died in 1545 during the siege of?", "o": ["Chittor", "Kalinjar", "Ranthambore", "Gwalior"], "a": 1, "d": 2, "topic": "Sur"}
+{"cat": "india", "q": "Which fort did Sher Shah build in present-day Pakistan?", "o": ["Rohtas Fort", "Lahore Fort", "Attock Fort", "Derawar Fort"], "a": 0, "d": 2, "topic": "Sur"}
+{"cat": "india", "q": "Sher Shah Suri ruled for about how many years?", "o": ["15", "5", "25", "35"], "a": 1, "d": 2, "topic": "Sur"}
+{"cat": "india", "q": "Sher Shah's sarkars were divided into?", "o": ["Subahs", "Mandalams", "Parganas", "Bhuktis"], "a": 2, "d": 2, "topic": "Sur"}
+{"cat": "india", "q": "Sher Shah fixed land revenue at what share of produce?", "o": ["Half", "One-third", "One-tenth", "One-sixth"], "a": 1, "d": 2, "topic": "Sur"}
+{"cat": "india", "q": "Sher Shah gave peasants patta and in return took?", "o": ["Jizya", "Zakat", "Qabuliyat", "Nazrana"], "a": 2, "d": 2, "topic": "Sur"}
+{"cat": "india", "q": "Who succeeded Sher Shah Suri?", "o": ["Adil Shah", "Sikandar Shah", "Islam Shah", "Hemu"], "a": 2, "d": 2, "topic": "Sur"}
+{"cat": "india", "q": "Raja Todar Mal first served under which ruler?", "o": ["Babur", "Ibrahim Lodi", "Sher Shah Suri", "Rana Sanga"], "a": 2, "d": 2, "topic": "Sur"}
+{"cat": "india", "q": "Humayun beat which Sur ruler to retake Delhi in 1555?", "o": ["Sher Shah Suri", "Sikandar Shah Suri", "Islam Shah", "Ibrahim Lodi"], "a": 1, "d": 3, "topic": "Sur"}
+{"cat": "india", "q": "Who succeeded Humayun?", "o": ["Jahangir", "Akbar", "Kamran", "Bairam Khan"], "a": 1, "d": 1, "topic": "Akbar"}
+{"cat": "india", "q": "At what age did Akbar become emperor?", "o": ["13", "18", "21", "9"], "a": 0, "d": 2, "topic": "Akbar"}
+{"cat": "india", "q": "Akbar was crowned in 1556 at?", "o": ["Agra", "Delhi", "Lahore", "Kalanaur"], "a": 3, "d": 2, "topic": "Akbar"}
+{"cat": "india", "q": "Who was Akbar's regent in his early years?", "o": ["Bairam Khan", "Todar Mal", "Man Singh", "Abul Fazl"], "a": 0, "d": 1, "topic": "Akbar"}
+{"cat": "india", "q": "Who was defeated at the Second Battle of Panipat?", "o": ["Ibrahim Lodi", "Hemu", "Sher Shah", "Rana Pratap"], "a": 1, "d": 1, "topic": "Akbar"}
+{"cat": "india", "q": "In which year was the Second Battle of Panipat fought?", "o": ["1556", "1526", "1761", "1576"], "a": 0, "d": 1, "topic": "Akbar"}
+{"cat": "india", "q": "In which year did Akbar dismiss Bairam Khan?", "o": ["1556", "1560", "1576", "1605"], "a": 1, "d": 3, "topic": "Akbar"}
+{"cat": "india", "q": "Akbar's foster mother, powerful in his early court, was?", "o": ["Hamida Banu", "Jodha Bai", "Maham Anaga", "Salima Begum"], "a": 2, "d": 2, "topic": "Akbar"}
+{"cat": "india", "q": "From whom did the Portuguese capture Goa in 1510?", "o": ["Vijayanagara", "Mughals", "Marathas", "Bijapur Sultanate"], "a": 3, "d": 2, "topic": "Europeans"}
+{"cat": "india", "q": "Which son of Bairam Khan became a noted poet and general?", "o": ["Todar Mal", "Abul Fazl", "Faizi", "Abdul Rahim"], "a": 3, "d": 2, "topic": "Akbar"}
+{"cat": "india", "q": "Who was Humayun's wife and Akbar's mother?", "o": ["Hamida Banu Begum", "Gulbadan Begum", "Maham Anaga", "Nur Jahan"], "a": 0, "d": 2, "topic": "Mughals"}
+{"cat": "india", "q": "Rana Sanga belonged to which Rajput clan?", "o": ["Rathore", "Sisodia", "Kachhwaha", "Chauhan"], "a": 1, "d": 2, "topic": "Mughals"}
+{"cat": "india", "q": "Sher Shah defeated Maldeo of Marwar in 1544 at?", "o": ["Chausa", "Khanwa", "Sammel", "Kalinjar"], "a": 2, "d": 3, "topic": "Sur"}
+{"cat": "india", "q": "The Battle of Khanwa was fought near?", "o": ["Panipat", "Gwalior", "Lahore", "Fatehpur Sikri"], "a": 3, "d": 2, "topic": "Mughals"}

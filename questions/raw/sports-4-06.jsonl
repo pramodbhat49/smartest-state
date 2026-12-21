@@ -1,0 +1,100 @@
+{"cat": "sports", "q": "In which year was the first Formula 1 World Championship held?", "o": ["1946", "1955", "1950", "1960"], "a": 2, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "At which circuit was the first F1 championship race held in 1950?", "o": ["Monza", "Silverstone", "Monaco", "Spa-Francorchamps"], "a": 1, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "Who was the first Formula 1 world champion?", "o": ["Giuseppe Farina", "Juan Manuel Fangio", "Alberto Ascari", "Stirling Moss"], "a": 0, "d": 3, "topic": "formula 1"}
+{"cat": "sports", "q": "Juan Manuel Fangio came from which country?", "o": ["Brazil", "Italy", "Spain", "Argentina"], "a": 3, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "How many F1 world titles did Juan Manuel Fangio win?", "o": ["3", "4", "5", "7"], "a": 2, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "Which Italian won F1 world titles in 1952 and 1953?", "o": ["Giuseppe Farina", "Alberto Ascari", "Lorenzo Bandini", "Luigi Musso"], "a": 1, "d": 3, "topic": "formula 1"}
+{"cat": "sports", "q": "How many F1 world titles did Michael Schumacher win?", "o": ["7", "5", "6", "8"], "a": 0, "d": 1, "topic": "formula 1"}
+{"cat": "sports", "q": "Michael Schumacher won his first F1 title in 1994 with which team?", "o": ["Ferrari", "Williams", "Jordan", "Benetton"], "a": 3, "d": 3, "topic": "formula 1"}
+{"cat": "sports", "q": "Schumacher won five straight titles from 2000 with which team?", "o": ["Benetton", "McLaren", "Ferrari", "Williams"], "a": 2, "d": 1, "topic": "formula 1"}
+{"cat": "sports", "q": "Which F1 race winner was Michael Schumacher's brother?", "o": ["Mick Schumacher", "Ralf Schumacher", "Nico Rosberg", "Nick Heidfeld"], "a": 1, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "Ayrton Senna came from which country?", "o": ["Brazil", "Argentina", "Portugal", "Spain"], "a": 0, "d": 1, "topic": "formula 1"}
+{"cat": "sports", "q": "How many F1 world titles did Ayrton Senna win?", "o": ["2", "4", "5", "3"], "a": 3, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "At which circuit was Ayrton Senna killed in 1994?", "o": ["Monza", "Monaco", "Imola", "Interlagos"], "a": 2, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "Ayrton Senna and Alain Prost were team-mates at which team?", "o": ["Ferrari", "McLaren", "Williams", "Lotus"], "a": 1, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "How many F1 world titles did Alain Prost win?", "o": ["4", "3", "5", "2"], "a": 0, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "Which F1 champion was nicknamed \"The Professor\"?", "o": ["Niki Lauda", "Jackie Stewart", "Nelson Piquet", "Alain Prost"], "a": 3, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "Niki Lauda came from which country?", "o": ["Germany", "Switzerland", "Austria", "Italy"], "a": 2, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "At which circuit did Niki Lauda have his fiery 1976 crash?", "o": ["Hockenheim", "Nurburgring", "Monza", "Brands Hatch"], "a": 1, "d": 3, "topic": "formula 1"}
+{"cat": "sports", "q": "Who won the 1976 F1 title by one point from Niki Lauda?", "o": ["James Hunt", "Jody Scheckter", "Mario Andretti", "Emerson Fittipaldi"], "a": 0, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "Which Scottish F1 champion was nicknamed \"The Flying Scot\"?", "o": ["Jim Clark", "David Coulthard", "Innes Ireland", "Jackie Stewart"], "a": 3, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "Which Scot won the F1 world titles of 1963 and 1965?", "o": ["Jackie Stewart", "David Coulthard", "Jim Clark", "Innes Ireland"], "a": 2, "d": 3, "topic": "formula 1"}
+{"cat": "sports", "q": "Who won the 1966 F1 title driving a car bearing his own name?", "o": ["Bruce McLaren", "Jack Brabham", "Dan Gurney", "John Surtees"], "a": 1, "d": 3, "topic": "formula 1"}
+{"cat": "sports", "q": "Who is the only driver to win the F1 title after his death, in 1970?", "o": ["Jochen Rindt", "Jim Clark", "Gilles Villeneuve", "Ronnie Peterson"], "a": 0, "d": 3, "topic": "formula 1"}
+{"cat": "sports", "q": "Who became the first British F1 world champion in 1958?", "o": ["Stirling Moss", "Graham Hill", "Jim Clark", "Mike Hawthorn"], "a": 3, "d": 3, "topic": "formula 1"}
+{"cat": "sports", "q": "Who is the only driver to win motorsport's Triple Crown?", "o": ["Jim Clark", "Mario Andretti", "Graham Hill", "Fernando Alonso"], "a": 2, "d": 3, "topic": "formula 1"}
+{"cat": "sports", "q": "Who is the only world champion on both motorbikes and in F1?", "o": ["Mike Hailwood", "John Surtees", "Valentino Rossi", "Damon Hill"], "a": 1, "d": 3, "topic": "formula 1"}
+{"cat": "sports", "q": "Who became Brazil's first F1 world champion in 1972?", "o": ["Emerson Fittipaldi", "Nelson Piquet", "Ayrton Senna", "Carlos Pace"], "a": 0, "d": 3, "topic": "formula 1"}
+{"cat": "sports", "q": "Which Brazilian won F1 titles in 1981, 1983 and 1987?", "o": ["Ayrton Senna", "Emerson Fittipaldi", "Rubens Barrichello", "Nelson Piquet"], "a": 3, "d": 3, "topic": "formula 1"}
+{"cat": "sports", "q": "Which American won the 1978 F1 world title?", "o": ["Phil Hill", "Dan Gurney", "Mario Andretti", "Eddie Cheever"], "a": 2, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "Which South African won the 1979 F1 world title?", "o": ["Tony Kirkwood", "Jody Scheckter", "Ian Scheckter", "Desire Wilson"], "a": 1, "d": 3, "topic": "formula 1"}
+{"cat": "sports", "q": "Which Australian won the 1980 F1 world title?", "o": ["Alan Jones", "Jack Brabham", "Mark Webber", "Tim Schenken"], "a": 0, "d": 3, "topic": "formula 1"}
+{"cat": "sports", "q": "Nico Rosberg's father Keke won the F1 title in which year?", "o": ["1978", "1986", "1990", "1982"], "a": 3, "d": 3, "topic": "formula 1"}
+{"cat": "sports", "q": "Which Briton won the 1992 F1 title with Williams?", "o": ["Damon Hill", "Johnny Herbert", "Nigel Mansell", "Martin Brundle"], "a": 2, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "Which 1996 F1 champion was the son of a former champion?", "o": ["Jacques Villeneuve", "Damon Hill", "Nico Rosberg", "Nelson Piquet Jr"], "a": 1, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "Which Canadian won the 1997 F1 world title?", "o": ["Jacques Villeneuve", "Gilles Villeneuve", "Lance Stroll", "Paul Tracy"], "a": 0, "d": 3, "topic": "formula 1"}
+{"cat": "sports", "q": "Which Finn won the F1 world titles of 1998 and 1999?", "o": ["Kimi Raikkonen", "Valtteri Bottas", "Mika Salo", "Mika Hakkinen"], "a": 3, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "Fernando Alonso won his two F1 titles with which team?", "o": ["Ferrari", "McLaren", "Renault", "Alpine"], "a": 2, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "Who won the 2007 F1 title by one point in his first Ferrari season?", "o": ["Felipe Massa", "Kimi Raikkonen", "Lewis Hamilton", "Fernando Alonso"], "a": 1, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "Lewis Hamilton won his first F1 title in 2008 with which team?", "o": ["McLaren", "Mercedes", "Ferrari", "Williams"], "a": 0, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "Lewis Hamilton won six of his F1 titles with which team?", "o": ["McLaren", "Ferrari", "Red Bull", "Mercedes"], "a": 3, "d": 1, "topic": "formula 1"}
+{"cat": "sports", "q": "Jenson Button won the 2009 F1 title with which team?", "o": ["McLaren", "Honda", "Brawn GP", "Williams"], "a": 2, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "Which team won both F1 titles in its only season, 2009?", "o": ["Toyota", "Brawn GP", "Super Aguri", "Jaguar"], "a": 1, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "Sebastian Vettel won four straight F1 titles with which team?", "o": ["Red Bull", "Ferrari", "Toro Rosso", "Mercedes"], "a": 0, "d": 1, "topic": "formula 1"}
+{"cat": "sports", "q": "Which German won the 2016 F1 title and then retired at once?", "o": ["Sebastian Vettel", "Nico Hulkenberg", "Ralf Schumacher", "Nico Rosberg"], "a": 3, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "In which year did Max Verstappen win his first F1 title?", "o": ["2019", "2020", "2021", "2022"], "a": 2, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "Max Verstappen races for which country?", "o": ["Belgium", "Netherlands", "Germany", "Denmark"], "a": 1, "d": 1, "topic": "formula 1"}
+{"cat": "sports", "q": "Mercedes won eight straight constructors' titles starting in which year?", "o": ["2014", "2010", "2012", "2016"], "a": 0, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "F1 team founder Bruce McLaren came from which country?", "o": ["Australia", "England", "South Africa", "New Zealand"], "a": 3, "d": 3, "topic": "formula 1"}
+{"cat": "sports", "q": "Which F1 team's badge features a prancing horse?", "o": ["McLaren", "Williams", "Ferrari", "Red Bull"], "a": 2, "d": 1, "topic": "formula 1"}
+{"cat": "sports", "q": "Which body governs Formula 1 racing?", "o": ["FIFA", "FIA", "IOC", "FIM"], "a": 1, "d": 1, "topic": "formula 1"}
+{"cat": "sports", "q": "In which year was the F1 constructors' championship first awarded?", "o": ["1958", "1950", "1965", "1970"], "a": 0, "d": 3, "topic": "formula 1"}
+{"cat": "sports", "q": "Who became India's first Formula 1 driver in 2005?", "o": ["Karun Chandhok", "Jehan Daruvala", "Kush Maini", "Narain Karthikeyan"], "a": 3, "d": 1, "topic": "formula 1"}
+{"cat": "sports", "q": "Narain Karthikeyan made his F1 debut with which team?", "o": ["Force India", "HRT", "Jordan", "Minardi"], "a": 2, "d": 3, "topic": "formula 1"}
+{"cat": "sports", "q": "Who became India's second Formula 1 driver?", "o": ["Narain Karthikeyan", "Karun Chandhok", "Jehan Daruvala", "Arjun Maini"], "a": 1, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "At which circuit was the Indian Grand Prix held?", "o": ["Buddh Circuit", "Madras Circuit", "Kari Speedway", "Irungattukottai"], "a": 0, "d": 1, "topic": "formula 1"}
+{"cat": "sports", "q": "In which year was the first Indian Grand Prix held?", "o": ["2009", "2010", "2013", "2011"], "a": 3, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "How many Indian Grands Prix were held in F1?", "o": ["1", "2", "3", "5"], "a": 2, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "Which driver won every edition of the Indian Grand Prix?", "o": ["Lewis Hamilton", "Sebastian Vettel", "Fernando Alonso", "Mark Webber"], "a": 1, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "Which F1 team, entering in 2008, carried India's name?", "o": ["Force India", "India Racing", "Team Bharat", "Tata Motorsport"], "a": 0, "d": 1, "topic": "formula 1"}
+{"cat": "sports", "q": "Which flag signals the end of a motor race?", "o": ["Red flag", "Green flag", "Blue flag", "Chequered flag"], "a": 3, "d": 1, "topic": "formula 1"}
+{"cat": "sports", "q": "Which flag stops an F1 session completely?", "o": ["Yellow flag", "Black flag", "Red flag", "White flag"], "a": 2, "d": 1, "topic": "formula 1"}
+{"cat": "sports", "q": "Which flag warns of danger and bans overtaking in that zone?", "o": ["Green flag", "Yellow flag", "Blue flag", "White flag"], "a": 1, "d": 1, "topic": "formula 1"}
+{"cat": "sports", "q": "Which flag tells a driver to let a faster car lapping them pass?", "o": ["Blue flag", "Yellow flag", "White flag", "Green flag"], "a": 0, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "Which flag shown with a number disqualifies that driver?", "o": ["Red flag", "Blue flag", "Yellow flag", "Black flag"], "a": 3, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "Which flag shows the track is clear after a hazard?", "o": ["White flag", "Blue flag", "Green flag", "Black flag"], "a": 2, "d": 1, "topic": "formula 1"}
+{"cat": "sports", "q": "In F1, which flag warns of a slow vehicle on the track?", "o": ["Blue flag", "White flag", "Green flag", "Red flag"], "a": 1, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "A black flag with an orange disc warns a driver of what?", "o": ["Mechanical problem", "Bad behaviour", "Rain ahead", "Last lap"], "a": 0, "d": 3, "topic": "formula 1"}
+{"cat": "sports", "q": "A half-black, half-white flag warns a driver about what?", "o": ["Mechanical damage", "Oil on track", "Final lap", "Unsporting conduct"], "a": 3, "d": 3, "topic": "formula 1"}
+{"cat": "sports", "q": "In 2010, F1 raised the points for a race win to what?", "o": ["10", "20", "25", "15"], "a": 2, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "What is starting first on the F1 grid called?", "o": ["Front row", "Pole position", "Grid lead", "Head start"], "a": 1, "d": 1, "topic": "formula 1"}
+{"cat": "sports", "q": "In F1, what does DRS stand for?", "o": ["Drag Reduction System", "Direct Racing Speed", "Dynamic Rear Spoiler", "Drive Ratio Switch"], "a": 0, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "In which year did the \"Halo\" become mandatory on F1 cars?", "o": ["2014", "2016", "2020", "2018"], "a": 3, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "From which season did F1 ban refuelling during races?", "o": ["2005", "2000", "2010", "2014"], "a": 2, "d": 3, "topic": "formula 1"}
+{"cat": "sports", "q": "Which car leads the field slowly after a serious crash?", "o": ["Pace setter", "Safety car", "Medical car", "Course car"], "a": 1, "d": 1, "topic": "formula 1"}
+{"cat": "sports", "q": "Which F1 rule bans most car changes after qualifying?", "o": ["Parc ferme", "Pit freeze", "Curfew", "Grid lock"], "a": 0, "d": 3, "topic": "formula 1"}
+{"cat": "sports", "q": "On F1 team radio, what does \"box, box\" tell a driver?", "o": ["Push harder", "Save fuel", "Retire the car", "Pit this lap"], "a": 3, "d": 1, "topic": "formula 1"}
+{"cat": "sports", "q": "Pole, win, fastest lap and leading every lap is called a what?", "o": ["Hat-trick", "Triple Crown", "Grand Chelem", "Clean Sweep"], "a": 2, "d": 3, "topic": "formula 1"}
+{"cat": "sports", "q": "Which Grand Prix is raced through the streets of Monte Carlo?", "o": ["French", "Monaco", "Italian", "Spanish"], "a": 1, "d": 1, "topic": "formula 1"}
+{"cat": "sports", "q": "Which F1 circuit is nicknamed the \"Temple of Speed\"?", "o": ["Monza", "Silverstone", "Spa-Francorchamps", "Suzuka"], "a": 0, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "The famous Eau Rouge corner is at which F1 circuit?", "o": ["Monza", "Silverstone", "Suzuka", "Spa-Francorchamps"], "a": 3, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "Which F1 circuit has a figure-of-eight layout?", "o": ["Monza", "Sepang", "Suzuka", "Shanghai"], "a": 2, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "Silverstone hosts which Grand Prix?", "o": ["Italian", "British", "Belgian", "German"], "a": 1, "d": 1, "topic": "formula 1"}
+{"cat": "sports", "q": "The Interlagos circuit is in which city?", "o": ["Sao Paulo", "Rio de Janeiro", "Buenos Aires", "Mexico City"], "a": 0, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "Which city hosted F1's first night race in 2008?", "o": ["Abu Dhabi", "Bahrain", "Kuala Lumpur", "Singapore"], "a": 3, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "The Circuit Gilles Villeneuve is in which city?", "o": ["Toronto", "Quebec City", "Montreal", "Vancouver"], "a": 2, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "Most F1 races must cover at least how many kilometres?", "o": ["250 km", "305 km", "350 km", "400 km"], "a": 1, "d": 3, "topic": "formula 1"}
+{"cat": "sports", "q": "At most how long may an F1 race run, without stoppages?", "o": ["2 hours", "1.5 hours", "3 hours", "4 hours"], "a": 0, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "In which year did F1 introduce sprint races?", "o": ["2017", "2019", "2023", "2021"], "a": 3, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "Which team introduced the carbon-fibre F1 chassis in 1981?", "o": ["Ferrari", "Lotus", "McLaren", "Brabham"], "a": 2, "d": 3, "topic": "formula 1"}
+{"cat": "sports", "q": "The lap before the start to warm tyres is called the what?", "o": ["Cool-down lap", "Formation lap", "Out lap", "Grid lap"], "a": 1, "d": 1, "topic": "formula 1"}
+{"cat": "sports", "q": "An F1 race starts when how many red lights go out?", "o": ["5", "3", "4", "6"], "a": 0, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "Smooth treadless racing tyres for dry tracks are called what?", "o": ["Wets", "Inters", "Radials", "Slicks"], "a": 3, "d": 1, "topic": "formula 1"}
+{"cat": "sports", "q": "Pitting earlier than a rival to gain time on new tyres is a what?", "o": ["Overcut", "Slipstream", "Undercut", "Dive-bomb"], "a": 2, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "Following closely in another car's wake to gain speed is called?", "o": ["Undercutting", "Slipstreaming", "Understeer", "Lift and coast"], "a": 1, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "When a car's front tyres lose grip and it runs wide, it is called?", "o": ["Understeer", "Oversteer", "Wheelspin", "Lock-up"], "a": 0, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "A tight sequence of corners built to slow cars is called a what?", "o": ["Hairpin", "Kink", "Apex", "Chicane"], "a": 3, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "F1's KERS, introduced in 2009, recovered energy from what?", "o": ["Exhaust heat", "Fuel vapour", "Braking", "Tyre wear"], "a": 2, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "F1's 1.6-litre turbo-hybrid V6 era began in which year?", "o": ["2010", "2014", "2012", "2017"], "a": 1, "d": 2, "topic": "formula 1"}
+{"cat": "sports", "q": "Who became the first Black driver to race in Formula 1?", "o": ["George Russell", "Lewis Hamilton", "Lance Stroll", "Alex Albon"], "a": 1, "d": 1, "topic": "formula 1"}
+{"cat": "sports", "q": "The Abu Dhabi Grand Prix is held at which circuit?", "o": ["Sakhir", "Losail", "Yas Marina", "Jeddah Corniche"], "a": 2, "d": 2, "topic": "formula 1"}

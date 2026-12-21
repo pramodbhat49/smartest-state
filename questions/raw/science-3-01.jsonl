@@ -1,0 +1,100 @@
+{"cat": "science", "q": "Which organelle is called the powerhouse of the cell?", "o": ["Ribosome", "Nucleus", "Mitochondria", "Golgi body"], "a": 2, "d": 1, "topic": "cells"}
+{"cat": "science", "q": "Who first observed and named cells, in cork, in 1665?", "o": ["Robert Brown", "Robert Hooke", "Rudolf Virchow", "Theodor Schwann"], "a": 1, "d": 1, "topic": "cells"}
+{"cat": "science", "q": "Who discovered the cell nucleus in 1831?", "o": ["Robert Brown", "Robert Hooke", "Rudolf Virchow", "Theodor Schwann"], "a": 0, "d": 2, "topic": "cells"}
+{"cat": "science", "q": "Which part of the cell controls all its activities?", "o": ["Cell wall", "Vacuole", "Cytoplasm", "Nucleus"], "a": 3, "d": 1, "topic": "cells"}
+{"cat": "science", "q": "Which structure is found in plant cells but not in animal cells?", "o": ["Cell membrane", "Mitochondria", "Cell wall", "Ribosome"], "a": 2, "d": 1, "topic": "cells"}
+{"cat": "science", "q": "Which organelle carries out photosynthesis?", "o": ["Chloroplast", "Mitochondria", "Lysosome", "Centriole"], "a": 0, "d": 1, "topic": "cells"}
+{"cat": "science", "q": "Which organelle is known as the suicide bag of the cell?", "o": ["Ribosome", "Lysosome", "Vacuole", "Peroxisome"], "a": 1, "d": 2, "topic": "cells"}
+{"cat": "science", "q": "Where in the cell are proteins made?", "o": ["Lysosomes", "Centrioles", "Vacuoles", "Ribosomes"], "a": 3, "d": 2, "topic": "cells"}
+{"cat": "science", "q": "Plant cell walls are mainly made of which substance?", "o": ["Chitin", "Starch", "Keratin", "Cellulose"], "a": 3, "d": 1, "topic": "cells"}
+{"cat": "science", "q": "Which organelle modifies and packages proteins for export?", "o": ["Lysosome", "Nucleolus", "Golgi apparatus", "Centriole"], "a": 2, "d": 2, "topic": "cells"}
+{"cat": "science", "q": "Which scientists proposed the cell theory in 1838-39?", "o": ["Watson and Crick", "Schleiden and Schwann", "Hooke and Brown", "Darwin and Wallace"], "a": 1, "d": 2, "topic": "cells"}
+{"cat": "science", "q": "Who said that all cells arise from pre-existing cells?", "o": ["Rudolf Virchow", "Robert Brown", "Matthias Schleiden", "Louis Pasteur"], "a": 0, "d": 3, "topic": "cells"}
+{"cat": "science", "q": "Which is the longest cell in the human body?", "o": ["Muscle cell", "Bone cell", "Skin cell", "Nerve cell"], "a": 3, "d": 2, "topic": "cells"}
+{"cat": "science", "q": "Which mature human cells have no nucleus?", "o": ["Red blood cells", "White blood cells", "Nerve cells", "Liver cells"], "a": 0, "d": 2, "topic": "cells"}
+{"cat": "science", "q": "Which organelle stores water and sap in a plant cell?", "o": ["Ribosome", "Nucleolus", "Vacuole", "Centrosome"], "a": 2, "d": 1, "topic": "cells"}
+{"cat": "science", "q": "Apart from the nucleus, which organelle has its own DNA?", "o": ["Ribosome", "Mitochondria", "Lysosome", "Golgi body"], "a": 1, "d": 2, "topic": "cells"}
+{"cat": "science", "q": "Ribosomes are made of protein and which molecule?", "o": ["DNA", "Lipid", "RNA", "Starch"], "a": 2, "d": 3, "topic": "cells"}
+{"cat": "science", "q": "Which structure organises spindle fibres in animal cells?", "o": ["Centriole", "Vacuole", "Plastid", "Nucleolus"], "a": 0, "d": 3, "topic": "cells"}
+{"cat": "science", "q": "Which type of cell division produces gametes?", "o": ["Mitosis", "Meiosis", "Binary fission", "Budding"], "a": 1, "d": 2, "topic": "cells"}
+{"cat": "science", "q": "Which cell division gives two identical daughter cells?", "o": ["Meiosis", "Conjugation", "Fragmentation", "Mitosis"], "a": 3, "d": 2, "topic": "cells"}
+{"cat": "science", "q": "In which phase of mitosis do chromosomes line up at the centre?", "o": ["Prophase", "Metaphase", "Anaphase", "Telophase"], "a": 1, "d": 2, "topic": "cells"}
+{"cat": "science", "q": "In which phase of mitosis do chromatids move to opposite poles?", "o": ["Anaphase", "Metaphase", "Prophase", "Interphase"], "a": 0, "d": 2, "topic": "cells"}
+{"cat": "science", "q": "Crossing over of chromosomes happens during which process?", "o": ["Mitosis", "Binary fission", "Budding", "Meiosis"], "a": 3, "d": 2, "topic": "cells"}
+{"cat": "science", "q": "Cells without a true nucleus are called?", "o": ["Eukaryotic", "Somatic", "Prokaryotic", "Diploid"], "a": 2, "d": 2, "topic": "cells"}
+{"cat": "science", "q": "Which type of organism has prokaryotic cells?", "o": ["Amoeba", "Bacteria", "Yeast", "Mushroom"], "a": 1, "d": 1, "topic": "cells"}
+{"cat": "science", "q": "What is the outer boundary of an animal cell?", "o": ["Cell membrane", "Cell wall", "Nuclear membrane", "Tonoplast"], "a": 0, "d": 2, "topic": "cells"}
+{"cat": "science", "q": "The membrane around a plant cell's vacuole is called the?", "o": ["Plasmalemma", "Cristae", "Thylakoid", "Tonoplast"], "a": 3, "d": 3, "topic": "cells"}
+{"cat": "science", "q": "The inner folds of a mitochondrion are called?", "o": ["Thylakoids", "Grana", "Cristae", "Cisternae"], "a": 2, "d": 3, "topic": "cells"}
+{"cat": "science", "q": "Stacks of thylakoids inside a chloroplast are called?", "o": ["Cristae", "Stroma", "Cisternae", "Grana"], "a": 3, "d": 3, "topic": "cells"}
+{"cat": "science", "q": "Which molecule is called the energy currency of the cell?", "o": ["DNA", "ATP", "RNA", "Glucose"], "a": 1, "d": 2, "topic": "cells"}
+{"cat": "science", "q": "Which organelle detoxifies drugs and poisons in liver cells?", "o": ["Smooth ER", "Rough ER", "Nucleolus", "Centriole"], "a": 0, "d": 3, "topic": "cells"}
+{"cat": "science", "q": "Rough endoplasmic reticulum looks rough because of?", "o": ["Lysosomes", "Mitochondria", "Ribosomes", "Centrioles"], "a": 2, "d": 2, "topic": "cells"}
+{"cat": "science", "q": "Which part of the nucleus makes ribosomal RNA?", "o": ["Chromatin", "Nuclear pore", "Nucleolus", "Centromere"], "a": 2, "d": 3, "topic": "cells"}
+{"cat": "science", "q": "What is the basic structural and functional unit of life?", "o": ["Tissue", "Organ", "Atom", "Cell"], "a": 3, "d": 1, "topic": "cells"}
+{"cat": "science", "q": "A group of similar cells doing one job is called a?", "o": ["Tissue", "Organ", "Organ system", "Organelle"], "a": 0, "d": 1, "topic": "cells"}
+{"cat": "science", "q": "Movement of water across a semi-permeable membrane is?", "o": ["Diffusion", "Osmosis", "Transpiration", "Active transport"], "a": 1, "d": 2, "topic": "cells"}
+{"cat": "science", "q": "Movement of particles from high to low concentration is?", "o": ["Osmosis", "Active transport", "Diffusion", "Endocytosis"], "a": 2, "d": 2, "topic": "cells"}
+{"cat": "science", "q": "A cell engulfing solid particles is called?", "o": ["Phagocytosis", "Pinocytosis", "Exocytosis", "Osmosis"], "a": 0, "d": 3, "topic": "cells"}
+{"cat": "science", "q": "A cell taking in tiny droplets of fluid is called?", "o": ["Phagocytosis", "Pinocytosis", "Plasmolysis", "Diffusion"], "a": 1, "d": 3, "topic": "cells"}
+{"cat": "science", "q": "Shrinking of a plant cell's contents in salt water is called?", "o": ["Osmosis", "Imbibition", "Lysis", "Plasmolysis"], "a": 3, "d": 2, "topic": "cells"}
+{"cat": "science", "q": "Cell membranes are mainly a double layer of?", "o": ["Cellulose", "Glycogen", "Chitin", "Phospholipids"], "a": 3, "d": 3, "topic": "cells"}
+{"cat": "science", "q": "Who proposed the fluid mosaic model of the cell membrane?", "o": ["Watson and Crick", "Singer and Nicolson", "Hershey and Chase", "Hooke and Brown"], "a": 1, "d": 3, "topic": "cells"}
+{"cat": "science", "q": "The fluid inside a chloroplast is called the?", "o": ["Matrix", "Cytosol", "Stroma", "Lumen"], "a": 2, "d": 3, "topic": "cells"}
+{"cat": "science", "q": "The fluid inside a mitochondrion is called the?", "o": ["Matrix", "Stroma", "Plasma", "Sap"], "a": 0, "d": 3, "topic": "cells"}
+{"cat": "science", "q": "Animal cells store carbohydrate mainly as?", "o": ["Starch", "Glycogen", "Cellulose", "Sucrose"], "a": 1, "d": 2, "topic": "cells"}
+{"cat": "science", "q": "Chromosomes are made of DNA and which proteins?", "o": ["Keratins", "Albumins", "Histones", "Collagens"], "a": 2, "d": 3, "topic": "cells"}
+{"cat": "science", "q": "Colourless plastids that store food are called?", "o": ["Leucoplasts", "Chloroplasts", "Chromoplasts", "Proplastids"], "a": 0, "d": 3, "topic": "cells"}
+{"cat": "science", "q": "Plastids that give colour to flowers and fruits are?", "o": ["Leucoplasts", "Chloroplasts", "Amyloplasts", "Chromoplasts"], "a": 3, "d": 3, "topic": "cells"}
+{"cat": "science", "q": "A cell with two sets of chromosomes is called?", "o": ["Haploid", "Triploid", "Diploid", "Polyploid"], "a": 2, "d": 2, "topic": "cells"}
+{"cat": "science", "q": "Human sperm and egg cells are described as?", "o": ["Haploid", "Diploid", "Triploid", "Tetraploid"], "a": 0, "d": 2, "topic": "cells"}
+{"cat": "science", "q": "What is the stage between two cell divisions called?", "o": ["Prophase", "Interphase", "Metaphase", "Cytokinesis"], "a": 1, "d": 2, "topic": "cells"}
+{"cat": "science", "q": "Division of the cytoplasm after nuclear division is called?", "o": ["Karyokinesis", "Interphase", "Telophase", "Cytokinesis"], "a": 3, "d": 3, "topic": "cells"}
+{"cat": "science", "q": "Which part of a chromosome joins two sister chromatids?", "o": ["Centriole", "Telomere", "Nucleolus", "Centromere"], "a": 3, "d": 3, "topic": "cells"}
+{"cat": "science", "q": "The protective caps at the ends of chromosomes are called?", "o": ["Centromeres", "Telomeres", "Histones", "Introns"], "a": 1, "d": 3, "topic": "cells"}
+{"cat": "science", "q": "Uncontrolled division of cells causes which disease?", "o": ["Cancer", "Diabetes", "Anaemia", "Malaria"], "a": 0, "d": 1, "topic": "cells"}
+{"cat": "science", "q": "Which cells can develop into many other cell types?", "o": ["Red blood cells", "Nerve cells", "Stem cells", "Fat cells"], "a": 2, "d": 2, "topic": "cells"}
+{"cat": "science", "q": "Microtubules in a cell are made of which protein?", "o": ["Tubulin", "Actin", "Keratin", "Myosin"], "a": 0, "d": 3, "topic": "cells"}
+{"cat": "science", "q": "Who discovered lysosomes in 1955?", "o": ["George Palade", "Christian de Duve", "Camillo Golgi", "Robert Brown"], "a": 1, "d": 3, "topic": "cells"}
+{"cat": "science", "q": "Who discovered ribosomes with an electron microscope?", "o": ["Christian de Duve", "Robert Hooke", "Rudolf Virchow", "George Palade"], "a": 3, "d": 3, "topic": "cells"}
+{"cat": "science", "q": "In Indian textbooks, which organelle is the kitchen of the cell?", "o": ["Mitochondria", "Ribosome", "Chloroplast", "Vacuole"], "a": 2, "d": 2, "topic": "cells"}
+{"cat": "science", "q": "A cell membrane is best described as?", "o": ["Fully permeable", "Impermeable", "Rigid", "Selectively permeable"], "a": 3, "d": 2, "topic": "cells"}
+{"cat": "science", "q": "Which organelle breaks down hydrogen peroxide?", "o": ["Lysosome", "Ribosome", "Peroxisome", "Nucleolus"], "a": 2, "d": 3, "topic": "cells"}
+{"cat": "science", "q": "The pressure of water pushing on a plant cell wall is?", "o": ["Turgor pressure", "Root pressure", "Osmotic shock", "Blood pressure"], "a": 0, "d": 2, "topic": "cells"}
+{"cat": "science", "q": "A solution that makes a cell swell with water is called?", "o": ["Hypertonic", "Hypotonic", "Isotonic", "Saturated"], "a": 1, "d": 3, "topic": "cells"}
+{"cat": "science", "q": "Fungal cell walls are mainly made of?", "o": ["Cellulose", "Lignin", "Chitin", "Pectin"], "a": 2, "d": 2, "topic": "cells"}
+{"cat": "science", "q": "Bacterial cell walls are mainly made of?", "o": ["Cellulose", "Peptidoglycan", "Chitin", "Keratin"], "a": 1, "d": 3, "topic": "cells"}
+{"cat": "science", "q": "How many membranes surround the nucleus?", "o": ["2", "1", "3", "4"], "a": 0, "d": 3, "topic": "cells"}
+{"cat": "science", "q": "In which part of the cell does the Krebs cycle take place?", "o": ["Cytoplasm", "Nucleus", "Ribosome", "Mitochondria"], "a": 3, "d": 2, "topic": "cells"}
+{"cat": "science", "q": "In which part of the cell does glycolysis take place?", "o": ["Mitochondria", "Cytoplasm", "Nucleus", "Chloroplast"], "a": 1, "d": 2, "topic": "cells"}
+{"cat": "science", "q": "What is the net gain of ATP from glycolysis of 1 glucose?", "o": ["4", "8", "36", "2"], "a": 3, "d": 2, "topic": "cells"}
+{"cat": "science", "q": "Respiration without oxygen is called?", "o": ["Aerobic", "Photosynthesis", "Anaerobic", "Transpiration"], "a": 2, "d": 2, "topic": "cells"}
+{"cat": "science", "q": "Which acid builds up in muscles during hard exercise?", "o": ["Lactic acid", "Citric acid", "Acetic acid", "Uric acid"], "a": 0, "d": 2, "topic": "cells"}
+{"cat": "science", "q": "Which tissue covers body surfaces and lines organs?", "o": ["Muscle tissue", "Nervous tissue", "Connective tissue", "Epithelial tissue"], "a": 3, "d": 2, "topic": "cells"}
+{"cat": "science", "q": "Blood is which type of tissue?", "o": ["Epithelial tissue", "Muscle tissue", "Connective tissue", "Nervous tissue"], "a": 2, "d": 2, "topic": "cells"}
+{"cat": "science", "q": "Which cell organelle forms the base of cilia and flagella?", "o": ["Nucleolus", "Basal body", "Lysosome", "Vacuole"], "a": 1, "d": 3, "topic": "cells"}
+{"cat": "science", "q": "Which carbohydrate is the main fuel for cell respiration?", "o": ["Glucose", "Cellulose", "Chitin", "Lactose"], "a": 0, "d": 2, "topic": "cells"}
+{"cat": "science", "q": "What are viruses that infect bacteria called?", "o": ["Prions", "Viroids", "Bacteriophages", "Plasmids"], "a": 2, "d": 2, "topic": "microbes"}
+{"cat": "science", "q": "Which microbe is used to make curd from milk?", "o": ["Yeast", "Lactobacillus", "Penicillium", "Rhizobium"], "a": 1, "d": 1, "topic": "microbes"}
+{"cat": "science", "q": "Which fungus makes bread dough rise?", "o": ["Yeast", "Mushroom", "Mould", "Lichen"], "a": 0, "d": 1, "topic": "microbes"}
+{"cat": "science", "q": "Yeast ferments sugar into alcohol and which gas?", "o": ["Oxygen", "Nitrogen", "Methane", "Carbon dioxide"], "a": 3, "d": 2, "topic": "microbes"}
+{"cat": "science", "q": "Which bacterium fixes nitrogen in legume root nodules?", "o": ["Rhizobium", "Lactobacillus", "Streptococcus", "Salmonella"], "a": 0, "d": 2, "topic": "microbes"}
+{"cat": "science", "q": "Rod-shaped bacteria are called?", "o": ["Cocci", "Bacilli", "Spirilla", "Vibrios"], "a": 1, "d": 2, "topic": "microbes"}
+{"cat": "science", "q": "Spherical bacteria are called?", "o": ["Bacilli", "Spirilla", "Vibrios", "Cocci"], "a": 3, "d": 2, "topic": "microbes"}
+{"cat": "science", "q": "Comma-shaped bacteria such as the cholera germ are called?", "o": ["Cocci", "Bacilli", "Vibrios", "Spirilla"], "a": 2, "d": 3, "topic": "microbes"}
+{"cat": "science", "q": "Bacteria mainly reproduce by?", "o": ["Binary fission", "Meiosis", "Fertilisation", "Pollination"], "a": 0, "d": 2, "topic": "microbes"}
+{"cat": "science", "q": "Malaria is caused by which type of microbe?", "o": ["Virus", "Protozoan", "Bacterium", "Fungus"], "a": 1, "d": 1, "topic": "microbes"}
+{"cat": "science", "q": "Which mosquito spreads malaria?", "o": ["Male Anopheles", "Female Culex", "Female Anopheles", "Male Aedes"], "a": 2, "d": 2, "topic": "microbes"}
+{"cat": "science", "q": "Which mosquito spreads dengue?", "o": ["Anopheles", "Culex", "Mansonia", "Aedes"], "a": 3, "d": 2, "topic": "microbes"}
+{"cat": "science", "q": "What is the name of the parasite that causes malaria?", "o": ["Leishmania", "Trypanosoma", "Entamoeba", "Plasmodium"], "a": 3, "d": 2, "topic": "microbes"}
+{"cat": "science", "q": "Tuberculosis is caused by a?", "o": ["Virus", "Fungus", "Bacterium", "Protozoan"], "a": 2, "d": 1, "topic": "microbes"}
+{"cat": "science", "q": "Polio is caused by a?", "o": ["Virus", "Bacterium", "Fungus", "Protozoan"], "a": 0, "d": 1, "topic": "microbes"}
+{"cat": "science", "q": "Typhoid is caused by which bacterium?", "o": ["Vibrio", "Salmonella", "Rhizobium", "Lactobacillus"], "a": 1, "d": 2, "topic": "microbes"}
+{"cat": "science", "q": "Cholera is caused by which bacterium?", "o": ["Salmonella typhi", "Clostridium tetani", "Vibrio cholerae", "E. coli"], "a": 2, "d": 2, "topic": "microbes"}
+{"cat": "science", "q": "Ringworm is caused by a?", "o": ["Worm", "Virus", "Protozoan", "Fungus"], "a": 3, "d": 2, "topic": "microbes"}
+{"cat": "science", "q": "Which disease is caused by Clostridium tetani?", "o": ["Tetanus", "Typhoid", "Cholera", "Diphtheria"], "a": 0, "d": 2, "topic": "microbes"}
+{"cat": "science", "q": "Amoebic dysentery is caused by?", "o": ["Plasmodium", "Entamoeba", "Giardia", "Trypanosoma"], "a": 1, "d": 3, "topic": "microbes"}
+{"cat": "science", "q": "Which virus causes AIDS?", "o": ["HPV", "HIV", "HBV", "EBV"], "a": 1, "d": 1, "topic": "microbes"}
+{"cat": "science", "q": "Which disease was declared eradicated worldwide in 1980?", "o": ["Polio", "Measles", "Smallpox", "Tuberculosis"], "a": 2, "d": 2, "topic": "microbes"}
+{"cat": "science", "q": "Penicillin was first obtained from which fungus?", "o": ["Aspergillus", "Rhizopus", "Penicillium", "Yeast"], "a": 2, "d": 1, "topic": "microbes"}
+{"cat": "science", "q": "Which gas do methanogen bacteria produce?", "o": ["Ammonia", "Oxygen", "Chlorine", "Methane"], "a": 3, "d": 2, "topic": "microbes"}

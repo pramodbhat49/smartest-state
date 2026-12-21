@@ -1,0 +1,100 @@
+{"cat": "gk", "q": "The war between the Union and the Confederacy was the?", "o": ["War of 1812", "American Civil War", "Revolutionary War", "Mexican War"], "a": 1, "d": 1, "topic": "usa history"}
+{"cat": "gk", "q": "Which Egyptian city did Alexander the Great found?", "o": ["Cairo", "Memphis", "Luxor", "Alexandria"], "a": 3, "d": 1, "topic": "ancient greece"}
+{"cat": "gk", "q": "In legend, Cleopatra died from the bite of which creature?", "o": ["Scorpion", "Spider", "Snake", "Crocodile"], "a": 2, "d": 1, "topic": "ancient egypt"}
+{"cat": "gk", "q": "Catherine the Great ruled which country?", "o": ["Russia", "Austria", "Prussia", "Sweden"], "a": 0, "d": 1, "topic": "russia"}
+{"cat": "gk", "q": "Which country's emperors were called Tsars?", "o": ["China", "Russia", "Japan", "Turkey"], "a": 1, "d": 1, "topic": "russia"}
+{"cat": "gk", "q": "Egyptian mummies were wrapped in which cloth?", "o": ["Silk", "Wool", "Linen", "Leather"], "a": 2, "d": 1, "topic": "ancient egypt"}
+{"cat": "gk", "q": "What is ancient Egyptian picture writing called?", "o": ["Cuneiform", "Runes", "Sanskrit", "Hieroglyphs"], "a": 3, "d": 1, "topic": "ancient egypt"}
+{"cat": "gk", "q": "What were Viking warships called?", "o": ["Longships", "Galleons", "Triremes", "Junks"], "a": 0, "d": 1, "topic": "vikings"}
+{"cat": "gk", "q": "The Aztec Empire was in which modern country?", "o": ["Mexico", "Peru", "Chile", "Brazil"], "a": 0, "d": 1, "topic": "aztecs"}
+{"cat": "gk", "q": "The Inca Empire was centred in which modern country?", "o": ["Mexico", "Brazil", "Argentina", "Peru"], "a": 3, "d": 1, "topic": "incas"}
+{"cat": "gk", "q": "Which country dropped atomic bombs on Japan in 1945?", "o": ["Soviet Union", "Britain", "USA", "France"], "a": 2, "d": 1, "topic": "world war 2"}
+{"cat": "gk", "q": "What was the name of Alexander the Great's horse?", "o": ["Pegasus", "Bucephalus", "Incitatus", "Marengo"], "a": 1, "d": 2, "topic": "ancient greece"}
+{"cat": "gk", "q": "Hannibal was a general of which city?", "o": ["Rome", "Athens", "Sparta", "Carthage"], "a": 3, "d": 2, "topic": "punic wars"}
+{"cat": "gk", "q": "In which year did the Western Roman Empire fall?", "o": ["410 AD", "476 AD", "1453 AD", "330 AD"], "a": 1, "d": 3, "topic": "ancient rome"}
+{"cat": "gk", "q": "William the Conqueror came from which French region?", "o": ["Brittany", "Burgundy", "Normandy", "Provence"], "a": 2, "d": 2, "topic": "medieval"}
+{"cat": "gk", "q": "Who was the main author of the US Declaration of Independence?", "o": ["Thomas Jefferson", "Benjamin Franklin", "George Washington", "John Adams"], "a": 0, "d": 2, "topic": "usa history"}
+{"cat": "gk", "q": "Which disease devastated the Aztecs after the Spanish came?", "o": ["Malaria", "Smallpox", "Cholera", "Plague"], "a": 1, "d": 3, "topic": "aztecs"}
+{"cat": "gk", "q": "Queen Elizabeth I belonged to which royal house?", "o": ["Stuart", "Windsor", "Tudor", "York"], "a": 2, "d": 2, "topic": "britain"}
+{"cat": "gk", "q": "Which Scottish queen was executed in 1587?", "o": ["Mary I", "Lady Jane Grey", "Anne Boleyn", "Mary, Queen of Scots"], "a": 3, "d": 2, "topic": "britain"}
+{"cat": "gk", "q": "Who was the first Tudor king of England?", "o": ["Henry VII", "Henry VIII", "Richard III", "Edward IV"], "a": 0, "d": 3, "topic": "britain"}
+{"cat": "gk", "q": "Which tsar founded the city of St Petersburg?", "o": ["Ivan the Terrible", "Peter the Great", "Nicholas II", "Alexander I"], "a": 1, "d": 2, "topic": "russia"}
+{"cat": "gk", "q": "Who was the first ruler crowned Tsar of Russia?", "o": ["Peter the Great", "Boris Godunov", "Michael I", "Ivan the Terrible"], "a": 3, "d": 3, "topic": "russia"}
+{"cat": "gk", "q": "Which family ruled the Austrian Empire from Vienna?", "o": ["Romanovs", "Bourbons", "Habsburgs", "Tudors"], "a": 2, "d": 2, "topic": "europe"}
+{"cat": "gk", "q": "Which female pharaoh sent a famous trade voyage to Punt?", "o": ["Hatshepsut", "Cleopatra", "Nefertiti", "Nefertari"], "a": 0, "d": 3, "topic": "ancient egypt"}
+{"cat": "gk", "q": "Which pharaoh built the great temples at Abu Simbel?", "o": ["Tutankhamun", "Khufu", "Ramesses II", "Akhenaten"], "a": 2, "d": 2, "topic": "ancient egypt"}
+{"cat": "gk", "q": "Ancient Mesopotamia lies mostly in which modern country?", "o": ["Iraq", "Iran", "Egypt", "Turkey"], "a": 0, "d": 2, "topic": "mesopotamia"}
+{"cat": "gk", "q": "The battlefield of Waterloo is in which modern country?", "o": ["France", "Belgium", "Netherlands", "Germany"], "a": 1, "d": 2, "topic": "napoleon"}
+{"cat": "gk", "q": "Which British commander beat Napoleon at Waterloo?", "o": ["Lord Nelson", "Duke of Marlborough", "Earl Grey", "Duke of Wellington"], "a": 3, "d": 1, "topic": "napoleon"}
+{"cat": "gk", "q": "On which island was Napoleon born?", "o": ["Corsica", "Sicily", "Sardinia", "Elba"], "a": 0, "d": 2, "topic": "napoleon"}
+{"cat": "gk", "q": "To which island was Napoleon first exiled in 1814?", "o": ["Saint Helena", "Corsica", "Elba", "Malta"], "a": 2, "d": 2, "topic": "napoleon"}
+{"cat": "gk", "q": "Who was Britain's king during World War II?", "o": ["George V", "Edward VIII", "Edward VII", "George VI"], "a": 3, "d": 2, "topic": "world war 2"}
+{"cat": "gk", "q": "Which Union general later became US President?", "o": ["Robert E Lee", "Ulysses Grant", "William Sherman", "George McClellan"], "a": 1, "d": 2, "topic": "usa history"}
+{"cat": "gk", "q": "Who commanded the main Confederate army?", "o": ["Ulysses Grant", "Stonewall Jackson", "Robert E Lee", "Jefferson Davis"], "a": 2, "d": 2, "topic": "usa history"}
+{"cat": "gk", "q": "Simón Bolívar led independence wars on which continent?", "o": ["South America", "Africa", "Asia", "Europe"], "a": 0, "d": 2, "topic": "latin america"}
+{"cat": "gk", "q": "In which country was the Battle of Stalingrad fought?", "o": ["Germany", "Poland", "Romania", "Soviet Union"], "a": 3, "d": 2, "topic": "world war 2"}
+{"cat": "gk", "q": "The Korean War began in which year?", "o": ["1945", "1950", "1953", "1962"], "a": 1, "d": 2, "topic": "cold war"}
+{"cat": "gk", "q": "In which year was NATO founded?", "o": ["1949", "1945", "1955", "1961"], "a": 0, "d": 3, "topic": "cold war"}
+{"cat": "gk", "q": "Who was the first Secretary-General of the UN?", "o": ["Dag Hammarskjöld", "Trygve Lie", "U Thant", "Kofi Annan"], "a": 1, "d": 3, "topic": "world history"}
+{"cat": "gk", "q": "Who is regarded as Britain's first Prime Minister?", "o": ["William Pitt", "Benjamin Disraeli", "Duke of Wellington", "Robert Walpole"], "a": 3, "d": 3, "topic": "britain"}
+{"cat": "gk", "q": "The Boxer Rebellion took place in which country?", "o": ["Japan", "Korea", "China", "Russia"], "a": 2, "d": 2, "topic": "china"}
+{"cat": "gk", "q": "What did the Inca use knotted cords, called quipu, for?", "o": ["Fishing", "Keeping records", "Building bridges", "Making music"], "a": 1, "d": 3, "topic": "incas"}
+{"cat": "gk", "q": "Concorde was built by France together with which country?", "o": ["USA", "Germany", "Italy", "Britain"], "a": 3, "d": 2, "topic": "aviation"}
+{"cat": "gk", "q": "What kind of craft was the Hindenburg, lost in 1937?", "o": ["Submarine", "Ocean liner", "Airship", "Seaplane"], "a": 2, "d": 2, "topic": "aviation"}
+{"cat": "gk", "q": "Captain Scott died returning from which pole?", "o": ["South Pole", "North Pole", "Magnetic Pole", "Pole of Cold"], "a": 0, "d": 1, "topic": "polar"}
+{"cat": "gk", "q": "In which year did Yuri Gagarin fly into space?", "o": ["1957", "1965", "1969", "1961"], "a": 3, "d": 2, "topic": "space race"}
+{"cat": "gk", "q": "What was the Apollo 11 command module called?", "o": ["Columbia", "Eagle", "Challenger", "Endeavour"], "a": 0, "d": 3, "topic": "space race"}
+{"cat": "gk", "q": "Which space shuttle broke apart after launch in 1986?", "o": ["Columbia", "Challenger", "Discovery", "Atlantis"], "a": 1, "d": 2, "topic": "space race"}
+{"cat": "gk", "q": "Which was the last Apollo mission to land on the Moon?", "o": ["Apollo 15", "Apollo 14", "Apollo 17", "Apollo 20"], "a": 2, "d": 3, "topic": "space race"}
+{"cat": "gk", "q": "Which country launched the Mir space station?", "o": ["USA", "Soviet Union", "China", "France"], "a": 1, "d": 2, "topic": "space race"}
+{"cat": "gk", "q": "What was the world's first space station?", "o": ["Mir", "Skylab", "Vostok 1", "Salyut 1"], "a": 3, "d": 3, "topic": "space race"}
+{"cat": "gk", "q": "Which Shoshone woman guided Lewis and Clark?", "o": ["Pocahontas", "Sitting Bull", "Sacagawea", "Tecumseh"], "a": 2, "d": 2, "topic": "explorers"}
+{"cat": "gk", "q": "Shackleton sailed a small boat to which island for rescue?", "o": ["South Georgia", "Falklands", "Tasmania", "Iceland"], "a": 0, "d": 3, "topic": "polar"}
+{"cat": "gk", "q": "The Cape of Good Hope was first called the Cape of?", "o": ["Winds", "Hope", "Storms", "Spice"], "a": 2, "d": 3, "topic": "explorers"}
+{"cat": "gk", "q": "Who was the first European to reach New Zealand?", "o": ["Abel Tasman", "James Cook", "Matthew Flinders", "Willem Janszoon"], "a": 0, "d": 3, "topic": "explorers"}
+{"cat": "gk", "q": "David Livingstone was from which country?", "o": ["Ireland", "Wales", "England", "Scotland"], "a": 3, "d": 2, "topic": "explorers"}
+{"cat": "gk", "q": "Which ship of Magellan's fleet completed the voyage round the world?", "o": ["Trinidad", "Victoria", "Concepción", "Santiago"], "a": 1, "d": 3, "topic": "explorers"}
+{"cat": "gk", "q": "Who first sailed through the Northwest Passage?", "o": ["John Franklin", "Roald Amundsen", "Henry Hudson", "James Cook"], "a": 1, "d": 3, "topic": "polar"}
+{"cat": "gk", "q": "Who made the first solo flight around the world, in 1933?", "o": ["Wiley Post", "Charles Lindbergh", "Amelia Earhart", "Howard Hughes"], "a": 0, "d": 3, "topic": "aviation"}
+{"cat": "gk", "q": "The Montgolfier brothers flew early hot-air balloons in?", "o": ["Germany", "Britain", "France", "Italy"], "a": 2, "d": 2, "topic": "aviation"}
+{"cat": "gk", "q": "Who first flew faster than sound, in 1947?", "o": ["Neil Armstrong", "John Glenn", "Howard Hughes", "Chuck Yeager"], "a": 3, "d": 2, "topic": "aviation"}
+{"cat": "gk", "q": "Who first climbed all 14 peaks above 8,000 m?", "o": ["Edmund Hillary", "Jerzy Kukuczka", "Tenzing Norgay", "Reinhold Messner"], "a": 3, "d": 3, "topic": "mountaineering"}
+{"cat": "gk", "q": "George Mallory vanished in 1924 on which mountain?", "o": ["Everest", "K2", "Kangchenjunga", "Annapurna"], "a": 0, "d": 2, "topic": "mountaineering"}
+{"cat": "gk", "q": "Which Alpine peak was first climbed in 1786?", "o": ["Matterhorn", "Mont Blanc", "Eiger", "Jungfrau"], "a": 1, "d": 3, "topic": "mountaineering"}
+{"cat": "gk", "q": "Who was the first person to sail alone around the world?", "o": ["Francis Chichester", "Robin Knox-Johnston", "Joshua Slocum", "Ellen MacArthur"], "a": 2, "d": 3, "topic": "voyages"}
+{"cat": "gk", "q": "Which city is famous for its canals and gondolas?", "o": ["Amsterdam", "Venice", "Bruges", "Florence"], "a": 1, "d": 1, "topic": "monuments"}
+{"cat": "gk", "q": "Times Square is in which city?", "o": ["Chicago", "London", "New York", "Los Angeles"], "a": 2, "d": 1, "topic": "monuments"}
+{"cat": "gk", "q": "What does the Statue of Liberty hold up in her raised hand?", "o": ["Torch", "Sword", "Book", "Flag"], "a": 0, "d": 1, "topic": "monuments"}
+{"cat": "gk", "q": "The Great Sphinx has the body of which animal?", "o": ["Bull", "Horse", "Jackal", "Lion"], "a": 3, "d": 1, "topic": "monuments"}
+{"cat": "gk", "q": "The Leaning Tower of Pisa was built as a what?", "o": ["Lighthouse", "Prison", "Fort", "Bell tower"], "a": 3, "d": 2, "topic": "monuments"}
+{"cat": "gk", "q": "What shape is the Colosseum?", "o": ["Square", "Oval", "Triangle", "Hexagon"], "a": 1, "d": 2, "topic": "monuments"}
+{"cat": "gk", "q": "In which year was the Statue of Liberty dedicated?", "o": ["1886", "1876", "1901", "1865"], "a": 0, "d": 3, "topic": "monuments"}
+{"cat": "gk", "q": "Christ the Redeemer stands on which mountain?", "o": ["Sugarloaf", "Aconcagua", "Corcovado", "Pico da Neblina"], "a": 2, "d": 3, "topic": "monuments"}
+{"cat": "gk", "q": "The Gateway Arch is a landmark of which US city?", "o": ["Chicago", "St Louis", "Denver", "Kansas City"], "a": 1, "d": 2, "topic": "monuments"}
+{"cat": "gk", "q": "Marina Bay Sands is a landmark of which city?", "o": ["Hong Kong", "Dubai", "Macau", "Singapore"], "a": 3, "d": 2, "topic": "monuments"}
+{"cat": "gk", "q": "Robben Island prison lies off which city?", "o": ["Cape Town", "Durban", "Johannesburg", "Lagos"], "a": 0, "d": 2, "topic": "monuments"}
+{"cat": "gk", "q": "The Colossus of Rhodes was a statue of which god?", "o": ["Zeus", "Poseidon", "Helios", "Apollo"], "a": 2, "d": 3, "topic": "wonders"}
+{"cat": "gk", "q": "Which sculptor made the Statue of Zeus at Olympia?", "o": ["Praxiteles", "Myron", "Polykleitos", "Phidias"], "a": 3, "d": 3, "topic": "wonders"}
+{"cat": "gk", "q": "In which year did the Panama Canal open?", "o": ["1914", "1869", "1904", "1920"], "a": 0, "d": 3, "topic": "monuments"}
+{"cat": "gk", "q": "The Hoover Dam is on which river?", "o": ["Mississippi", "Columbia", "Colorado", "Missouri"], "a": 2, "d": 3, "topic": "monuments"}
+{"cat": "gk", "q": "The Reichstag building is in which city?", "o": ["Bonn", "Berlin", "Vienna", "Munich"], "a": 1, "d": 2, "topic": "monuments"}
+{"cat": "gk", "q": "Belém Tower is a landmark of which city?", "o": ["Porto", "Madrid", "Seville", "Lisbon"], "a": 3, "d": 3, "topic": "monuments"}
+{"cat": "gk", "q": "The rock fortress of Sigiriya is in which country?", "o": ["Nepal", "Myanmar", "Sri Lanka", "Thailand"], "a": 2, "d": 3, "topic": "monuments"}
+{"cat": "gk", "q": "The ancient pyramids of Meroë are in which country?", "o": ["Egypt", "Sudan", "Ethiopia", "Libya"], "a": 1, "d": 3, "topic": "monuments"}
+{"cat": "gk", "q": "How many eyes does a Cyclops have?", "o": ["1", "2", "3", "4"], "a": 0, "d": 1, "topic": "greek myth"}
+{"cat": "gk", "q": "What were the giant gods who ruled before the Olympians?", "o": ["Giants", "Cyclopes", "Titans", "Furies"], "a": 2, "d": 1, "topic": "greek myth"}
+{"cat": "gk", "q": "The Trojan War was fought over which city?", "o": ["Sparta", "Troy", "Athens", "Mycenae"], "a": 1, "d": 1, "topic": "greek myth"}
+{"cat": "gk", "q": "Which goddess sprang fully armed from Zeus's head?", "o": ["Artemis", "Hera", "Aphrodite", "Athena"], "a": 3, "d": 2, "topic": "greek myth"}
+{"cat": "gk", "q": "Which goddess was born from the foam of the sea?", "o": ["Aphrodite", "Athena", "Hera", "Persephone"], "a": 0, "d": 2, "topic": "greek myth"}
+{"cat": "gk", "q": "Who was punished by fruit and water always out of reach?", "o": ["Tantalus", "Sisyphus", "Ixion", "Prometheus"], "a": 0, "d": 3, "topic": "greek myth"}
+{"cat": "gk", "q": "Which nymph was turned into a laurel tree?", "o": ["Echo", "Io", "Daphne", "Callisto"], "a": 2, "d": 3, "topic": "greek myth"}
+{"cat": "gk", "q": "Who were the legendary tribe of warrior women?", "o": ["Valkyries", "Gorgons", "Sirens", "Amazons"], "a": 3, "d": 2, "topic": "greek myth"}
+{"cat": "gk", "q": "What was the drink of the Greek gods?", "o": ["Mead", "Nectar", "Soma", "Wine"], "a": 1, "d": 2, "topic": "greek myth"}
+{"cat": "gk", "q": "Which hero cleaned the Augean stables in one day?", "o": ["Theseus", "Jason", "Perseus", "Heracles"], "a": 3, "d": 2, "topic": "greek myth"}
+{"cat": "gk", "q": "Which Egyptian god of chaos and deserts was Osiris's brother?", "o": ["Ra", "Thoth", "Set", "Ptah"], "a": 2, "d": 2, "topic": "egyptian myth"}
+{"cat": "gk", "q": "Who was the father of the Egyptian god Horus?", "o": ["Ra", "Osiris", "Set", "Anubis"], "a": 1, "d": 2, "topic": "egyptian myth"}
+{"cat": "gk", "q": "Which Egyptian goddess stood for truth and order?", "o": ["Maat", "Isis", "Nut", "Bastet"], "a": 0, "d": 3, "topic": "egyptian myth"}
+{"cat": "gk", "q": "Which Greek thinker is said to have shouted 'Eureka!' in his bath?", "o": ["Euclid", "Pythagoras", "Archimedes", "Thales"], "a": 2, "d": 1, "topic": "ancient greece"}
+{"cat": "gk", "q": "What was a Greek warship with three banks of oars called?", "o": ["Caravel", "Trireme", "Longship", "Junk"], "a": 1, "d": 2, "topic": "ancient greece"}
+{"cat": "gk", "q": "Who was the German emperor during World War I?", "o": ["Kaiser Wilhelm II", "Otto von Bismarck", "Frederick III", "Franz Joseph"], "a": 0, "d": 2, "topic": "world war 1"}
+{"cat": "gk", "q": "Who was US President at the first Moon landing?", "o": ["John F Kennedy", "Lyndon Johnson", "Gerald Ford", "Richard Nixon"], "a": 3, "d": 2, "topic": "usa history"}

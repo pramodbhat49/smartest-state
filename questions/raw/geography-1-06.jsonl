@@ -1,0 +1,100 @@
+{"cat": "geography", "q": "Rio de Janeiro is a city in which country?", "o": ["Brazil", "Suriname", "Peru", "Bolivia"], "a": 0, "d": 1, "topic": "famous cities"}
+{"cat": "geography", "q": "Which continent is Germany in?", "o": ["South America", "North America", "Europe", "Africa"], "a": 2, "d": 1, "topic": "continents"}
+{"cat": "geography", "q": "In which country is the city of Hoi An?", "o": ["Cambodia", "Vietnam", "Singapore", "Philippines"], "a": 1, "d": 3, "topic": "famous cities"}
+{"cat": "geography", "q": "Lausanne is a city in which country?", "o": ["Luxembourg", "Portugal", "Italy", "Switzerland"], "a": 3, "d": 2, "topic": "famous cities"}
+{"cat": "geography", "q": "What is the capital of Gabon?", "o": ["Libreville", "Luanda", "Bangui", "Yaoundé"], "a": 0, "d": 3, "topic": "capitals"}
+{"cat": "geography", "q": "What is the capital of Nigeria?", "o": ["Ibadan", "Abuja", "Kano", "Lagos"], "a": 1, "d": 2, "topic": "capitals"}
+{"cat": "geography", "q": "Which of these is a land neighbour of Qatar?", "o": ["Iran", "Turkey", "UAE", "Saudi Arabia"], "a": 3, "d": 2, "topic": "neighbours"}
+{"cat": "geography", "q": "Which country borders Laos by land?", "o": ["Indonesia", "Brunei", "Cambodia", "Malaysia"], "a": 2, "d": 2, "topic": "neighbours"}
+{"cat": "geography", "q": "In which country is the city of Dar es Salaam?", "o": ["Tanzania", "South Sudan", "Eritrea", "Rwanda"], "a": 0, "d": 1, "topic": "famous cities"}
+{"cat": "geography", "q": "Brazil is in which continent?", "o": ["Europe", "North America", "South America", "Asia"], "a": 2, "d": 1, "topic": "continents"}
+{"cat": "geography", "q": "Which of these countries has a coastline?", "o": ["Zambia", "Burkina Faso", "Ethiopia", "Sierra Leone"], "a": 3, "d": 2, "topic": "landlocked"}
+{"cat": "geography", "q": "Which of these countries is in North America?", "o": ["Liberia", "Bahamas", "Guyana", "Algeria"], "a": 1, "d": 2, "topic": "continents"}
+{"cat": "geography", "q": "Which of these countries has a coastline?", "o": ["Serbia", "Andorra", "Slovakia", "Albania"], "a": 3, "d": 2, "topic": "landlocked"}
+{"cat": "geography", "q": "What is the capital of Ukraine?", "o": ["Ljubljana", "Kyiv", "Skopje", "Podgorica"], "a": 1, "d": 1, "topic": "capitals"}
+{"cat": "geography", "q": "Which of these is a land neighbour of DR Congo?", "o": ["Uganda", "Gabon", "Chad", "Equatorial Guinea"], "a": 0, "d": 2, "topic": "neighbours"}
+{"cat": "geography", "q": "Which country borders Turkmenistan by land?", "o": ["Tajikistan", "Armenia", "Kazakhstan", "Kyrgyzstan"], "a": 2, "d": 3, "topic": "neighbours"}
+{"cat": "geography", "q": "Which continent is Turkmenistan in?", "o": ["North America", "Europe", "South America", "Asia"], "a": 3, "d": 2, "topic": "continents"}
+{"cat": "geography", "q": "Auckland is a city in which country?", "o": ["Samoa", "New Zealand", "Vanuatu", "Tonga"], "a": 1, "d": 1, "topic": "famous cities"}
+{"cat": "geography", "q": "In which country is the city of Nadi?", "o": ["Vanuatu", "Tonga", "Fiji", "Australia"], "a": 2, "d": 3, "topic": "famous cities"}
+{"cat": "geography", "q": "Which of these countries is in Africa?", "o": ["Seychelles", "Bolivia", "Portugal", "Papua New Guinea"], "a": 0, "d": 2, "topic": "continents"}
+{"cat": "geography", "q": "Which country borders Turkey by land?", "o": ["Bulgaria", "Jordan", "Yemen", "UAE"], "a": 0, "d": 2, "topic": "neighbours"}
+{"cat": "geography", "q": "Which continent is Spain in?", "o": ["Africa", "Europe", "South America", "Asia"], "a": 1, "d": 1, "topic": "continents"}
+{"cat": "geography", "q": "Nice is a city in which country?", "o": ["Portugal", "Netherlands", "Germany", "France"], "a": 3, "d": 2, "topic": "famous cities"}
+{"cat": "geography", "q": "Which of these countries is landlocked?", "o": ["Tanzania", "Somalia", "Rwanda", "Djibouti"], "a": 2, "d": 2, "topic": "landlocked"}
+{"cat": "geography", "q": "Which of these countries is in Asia?", "o": ["Nicaragua", "Venezuela", "Bangladesh", "South Sudan"], "a": 2, "d": 1, "topic": "continents"}
+{"cat": "geography", "q": "Which of these countries is in Europe?", "o": ["Venezuela", "Bosnia and Herzegovina", "Fiji", "New Zealand"], "a": 1, "d": 2, "topic": "continents"}
+{"cat": "geography", "q": "In which country is the city of Coimbra?", "o": ["Portugal", "Netherlands", "France", "Luxembourg"], "a": 0, "d": 3, "topic": "famous cities"}
+{"cat": "geography", "q": "Which country borders Iran by land?", "o": ["Jordan", "UAE", "Oman", "Turkmenistan"], "a": 3, "d": 3, "topic": "neighbours"}
+{"cat": "geography", "q": "Doha is the capital of which country?", "o": ["Qatar", "Iraq", "Turkey", "Syria"], "a": 0, "d": 2, "topic": "capitals"}
+{"cat": "geography", "q": "In which country is the city of Rotterdam?", "o": ["Germany", "Ireland", "Switzerland", "Netherlands"], "a": 3, "d": 1, "topic": "famous cities"}
+{"cat": "geography", "q": "Amman is the capital of which country?", "o": ["Iraq", "Jordan", "Lebanon", "Turkey"], "a": 1, "d": 2, "topic": "capitals"}
+{"cat": "geography", "q": "Which of these countries has a sea coast?", "o": ["Malawi", "Uganda", "Guinea", "Niger"], "a": 2, "d": 2, "topic": "landlocked"}
+{"cat": "geography", "q": "Chisinau is the capital of which country?", "o": ["Croatia", "Latvia", "Bosnia and Herzegovina", "Moldova"], "a": 3, "d": 3, "topic": "capitals"}
+{"cat": "geography", "q": "What is the capital of Paraguay?", "o": ["Brasília", "Georgetown", "Asunción", "Paramaribo"], "a": 2, "d": 3, "topic": "capitals"}
+{"cat": "geography", "q": "In which country is the city of Kyoto?", "o": ["Philippines", "Japan", "Mongolia", "South Korea"], "a": 1, "d": 1, "topic": "famous cities"}
+{"cat": "geography", "q": "Which of these countries has no sea coast?", "o": ["Tajikistan", "Georgia", "Lebanon", "Yemen"], "a": 0, "d": 2, "topic": "landlocked"}
+{"cat": "geography", "q": "Which of these countries borders Serbia?", "o": ["Albania", "Belarus", "Hungary", "Estonia"], "a": 2, "d": 2, "topic": "neighbours"}
+{"cat": "geography", "q": "In which country is the city of San Sebastián?", "o": ["Spain", "Switzerland", "Italy", "Austria"], "a": 0, "d": 3, "topic": "famous cities"}
+{"cat": "geography", "q": "Which of these countries has a coastline?", "o": ["Eswatini", "Central African Republic", "Burkina Faso", "Cameroon"], "a": 3, "d": 2, "topic": "landlocked"}
+{"cat": "geography", "q": "France is in which continent?", "o": ["Asia", "Europe", "South America", "Africa"], "a": 1, "d": 1, "topic": "continents"}
+{"cat": "geography", "q": "Which country borders South Africa by land?", "o": ["Uganda", "Botswana", "Malawi", "Zambia"], "a": 1, "d": 2, "topic": "neighbours"}
+{"cat": "geography", "q": "Which country was formerly called Persia?", "o": ["Iraq", "Afghanistan", "Iran", "Turkey"], "a": 2, "d": 1, "topic": "old names"}
+{"cat": "geography", "q": "In which country is the city of Zurich?", "o": ["Switzerland", "Austria", "Germany", "Portugal"], "a": 0, "d": 1, "topic": "famous cities"}
+{"cat": "geography", "q": "Rangoon is the former name of which city?", "o": ["Mandalay", "Naypyidaw", "Bangkok", "Yangon"], "a": 3, "d": 2, "topic": "old names"}
+{"cat": "geography", "q": "Which of these countries borders Vietnam?", "o": ["Thailand", "Cambodia", "Brunei", "Malaysia"], "a": 1, "d": 1, "topic": "neighbours"}
+{"cat": "geography", "q": "Which of these countries has a sea coast?", "o": ["Rwanda", "Eswatini", "Senegal", "Burkina Faso"], "a": 2, "d": 2, "topic": "landlocked"}
+{"cat": "geography", "q": "Which country borders Belgium by land?", "o": ["Luxembourg", "Austria", "Ireland", "Spain"], "a": 0, "d": 2, "topic": "neighbours"}
+{"cat": "geography", "q": "Benin is in which continent?", "o": ["Europe", "Asia", "South America", "Africa"], "a": 3, "d": 2, "topic": "continents"}
+{"cat": "geography", "q": "Manama is the capital of which country?", "o": ["Kuwait", "Iran", "Bahrain", "Turkey"], "a": 2, "d": 3, "topic": "capitals"}
+{"cat": "geography", "q": "Which of these countries is in Asia?", "o": ["Japan", "Romania", "Ethiopia", "Slovakia"], "a": 0, "d": 1, "topic": "continents"}
+{"cat": "geography", "q": "Nepal is in which continent?", "o": ["South America", "Europe", "Africa", "Asia"], "a": 3, "d": 1, "topic": "continents"}
+{"cat": "geography", "q": "Kathmandu is the capital of which country?", "o": ["Bhutan", "Nepal", "Sri Lanka", "Afghanistan"], "a": 1, "d": 1, "topic": "capitals"}
+{"cat": "geography", "q": "Which of these is a land neighbour of Thailand?", "o": ["Brunei", "Vietnam", "Indonesia", "Malaysia"], "a": 3, "d": 1, "topic": "neighbours"}
+{"cat": "geography", "q": "Leeds is a city in which country?", "o": ["United Kingdom", "Germany", "Netherlands", "Ireland"], "a": 0, "d": 2, "topic": "famous cities"}
+{"cat": "geography", "q": "Which of these countries is in Africa?", "o": ["Belgium", "Gambia", "Yemen", "Myanmar"], "a": 1, "d": 2, "topic": "continents"}
+{"cat": "geography", "q": "In which country is the city of Detroit?", "o": ["Canada", "Mexico", "USA", "Belize"], "a": 2, "d": 2, "topic": "famous cities"}
+{"cat": "geography", "q": "Siam is the old name of which country?", "o": ["Indonesia", "Thailand", "Vietnam", "Malaysia"], "a": 1, "d": 1, "topic": "old names"}
+{"cat": "geography", "q": "Which of these is a land neighbour of Uruguay?", "o": ["Brazil", "Suriname", "Guyana", "Colombia"], "a": 0, "d": 2, "topic": "neighbours"}
+{"cat": "geography", "q": "Alma-Ata is the former name of which city?", "o": ["Bishkek", "Shymkent", "Almaty", "Tashkent"], "a": 2, "d": 3, "topic": "old names"}
+{"cat": "geography", "q": "Port Moresby is the capital of which country?", "o": ["Solomon Islands", "New Zealand", "Samoa", "Papua New Guinea"], "a": 3, "d": 2, "topic": "capitals"}
+{"cat": "geography", "q": "Which of these countries has no coastline?", "o": ["Eswatini", "Djibouti", "Mozambique", "Namibia"], "a": 0, "d": 3, "topic": "landlocked"}
+{"cat": "geography", "q": "Which of these countries has a sea coast?", "o": ["Lesotho", "Gambia", "Niger", "Central African Republic"], "a": 1, "d": 3, "topic": "landlocked"}
+{"cat": "geography", "q": "Which of these countries is in Oceania?", "o": ["Liberia", "Costa Rica", "Gambia", "Papua New Guinea"], "a": 3, "d": 1, "topic": "continents"}
+{"cat": "geography", "q": "Which of these countries borders Zambia?", "o": ["Lesotho", "Eswatini", "DR Congo", "South Africa"], "a": 2, "d": 2, "topic": "neighbours"}
+{"cat": "geography", "q": "Rhodes is a city in which country?", "o": ["Greece", "North Macedonia", "Bosnia and Herzegovina", "Bulgaria"], "a": 0, "d": 2, "topic": "famous cities"}
+{"cat": "geography", "q": "In which country is the city of Dubai?", "o": ["Jordan", "Iran", "UAE", "Kuwait"], "a": 2, "d": 1, "topic": "famous cities"}
+{"cat": "geography", "q": "Liberia is in which continent?", "o": ["Asia", "Africa", "North America", "South America"], "a": 1, "d": 2, "topic": "continents"}
+{"cat": "geography", "q": "Nicaragua is in which continent?", "o": ["Africa", "Asia", "South America", "North America"], "a": 3, "d": 2, "topic": "continents"}
+{"cat": "geography", "q": "Breslau is the former name of which city?", "o": ["Gdańsk", "Wrocław", "Kraków", "Poznań"], "a": 1, "d": 3, "topic": "old names"}
+{"cat": "geography", "q": "Which of these countries borders DR Congo?", "o": ["Rwanda", "Gabon", "Equatorial Guinea", "Cameroon"], "a": 0, "d": 2, "topic": "neighbours"}
+{"cat": "geography", "q": "Which country borders Lithuania by land?", "o": ["Serbia", "Estonia", "Bosnia and Herzegovina", "Belarus"], "a": 3, "d": 2, "topic": "neighbours"}
+{"cat": "geography", "q": "Which country is the USA's northern neighbour?", "o": ["Cuba", "Mexico", "Canada", "Iceland"], "a": 2, "d": 1, "topic": "neighbours"}
+{"cat": "geography", "q": "Bonn is a city in which country?", "o": ["Belgium", "France", "Germany", "Luxembourg"], "a": 2, "d": 2, "topic": "famous cities"}
+{"cat": "geography", "q": "Which of these countries is in Europe?", "o": ["Ireland", "Zimbabwe", "Eswatini", "Dominican Republic"], "a": 0, "d": 1, "topic": "continents"}
+{"cat": "geography", "q": "What is the capital of Croatia?", "o": ["Moscow", "Zagreb", "Budapest", "Sarajevo"], "a": 1, "d": 2, "topic": "capitals"}
+{"cat": "geography", "q": "In which country is the city of Pilsen?", "o": ["Romania", "Croatia", "Ukraine", "Czech Republic"], "a": 3, "d": 3, "topic": "famous cities"}
+{"cat": "geography", "q": "In which country is the city of Córdoba?", "o": ["Spain", "Ireland", "France", "Austria"], "a": 0, "d": 2, "topic": "famous cities"}
+{"cat": "geography", "q": "What is the capital of Brazil?", "o": ["São Paulo", "Brasília", "Salvador", "Rio de Janeiro"], "a": 1, "d": 1, "topic": "capitals"}
+{"cat": "geography", "q": "Upper Volta is the old name of which country?", "o": ["Liberia", "Nigeria", "Burkina Faso", "Togo"], "a": 2, "d": 3, "topic": "old names"}
+{"cat": "geography", "q": "In which country is the city of Valencia?", "o": ["Switzerland", "United Kingdom", "Netherlands", "Spain"], "a": 3, "d": 2, "topic": "famous cities"}
+{"cat": "geography", "q": "In which country is the city of Nanjing?", "o": ["South Korea", "Japan", "China", "Thailand"], "a": 2, "d": 2, "topic": "famous cities"}
+{"cat": "geography", "q": "Which of these countries has a coastline?", "o": ["Mali", "DR Congo", "Lesotho", "Chad"], "a": 1, "d": 3, "topic": "landlocked"}
+{"cat": "geography", "q": "Which of these is a land neighbour of Hungary?", "o": ["Romania", "Lithuania", "Estonia", "North Macedonia"], "a": 0, "d": 2, "topic": "neighbours"}
+{"cat": "geography", "q": "Brussels is the capital of which country?", "o": ["Netherlands", "Ireland", "Austria", "Belgium"], "a": 3, "d": 1, "topic": "capitals"}
+{"cat": "geography", "q": "Which of these countries borders Ghana?", "o": ["Togo", "Sierra Leone", "Guinea", "Benin"], "a": 0, "d": 2, "topic": "neighbours"}
+{"cat": "geography", "q": "What is the capital of Poland?", "o": ["Kraków", "Warsaw", "Gdańsk", "Wrocław"], "a": 1, "d": 1, "topic": "capitals"}
+{"cat": "geography", "q": "Carthage is a city in which country?", "o": ["Mauritania", "Morocco", "Tunisia", "Egypt"], "a": 2, "d": 2, "topic": "famous cities"}
+{"cat": "geography", "q": "What is the capital of Cape Verde?", "o": ["Niamey", "Conakry", "Lomé", "Praia"], "a": 3, "d": 3, "topic": "capitals"}
+{"cat": "geography", "q": "In which country is the city of Colombo?", "o": ["Maldives", "Nepal", "Sri Lanka", "Bangladesh"], "a": 2, "d": 1, "topic": "famous cities"}
+{"cat": "geography", "q": "Which of these countries borders Tanzania?", "o": ["Zambia", "Djibouti", "Ethiopia", "Somalia"], "a": 0, "d": 3, "topic": "neighbours"}
+{"cat": "geography", "q": "Which continent is Bulgaria in?", "o": ["Asia", "Africa", "North America", "Europe"], "a": 3, "d": 1, "topic": "continents"}
+{"cat": "geography", "q": "In which country is the city of Guadalajara?", "o": ["Jamaica", "Mexico", "Canada", "USA"], "a": 1, "d": 2, "topic": "famous cities"}
+{"cat": "geography", "q": "Homs is a city in which country?", "o": ["Kuwait", "Iraq", "Syria", "Qatar"], "a": 2, "d": 3, "topic": "famous cities"}
+{"cat": "geography", "q": "Which continent is Moldova in?", "o": ["Asia", "South America", "North America", "Europe"], "a": 3, "d": 2, "topic": "continents"}
+{"cat": "geography", "q": "Harbin is a city in which country?", "o": ["China", "South Korea", "Mongolia", "Thailand"], "a": 0, "d": 2, "topic": "famous cities"}
+{"cat": "geography", "q": "Which city was once called Leningrad?", "o": ["Moscow", "Saint Petersburg", "Kaliningrad", "Volgograd"], "a": 1, "d": 2, "topic": "old names"}
+{"cat": "geography", "q": "What is the capital of Guatemala?", "o": ["Port of Spain", "San Salvador", "Nassau", "Guatemala City"], "a": 3, "d": 1, "topic": "capitals"}
+{"cat": "geography", "q": "In which country is the city of Lille?", "o": ["Portugal", "France", "United Kingdom", "Austria"], "a": 1, "d": 3, "topic": "famous cities"}
+{"cat": "geography", "q": "In which country is the city of Dubrovnik?", "o": ["Croatia", "Moldova", "Montenegro", "Czech Republic"], "a": 0, "d": 2, "topic": "famous cities"}
+{"cat": "geography", "q": "Which city was once called Dacca?", "o": ["Chittagong", "Khulna", "Dhaka", "Sylhet"], "a": 2, "d": 2, "topic": "old names"}

@@ -1,0 +1,100 @@
+{"cat": "india", "q": "In which year did Gandhi return to India from South Africa?", "o": ["1910", "1919", "1920", "1915"], "a": 3, "d": 1, "topic": "Gandhi"}
+{"cat": "india", "q": "Where was Mahatma Gandhi born?", "o": ["Rajkot", "Porbandar", "Ahmedabad", "Bhavnagar"], "a": 1, "d": 1, "topic": "Gandhi"}
+{"cat": "india", "q": "In which year was Mahatma Gandhi born?", "o": ["1857", "1875", "1869", "1879"], "a": 2, "d": 2, "topic": "Gandhi"}
+{"cat": "india", "q": "Gandhi Jayanti is observed on which date?", "o": ["30 January", "14 November", "15 August", "2 October"], "a": 3, "d": 1, "topic": "Gandhi"}
+{"cat": "india", "q": "Mahatma Gandhi was affectionately called?", "o": ["Chacha", "Netaji", "Bapu", "Lokmanya"], "a": 2, "d": 1, "topic": "Gandhi"}
+{"cat": "india", "q": "In which city did Gandhi study law?", "o": ["Oxford", "Cambridge", "London", "Edinburgh"], "a": 2, "d": 1, "topic": "Gandhi"}
+{"cat": "india", "q": "In which year did Gandhi first go to South Africa?", "o": ["1893", "1888", "1901", "1915"], "a": 0, "d": 2, "topic": "Gandhi"}
+{"cat": "india", "q": "At which station was Gandhi thrown off a train in South Africa?", "o": ["Durban", "Johannesburg", "Pietermaritzburg", "Pretoria"], "a": 2, "d": 2, "topic": "Gandhi"}
+{"cat": "india", "q": "Which body did Gandhi found in South Africa in 1894?", "o": ["Natal Indian Congress", "Indian Opinion", "Phoenix Society", "Transvaal League"], "a": 0, "d": 2, "topic": "Gandhi"}
+{"cat": "india", "q": "Which newspaper did Gandhi start in South Africa?", "o": ["Young India", "Navajivan", "Indian Opinion", "The Bengalee"], "a": 2, "d": 2, "topic": "Gandhi"}
+{"cat": "india", "q": "Gandhi set up the Phoenix Settlement near which city?", "o": ["Johannesburg", "Durban", "Cape Town", "Pretoria"], "a": 1, "d": 2, "topic": "Gandhi"}
+{"cat": "india", "q": "Gandhi's Tolstoy Farm was in which country?", "o": ["India", "South Africa", "England", "Kenya"], "a": 1, "d": 1, "topic": "Gandhi"}
+{"cat": "india", "q": "In which year did Gandhi write 'Hind Swaraj'?", "o": ["1915", "1920", "1909", "1930"], "a": 2, "d": 2, "topic": "Gandhi"}
+{"cat": "india", "q": "In which language did Gandhi first write his autobiography?", "o": ["English", "Gujarati", "Hindi", "Marathi"], "a": 1, "d": 2, "topic": "Gandhi"}
+{"cat": "india", "q": "What was the name of Gandhi's wife?", "o": ["Kamala", "Sarojini", "Kasturba", "Swarup Rani"], "a": 2, "d": 1, "topic": "Gandhi"}
+{"cat": "india", "q": "Gandhi's ashram in Ahmedabad is called?", "o": ["Sevagram Ashram", "Sabarmati Ashram", "Phoenix Ashram", "Anand Bhavan"], "a": 1, "d": 1, "topic": "Gandhi"}
+{"cat": "india", "q": "Gandhi's ashram near Wardha is called?", "o": ["Sabarmati", "Sevagram", "Phoenix", "Kochrab"], "a": 1, "d": 1, "topic": "Gandhi"}
+{"cat": "india", "q": "What does 'Satyagraha' literally mean?", "o": ["Self-rule", "Holding to truth", "Own country", "Civil disobedience"], "a": 1, "d": 1, "topic": "Gandhi"}
+{"cat": "india", "q": "Which hand-spun cloth did Gandhi promote?", "o": ["Khadi", "Muslin", "Silk", "Chintz"], "a": 0, "d": 1, "topic": "Gandhi"}
+{"cat": "india", "q": "What is Gandhi's spinning wheel called?", "o": ["Takli", "Handloom", "Chakki", "Charkha"], "a": 3, "d": 1, "topic": "Gandhi"}
+{"cat": "india", "q": "Who first called Gandhi the 'Father of the Nation'?", "o": ["Subhas Chandra Bose", "Jawaharlal Nehru", "Rabindranath Tagore", "Sardar Patel"], "a": 0, "d": 2, "topic": "Gandhi"}
+{"cat": "india", "q": "Gandhi's scheme of basic education is called?", "o": ["Nai Talim", "Shiksha Abhiyan", "Gurukul", "Lok Shiksha"], "a": 0, "d": 2, "topic": "Gandhi"}
+{"cat": "india", "q": "Where was Gandhi's first satyagraha in India?", "o": ["Kheda", "Champaran", "Bardoli", "Dandi"], "a": 1, "d": 1, "topic": "Champaran"}
+{"cat": "india", "q": "The Champaran Satyagraha was about which crop?", "o": ["Cotton", "Indigo", "Jute", "Opium"], "a": 1, "d": 1, "topic": "Champaran"}
+{"cat": "india", "q": "In which year was the Champaran Satyagraha?", "o": ["1915", "1918", "1917", "1920"], "a": 2, "d": 1, "topic": "Champaran"}
+{"cat": "india", "q": "Who persuaded Gandhi to visit Champaran?", "o": ["Rajendra Prasad", "J.B. Kripalani", "Brajkishore Prasad", "Raj Kumar Shukla"], "a": 3, "d": 2, "topic": "Champaran"}
+{"cat": "india", "q": "Under which system were Champaran farmers forced to grow indigo?", "o": ["Ryotwari", "Mahalwari", "Zamindari", "Tinkathia"], "a": 3, "d": 2, "topic": "Champaran"}
+{"cat": "india", "q": "Which future President joined Gandhi at Champaran?", "o": ["Zakir Hussain", "V.V. Giri", "S. Radhakrishnan", "Rajendra Prasad"], "a": 3, "d": 2, "topic": "Champaran"}
+{"cat": "india", "q": "The Kheda Satyagraha of 1918 demanded?", "o": ["Land revenue relief", "Higher wages", "Better indigo price", "End of salt tax"], "a": 0, "d": 2, "topic": "Kheda"}
+{"cat": "india", "q": "Gandhi's 1918 Ahmedabad satyagraha supported whom?", "o": ["Indigo farmers", "Mill workers", "Salt makers", "Railway workers"], "a": 1, "d": 2, "topic": "Ahmedabad"}
+{"cat": "india", "q": "In which year was the Rowlatt Act passed?", "o": ["1917", "1919", "1920", "1922"], "a": 1, "d": 2, "topic": "Rowlatt"}
+{"cat": "india", "q": "The Rowlatt Act allowed?", "o": ["Detention without trial", "Separate electorates", "Provincial autonomy", "Press freedom"], "a": 0, "d": 2, "topic": "Rowlatt"}
+{"cat": "india", "q": "Gandhi's first all-India satyagraha was against?", "o": ["Salt tax", "Simon Commission", "Partition of Bengal", "Rowlatt Act"], "a": 3, "d": 2, "topic": "Rowlatt"}
+{"cat": "india", "q": "In which city is Jallianwala Bagh?", "o": ["Lahore", "Ludhiana", "Jalandhar", "Amritsar"], "a": 3, "d": 1, "topic": "Jallianwala"}
+{"cat": "india", "q": "Who ordered the firing at Jallianwala Bagh?", "o": ["Michael O'Dwyer", "Lord Chelmsford", "General Dyer", "Lord Irwin"], "a": 2, "d": 1, "topic": "Jallianwala"}
+{"cat": "india", "q": "In which year did the Jallianwala Bagh massacre take place?", "o": ["1917", "1920", "1919", "1921"], "a": 2, "d": 1, "topic": "Jallianwala"}
+{"cat": "india", "q": "Who killed Michael O'Dwyer in London in 1940?", "o": ["Udham Singh", "Bhagat Singh", "Madan Lal Dhingra", "Kartar Singh Sarabha"], "a": 0, "d": 1, "topic": "Jallianwala"}
+{"cat": "india", "q": "Which committee probed the Jallianwala Bagh massacre?", "o": ["Simon Commission", "Rowlatt Committee", "Butler Committee", "Hunter Committee"], "a": 3, "d": 2, "topic": "Jallianwala"}
+{"cat": "india", "q": "Who gave up his knighthood after Jallianwala Bagh?", "o": ["J.C. Bose", "Rabindranath Tagore", "C.V. Raman", "S.P. Sinha"], "a": 1, "d": 1, "topic": "Jallianwala"}
+{"cat": "india", "q": "Who was the Viceroy at the time of Jallianwala Bagh?", "o": ["Lord Reading", "Lord Irwin", "Lord Chelmsford", "Lord Hardinge"], "a": 2, "d": 2, "topic": "Jallianwala"}
+{"cat": "india", "q": "Dyarchy in the provinces was introduced by which Act?", "o": ["GoI Act 1935", "Councils Act 1909", "GoI Act 1919", "Councils Act 1892"], "a": 2, "d": 2, "topic": "Montford"}
+{"cat": "india", "q": "Which Act made the central legislature bicameral?", "o": ["Councils Act 1909", "GoI Act 1919", "Councils Act 1892", "Councils Act 1861"], "a": 1, "d": 3, "topic": "Montford"}
+{"cat": "india", "q": "In which year was the Montagu-Chelmsford Report published?", "o": ["1916", "1921", "1909", "1918"], "a": 3, "d": 3, "topic": "Montford"}
+{"cat": "india", "q": "Annie Besant started her Home Rule League in?", "o": ["1909", "1919", "1920", "1916"], "a": 3, "d": 2, "topic": "HomeRule"}
+{"cat": "india", "q": "In which year was the Non-Cooperation Movement launched?", "o": ["1920", "1919", "1922", "1930"], "a": 0, "d": 1, "topic": "NCM"}
+{"cat": "india", "q": "Which incident made Gandhi call off the Non-Cooperation Movement?", "o": ["Jallianwala Bagh", "Chauri Chaura", "Kakori", "Dharasana"], "a": 1, "d": 1, "topic": "NCM"}
+{"cat": "india", "q": "In which year did the Chauri Chaura incident take place?", "o": ["1922", "1920", "1921", "1919"], "a": 0, "d": 2, "topic": "NCM"}
+{"cat": "india", "q": "Who was the Viceroy during the Chauri Chaura incident?", "o": ["Lord Chelmsford", "Lord Irwin", "Lord Reading", "Lord Willingdon"], "a": 2, "d": 2, "topic": "NCM"}
+{"cat": "india", "q": "Gandhi returned which British medal during Non-Cooperation?", "o": ["Victoria Cross", "Star of India", "George Cross", "Kaisar-i-Hind"], "a": 3, "d": 2, "topic": "NCM"}
+{"cat": "india", "q": "Which British royal's 1921 visit to India was boycotted?", "o": ["King George V", "Queen Mary", "Duke of York", "Prince of Wales"], "a": 3, "d": 2, "topic": "NCM"}
+{"cat": "india", "q": "Non-Cooperation was first approved at a special session in?", "o": ["Nagpur", "Bombay", "Lucknow", "Calcutta"], "a": 3, "d": 3, "topic": "NCM"}
+{"cat": "india", "q": "Which English weekly did Gandhi edit from 1919?", "o": ["Young India", "Kesari", "The Bengalee", "Indian Mirror"], "a": 0, "d": 1, "topic": "Gandhi"}
+{"cat": "india", "q": "Gandhi's Gujarati weekly was called?", "o": ["Kesari", "Sudharak", "Bombay Samachar", "Navajivan"], "a": 3, "d": 2, "topic": "Gandhi"}
+{"cat": "india", "q": "In 1922 Gandhi was sentenced to how many years in prison?", "o": ["2 years", "6 years", "4 years", "10 years"], "a": 1, "d": 2, "topic": "Gandhi"}
+{"cat": "india", "q": "Which was the only Congress session presided over by Gandhi?", "o": ["Lahore 1929", "Kanpur 1925", "Karachi 1931", "Belgaum 1924"], "a": 3, "d": 2, "topic": "Gandhi"}
+{"cat": "india", "q": "The Simon Commission was greeted with which slogan?", "o": ["Quit India", "Do or Die", "Simon Go Back", "Delhi Chalo"], "a": 2, "d": 1, "topic": "Simon"}
+{"cat": "india", "q": "In which year did the Simon Commission arrive in India?", "o": ["1927", "1929", "1928", "1930"], "a": 2, "d": 2, "topic": "Simon"}
+{"cat": "india", "q": "How many Indian members did the Simon Commission have?", "o": ["None", "One", "Two", "Three"], "a": 0, "d": 2, "topic": "Simon"}
+{"cat": "india", "q": "Which future British PM was a member of the Simon Commission?", "o": ["Winston Churchill", "Clement Attlee", "Ramsay MacDonald", "Stanley Baldwin"], "a": 1, "d": 2, "topic": "Simon"}
+{"cat": "india", "q": "Who was Viceroy when the Simon Commission came to India?", "o": ["Lord Irwin", "Lord Reading", "Lord Willingdon", "Lord Chelmsford"], "a": 0, "d": 2, "topic": "Simon"}
+{"cat": "india", "q": "Who died after a lathi charge at a Simon Commission protest?", "o": ["Lala Lajpat Rai", "Bipin Chandra Pal", "Motilal Nehru", "C.R. Das"], "a": 0, "d": 1, "topic": "Lajpat"}
+{"cat": "india", "q": "In which city was Lala Lajpat Rai lathi-charged in 1928?", "o": ["Amritsar", "Lahore", "Delhi", "Lucknow"], "a": 1, "d": 2, "topic": "Lajpat"}
+{"cat": "india", "q": "The Nehru Report of 1928 was drafted mainly by?", "o": ["Jawaharlal Nehru", "Tej Bahadur Sapru", "M.A. Ansari", "Motilal Nehru"], "a": 3, "d": 2, "topic": "Nehru Report"}
+{"cat": "india", "q": "Who led the Bardoli Satyagraha of 1928?", "o": ["Mahatma Gandhi", "Vallabhbhai Patel", "Rajendra Prasad", "Morarji Desai"], "a": 1, "d": 1, "topic": "Bardoli"}
+{"cat": "india", "q": "Lord Irwin's declaration of 1929 promised India?", "o": ["Dominion status", "Full independence", "Partition", "Dyarchy"], "a": 0, "d": 2, "topic": "Irwin"}
+{"cat": "india", "q": "At which Congress session was 'Purna Swaraj' declared the goal?", "o": ["Calcutta 1928", "Karachi 1931", "Madras 1927", "Lahore 1929"], "a": 3, "d": 1, "topic": "Lahore"}
+{"cat": "india", "q": "Who presided over the 1929 Lahore session of the Congress?", "o": ["Jawaharlal Nehru", "Motilal Nehru", "Vallabhbhai Patel", "Mahatma Gandhi"], "a": 0, "d": 1, "topic": "Lahore"}
+{"cat": "india", "q": "On which river's bank did Nehru hoist the tricolour in 1929?", "o": ["Ravi", "Sutlej", "Beas", "Chenab"], "a": 0, "d": 2, "topic": "Lahore"}
+{"cat": "india", "q": "The first 'Purna Swaraj Day' was observed on?", "o": ["15 August 1930", "26 January 1929", "26 January 1930", "2 October 1930"], "a": 2, "d": 1, "topic": "Lahore"}
+{"cat": "india", "q": "Which movement began with the Dandi March?", "o": ["Civil Disobedience", "Non-Cooperation", "Quit India", "Swadeshi"], "a": 0, "d": 1, "topic": "CDM"}
+{"cat": "india", "q": "From where did Gandhi begin the Dandi March?", "o": ["Sevagram", "Wardha", "Champaran", "Sabarmati Ashram"], "a": 3, "d": 1, "topic": "Dandi"}
+{"cat": "india", "q": "On which date did the Dandi March begin?", "o": ["6 April 1930", "12 March 1930", "8 August 1942", "26 January 1930"], "a": 1, "d": 2, "topic": "Dandi"}
+{"cat": "india", "q": "On which date did Gandhi break the salt law at Dandi?", "o": ["6 April 1930", "12 March 1930", "26 January 1930", "5 May 1930"], "a": 0, "d": 2, "topic": "Dandi"}
+{"cat": "india", "q": "The Dandi March was a protest against a tax on?", "o": ["Indigo", "Cotton", "Salt", "Land"], "a": 2, "d": 1, "topic": "Dandi"}
+{"cat": "india", "q": "Who led the salt march to Vedaranyam in 1930?", "o": ["C. Rajagopalachari", "K. Kamaraj", "S. Satyamurti", "E.V. Ramasamy"], "a": 0, "d": 2, "topic": "Dandi"}
+{"cat": "india", "q": "Who led the raid on the Dharasana Salt Works in 1930?", "o": ["Kasturba Gandhi", "Aruna Asaf Ali", "Sarojini Naidu", "Kamala Nehru"], "a": 2, "d": 2, "topic": "Dandi"}
+{"cat": "india", "q": "Who was called the 'Frontier Gandhi'?", "o": ["Maulana Azad", "Hakim Ajmal Khan", "Khan Abdul Ghaffar Khan", "M.A. Ansari"], "a": 2, "d": 1, "topic": "Frontier"}
+{"cat": "india", "q": "Ghaffar Khan's volunteers were popularly called the?", "o": ["Black Shirts", "Brown Shirts", "Blue Shirts", "Red Shirts"], "a": 3, "d": 2, "topic": "Frontier"}
+{"cat": "india", "q": "Which soldier refused to fire on protesters at Peshawar in 1930?", "o": ["Udham Singh", "Bhagat Singh", "Chandra Singh Garhwali", "Ajit Singh"], "a": 2, "d": 2, "topic": "Peshawar"}
+{"cat": "india", "q": "What was the children's brigade formed by Indira Nehru in 1930?", "o": ["Bal Sena", "Vanar Sena", "Seva Dal", "Yuva Sena"], "a": 1, "d": 2, "topic": "CDM"}
+{"cat": "india", "q": "In which city were the Round Table Conferences held?", "o": ["Delhi", "Paris", "Geneva", "London"], "a": 3, "d": 1, "topic": "RTC"}
+{"cat": "india", "q": "Which Round Table Conference did Gandhi attend?", "o": ["First", "Second", "Third", "All three"], "a": 1, "d": 1, "topic": "RTC"}
+{"cat": "india", "q": "In which year was the First Round Table Conference held?", "o": ["1931", "1932", "1929", "1930"], "a": 3, "d": 2, "topic": "RTC"}
+{"cat": "india", "q": "Which British PM chaired the Round Table Conferences?", "o": ["Ramsay MacDonald", "Winston Churchill", "Stanley Baldwin", "Clement Attlee"], "a": 0, "d": 2, "topic": "RTC"}
+{"cat": "india", "q": "On which ship did Gandhi sail to London for the 1931 RTC?", "o": ["SS Kildonan Castle", "SS Arabia", "SS Rajputana", "SS Mongolia"], "a": 2, "d": 3, "topic": "RTC"}
+{"cat": "india", "q": "In which year was the Gandhi-Irwin Pact signed?", "o": ["1931", "1930", "1932", "1929"], "a": 0, "d": 2, "topic": "Pact"}
+{"cat": "india", "q": "Which Congress session adopted the resolution on Fundamental Rights?", "o": ["Lahore 1929", "Karachi 1931", "Lucknow 1936", "Haripura 1938"], "a": 1, "d": 2, "topic": "Karachi"}
+{"cat": "india", "q": "Who presided over the 1931 Karachi session of the Congress?", "o": ["Vallabhbhai Patel", "Jawaharlal Nehru", "Maulana Azad", "Rajendra Prasad"], "a": 0, "d": 2, "topic": "Karachi"}
+{"cat": "india", "q": "In which year was the Civil Disobedience Movement finally withdrawn?", "o": ["1932", "1931", "1934", "1936"], "a": 2, "d": 3, "topic": "CDM"}
+{"cat": "india", "q": "After returning from London in 1932, Gandhi was held in?", "o": ["Aga Khan Palace", "Yerwada Jail", "Cellular Jail", "Mandalay Jail"], "a": 1, "d": 2, "topic": "Gandhi"}
+{"cat": "india", "q": "In which city was Jawaharlal Nehru born?", "o": ["Lucknow", "Delhi", "Allahabad", "Kanpur"], "a": 2, "d": 1, "topic": "Nehru"}
+{"cat": "india", "q": "In which town was Vallabhbhai Patel born?", "o": ["Bardoli", "Anand", "Surat", "Nadiad"], "a": 3, "d": 3, "topic": "Patel"}
+{"cat": "india", "q": "In which city was Subhas Chandra Bose born?", "o": ["Cuttack", "Calcutta", "Dhaka", "Patna"], "a": 0, "d": 2, "topic": "Bose"}
+{"cat": "india", "q": "B.R. Ambedkar was born in which town?", "o": ["Nagpur", "Mhow", "Satara", "Ratnagiri"], "a": 1, "d": 3, "topic": "Ambedkar"}
+{"cat": "india", "q": "B.R. Ambedkar earned a PhD from which US university?", "o": ["Harvard", "Yale", "Columbia", "Princeton"], "a": 2, "d": 2, "topic": "Ambedkar"}
+{"cat": "india", "q": "In which city was Sarojini Naidu born?", "o": ["Madras", "Calcutta", "Bombay", "Hyderabad"], "a": 3, "d": 3, "topic": "Naidu"}
+{"cat": "india", "q": "In which city was Rabindranath Tagore born?", "o": ["Calcutta", "Dhaka", "Santiniketan", "Bombay"], "a": 0, "d": 1, "topic": "Tagore"}
+{"cat": "india", "q": "In which year did Gandhi resign from the Congress membership?", "o": ["1922", "1934", "1939", "1942"], "a": 1, "d": 3, "topic": "Gandhi"}
+{"cat": "india", "q": "In which year was the Simon Commission appointed?", "o": ["1925", "1929", "1927", "1930"], "a": 2, "d": 2, "topic": "Simon"}
+{"cat": "india", "q": "The Rowlatt Act was popularly called the?", "o": ["Gag Act", "Iron Act", "Dark Law", "Black Act"], "a": 3, "d": 1, "topic": "Rowlatt"}

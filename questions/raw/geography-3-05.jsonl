@@ -1,0 +1,58 @@
+{"cat": "geography", "q": "The Nathpa Jhakri project is on which river?", "o": ["Ravi", "Beas", "Sutlej", "Chenab"], "a": 2, "d": 3, "topic": "dams"}
+{"cat": "geography", "q": "Mumbai lies on the coast of which sea?", "o": ["Arabian Sea", "Andaman Sea", "Red Sea", "Bay of Bengal"], "a": 0, "d": 1, "topic": "seas"}
+{"cat": "geography", "q": "The Himalayas rose from the bed of which ancient sea?", "o": ["Tethys", "Aral", "Caspian", "Mediterranean"], "a": 0, "d": 2, "topic": "himalayas"}
+{"cat": "geography", "q": "Badlands in the Chambal valley result from which erosion?", "o": ["Glacial erosion", "Sheet erosion", "Gully erosion", "Wind erosion"], "a": 2, "d": 3, "topic": "soils"}
+{"cat": "geography", "q": "Which gap separates the Meghalaya plateau from Chota Nagpur?", "o": ["Garo-Rajmahal gap", "Palghat gap", "Bhor Ghat", "Shencottah gap"], "a": 0, "d": 3, "topic": "plateaus"}
+{"cat": "geography", "q": "Which river of the Thar region ends in the Rann of Kutch?", "o": ["Chambal", "Sabarmati", "Luni", "Mahi"], "a": 2, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "Which is the most widespread soil in India?", "o": ["Alluvial", "Red", "Laterite", "Black"], "a": 0, "d": 1, "topic": "soils"}
+{"cat": "geography", "q": "The Panchet Dam is on which river?", "o": ["Barakar", "Mahanadi", "Damodar", "Son"], "a": 2, "d": 3, "topic": "dams"}
+{"cat": "geography", "q": "East-flowing peninsular rivers usually end in?", "o": ["Glaciers", "Estuaries", "Deltas", "Gorges"], "a": 2, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "Hyderabad lies on the banks of which river?", "o": ["Godavari", "Musi", "Tungabhadra", "Krishna"], "a": 1, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "Rivers rising at Amarkantak show which drainage pattern?", "o": ["Dendritic", "Centripetal", "Trellis", "Radial"], "a": 3, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "Highest peak of the Satpura range?", "o": ["Doddabetta", "Saddle Peak", "Guru Shikhar", "Dhupgarh"], "a": 3, "d": 3, "topic": "peaks"}
+{"cat": "geography", "q": "Which is the largest tributary of the Indus?", "o": ["Beas", "Ravi", "Jhelum", "Chenab"], "a": 3, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "The Siang joins which two rivers to form the Brahmaputra?", "o": ["Dibang and Lohit", "Kameng and Teesta", "Subansiri and Manas", "Teesta and Manas"], "a": 0, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "The Kali Sindh is a tributary of which river?", "o": ["Yamuna", "Mahi", "Narmada", "Chambal"], "a": 3, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "The Deccan plateau generally slopes towards the?", "o": ["South", "East", "West", "North"], "a": 1, "d": 2, "topic": "plateaus"}
+{"cat": "geography", "q": "Which of India's neighbours is landlocked?", "o": ["Nepal", "Myanmar", "Sri Lanka", "Bangladesh"], "a": 0, "d": 1, "topic": "borders"}
+{"cat": "geography", "q": "The Ganga flows through India and?", "o": ["Bhutan", "Myanmar", "Nepal", "Bangladesh"], "a": 3, "d": 1, "topic": "neighbours"}
+{"cat": "geography", "q": "Patna lies on the banks of which river?", "o": ["Son", "Gandak", "Ganga", "Kosi"], "a": 2, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "India lies in which continent?", "o": ["Australia", "Asia", "Africa", "Europe"], "a": 1, "d": 1, "topic": "location"}
+{"cat": "geography", "q": "Nellore lies on the banks of which river?", "o": ["Godavari", "Palar", "Krishna", "Penna"], "a": 3, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "The Ranjit Sagar Dam is on which river?", "o": ["Sutlej", "Beas", "Chenab", "Ravi"], "a": 3, "d": 3, "topic": "dams"}
+{"cat": "geography", "q": "The Kosi is a tributary of which river?", "o": ["Yamuna", "Ganga", "Brahmaputra", "Mahananda"], "a": 1, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "Cox's Bazar beach is in which country?", "o": ["Sri Lanka", "Maldives", "Myanmar", "Bangladesh"], "a": 3, "d": 2, "topic": "neighbours"}
+{"cat": "geography", "q": "Land between two rivers is called?", "o": ["Dun", "Delta", "Duar", "Doab"], "a": 3, "d": 2, "topic": "plains"}
+{"cat": "geography", "q": "Red soil looks yellow when it is?", "o": ["Hydrated", "Frozen", "Burnt", "Dry"], "a": 0, "d": 3, "topic": "soils"}
+{"cat": "geography", "q": "The Jhelum rises from which spring?", "o": ["Achabal", "Kokernag", "Verinag", "Chashma Shahi"], "a": 2, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "Which is the longest west-flowing river of peninsular India?", "o": ["Mahi", "Sabarmati", "Narmada", "Tapi"], "a": 2, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "The North Koel is a tributary of which river?", "o": ["Brahmani", "Son", "Subarnarekha", "Damodar"], "a": 1, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "The monsoon is basically a seasonal reversal of?", "o": ["Winds", "Rivers", "Tides", "Earthquakes"], "a": 0, "d": 1, "topic": "monsoon"}
+{"cat": "geography", "q": "Which is the main river of Myanmar?", "o": ["Mekong", "Irrawaddy", "Chindwin", "Salween"], "a": 1, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "India's hot weather season roughly spans?", "o": ["June-August", "September-November", "March-May", "December-February"], "a": 2, "d": 1, "topic": "climate"}
+{"cat": "geography", "q": "India shares its longest land border with?", "o": ["China", "Nepal", "Pakistan", "Bangladesh"], "a": 3, "d": 2, "topic": "borders"}
+{"cat": "geography", "q": "Thanjavur lies in the delta of which river?", "o": ["Krishna", "Vaigai", "Kaveri", "Godavari"], "a": 2, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "Ujjain lies on the banks of which river?", "o": ["Shipra", "Betwa", "Chambal", "Narmada"], "a": 0, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "The India-Pakistan boundary drawn in 1947 is the?", "o": ["Durand Line", "Radcliffe Line", "Curzon Line", "McMahon Line"], "a": 1, "d": 2, "topic": "borders"}
+{"cat": "geography", "q": "Removal of a thin topsoil layer over a wide area by water is?", "o": ["Sheet erosion", "Deposition", "Gully erosion", "Weathering"], "a": 0, "d": 2, "topic": "soils"}
+{"cat": "geography", "q": "Dudhsagar Falls are on which river?", "o": ["Zuari", "Mandovi", "Netravati", "Sharavathi"], "a": 1, "d": 3, "topic": "waterfalls"}
+{"cat": "geography", "q": "The Karbi Anglong plateau is an extension of the?", "o": ["Peninsular plateau", "Himalayas", "Thar Desert", "Arakan Yoma"], "a": 0, "d": 3, "topic": "plateaus"}
+{"cat": "geography", "q": "The marshy, forested belt south of the Bhabar is the?", "o": ["Kayal", "Dun", "Doab", "Terai"], "a": 3, "d": 2, "topic": "plains"}
+{"cat": "geography", "q": "Into how many branches does the SW monsoon split over India?", "o": ["5", "4", "2", "3"], "a": 2, "d": 2, "topic": "monsoon"}
+{"cat": "geography", "q": "Cherrapunji is also known as?", "o": ["Tura", "Sohra", "Jowai", "Mawlynnong"], "a": 1, "d": 2, "topic": "climate"}
+{"cat": "geography", "q": "Capital of Myanmar?", "o": ["Yangon", "Naypyidaw", "Mandalay", "Bagan"], "a": 1, "d": 2, "topic": "neighbours"}
+{"cat": "geography", "q": "Winter rain from western disturbances helps which crops?", "o": ["Kharif", "Zaid", "Rabi", "Plantation"], "a": 2, "d": 2, "topic": "climate"}
+{"cat": "geography", "q": "The monsoon trough over north India in July is part of the?", "o": ["Horse latitudes", "ITCZ", "Polar front", "Westerlies"], "a": 1, "d": 3, "topic": "monsoon"}
+{"cat": "geography", "q": "The Spiti river joins which river?", "o": ["Chenab", "Ravi", "Beas", "Sutlej"], "a": 3, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "ICAR divides Indian soils into how many major groups?", "o": ["12", "4", "8", "6"], "a": 2, "d": 3, "topic": "soils"}
+{"cat": "geography", "q": "The Ganga is formed by the Bhagirathi and which river?", "o": ["Yamuna", "Ramganga", "Mandakini", "Alaknanda"], "a": 3, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "The west coast stretch from Goa to Mangaluru is called?", "o": ["Kanara", "Malabar", "Coromandel", "Konkan"], "a": 0, "d": 3, "topic": "coasts"}
+{"cat": "geography", "q": "The Sutlej enters India through which pass?", "o": ["Nathu La", "Jelep La", "Shipki La", "Zoji La"], "a": 2, "d": 3, "topic": "passes"}
+{"cat": "geography", "q": "The Ganga rises in which mountains?", "o": ["Aravallis", "Western Ghats", "Vindhyas", "Himalayas"], "a": 3, "d": 1, "topic": "rivers"}
+{"cat": "geography", "q": "Rohtang Pass lies in which range?", "o": ["Dhauladhar", "Shiwalik", "Pir Panjal", "Zaskar"], "a": 2, "d": 3, "topic": "passes"}
+{"cat": "geography", "q": "The Deccan Traps formed through?", "o": ["River deposits", "Volcanic eruptions", "Wind action", "Glacial action"], "a": 1, "d": 2, "topic": "plateaus"}
+{"cat": "geography", "q": "The Betwa is a tributary of which river?", "o": ["Yamuna", "Mahanadi", "Narmada", "Ganga"], "a": 0, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "Reva is another name for which river?", "o": ["Godavari", "Narmada", "Tapi", "Mahanadi"], "a": 1, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "The Majuli river island lies in which river?", "o": ["Brahmaputra", "Godavari", "Mahanadi", "Ganga"], "a": 0, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "How many time zones does India officially use?", "o": ["2", "1", "3", "4"], "a": 1, "d": 1, "topic": "ist"}
+{"cat": "geography", "q": "The Rann of Kutch is a?", "o": ["Salt marsh", "Coral reef", "Glacier", "Rainforest"], "a": 0, "d": 1, "topic": "desert"}

@@ -1,0 +1,100 @@
+{"cat": "india", "q": "In which year was the Indian National Congress founded?", "o": ["1857", "1905", "1906", "1885"], "a": 3, "d": 1, "topic": "INC"}
+{"cat": "india", "q": "Who founded the Indian National Congress?", "o": ["W.C. Bonnerjee", "Dadabhai Naoroji", "Surendranath Banerjee", "A.O. Hume"], "a": 3, "d": 1, "topic": "INC"}
+{"cat": "india", "q": "In which city was the first Congress session held?", "o": ["Calcutta", "Madras", "Bombay", "Allahabad"], "a": 2, "d": 2, "topic": "INC"}
+{"cat": "india", "q": "Who presided over the first session of the Congress?", "o": ["W.C. Bonnerjee", "Dadabhai Naoroji", "A.O. Hume", "Badruddin Tyabji"], "a": 0, "d": 2, "topic": "INC"}
+{"cat": "india", "q": "How many delegates attended the first Congress session?", "o": ["100", "72", "50", "150"], "a": 1, "d": 3, "topic": "INC"}
+{"cat": "india", "q": "Who was the Viceroy when the Congress was founded?", "o": ["Lord Dufferin", "Lord Ripon", "Lord Lytton", "Lord Curzon"], "a": 0, "d": 2, "topic": "INC"}
+{"cat": "india", "q": "The first Congress session was first planned for which city?", "o": ["Poona", "Calcutta", "Madras", "Lahore"], "a": 0, "d": 3, "topic": "INC"}
+{"cat": "india", "q": "A.O. Hume, founder of the Congress, was a retired?", "o": ["Army general", "Viceroy", "Judge", "Civil servant"], "a": 3, "d": 2, "topic": "INC"}
+{"cat": "india", "q": "Who was the first English president of the Congress?", "o": ["A.O. Hume", "William Wedderburn", "George Yule", "Henry Cotton"], "a": 2, "d": 2, "topic": "INC"}
+{"cat": "india", "q": "Who was the first woman president of the Congress?", "o": ["Sarojini Naidu", "Nellie Sengupta", "Kasturba Gandhi", "Annie Besant"], "a": 3, "d": 1, "topic": "INC"}
+{"cat": "india", "q": "Who was the first Indian woman to preside over the Congress?", "o": ["Aruna Asaf Ali", "Kamala Nehru", "Sarojini Naidu", "Vijaya Lakshmi Pandit"], "a": 2, "d": 1, "topic": "INC"}
+{"cat": "india", "q": "Sarojini Naidu presided over the Congress session at?", "o": ["Lahore", "Kanpur", "Surat", "Belgaum"], "a": 1, "d": 2, "topic": "INC"}
+{"cat": "india", "q": "In which year did the Congress split at Surat?", "o": ["1905", "1906", "1907", "1911"], "a": 2, "d": 2, "topic": "INC"}
+{"cat": "india", "q": "The 1907 Surat split was between the moderates and the?", "o": ["Revolutionaries", "Loyalists", "Liberals", "Extremists"], "a": 3, "d": 1, "topic": "INC"}
+{"cat": "india", "q": "Who presided over the 1907 Surat session?", "o": ["Pherozeshah Mehta", "Dadabhai Naoroji", "Lala Lajpat Rai", "Rash Behari Ghosh"], "a": 3, "d": 2, "topic": "INC"}
+{"cat": "india", "q": "At which session did the Congress first adopt 'Swaraj' as its goal?", "o": ["Calcutta 1906", "Surat 1907", "Lahore 1929", "Bombay 1885"], "a": 0, "d": 2, "topic": "INC"}
+{"cat": "india", "q": "Who presided over the 1905 Benares session of the Congress?", "o": ["G.K. Gokhale", "B.G. Tilak", "Dadabhai Naoroji", "Rash Behari Ghosh"], "a": 0, "d": 2, "topic": "INC"}
+{"cat": "india", "q": "Moderates and extremists reunited at which Congress session?", "o": ["Lucknow 1916", "Surat 1907", "Calcutta 1906", "Belgaum 1924"], "a": 0, "d": 2, "topic": "INC"}
+{"cat": "india", "q": "The early moderates mainly relied on?", "o": ["Boycott", "Petitions", "Armed revolt", "Mass strikes"], "a": 1, "d": 1, "topic": "Moderates"}
+{"cat": "india", "q": "Who is called the 'Grand Old Man of India'?", "o": ["Gopal Krishna Gokhale", "Pherozeshah Mehta", "Dadabhai Naoroji", "A.O. Hume"], "a": 2, "d": 1, "topic": "Naoroji"}
+{"cat": "india", "q": "Who wrote 'Poverty and Un-British Rule in India'?", "o": ["R.C. Dutt", "Dadabhai Naoroji", "M.G. Ranade", "G.K. Gokhale"], "a": 1, "d": 2, "topic": "Naoroji"}
+{"cat": "india", "q": "Who was the first Indian elected to the British House of Commons?", "o": ["W.C. Bonnerjee", "Dadabhai Naoroji", "Lalmohan Ghosh", "Satyendra Prasanno Sinha"], "a": 1, "d": 2, "topic": "Naoroji"}
+{"cat": "india", "q": "Who wrote 'The Economic History of India'?", "o": ["R.C. Dutt", "M.G. Ranade", "G.K. Gokhale", "K.T. Telang"], "a": 0, "d": 2, "topic": "Dutt"}
+{"cat": "india", "q": "Who was Mahatma Gandhi's political guru?", "o": ["Bal Gangadhar Tilak", "Dadabhai Naoroji", "Gopal Krishna Gokhale", "Pherozeshah Mehta"], "a": 2, "d": 1, "topic": "Gokhale"}
+{"cat": "india", "q": "Who founded the Servants of India Society?", "o": ["Lala Lajpat Rai", "M.G. Ranade", "Gopal Krishna Gokhale", "Annie Besant"], "a": 2, "d": 2, "topic": "Gokhale"}
+{"cat": "india", "q": "In which year did Gopal Krishna Gokhale die?", "o": ["1920", "1909", "1928", "1915"], "a": 3, "d": 3, "topic": "Gokhale"}
+{"cat": "india", "q": "Who was called the 'Lion of Bombay'?", "o": ["Dadabhai Naoroji", "Pherozeshah Mehta", "B.G. Tilak", "K.T. Telang"], "a": 1, "d": 2, "topic": "Mehta"}
+{"cat": "india", "q": "Who founded the Indian National Social Conference in 1887?", "o": ["Dadabhai Naoroji", "M.G. Ranade", "B.G. Tilak", "G.G. Agarkar"], "a": 1, "d": 3, "topic": "Ranade"}
+{"cat": "india", "q": "Who wrote 'A Nation in Making'?", "o": ["Dadabhai Naoroji", "Bipin Chandra Pal", "Surendranath Banerjee", "Lala Lajpat Rai"], "a": 2, "d": 3, "topic": "Banerjee"}
+{"cat": "india", "q": "Who edited the newspaper 'The Bengalee'?", "o": ["Surendranath Banerjee", "Bipin Chandra Pal", "Aurobindo Ghosh", "Sisir Kumar Ghosh"], "a": 0, "d": 2, "topic": "Banerjee"}
+{"cat": "india", "q": "Who said 'Swaraj is my birthright and I shall have it'?", "o": ["Mahatma Gandhi", "Subhas Chandra Bose", "Bal Gangadhar Tilak", "Lala Lajpat Rai"], "a": 2, "d": 1, "topic": "Tilak"}
+{"cat": "india", "q": "By what title was Bal Gangadhar Tilak popularly known?", "o": ["Lokmanya", "Mahamana", "Deshbandhu", "Netaji"], "a": 0, "d": 1, "topic": "Tilak"}
+{"cat": "india", "q": "Which Marathi newspaper did Tilak start?", "o": ["Sudharak", "Induprakash", "Dnyanprakash", "Kesari"], "a": 3, "d": 1, "topic": "Tilak"}
+{"cat": "india", "q": "Tilak's English-language weekly was called?", "o": ["Kesari", "The Bengalee", "Young India", "Mahratta"], "a": 3, "d": 2, "topic": "Tilak"}
+{"cat": "india", "q": "Tilak was jailed from 1908 to 1914 in?", "o": ["Andamans", "Mandalay", "Rangoon", "Yerwada"], "a": 1, "d": 2, "topic": "Tilak"}
+{"cat": "india", "q": "Who called Tilak the 'Father of Indian Unrest'?", "o": ["Lord Curzon", "Valentine Chirol", "Lord Minto", "Lord Morley"], "a": 1, "d": 2, "topic": "Tilak"}
+{"cat": "india", "q": "Tilak co-founded which education society in Pune in 1884?", "o": ["Deccan Education Society", "Prarthana Samaj", "Seva Sadan", "Arya Mahila Samaj"], "a": 0, "d": 2, "topic": "Tilak"}
+{"cat": "india", "q": "In which year did Bal Gangadhar Tilak die?", "o": ["1915", "1925", "1931", "1920"], "a": 3, "d": 2, "topic": "Tilak"}
+{"cat": "india", "q": "In the trio 'Lal-Bal-Pal', who was 'Lal'?", "o": ["Lal Bahadur Shastri", "Lala Har Dayal", "Lala Lajpat Rai", "Lalmohan Ghosh"], "a": 2, "d": 1, "topic": "LalBalPal"}
+{"cat": "india", "q": "Lala Lajpat Rai was popularly known as?", "o": ["Lokmanya", "Punjab Kesari", "Mahamana", "Deshbandhu"], "a": 1, "d": 1, "topic": "Lajpat"}
+{"cat": "india", "q": "Who wrote 'Unhappy India'?", "o": ["Bipin Chandra Pal", "B.G. Tilak", "Lala Lajpat Rai", "Dadabhai Naoroji"], "a": 2, "d": 2, "topic": "Lajpat"}
+{"cat": "india", "q": "Who led the 'Pagdi Sambhal Jatta' movement of 1907?", "o": ["Bhagat Singh", "Lala Lajpat Rai", "Ajit Singh", "Udham Singh"], "a": 2, "d": 3, "topic": "Ajit Singh"}
+{"cat": "india", "q": "In which year was Bengal partitioned by Lord Curzon?", "o": ["1905", "1911", "1906", "1947"], "a": 0, "d": 1, "topic": "Partition"}
+{"cat": "india", "q": "In which year was the Partition of Bengal annulled?", "o": ["1905", "1911", "1912", "1919"], "a": 1, "d": 2, "topic": "Partition"}
+{"cat": "india", "q": "The Swadeshi movement began as a protest against?", "o": ["Rowlatt Act", "Jallianwala Bagh", "Partition of Bengal", "Simon Commission"], "a": 2, "d": 1, "topic": "Swadeshi"}
+{"cat": "india", "q": "On which date did the Partition of Bengal take effect?", "o": ["19 July 1905", "7 August 1905", "16 October 1905", "15 August 1905"], "a": 2, "d": 3, "topic": "Partition"}
+{"cat": "india", "q": "National Handloom Day (7 August) recalls which movement?", "o": ["Quit India", "Non-Cooperation", "Civil Disobedience", "Swadeshi"], "a": 3, "d": 2, "topic": "Swadeshi"}
+{"cat": "india", "q": "What does 'Swadeshi' mean?", "o": ["Self-rule", "Truth-force", "Of one's own country", "Non-violence"], "a": 2, "d": 1, "topic": "Swadeshi"}
+{"cat": "india", "q": "Who founded Bengal Chemicals in 1901?", "o": ["J.C. Bose", "P.C. Ray", "C.V. Raman", "M.N. Saha"], "a": 1, "d": 2, "topic": "Swadeshi"}
+{"cat": "india", "q": "Who started the Swadeshi Steam Navigation Company in 1906?", "o": ["Subramania Bharati", "Jamsetji Tata", "V.O. Chidambaram Pillai", "G. Subramania Iyer"], "a": 2, "d": 3, "topic": "Swadeshi"}
+{"cat": "india", "q": "Tagore's 1905 song 'Amar Sonar Bangla' is the national anthem of?", "o": ["Sri Lanka", "Nepal", "Myanmar", "Bangladesh"], "a": 3, "d": 2, "topic": "Swadeshi"}
+{"cat": "india", "q": "Aurobindo Ghosh was tried in which case?", "o": ["Alipore Bomb Case", "Kakori Case", "Meerut Case", "Lahore Case"], "a": 0, "d": 2, "topic": "Aurobindo"}
+{"cat": "india", "q": "Which nationalist daily did Aurobindo Ghosh edit?", "o": ["Kesari", "Young India", "Bande Mataram", "The Bengalee"], "a": 2, "d": 3, "topic": "Aurobindo"}
+{"cat": "india", "q": "Who was Aurobindo Ghosh's revolutionary brother?", "o": ["Rash Behari Ghosh", "Motilal Ghosh", "Barindra Kumar Ghosh", "Sisir Kumar Ghosh"], "a": 2, "d": 3, "topic": "Aurobindo"}
+{"cat": "india", "q": "Who wrote 'Vande Mataram'?", "o": ["R.N. Tagore", "B.C. Chattopadhyay", "Sarojini Naidu", "Muhammad Iqbal"], "a": 1, "d": 1, "topic": "Songs"}
+{"cat": "india", "q": "'Vande Mataram' is taken from which novel?", "o": ["Durgeshnandini", "Gora", "Kapalkundala", "Anandamath"], "a": 3, "d": 2, "topic": "Songs"}
+{"cat": "india", "q": "'Vande Mataram' is India's national?", "o": ["Song", "Anthem", "Pledge", "Motto"], "a": 0, "d": 1, "topic": "Songs"}
+{"cat": "india", "q": "Who first sang 'Vande Mataram' at a Congress session in 1896?", "o": ["Sarojini Naidu", "Rabindranath Tagore", "Bankim Chandra", "Lala Lajpat Rai"], "a": 1, "d": 2, "topic": "Songs"}
+{"cat": "india", "q": "Who wrote India's national anthem 'Jana Gana Mana'?", "o": ["Bankim Chandra", "Muhammad Iqbal", "Sarojini Naidu", "Rabindranath Tagore"], "a": 3, "d": 1, "topic": "Songs"}
+{"cat": "india", "q": "'Jana Gana Mana' was first sung at which Congress session?", "o": ["Calcutta 1911", "Lahore 1929", "Bombay 1885", "Surat 1907"], "a": 0, "d": 2, "topic": "Songs"}
+{"cat": "india", "q": "On which date was 'Jana Gana Mana' adopted as national anthem?", "o": ["26 January 1950", "15 August 1947", "26 November 1949", "24 January 1950"], "a": 3, "d": 3, "topic": "Songs"}
+{"cat": "india", "q": "How long does the full national anthem take to sing?", "o": ["30 seconds", "75 seconds", "52 seconds", "2 minutes"], "a": 2, "d": 2, "topic": "Songs"}
+{"cat": "india", "q": "Who wrote 'Saare Jahan Se Achha'?", "o": ["Rabindranath Tagore", "Bankim Chandra", "Muhammad Iqbal", "Sarojini Naidu"], "a": 2, "d": 1, "topic": "Songs"}
+{"cat": "india", "q": "Who unfurled an Indian flag at Stuttgart in 1907?", "o": ["Bhikaiji Cama", "Annie Besant", "Sarojini Naidu", "Sister Nivedita"], "a": 0, "d": 2, "topic": "Flag"}
+{"cat": "india", "q": "In 1906 an early Indian national flag was hoisted in which city?", "o": ["Calcutta", "Bombay", "Lahore", "Madras"], "a": 0, "d": 3, "topic": "Flag"}
+{"cat": "india", "q": "The shift of the capital to Delhi was announced in?", "o": ["1911", "1905", "1931", "1947"], "a": 0, "d": 2, "topic": "Delhi"}
+{"cat": "india", "q": "Which British king announced the capital shift at the 1911 Delhi Durbar?", "o": ["Edward VII", "George VI", "Edward VIII", "George V"], "a": 3, "d": 2, "topic": "Delhi"}
+{"cat": "india", "q": "In which year was New Delhi inaugurated as the capital?", "o": ["1911", "1931", "1921", "1947"], "a": 1, "d": 2, "topic": "Delhi"}
+{"cat": "india", "q": "Which architect planned New Delhi?", "o": ["Le Corbusier", "Robert Chisholm", "Edwin Lutyens", "Charles Correa"], "a": 2, "d": 1, "topic": "Delhi"}
+{"cat": "india", "q": "Viceroy's House in New Delhi is now called?", "o": ["Parliament House", "Rashtrapati Bhavan", "North Block", "Hyderabad House"], "a": 1, "d": 1, "topic": "Delhi"}
+{"cat": "india", "q": "In which year was the old Parliament House in New Delhi opened?", "o": ["1911", "1931", "1927", "1947"], "a": 2, "d": 3, "topic": "Delhi"}
+{"cat": "india", "q": "India Gate honours Indian soldiers who died in?", "o": ["World War I", "1857 Revolt", "World War II", "1962 War"], "a": 0, "d": 1, "topic": "Delhi"}
+{"cat": "india", "q": "The Gateway of India marks the 1911 visit of?", "o": ["Edward VII", "Queen Victoria", "George V", "George VI"], "a": 2, "d": 2, "topic": "Bombay"}
+{"cat": "india", "q": "Which Viceroy survived a bomb attack in Delhi in 1912?", "o": ["Lord Minto", "Lord Curzon", "Lord Chelmsford", "Lord Hardinge"], "a": 3, "d": 2, "topic": "Hardinge"}
+{"cat": "india", "q": "Who planned the 1912 bomb attack on Lord Hardinge?", "o": ["Bhagat Singh", "Rash Behari Bose", "Khudiram Bose", "Chandra Shekhar Azad"], "a": 1, "d": 2, "topic": "Hardinge"}
+{"cat": "india", "q": "In which year were the Morley-Minto Reforms passed?", "o": ["1909", "1919", "1892", "1935"], "a": 0, "d": 2, "topic": "Morley"}
+{"cat": "india", "q": "John Morley held which post during the 1909 reforms?", "o": ["Viceroy", "Prime Minister", "Secretary of State", "Governor of Bengal"], "a": 2, "d": 2, "topic": "Morley"}
+{"cat": "india", "q": "In which year did Montagu make his August Declaration?", "o": ["1919", "1909", "1921", "1917"], "a": 3, "d": 3, "topic": "Montagu"}
+{"cat": "india", "q": "Madan Mohan Malaviya is honoured with which title?", "o": ["Mahamana", "Lokmanya", "Deshbandhu", "Gurudev"], "a": 0, "d": 2, "topic": "Titles"}
+{"cat": "india", "q": "Chittaranjan Das was popularly called?", "o": ["Lokmanya", "Netaji", "Mahamana", "Deshbandhu"], "a": 3, "d": 2, "topic": "Titles"}
+{"cat": "india", "q": "By what name was C. Rajagopalachari popularly known?", "o": ["Bapu", "Rajaji", "Chacha", "Netaji"], "a": 1, "d": 1, "topic": "Titles"}
+{"cat": "india", "q": "Who started 'Amrita Bazar Patrika'?", "o": ["Sisir Kumar Ghosh", "Surendranath Banerjee", "B.G. Tilak", "Dadabhai Naoroji"], "a": 0, "d": 3, "topic": "Press"}
+{"cat": "india", "q": "Who started the Urdu weekly 'Al-Hilal' in 1912?", "o": ["Muhammad Iqbal", "Hasrat Mohani", "Ghaffar Khan", "Maulana Azad"], "a": 3, "d": 2, "topic": "Press"}
+{"cat": "india", "q": "Raja Ram Mohan Roy started which Bengali weekly?", "o": ["Bangadarshan", "Sambad Kaumudi", "Som Prakash", "Amrita Bazar Patrika"], "a": 1, "d": 2, "topic": "Press"}
+{"cat": "india", "q": "'Bombay Samachar', founded in 1822, is in which language?", "o": ["Gujarati", "Marathi", "English", "Urdu"], "a": 0, "d": 2, "topic": "Press"}
+{"cat": "india", "q": "The Times of India was founded in 1838 under which name?", "o": ["Bombay Gazette", "Bombay Times", "Bombay Courier", "Bombay Chronicle"], "a": 1, "d": 3, "topic": "Press"}
+{"cat": "india", "q": "India's first Hindi newspaper, from 1826, was?", "o": ["Kesari", "Udant Martand", "Navajivan", "Pratap"], "a": 1, "d": 2, "topic": "Press"}
+{"cat": "india", "q": "Who founded 'The Tribune' in Lahore in 1881?", "o": ["Dyal Singh Majithia", "Lala Lajpat Rai", "Ranjit Singh", "Ajit Singh"], "a": 0, "d": 3, "topic": "Press"}
+{"cat": "india", "q": "Who founded the social reform paper 'Sudharak'?", "o": ["B.G. Tilak", "G.G. Agarkar", "M.G. Ranade", "Jyotirao Phule"], "a": 1, "d": 3, "topic": "Press"}
+{"cat": "india", "q": "Who started the first Marathi newspaper 'Darpan' in 1832?", "o": ["B.G. Tilak", "Balshastri Jambhekar", "M.G. Ranade", "G.G. Agarkar"], "a": 1, "d": 3, "topic": "Press"}
+{"cat": "india", "q": "Who presided over the Congress special session of September 1920?", "o": ["C.R. Das", "Motilal Nehru", "Mahatma Gandhi", "Lala Lajpat Rai"], "a": 3, "d": 2, "topic": "INC"}
+{"cat": "india", "q": "Who presided over the 1922 Gaya session of the Congress?", "o": ["Motilal Nehru", "Hakim Ajmal Khan", "Mahatma Gandhi", "C.R. Das"], "a": 3, "d": 2, "topic": "INC"}
+{"cat": "india", "q": "Who presided over the 1928 Calcutta session of the Congress?", "o": ["Jawaharlal Nehru", "C.R. Das", "Subhas Chandra Bose", "Motilal Nehru"], "a": 3, "d": 2, "topic": "INC"}
+{"cat": "india", "q": "How many times did Dadabhai Naoroji preside over the Congress?", "o": ["3", "1", "2", "4"], "a": 0, "d": 2, "topic": "Naoroji"}
+{"cat": "india", "q": "Who was Viceroy when the Partition of Bengal was annulled?", "o": ["Lord Curzon", "Lord Hardinge", "Lord Minto", "Lord Chelmsford"], "a": 1, "d": 2, "topic": "Partition"}
+{"cat": "india", "q": "Surendranath Banerjee was given which title?", "o": ["Lokmanya", "Deshbandhu", "Mahamana", "Rashtraguru"], "a": 3, "d": 3, "topic": "Banerjee"}
+{"cat": "india", "q": "In which year did Tilak start the newspaper Kesari?", "o": ["1881", "1857", "1905", "1916"], "a": 0, "d": 3, "topic": "Tilak"}
+{"cat": "india", "q": "Who led the extremists at the 1907 Surat split?", "o": ["G.K. Gokhale", "B.G. Tilak", "Pherozeshah Mehta", "Rash Behari Ghosh"], "a": 1, "d": 2, "topic": "Surat"}
+{"cat": "india", "q": "In which year was the novel Anandamath published?", "o": ["1857", "1905", "1882", "1875"], "a": 2, "d": 3, "topic": "Songs"}
+{"cat": "india", "q": "Annie Besant presided over the Congress session of which year?", "o": ["1907", "1925", "1929", "1917"], "a": 3, "d": 2, "topic": "INC"}

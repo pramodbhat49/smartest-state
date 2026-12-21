@@ -1,0 +1,100 @@
+{"cat": "sports", "q": "In which year did Abhinav Bindra become world champion?", "o": ["2006", "2004", "2010", "2002"], "a": 0, "d": 3, "topic": "Indian shooting"}
+{"cat": "sports", "q": "Abhinav Bindra won his Olympic gold in which event?", "o": ["50 m rifle prone", "10 m air rifle", "10 m air pistol", "Trap"], "a": 1, "d": 2, "topic": "Indian shooting"}
+{"cat": "sports", "q": "What is the title of Abhinav Bindra's autobiography?", "o": ["A Shot at History", "Bullseye", "Golden Aim", "Target Gold"], "a": 0, "d": 3, "topic": "Indian shooting"}
+{"cat": "sports", "q": "Manu Bhaker's individual Paris 2024 bronze came in which event?", "o": ["25 m pistol", "10 m air rifle", "10 m air pistol", "Skeet"], "a": 2, "d": 2, "topic": "Indian shooting"}
+{"cat": "sports", "q": "Bindra's 2008 gold was India's first Olympic gold since which year?", "o": ["1964", "1980", "1952", "1996"], "a": 1, "d": 2, "topic": "Indian shooting"}
+{"cat": "sports", "q": "Who was the first Indian woman to become a shooting world champion?", "o": ["Anjali Bhagwat", "Heena Sidhu", "Tejaswini Sawant", "Apurvi Chandela"], "a": 2, "d": 3, "topic": "Indian shooting"}
+{"cat": "sports", "q": "Avani Lekhara has won Paralympic golds in which sport?", "o": ["Archery", "Athletics", "Swimming", "Shooting"], "a": 3, "d": 2, "topic": "Indian shooting"}
+{"cat": "sports", "q": "What is India's national shooting body called?", "o": ["NRAI", "SAI", "AFI", "IOA"], "a": 0, "d": 2, "topic": "Shooting bodies"}
+{"cat": "sports", "q": "What is shooting's world governing body called?", "o": ["ISSF", "FIFA", "FIH", "UWW"], "a": 0, "d": 1, "topic": "Shooting bodies"}
+{"cat": "sports", "q": "In which city is the ISSF headquartered?", "o": ["Munich", "Lausanne", "Geneva", "Paris"], "a": 0, "d": 3, "topic": "Shooting bodies"}
+{"cat": "sports", "q": "What do air rifles use to fire pellets?", "o": ["Gunpowder", "Springs only", "Magnets", "Compressed air"], "a": 3, "d": 1, "topic": "Shooting basics"}
+{"cat": "sports", "q": "What is the calibre of Olympic air rifle pellets?", "o": ["5.6 mm", "9 mm", "7.62 mm", "4.5 mm"], "a": 3, "d": 3, "topic": "Shooting basics"}
+{"cat": "sports", "q": "What is the top score for one shot under decimal scoring?", "o": ["10.0", "10.9", "11.0", "9.9"], "a": 1, "d": 2, "topic": "Shooting basics"}
+{"cat": "sports", "q": "What is the centre of a shooting target called?", "o": ["Hotspot", "Dead zone", "Bullseye", "Crosshair"], "a": 2, "d": 1, "topic": "Shooting basics"}
+{"cat": "sports", "q": "Trap and skeet are events in which sport?", "o": ["Archery", "Shooting", "Golf", "Cycling"], "a": 1, "d": 1, "topic": "Shooting basics"}
+{"cat": "sports", "q": "What targets are used in trap and skeet shooting?", "o": ["Paper targets", "Metal plates", "Balloons", "Clay targets"], "a": 3, "d": 1, "topic": "Shooting basics"}
+{"cat": "sports", "q": "Which type of gun is used in trap and skeet?", "o": ["Air rifle", "Pistol", "Revolver", "Shotgun"], "a": 3, "d": 1, "topic": "Shooting basics"}
+{"cat": "sports", "q": "In trap shooting, which way do targets fly?", "o": ["Towards shooter", "Away from shooter", "Straight up", "Along the ground"], "a": 1, "d": 2, "topic": "Shooting basics"}
+{"cat": "sports", "q": "Skeet targets are launched from which two houses?", "o": ["Left and right", "Front and back", "Near and far", "High and low"], "a": 3, "d": 3, "topic": "Shooting basics"}
+{"cat": "sports", "q": "How many shooting stations are there on a skeet field?", "o": ["5", "8", "6", "10"], "a": 1, "d": 3, "topic": "Shooting basics"}
+{"cat": "sports", "q": "In double trap, how many targets are released at once?", "o": ["3", "1", "4", "2"], "a": 3, "d": 2, "topic": "Shooting basics"}
+{"cat": "sports", "q": "Double trap was last held at the Olympics in which year?", "o": ["2008", "2016", "2012", "2020"], "a": 1, "d": 3, "topic": "Shooting basics"}
+{"cat": "sports", "q": "Which positions are used in 50 m rifle 3 positions?", "o": ["Sit, kneel, stand", "Kneel, prone, stand", "Prone, sit, stand", "Stand, kneel, crouch"], "a": 1, "d": 2, "topic": "Shooting basics"}
+{"cat": "sports", "q": "In shooting, what does the \"prone\" position mean?", "o": ["Kneeling", "Standing", "Lying down", "Sitting"], "a": 2, "d": 1, "topic": "Shooting basics"}
+{"cat": "sports", "q": "How many targets are used in 25 m rapid fire pistol?", "o": ["3", "4", "10", "5"], "a": 3, "d": 3, "topic": "Shooting basics"}
+{"cat": "sports", "q": "How do shooters hold the pistol in Olympic pistol events?", "o": ["Two hands", "One hand", "On a rest", "On a bipod"], "a": 1, "d": 2, "topic": "Shooting basics"}
+{"cat": "sports", "q": "Olympic smallbore rifle events are shot at which distance?", "o": ["25 m", "50 m", "100 m", "300 m"], "a": 1, "d": 2, "topic": "Shooting basics"}
+{"cat": "sports", "q": "Mixed team shooting events debuted at which Olympics?", "o": ["Rio 2016", "Tokyo 2020", "London 2012", "Paris 2024"], "a": 1, "d": 2, "topic": "Shooting basics"}
+{"cat": "sports", "q": "In modern pentathlon's laser run, shooting is combined with what?", "o": ["Swimming", "Fencing", "Riding", "Running"], "a": 3, "d": 2, "topic": "Shooting basics"}
+{"cat": "sports", "q": "What does a gun's calibre measure?", "o": ["Barrel length", "Bullet weight", "Bore diameter", "Trigger force"], "a": 2, "d": 2, "topic": "Shooting basics"}
+{"cat": "sports", "q": "Which part of a rifle rests against the shoulder?", "o": ["Muzzle", "Butt", "Barrel", "Trigger guard"], "a": 1, "d": 2, "topic": "Shooting basics"}
+{"cat": "sports", "q": "What is the open front end of a gun barrel called?", "o": ["Breech", "Butt", "Muzzle", "Chamber"], "a": 2, "d": 2, "topic": "Shooting basics"}
+{"cat": "sports", "q": "What are the small pellets in a shotgun cartridge called?", "o": ["Shot", "Slugs", "Darts", "Flakes"], "a": 0, "d": 2, "topic": "Shooting basics"}
+{"cat": "sports", "q": "What does a trap shooter call out to release a target?", "o": ["Fire", "Now", "Pull", "Release"], "a": 2, "d": 2, "topic": "Shooting basics"}
+{"cat": "sports", "q": "How many different strokes are swum in an individual medley?", "o": ["3", "4", "5", "2"], "a": 1, "d": 1, "topic": "Swimming strokes"}
+{"cat": "sports", "q": "Which stroke starts the individual medley?", "o": ["Backstroke", "Breaststroke", "Butterfly", "Freestyle"], "a": 2, "d": 2, "topic": "Swimming strokes"}
+{"cat": "sports", "q": "Which stroke opens a medley relay?", "o": ["Butterfly", "Breaststroke", "Backstroke", "Freestyle"], "a": 2, "d": 2, "topic": "Swimming strokes"}
+{"cat": "sports", "q": "In which stroke do swimmers start in the water?", "o": ["Butterfly", "Breaststroke", "Freestyle", "Backstroke"], "a": 3, "d": 1, "topic": "Swimming strokes"}
+{"cat": "sports", "q": "Most freestyle swimmers use which stroke?", "o": ["Breaststroke", "Front crawl", "Sidestroke", "Butterfly"], "a": 1, "d": 1, "topic": "Swimming strokes"}
+{"cat": "sports", "q": "Which kick is used in butterfly?", "o": ["Frog kick", "Flutter kick", "Dolphin kick", "Scissor kick"], "a": 2, "d": 2, "topic": "Swimming strokes"}
+{"cat": "sports", "q": "Which stroke uses a frog-like kick?", "o": ["Breaststroke", "Butterfly", "Backstroke", "Front crawl"], "a": 0, "d": 2, "topic": "Swimming strokes"}
+{"cat": "sports", "q": "Which is the slowest of the four competitive strokes?", "o": ["Butterfly", "Breaststroke", "Backstroke", "Freestyle"], "a": 1, "d": 2, "topic": "Swimming strokes"}
+{"cat": "sports", "q": "Butterfly was developed from which stroke?", "o": ["Backstroke", "Front crawl", "Breaststroke", "Sidestroke"], "a": 2, "d": 3, "topic": "Swimming strokes"}
+{"cat": "sports", "q": "In which two strokes must swimmers touch the wall with both hands?", "o": ["Freestyle, backstroke", "Breaststroke, butterfly", "Backstroke, butterfly", "Freestyle, breaststroke"], "a": 1, "d": 3, "topic": "Swimming rules"}
+{"cat": "sports", "q": "How far may a freestyle swimmer stay underwater after a start?", "o": ["10 m", "25 m", "15 m", "5 m"], "a": 2, "d": 3, "topic": "Swimming rules"}
+{"cat": "sports", "q": "How long is an Olympic swimming pool?", "o": ["25 m", "100 m", "50 m", "60 m"], "a": 2, "d": 1, "topic": "Swimming rules"}
+{"cat": "sports", "q": "How long is a short course swimming pool?", "o": ["50 m", "20 m", "33 m", "25 m"], "a": 3, "d": 2, "topic": "Swimming rules"}
+{"cat": "sports", "q": "What do lane ropes in a swimming pool help reduce?", "o": ["Noise", "Waves", "Chlorine", "Heat"], "a": 1, "d": 2, "topic": "Swimming rules"}
+{"cat": "sports", "q": "How far from the wall are backstroke flags hung?", "o": ["5 m", "2 m", "10 m", "15 m"], "a": 0, "d": 3, "topic": "Swimming rules"}
+{"cat": "sports", "q": "A somersault turn in freestyle is called what?", "o": ["Tumble turn", "Open turn", "Pivot turn", "Bucket turn"], "a": 0, "d": 2, "topic": "Swimming terms"}
+{"cat": "sports", "q": "What is swimming's world governing body called?", "o": ["World Aquatics", "World Athletics", "ISSF", "FIH"], "a": 0, "d": 1, "topic": "Swimming bodies"}
+{"cat": "sports", "q": "What was World Aquatics called before 2022?", "o": ["FIBA", "FIFA", "FIVB", "FINA"], "a": 3, "d": 2, "topic": "Swimming bodies"}
+{"cat": "sports", "q": "The 10 km open water swim debuted at which Olympics?", "o": ["2004 Athens", "2012 London", "2000 Sydney", "2008 Beijing"], "a": 3, "d": 3, "topic": "Swimming history"}
+{"cat": "sports", "q": "Paris 2024 open water swimming was held in which river?", "o": ["Seine", "Marne", "Loire", "Rhone"], "a": 0, "d": 2, "topic": "Swimming history"}
+{"cat": "sports", "q": "Where were the 1896 Olympic swimming events held?", "o": ["In a lake", "In a river", "In a pool", "In the sea"], "a": 3, "d": 3, "topic": "Swimming history"}
+{"cat": "sports", "q": "Who won seven swimming golds at the 1972 Munich Olympics?", "o": ["Mark Spitz", "Michael Phelps", "Matt Biondi", "Ian Thorpe"], "a": 0, "d": 2, "topic": "Swimming legends"}
+{"cat": "sports", "q": "How many golds did Michael Phelps win at the 2008 Beijing Olympics?", "o": ["6", "8", "7", "9"], "a": 1, "d": 1, "topic": "Swimming legends"}
+{"cat": "sports", "q": "How many Olympic gold medals did Michael Phelps win in his career?", "o": ["18", "21", "23", "25"], "a": 2, "d": 2, "topic": "Swimming legends"}
+{"cat": "sports", "q": "Which swimmer was nicknamed the \"Thorpedo\"?", "o": ["Ian Thorpe", "Grant Hackett", "Michael Klim", "Kieren Perkins"], "a": 0, "d": 2, "topic": "Swimming legends"}
+{"cat": "sports", "q": "Dawn Fraser won three straight Olympic 100 m golds for which country?", "o": ["United States", "Britain", "Australia", "Canada"], "a": 2, "d": 2, "topic": "Swimming legends"}
+{"cat": "sports", "q": "Katie Ledecky won her first Olympic gold in which event?", "o": ["400 m freestyle", "800 m freestyle", "1500 m freestyle", "200 m freestyle"], "a": 1, "d": 3, "topic": "Swimming legends"}
+{"cat": "sports", "q": "Which Frenchman won four individual swimming golds at Paris 2024?", "o": ["Florent Manaudou", "Maxime Grousset", "Leon Marchand", "Yannick Agnel"], "a": 2, "d": 2, "topic": "Swimming legends"}
+{"cat": "sports", "q": "How many gold medals did Caeleb Dressel win at Tokyo 2020?", "o": ["3", "4", "5", "6"], "a": 2, "d": 3, "topic": "Swimming legends"}
+{"cat": "sports", "q": "Which swimmer was nicknamed \"Eric the Eel\" at Sydney 2000?", "o": ["Eric Moussambani", "Eric Shanteau", "Eric Vendt", "Eric Namesnik"], "a": 0, "d": 2, "topic": "Swimming legends"}
+{"cat": "sports", "q": "Who was the first Indian to swim the English Channel?", "o": ["Arati Saha", "Bula Choudhury", "Mihir Sen", "Taranath Shenoy"], "a": 2, "d": 2, "topic": "Indian swimming"}
+{"cat": "sports", "q": "Who was the first Asian woman to swim the English Channel?", "o": ["Arati Saha", "Bula Choudhury", "Mihir Sen", "Rupali Repale"], "a": 0, "d": 2, "topic": "Indian swimming"}
+{"cat": "sports", "q": "Who was the first person to swim the English Channel, in 1875?", "o": ["Gertrude Ederle", "Mihir Sen", "Florence Chadwick", "Matthew Webb"], "a": 3, "d": 2, "topic": "Swimming history"}
+{"cat": "sports", "q": "Who was the first woman to swim the English Channel, in 1926?", "o": ["Florence Chadwick", "Gertrude Ederle", "Arati Saha", "Dawn Fraser"], "a": 1, "d": 3, "topic": "Swimming history"}
+{"cat": "sports", "q": "Mihir Sen also swam which strait between India and Sri Lanka?", "o": ["Strait of Malacca", "Bab-el-Mandeb", "Strait of Hormuz", "Palk Strait"], "a": 3, "d": 2, "topic": "Indian swimming"}
+{"cat": "sports", "q": "Who was the first Indian swimmer to make an Olympic \"A\" qualifying time?", "o": ["Srihari Nataraj", "Virdhawal Khade", "Maana Patel", "Sajan Prakash"], "a": 3, "d": 3, "topic": "Indian swimming"}
+{"cat": "sports", "q": "Sachin Nag won India's first Asian Games swimming gold in which year?", "o": ["1962", "1958", "1951", "1970"], "a": 2, "d": 3, "topic": "Indian swimming"}
+{"cat": "sports", "q": "What do swimmers wear to protect their eyes?", "o": ["Visors", "Masks", "Goggles", "Shades"], "a": 2, "d": 1, "topic": "Swimming gear"}
+{"cat": "sports", "q": "From which year were full-body polyurethane swimsuits banned?", "o": ["2004", "2008", "2010", "2016"], "a": 2, "d": 3, "topic": "Swimming rules"}
+{"cat": "sports", "q": "What stops the timing clock when a swimmer finishes?", "o": ["Laser beam", "Whistle", "Stopwatch", "Touchpad"], "a": 3, "d": 2, "topic": "Swimming rules"}
+{"cat": "sports", "q": "In a relay, when may the next swimmer leave the block?", "o": ["After teammate touches", "At the whistle", "At the halfway mark", "Any time"], "a": 0, "d": 2, "topic": "Swimming rules"}
+{"cat": "sports", "q": "Which is the fastest competitive swimming stroke?", "o": ["Butterfly", "Backstroke", "Breaststroke", "Front crawl"], "a": 3, "d": 1, "topic": "Swimming strokes"}
+{"cat": "sports", "q": "In an 8-lane final, which lane goes to the fastest qualifier?", "o": ["Lane 4", "Lane 1", "Lane 8", "Lane 2"], "a": 0, "d": 2, "topic": "Swimming rules"}
+{"cat": "sports", "q": "Synchronised swimming was renamed what in 2017?", "o": ["Artistic swimming", "Water ballet", "Aqua dance", "Rhythmic swimming"], "a": 0, "d": 2, "topic": "Swimming history"}
+{"cat": "sports", "q": "Which individual medley distances are swum at the Olympics?", "o": ["100 m and 200 m", "400 m and 800 m", "100 m and 400 m", "200 m and 400 m"], "a": 3, "d": 2, "topic": "Swimming rules"}
+{"cat": "sports", "q": "What is the longest pool race at the Olympics?", "o": ["800 m freestyle", "400 m medley", "1000 m freestyle", "1500 m freestyle"], "a": 3, "d": 2, "topic": "Swimming rules"}
+{"cat": "sports", "q": "The women's 1500 m freestyle debuted at which Olympics?", "o": ["Tokyo 2020", "Rio 2016", "London 2012", "Beijing 2008"], "a": 0, "d": 3, "topic": "Swimming history"}
+{"cat": "sports", "q": "What is the shortest race in Olympic swimming?", "o": ["100 m freestyle", "50 m freestyle", "50 m butterfly", "25 m freestyle"], "a": 1, "d": 2, "topic": "Swimming rules"}
+{"cat": "sports", "q": "What is India's national swimming body called?", "o": ["NRAI", "SFI", "AFI", "BFI"], "a": 1, "d": 2, "topic": "Swimming bodies"}
+{"cat": "sports", "q": "Murlikant Petkar won India's first Paralympic gold in which sport?", "o": ["Shooting", "Swimming", "Athletics", "Archery"], "a": 1, "d": 2, "topic": "Indian swimming"}
+{"cat": "sports", "q": "Which stroke is swum lying on the back?", "o": ["Breaststroke", "Butterfly", "Backstroke", "Front crawl"], "a": 2, "d": 1, "topic": "Swimming strokes"}
+{"cat": "sports", "q": "In which stroke do both arms swing over the water together?", "o": ["Front crawl", "Backstroke", "Butterfly", "Sidestroke"], "a": 2, "d": 1, "topic": "Swimming strokes"}
+{"cat": "sports", "q": "A swimming relay team has how many swimmers?", "o": ["3", "5", "6", "4"], "a": 3, "d": 1, "topic": "Swimming rules"}
+{"cat": "sports", "q": "Which swimmer was nicknamed the \"Baltimore Bullet\"?", "o": ["Michael Phelps", "Ryan Lochte", "Mark Spitz", "Matt Biondi"], "a": 0, "d": 2, "topic": "Swimming legends"}
+{"cat": "sports", "q": "Swimmers wear caps mainly to reduce what?", "o": ["Noise", "Weight", "Buoyancy", "Drag"], "a": 3, "d": 1, "topic": "Swimming gear"}
+{"cat": "sports", "q": "What is the up-and-down leg kick in front crawl called?", "o": ["Dolphin kick", "Frog kick", "Eggbeater kick", "Flutter kick"], "a": 3, "d": 2, "topic": "Swimming strokes"}
+{"cat": "sports", "q": "On a standard target, what does the centre ring score?", "o": ["10", "5", "50", "100"], "a": 0, "d": 1, "topic": "Shooting basics"}
+{"cat": "sports", "q": "Which part of a gun is pulled to fire it?", "o": ["Trigger", "Hammer", "Barrel", "Stock"], "a": 0, "d": 1, "topic": "Shooting basics"}
+{"cat": "sports", "q": "What is a telescopic sight on a rifle commonly called?", "o": ["Scope", "Lens", "Visor", "Prism"], "a": 0, "d": 1, "topic": "Shooting basics"}
+{"cat": "sports", "q": "How many swimmers race in an Olympic swimming final?", "o": ["6", "10", "12", "8"], "a": 3, "d": 2, "topic": "Swimming rules"}
+{"cat": "sports", "q": "In which year did Michael Phelps win his first Olympic gold?", "o": ["2004", "2000", "2008", "2002"], "a": 0, "d": 2, "topic": "Swimming legends"}
+{"cat": "sports", "q": "What holds the cartridges that feed into a gun?", "o": ["Chamber", "Magazine", "Holster", "Muzzle"], "a": 1, "d": 1, "topic": "Shooting basics"}
+{"cat": "sports", "q": "What are swimming races in lakes, seas or rivers called?", "o": ["Short course", "Long course", "Open water", "Medley"], "a": 2, "d": 1, "topic": "Swimming history"}
+{"cat": "sports", "q": "Swimmers dive into the pool from what?", "o": ["Starting block", "Diving board", "Pool deck", "Lane rope"], "a": 0, "d": 1, "topic": "Swimming rules"}
+{"cat": "sports", "q": "Leaving the block before the start signal is called what?", "o": ["Early dive", "False start", "Jump start", "Foul dive"], "a": 1, "d": 1, "topic": "Swimming rules"}
+{"cat": "sports", "q": "Where do shooters stand to fire at a shooting range?", "o": ["Touchline", "Baseline", "Firing line", "Crease"], "a": 2, "d": 2, "topic": "Shooting basics"}

@@ -1,0 +1,100 @@
+{"cat": "sports", "q": "How many holes make up a standard round of golf?", "o": ["9", "18", "12", "21"], "a": 1, "d": 1, "topic": "golf"}
+{"cat": "sports", "q": "What is a score of one under par on a golf hole called?", "o": ["Birdie", "Eagle", "Bogey", "Albatross"], "a": 0, "d": 1, "topic": "golf"}
+{"cat": "sports", "q": "What is a score of two under par on a golf hole called?", "o": ["Birdie", "Albatross", "Bogey", "Eagle"], "a": 3, "d": 1, "topic": "golf"}
+{"cat": "sports", "q": "What is a score of three under par on a golf hole called?", "o": ["Eagle", "Condor", "Albatross", "Birdie"], "a": 2, "d": 2, "topic": "golf"}
+{"cat": "sports", "q": "What is a score of one over par on a golf hole called?", "o": ["Birdie", "Bogey", "Par", "Eagle"], "a": 1, "d": 1, "topic": "golf"}
+{"cat": "sports", "q": "What is a score of two over par on a golf hole called?", "o": ["Double bogey", "Bogey", "Triple bogey", "Albatross"], "a": 0, "d": 1, "topic": "golf"}
+{"cat": "sports", "q": "A hole in one is also known as what?", "o": ["Eagle", "Albatross", "Birdie", "Ace"], "a": 3, "d": 1, "topic": "golf"}
+{"cat": "sports", "q": "What is the rare score of four under par on a hole called?", "o": ["Albatross", "Phoenix", "Condor", "Falcon"], "a": 2, "d": 3, "topic": "golf"}
+{"cat": "sports", "q": "What is the most clubs a golfer may carry in a round?", "o": ["12", "14", "16", "18"], "a": 1, "d": 2, "topic": "golf"}
+{"cat": "sports", "q": "What is the diameter of a golf hole?", "o": ["4.25 inches", "3.5 inches", "5 inches", "6 inches"], "a": 0, "d": 3, "topic": "golf"}
+{"cat": "sports", "q": "What is the minimum diameter of a golf ball?", "o": ["1.5 inches", "1.85 inches", "2 inches", "1.68 inches"], "a": 3, "d": 3, "topic": "golf"}
+{"cat": "sports", "q": "What is the maximum weight of a golf ball?", "o": ["40.5 g", "50 g", "45.93 g", "55.2 g"], "a": 2, "d": 3, "topic": "golf"}
+{"cat": "sports", "q": "How deep must a golf hole be, at least?", "o": ["2 inches", "4 inches", "6 inches", "8 inches"], "a": 1, "d": 3, "topic": "golf"}
+{"cat": "sports", "q": "What do golfers shout to warn others of a flying ball?", "o": ["Fore", "Duck", "Heads", "Ball"], "a": 0, "d": 1, "topic": "golf"}
+{"cat": "sports", "q": "What is the person who carries a golfer's clubs called?", "o": ["Marshal", "Steward", "Porter", "Caddie"], "a": 3, "d": 1, "topic": "golf"}
+{"cat": "sports", "q": "What is the closely mown strip between tee and green called?", "o": ["Rough", "Fringe", "Fairway", "Apron"], "a": 2, "d": 1, "topic": "golf"}
+{"cat": "sports", "q": "What is a sand-filled hollow on a golf course called?", "o": ["Hazard pit", "Bunker", "Trap door", "Divot"], "a": 1, "d": 1, "topic": "golf"}
+{"cat": "sports", "q": "What is the longer grass bordering a golf fairway called?", "o": ["Rough", "Fringe", "Green", "Links"], "a": 0, "d": 1, "topic": "golf"}
+{"cat": "sports", "q": "What is the small peg a golf ball sits on for a drive called?", "o": ["Pin", "Spike", "Marker", "Tee"], "a": 3, "d": 1, "topic": "golf"}
+{"cat": "sports", "q": "Which golf club is used to roll the ball on the green?", "o": ["Driver", "Wedge", "Putter", "Iron"], "a": 2, "d": 1, "topic": "golf"}
+{"cat": "sports", "q": "Which golf club is usually used for long tee shots?", "o": ["Putter", "Driver", "Wedge", "Sand iron"], "a": 1, "d": 1, "topic": "golf"}
+{"cat": "sports", "q": "What is a seaside golf course on sandy land called?", "o": ["Links", "Parkland", "Heathland", "Desert course"], "a": 0, "d": 2, "topic": "golf"}
+{"cat": "sports", "q": "A golf hole that bends left or right is called what?", "o": ["Elbow", "Hook hole", "Switchback", "Dogleg"], "a": 3, "d": 2, "topic": "golf"}
+{"cat": "sports", "q": "A piece of turf cut out by a golf swing is called a what?", "o": ["Pitch", "Chunk", "Divot", "Tuft"], "a": 2, "d": 2, "topic": "golf"}
+{"cat": "sports", "q": "An informal free replay of a bad golf shot is called a what?", "o": ["Gimme", "Mulligan", "Bogey", "Provisional"], "a": 1, "d": 2, "topic": "golf"}
+{"cat": "sports", "q": "What number shows a golfer's playing ability for fair contests?", "o": ["Handicap", "Par", "Index card", "Rating"], "a": 0, "d": 1, "topic": "golf"}
+{"cat": "sports", "q": "Which golf format counts the total strokes over the round?", "o": ["Match play", "Stableford", "Skins", "Stroke play"], "a": 3, "d": 2, "topic": "golf"}
+{"cat": "sports", "q": "In which golf format are individual holes won and lost?", "o": ["Stroke play", "Stableford", "Match play", "Medal play"], "a": 2, "d": 2, "topic": "golf"}
+{"cat": "sports", "q": "Which golf scoring system awards points per hole against par?", "o": ["Match play", "Stableford", "Medal play", "Foursomes"], "a": 1, "d": 2, "topic": "golf"}
+{"cat": "sports", "q": "In foursomes golf, how do the two partners play?", "o": ["Alternate shots", "Best ball", "Own ball each", "Scramble"], "a": 0, "d": 2, "topic": "golf"}
+{"cat": "sports", "q": "Which Scottish town is called the \"home of golf\"?", "o": ["Edinburgh", "Glasgow", "Aberdeen", "St Andrews"], "a": 3, "d": 1, "topic": "golf"}
+{"cat": "sports", "q": "The Swilcan Bridge is a famous landmark at which golf course?", "o": ["Augusta National", "Pebble Beach", "St Andrews", "Carnoustie"], "a": 2, "d": 3, "topic": "golf"}
+{"cat": "sports", "q": "Which is the oldest of golf's four men's majors?", "o": ["The Masters", "The Open", "US Open", "PGA Championship"], "a": 1, "d": 2, "topic": "golf"}
+{"cat": "sports", "q": "In which year was the first Open Championship played?", "o": ["1860", "1895", "1910", "1834"], "a": 0, "d": 3, "topic": "golf"}
+{"cat": "sports", "q": "At which club was the first Open Championship played?", "o": ["St Andrews", "Muirfield", "Troon", "Prestwick"], "a": 3, "d": 3, "topic": "golf"}
+{"cat": "sports", "q": "What is the trophy for winning The Open called?", "o": ["Wanamaker Trophy", "Green Jacket", "Claret Jug", "Ryder Cup"], "a": 2, "d": 2, "topic": "golf"}
+{"cat": "sports", "q": "At which course is the Masters played every year?", "o": ["Pebble Beach", "Augusta National", "St Andrews", "Oakmont"], "a": 1, "d": 1, "topic": "golf"}
+{"cat": "sports", "q": "What does the winner of the Masters receive to wear?", "o": ["Green jacket", "Red blazer", "Gold cap", "Blue sash"], "a": 0, "d": 1, "topic": "golf"}
+{"cat": "sports", "q": "Who was the first golfer to receive the Masters green jacket, in 1949?", "o": ["Ben Hogan", "Byron Nelson", "Gene Sarazen", "Sam Snead"], "a": 3, "d": 3, "topic": "golf"}
+{"cat": "sports", "q": "Who won the first Masters tournament in 1934?", "o": ["Gene Sarazen", "Bobby Jones", "Horton Smith", "Byron Nelson"], "a": 2, "d": 3, "topic": "golf"}
+{"cat": "sports", "q": "Which golf legend co-founded Augusta National and the Masters?", "o": ["Ben Hogan", "Bobby Jones", "Walter Hagen", "Gene Sarazen"], "a": 1, "d": 3, "topic": "golf"}
+{"cat": "sports", "q": "\"Amen Corner\" is a famous stretch of holes at which course?", "o": ["Augusta National", "St Andrews", "Pebble Beach", "Oakmont"], "a": 0, "d": 2, "topic": "golf"}
+{"cat": "sports", "q": "What trophy goes to the winner of the PGA Championship?", "o": ["Claret Jug", "Calcutta Cup", "Ryder Cup", "Wanamaker Trophy"], "a": 3, "d": 3, "topic": "golf"}
+{"cat": "sports", "q": "The Ryder Cup is contested between the USA and which team?", "o": ["Asia", "Australia", "Europe", "Rest of World"], "a": 2, "d": 1, "topic": "golf"}
+{"cat": "sports", "q": "In which year was the Ryder Cup first played?", "o": ["1900", "1927", "1947", "1960"], "a": 1, "d": 3, "topic": "golf"}
+{"cat": "sports", "q": "The Ryder Cup is played once every how many years?", "o": ["2", "1", "3", "4"], "a": 0, "d": 2, "topic": "golf"}
+{"cat": "sports", "q": "Samuel Ryder, who gave the Ryder Cup, was an English what?", "o": ["Banker", "Brewer", "Shipbuilder", "Seed merchant"], "a": 3, "d": 3, "topic": "golf"}
+{"cat": "sports", "q": "Which women's golf event pits Europe against the USA?", "o": ["Curtis Cup", "Walker Cup", "Solheim Cup", "Presidents Cup"], "a": 2, "d": 2, "topic": "golf"}
+{"cat": "sports", "q": "In the Presidents Cup, the USA plays which team?", "o": ["Europe", "International team", "Asia", "Great Britain"], "a": 1, "d": 2, "topic": "golf"}
+{"cat": "sports", "q": "The Walker Cup is played by which kind of golfers?", "o": ["Amateur men", "Professional men", "Amateur women", "Senior pros"], "a": 0, "d": 3, "topic": "golf"}
+{"cat": "sports", "q": "The Curtis Cup is played between which kind of golfers?", "o": ["Professional women", "Amateur men", "Junior boys", "Amateur women"], "a": 3, "d": 3, "topic": "golf"}
+{"cat": "sports", "q": "Golf returned to the Olympics in 2016 after last being held in?", "o": ["1924", "1936", "1904", "1956"], "a": 2, "d": 3, "topic": "golf"}
+{"cat": "sports", "q": "Who won the men's golf gold at the Rio 2016 Olympics?", "o": ["Henrik Stenson", "Justin Rose", "Rory McIlroy", "Matt Kuchar"], "a": 1, "d": 3, "topic": "golf"}
+{"cat": "sports", "q": "Who won the women's golf gold at the Rio 2016 Olympics?", "o": ["Inbee Park", "Lydia Ko", "Shanshan Feng", "Aditi Ashok"], "a": 0, "d": 3, "topic": "golf"}
+{"cat": "sports", "q": "Who won the men's golf gold at the Tokyo 2020 Olympics?", "o": ["Rory Sabbatini", "Hideki Matsuyama", "Collin Morikawa", "Xander Schauffele"], "a": 3, "d": 3, "topic": "golf"}
+{"cat": "sports", "q": "Which Indian golfer finished fourth at the Tokyo 2020 Olympics?", "o": ["Diksha Dagar", "Tvesa Malik", "Aditi Ashok", "Vani Kapoor"], "a": 2, "d": 1, "topic": "golf"}
+{"cat": "sports", "q": "In 2010, who became the first Indian-born winner on the PGA Tour?", "o": ["Jeev Milkha Singh", "Arjun Atwal", "Anirban Lahiri", "Shiv Kapur"], "a": 1, "d": 2, "topic": "golf"}
+{"cat": "sports", "q": "In which year was the Royal Calcutta Golf Club founded?", "o": ["1829", "1857", "1885", "1901"], "a": 0, "d": 3, "topic": "golf"}
+{"cat": "sports", "q": "In which year did Tiger Woods win his first Masters?", "o": ["1995", "2000", "2001", "1997"], "a": 3, "d": 2, "topic": "golf"}
+{"cat": "sports", "q": "Tiger Woods holding all four majors at once in 2000-01 was called?", "o": ["Grand Slam", "Royal Flush", "Tiger Slam", "Clean Sweep"], "a": 2, "d": 1, "topic": "golf"}
+{"cat": "sports", "q": "How many men's major titles did Jack Nicklaus win?", "o": ["14", "18", "15", "20"], "a": 1, "d": 2, "topic": "golf"}
+{"cat": "sports", "q": "What was golfer Jack Nicklaus's nickname?", "o": ["Golden Bear", "The Shark", "Big Easy", "The King"], "a": 0, "d": 2, "topic": "golf"}
+{"cat": "sports", "q": "Which golfer was nicknamed \"The Shark\"?", "o": ["Ernie Els", "Nick Faldo", "Nick Price", "Greg Norman"], "a": 3, "d": 2, "topic": "golf"}
+{"cat": "sports", "q": "Which golfer is nicknamed \"The Big Easy\"?", "o": ["Greg Norman", "Fred Couples", "Ernie Els", "Retief Goosen"], "a": 2, "d": 2, "topic": "golf"}
+{"cat": "sports", "q": "The fans of Arnold Palmer were known as what?", "o": ["Palmer's Pack", "Arnie's Army", "The Arnie Club", "King's Men"], "a": 1, "d": 1, "topic": "golf"}
+{"cat": "sports", "q": "Which South African golfer was nicknamed the \"Black Knight\"?", "o": ["Gary Player", "Ernie Els", "Retief Goosen", "Bobby Locke"], "a": 0, "d": 2, "topic": "golf"}
+{"cat": "sports", "q": "Golfer Seve Ballesteros came from which country?", "o": ["Italy", "Argentina", "Portugal", "Spain"], "a": 3, "d": 2, "topic": "golf"}
+{"cat": "sports", "q": "In 1935, who became the first to complete golf's career Grand Slam?", "o": ["Ben Hogan", "Bobby Jones", "Gene Sarazen", "Walter Hagen"], "a": 2, "d": 3, "topic": "golf"}
+{"cat": "sports", "q": "In 1930, who won golf's original Grand Slam?", "o": ["Gene Sarazen", "Bobby Jones", "Walter Hagen", "Tommy Armour"], "a": 1, "d": 3, "topic": "golf"}
+{"cat": "sports", "q": "Which Swede was the first woman to shoot 59 on the LPGA Tour?", "o": ["Annika Sorenstam", "Liselotte Neumann", "Helen Alfredsson", "Sophie Gustafson"], "a": 0, "d": 2, "topic": "golf"}
+{"cat": "sports", "q": "The \"back nine\" refers to which holes of a golf course?", "o": ["1 to 9", "5 to 13", "9 to 18", "10 to 18"], "a": 3, "d": 1, "topic": "golf"}
+{"cat": "sports", "q": "Which club is mostly used to play out of a greenside bunker?", "o": ["Driver", "Putter", "Sand wedge", "3-wood"], "a": 2, "d": 1, "topic": "golf"}
+{"cat": "sports", "q": "For a right-hander, a shot curving sharply right is called a?", "o": ["Hook", "Slice", "Draw", "Fade"], "a": 1, "d": 2, "topic": "golf"}
+{"cat": "sports", "q": "For a right-hander, a gentle right-to-left curve is called a?", "o": ["Draw", "Slice", "Fade", "Shank"], "a": 0, "d": 3, "topic": "golf"}
+{"cat": "sports", "q": "A mishit off the club's hosel that flies sideways is a what?", "o": ["Slice", "Top", "Fat shot", "Shank"], "a": 3, "d": 2, "topic": "golf"}
+{"cat": "sports", "q": "Nervous twitching that ruins a golfer's putting is called what?", "o": ["Jitters", "Shakes", "Yips", "Twitch"], "a": 2, "d": 2, "topic": "golf"}
+{"cat": "sports", "q": "A short, low shot onto the green from just off it is a what?", "o": ["Drive", "Chip", "Putt", "Lob"], "a": 1, "d": 2, "topic": "golf"}
+{"cat": "sports", "q": "The closely cut area around the hole is called the what?", "o": ["Green", "Fairway", "Tee box", "Rough"], "a": 0, "d": 1, "topic": "golf"}
+{"cat": "sports", "q": "The flagstick in the hole is often called the what?", "o": ["Pole", "Post", "Rod", "Pin"], "a": 3, "d": 1, "topic": "golf"}
+{"cat": "sports", "q": "Golf's rules are jointly set by the R&A and which body?", "o": ["PGA", "IOC", "USGA", "FIFA"], "a": 2, "d": 2, "topic": "golf"}
+{"cat": "sports", "q": "Hitting a ball out of bounds costs how many penalty strokes?", "o": ["2", "1", "3", "0"], "a": 1, "d": 3, "topic": "golf"}
+{"cat": "sports", "q": "The 19th-century \"gutty\" golf ball was made from what?", "o": ["Gutta-percha", "Leather", "Cork", "Rubber thread"], "a": 0, "d": 1, "topic": "golf"}
+{"cat": "sports", "q": "Which golf club has the highest loft of these?", "o": ["Driver", "3-iron", "Putter", "Lob wedge"], "a": 3, "d": 2, "topic": "golf"}
+{"cat": "sports", "q": "A short putt conceded without being played is called a what?", "o": ["Mulligan", "Tap-out", "Gimme", "Freebie"], "a": 2, "d": 2, "topic": "golf"}
+{"cat": "sports", "q": "How many majors are there in men's professional golf?", "o": ["3", "4", "5", "6"], "a": 1, "d": 1, "topic": "golf"}
+{"cat": "sports", "q": "Scoring an eagle on a par-5 hole takes how many strokes?", "o": ["3", "2", "4", "5"], "a": 0, "d": 2, "topic": "golf"}
+{"cat": "sports", "q": "Which golfer famously returned from a 1949 car crash to win majors?", "o": ["Sam Snead", "Byron Nelson", "Walter Hagen", "Ben Hogan"], "a": 3, "d": 3, "topic": "golf"}
+{"cat": "sports", "q": "Who completed golf's career Grand Slam by winning the 2025 Masters?", "o": ["Rory McIlroy", "Jordan Spieth", "Phil Mickelson", "Tiger Woods"], "a": 0, "d": 2, "topic": "golf"}
+{"cat": "sports", "q": "Who won the 2019 Masters for his 15th major title?", "o": ["Phil Mickelson", "Tiger Woods", "Brooks Koepka", "Jordan Spieth"], "a": 1, "d": 1, "topic": "golf"}
+{"cat": "sports", "q": "Six-time major winner Nick Faldo is from which country?", "o": ["Scotland", "Ireland", "England", "Wales"], "a": 2, "d": 2, "topic": "golf"}
+{"cat": "sports", "q": "Which Japanese golfer won the 2021 Masters?", "o": ["Ryo Ishikawa", "Isao Aoki", "Shingo Katayama", "Hideki Matsuyama"], "a": 3, "d": 2, "topic": "golf"}
+{"cat": "sports", "q": "Which device measures how fast a golf green is?", "o": ["Stimpmeter", "Anemometer", "Odometer", "Tachometer"], "a": 0, "d": 3, "topic": "golf"}
+{"cat": "sports", "q": "A provisional golf ball is played when the first may be what?", "o": ["Damaged", "Lost", "Unplayable", "Embedded"], "a": 1, "d": 2, "topic": "golf"}
+{"cat": "sports", "q": "In four-ball golf, which score counts for the pair on each hole?", "o": ["Total of both", "Worse of the two", "Better of the two", "Average of both"], "a": 2, "d": 2, "topic": "golf"}
+{"cat": "sports", "q": "Which body organises The Open Championship?", "o": ["USGA", "PGA of America", "DP World Tour", "The R&A"], "a": 3, "d": 2, "topic": "golf"}
+{"cat": "sports", "q": "Which American golfer was nicknamed \"The King\"?", "o": ["Arnold Palmer", "Jack Nicklaus", "Tiger Woods", "Ben Hogan"], "a": 0, "d": 2, "topic": "golf"}
+{"cat": "sports", "q": "Golfer Lydia Ko represents which country?", "o": ["Australia", "New Zealand", "South Korea", "Japan"], "a": 1, "d": 2, "topic": "golf"}
+{"cat": "sports", "q": "In match play, leading by as many holes as remain is called what?", "o": ["Gimme", "All square", "Dormie", "Halved"], "a": 2, "d": 3, "topic": "golf"}
+{"cat": "sports", "q": "Classic wooden golf club heads were often made of which wood?", "o": ["Teak", "Bamboo", "Pine", "Persimmon"], "a": 3, "d": 3, "topic": "golf"}
+{"cat": "sports", "q": "Shane Lowry won which major at Royal Portrush in 2019?", "o": ["The Open", "The Masters", "US Open", "PGA Championship"], "a": 0, "d": 2, "topic": "golf"}

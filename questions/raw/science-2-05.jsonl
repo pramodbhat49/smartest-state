@@ -1,0 +1,100 @@
+{"cat": "science", "q": "In NPK fertiliser, what does K stand for?", "o": ["Potassium", "Calcium", "Carbon", "Krypton"], "a": 0, "d": 1, "topic": "compounds"}
+{"cat": "science", "q": "What is the chemical symbol for neodymium?", "o": ["Ne", "Nd", "N", "Nm"], "a": 1, "d": 3, "topic": "element symbols"}
+{"cat": "science", "q": "Water gas is carbon monoxide mixed with?", "o": ["Methane", "Nitrogen", "Hydrogen", "Oxygen"], "a": 2, "d": 3, "topic": "compounds"}
+{"cat": "science", "q": "Which element is the most abundant in Earth's crust?", "o": ["Oxygen", "Aluminium", "Iron", "Silicon"], "a": 0, "d": 2, "topic": "periodic table"}
+{"cat": "science", "q": "Hydrocarbons with only single bonds are called?", "o": ["Unsaturated", "Saturated", "Ionic", "Aromatic"], "a": 1, "d": 2, "topic": "organic"}
+{"cat": "science", "q": "Atomic masses are measured relative to which isotope?", "o": ["Hydrogen-1", "Oxygen-16", "Carbon-12", "Carbon-14"], "a": 2, "d": 2, "topic": "periodic table"}
+{"cat": "science", "q": "Baking powder is baking soda plus a mild acid such as?", "o": ["Tartaric acid", "Hydrochloric acid", "Sulphuric acid", "Nitric acid"], "a": 0, "d": 2, "topic": "acids and bases"}
+{"cat": "science", "q": "Salt is spread on icy roads because it lowers water's?", "o": ["Freezing point", "Viscosity", "Boiling point", "Density"], "a": 0, "d": 2, "topic": "states of matter"}
+{"cat": "science", "q": "Coal is mainly made of which element?", "o": ["Carbon", "Iron", "Sulphur", "Hydrogen"], "a": 0, "d": 1, "topic": "fuels"}
+{"cat": "science", "q": "Pitchblende is an ore of which metal?", "o": ["Thorium", "Radium", "Uranium", "Lead"], "a": 2, "d": 1, "topic": "metals"}
+{"cat": "science", "q": "How many elements are in period 6?", "o": ["18", "28", "8", "32"], "a": 3, "d": 3, "topic": "periodic table"}
+{"cat": "science", "q": "Acids turn blue litmus paper to?", "o": ["Purple", "Yellow", "Green", "Red"], "a": 3, "d": 1, "topic": "acids and bases"}
+{"cat": "science", "q": "Acids react with metal carbonates to release?", "o": ["Carbon dioxide", "Oxygen", "Chlorine", "Hydrogen"], "a": 0, "d": 2, "topic": "acids and bases"}
+{"cat": "science", "q": "Who discovered the electron?", "o": ["Ernest Rutherford", "James Chadwick", "J.J. Thomson", "Niels Bohr"], "a": 2, "d": 1, "topic": "chemists"}
+{"cat": "science", "q": "What is lunar caustic chemically?", "o": ["Silver chloride", "Sodium hydroxide", "Silver nitrate", "Calcium oxide"], "a": 2, "d": 3, "topic": "compounds"}
+{"cat": "science", "q": "Which compound is used as a fuel in gas lighters?", "o": ["Butane", "Ozone", "Acetone", "Methanol"], "a": 0, "d": 1, "topic": "compounds"}
+{"cat": "science", "q": "Dissolving salt in water makes its boiling point?", "o": ["Stay the same", "Become 0 °C", "Rise", "Fall"], "a": 2, "d": 2, "topic": "states of matter"}
+{"cat": "science", "q": "0 °C is equal to about how many kelvin?", "o": ["100 K", "373 K", "0 K", "273 K"], "a": 3, "d": 2, "topic": "states of matter"}
+{"cat": "science", "q": "What is the SI unit of temperature?", "o": ["Kelvin", "Celsius", "Joule", "Fahrenheit"], "a": 0, "d": 1, "topic": "states of matter"}
+{"cat": "science", "q": "What is the SI unit of amount of substance?", "o": ["Kilogram", "Litre", "Gram", "Mole"], "a": 3, "d": 1, "topic": "states of matter"}
+{"cat": "science", "q": "Which gas is used to disinfect drinking water?", "o": ["Argon", "Chlorine", "Carbon dioxide", "Nitrogen"], "a": 1, "d": 1, "topic": "everyday chemistry"}
+{"cat": "science", "q": "Heat-resistant laboratory glass is called?", "o": ["Soda glass", "Crown glass", "Lead glass", "Borosilicate glass"], "a": 3, "d": 2, "topic": "everyday chemistry"}
+{"cat": "science", "q": "Which bond holds water molecules to each other?", "o": ["Metallic bond", "Ionic bond", "Hydrogen bond", "Covalent bond"], "a": 2, "d": 2, "topic": "bonding"}
+{"cat": "science", "q": "What is the chemical symbol for iridium?", "o": ["In", "Ir", "Id", "I"], "a": 1, "d": 2, "topic": "element symbols"}
+{"cat": "science", "q": "Saccharin is used as an artificial?", "o": ["Colour", "Thickener", "Sweetener", "Fuel"], "a": 2, "d": 1, "topic": "compounds"}
+{"cat": "science", "q": "Concentrated sulphuric acid chars sugar as it is a strong?", "o": ["Reducing agent", "Dehydrating agent", "Salt", "Base"], "a": 1, "d": 3, "topic": "acids and bases"}
+{"cat": "science", "q": "Helium was first detected in 1868 in the light of?", "o": ["The Sun", "Seawater", "A volcano", "A meteorite"], "a": 0, "d": 2, "topic": "periodic table"}
+{"cat": "science", "q": "Total pressure equals the sum of partial pressures: whose law?", "o": ["Boyle", "Charles", "Dalton", "Avogadro"], "a": 2, "d": 2, "topic": "states of matter"}
+{"cat": "science", "q": "Which acid is used with sulphuric acid to make TNT?", "o": ["Nitric acid", "Acetic acid", "Citric acid", "Lactic acid"], "a": 0, "d": 2, "topic": "acids and bases"}
+{"cat": "science", "q": "Ozone is an allotrope of which element?", "o": ["Carbon", "Hydrogen", "Nitrogen", "Oxygen"], "a": 3, "d": 1, "topic": "compounds"}
+{"cat": "science", "q": "What is the atomic number of tin?", "o": ["48", "119", "52", "50"], "a": 3, "d": 3, "topic": "atomic numbers"}
+{"cat": "science", "q": "What is the shape of a p orbital?", "o": ["Conical", "Spherical", "Dumbbell", "Cubic"], "a": 2, "d": 2, "topic": "periodic table"}
+{"cat": "science", "q": "Which gas turns lime water milky?", "o": ["Carbon dioxide", "Hydrogen", "Ammonia", "Oxygen"], "a": 0, "d": 1, "topic": "acids and bases"}
+{"cat": "science", "q": "Street lamps that glow yellow-orange use vapour of?", "o": ["Neon", "Sodium", "Mercury", "Argon"], "a": 1, "d": 1, "topic": "metals"}
+{"cat": "science", "q": "Element 106 is named after which chemist?", "o": ["Glenn Seaborg", "Niels Bohr", "Enrico Fermi", "Otto Hahn"], "a": 0, "d": 3, "topic": "chemists"}
+{"cat": "science", "q": "Which of these is a poor conductor of heat?", "o": ["Aluminium", "Silver", "Copper", "Lead"], "a": 3, "d": 3, "topic": "metals"}
+{"cat": "science", "q": "What is the chemical symbol for xenon?", "o": ["X", "Xe", "Ze", "Xn"], "a": 1, "d": 2, "topic": "element symbols"}
+{"cat": "science", "q": "Which sugar is known as fruit sugar?", "o": ["Galactose", "Fructose", "Maltose", "Lactose"], "a": 1, "d": 1, "topic": "compounds"}
+{"cat": "science", "q": "Which acid is found in sour grapes and wine?", "o": ["Tartaric acid", "Butyric acid", "Formic acid", "Uric acid"], "a": 0, "d": 2, "topic": "acids and bases"}
+{"cat": "science", "q": "What is the atomic number of zinc?", "o": ["28", "32", "65", "30"], "a": 3, "d": 2, "topic": "atomic numbers"}
+{"cat": "science", "q": "What is the atomic number of beryllium?", "o": ["3", "5", "9", "4"], "a": 3, "d": 2, "topic": "atomic numbers"}
+{"cat": "science", "q": "What does LPG stand for?", "o": ["Light petroleum gas", "Low pressure gas", "Liquid propane gas", "Liquefied petroleum gas"], "a": 3, "d": 1, "topic": "everyday chemistry"}
+{"cat": "science", "q": "Which halogen is a solid at room temperature?", "o": ["Chlorine", "Fluorine", "Bromine", "Iodine"], "a": 3, "d": 2, "topic": "periodic table"}
+{"cat": "science", "q": "Mendeleev's eka-silicon was later discovered as?", "o": ["Scandium", "Germanium", "Gallium", "Tin"], "a": 1, "d": 3, "topic": "periodic table"}
+{"cat": "science", "q": "Which liquid is called the universal solvent?", "o": ["Alcohol", "Acetone", "Water", "Petrol"], "a": 2, "d": 1, "topic": "states of matter"}
+{"cat": "science", "q": "An iron nail kept in copper sulphate solution gets coated with?", "o": ["Sulphur", "Copper", "Rust", "Zinc"], "a": 1, "d": 2, "topic": "metals"}
+{"cat": "science", "q": "Soap does not lather well in which kind of water?", "o": ["Rain water", "Hard water", "Soft water", "Distilled water"], "a": 1, "d": 1, "topic": "everyday chemistry"}
+{"cat": "science", "q": "Which lead compound was once added to petrol?", "o": ["Lead sulphate", "Lead nitrate", "Tetraethyl lead", "Lead oxide"], "a": 2, "d": 2, "topic": "compounds"}
+{"cat": "science", "q": "Which particle of an atom has no electric charge?", "o": ["Proton", "Neutron", "Alpha particle", "Electron"], "a": 1, "d": 1, "topic": "periodic table"}
+{"cat": "science", "q": "What is the chemical formula of benzene?", "o": ["C6H6", "C6H12", "C6H14", "C5H5"], "a": 0, "d": 2, "topic": "compounds"}
+{"cat": "science", "q": "Most clear plastic water bottles are made of?", "o": ["PVC", "PET", "Bakelite", "Teflon"], "a": 1, "d": 2, "topic": "compounds"}
+{"cat": "science", "q": "What is the chemical symbol for actinium?", "o": ["At", "Ak", "A", "Ac"], "a": 3, "d": 3, "topic": "element symbols"}
+{"cat": "science", "q": "Which acid is found in urine?", "o": ["Citric acid", "Acetic acid", "Malic acid", "Uric acid"], "a": 3, "d": 2, "topic": "acids and bases"}
+{"cat": "science", "q": "Impure copper is purified by?", "o": ["Distillation", "Filtration", "Electrolytic refining", "Sublimation"], "a": 2, "d": 2, "topic": "metals"}
+{"cat": "science", "q": "Cobalt compounds give glass which colour?", "o": ["Yellow", "Red", "Blue", "Green"], "a": 2, "d": 3, "topic": "everyday chemistry"}
+{"cat": "science", "q": "The Bessemer process is used to make?", "o": ["Glass", "Steel", "Aluminium", "Cement"], "a": 1, "d": 2, "topic": "chemists"}
+{"cat": "science", "q": "What is the atomic number of cobalt?", "o": ["29", "59", "27", "25"], "a": 2, "d": 3, "topic": "atomic numbers"}
+{"cat": "science", "q": "Traditional glass mirrors are coated with?", "o": ["Copper", "Silver", "Gold", "Tin"], "a": 1, "d": 1, "topic": "metals"}
+{"cat": "science", "q": "Temporary hardness of water can be removed by?", "o": ["Adding sugar", "Freezing", "Stirring", "Boiling"], "a": 3, "d": 2, "topic": "everyday chemistry"}
+{"cat": "science", "q": "The symbol Ag comes from which Latin word?", "o": ["Natrium", "Argentum", "Plumbum", "Aurum"], "a": 1, "d": 2, "topic": "periodic table"}
+{"cat": "science", "q": "Which element has the chemical symbol F?", "o": ["Francium", "Iron", "Fermium", "Fluorine"], "a": 3, "d": 1, "topic": "element symbols"}
+{"cat": "science", "q": "What is the chemical symbol for mendelevium?", "o": ["Me", "M", "Mv", "Md"], "a": 3, "d": 3, "topic": "element symbols"}
+{"cat": "science", "q": "What is the chemical symbol for copernicium?", "o": ["Co", "C", "Cn", "Cp"], "a": 2, "d": 3, "topic": "element symbols"}
+{"cat": "science", "q": "Which metal does not tarnish in air?", "o": ["Silver", "Iron", "Gold", "Copper"], "a": 2, "d": 1, "topic": "metals"}
+{"cat": "science", "q": "Mint gives a cooling feel because of?", "o": ["Caffeine", "Capsaicin", "Menthol", "Lycopene"], "a": 2, "d": 1, "topic": "everyday chemistry"}
+{"cat": "science", "q": "Which acid is found in vinegar?", "o": ["Acetic acid", "Oxalic acid", "Citric acid", "Formic acid"], "a": 0, "d": 1, "topic": "acids and bases"}
+{"cat": "science", "q": "Fluorosis is caused by too much?", "o": ["Iodine", "Iron", "Fluoride", "Calcium"], "a": 2, "d": 1, "topic": "metals"}
+{"cat": "science", "q": "Hydrocarbons are compounds of carbon and?", "o": ["Chlorine", "Oxygen", "Nitrogen", "Hydrogen"], "a": 3, "d": 1, "topic": "compounds"}
+{"cat": "science", "q": "Which metal is used in thermometers and barometers?", "o": ["Mercury", "Lead", "Silver", "Aluminium"], "a": 0, "d": 1, "topic": "metals"}
+{"cat": "science", "q": "Stainless steel is iron mixed mainly with?", "o": ["Chromium", "Zinc", "Copper", "Tin"], "a": 0, "d": 1, "topic": "metals"}
+{"cat": "science", "q": "Rainwater with dissolved sulphur dioxide forms?", "o": ["Sulphurous acid", "Carbonic acid", "Acetic acid", "Nitric acid"], "a": 0, "d": 3, "topic": "acids and bases"}
+{"cat": "science", "q": "In electrolysis, oxidation takes place at the?", "o": ["Electrolyte", "Anode", "Salt bridge", "Cathode"], "a": 1, "d": 2, "topic": "metals"}
+{"cat": "science", "q": "Which element is in group 2 and period 3?", "o": ["Beryllium", "Calcium", "Sodium", "Magnesium"], "a": 3, "d": 2, "topic": "periodic table"}
+{"cat": "science", "q": "Avogadro's number is about?", "o": ["1.6 × 10⁻¹⁹", "6.022 × 10²³", "3.0 × 10⁸", "6.626 × 10⁻³⁴"], "a": 1, "d": 2, "topic": "states of matter"}
+{"cat": "science", "q": "The Bose-Einstein condensate is named after S.N. Bose and?", "o": ["Niels Bohr", "C.V. Raman", "Albert Einstein", "Max Planck"], "a": 2, "d": 1, "topic": "states of matter"}
+{"cat": "science", "q": "What is the chemical formula of phosphoric acid?", "o": ["H2PO4", "H3PO3", "H3PO4", "HPO3"], "a": 2, "d": 2, "topic": "compounds"}
+{"cat": "science", "q": "Which element has the chemical symbol Sb?", "o": ["Tin", "Bismuth", "Antimony", "Strontium"], "a": 2, "d": 2, "topic": "element symbols"}
+{"cat": "science", "q": "Which stimulant is found in tea and coffee?", "o": ["Capsaicin", "Menthol", "Nicotine", "Caffeine"], "a": 3, "d": 1, "topic": "everyday chemistry"}
+{"cat": "science", "q": "What is the chemical formula of calcium carbonate?", "o": ["CaSO4", "Ca(OH)2", "CaO", "CaCO3"], "a": 3, "d": 1, "topic": "compounds"}
+{"cat": "science", "q": "Rayon is made from?", "o": ["Crude oil", "Sand", "Coal", "Wood pulp"], "a": 3, "d": 2, "topic": "everyday chemistry"}
+{"cat": "science", "q": "What does TNT stand for?", "o": ["Tetranitrotoluene", "Trinitrophenol", "Trinitrotoluene", "Tribromotoluene"], "a": 2, "d": 1, "topic": "compounds"}
+{"cat": "science", "q": "Decomposition of a compound by electricity is called?", "o": ["Photolysis", "Electrolysis", "Hydrolysis", "Thermolysis"], "a": 1, "d": 2, "topic": "reactions"}
+{"cat": "science", "q": "The density of pure water is about?", "o": ["0.1 g/cm³", "1 g/cm³", "100 g/cm³", "10 g/cm³"], "a": 1, "d": 1, "topic": "states of matter"}
+{"cat": "science", "q": "What is the atomic number of iron?", "o": ["26", "24", "28", "56"], "a": 0, "d": 2, "topic": "atomic numbers"}
+{"cat": "science", "q": "Which element has the electronic configuration 2, 8, 7?", "o": ["Sulphur", "Chlorine", "Argon", "Fluorine"], "a": 1, "d": 2, "topic": "periodic table"}
+{"cat": "science", "q": "What is Chile saltpetre chemically?", "o": ["Sodium nitrate", "Calcium nitrate", "Sodium sulphate", "Potassium nitrate"], "a": 0, "d": 3, "topic": "compounds"}
+{"cat": "science", "q": "Litmus is extracted from?", "o": ["Lichens", "Beetroot", "Red cabbage", "Turmeric"], "a": 0, "d": 2, "topic": "acids and bases"}
+{"cat": "science", "q": "Salts of sulphuric acid are called?", "o": ["Nitrates", "Sulphides", "Chlorides", "Sulphates"], "a": 3, "d": 1, "topic": "acids and bases"}
+{"cat": "science", "q": "Heat used to change state without a temperature rise is?", "o": ["Specific heat", "Heat capacity", "Latent heat", "Calorific value"], "a": 2, "d": 2, "topic": "states of matter"}
+{"cat": "science", "q": "What is the chemical symbol for uranium?", "o": ["Ur", "Um", "Un", "U"], "a": 3, "d": 1, "topic": "element symbols"}
+{"cat": "science", "q": "Which Indian chemist founded Bengal Chemicals?", "o": ["S.S. Bhatnagar", "Prafulla Chandra Ray", "C.V. Raman", "C.N.R. Rao"], "a": 1, "d": 2, "topic": "chemists"}
+{"cat": "science", "q": "Charcoal is made by heating which material without air?", "o": ["Clay", "Wood", "Sand", "Salt"], "a": 1, "d": 1, "topic": "everyday chemistry"}
+{"cat": "science", "q": "What is the smallest particle of an element called?", "o": ["Ion", "Compound", "Atom", "Molecule"], "a": 2, "d": 1, "topic": "atoms"}
+{"cat": "science", "q": "What is the chemical formula of potassium dichromate?", "o": ["K2Cr2O7", "KCrO4", "K2Cr2O4", "K2CrO4"], "a": 0, "d": 3, "topic": "compounds"}
+{"cat": "science", "q": "Soap is a sodium or potassium salt of?", "o": ["Fatty acids", "Nucleic acids", "Amino acids", "Mineral acids"], "a": 0, "d": 2, "topic": "everyday chemistry"}
+{"cat": "science", "q": "Which element has atomic number 88?", "o": ["Uranium", "Radium", "Thorium", "Radon"], "a": 1, "d": 3, "topic": "atomic numbers"}
+{"cat": "science", "q": "What is the chemical formula of carbonic acid?", "o": ["H2CO3", "HCO3", "H3CO3", "H2CO2"], "a": 0, "d": 2, "topic": "compounds"}
+{"cat": "science", "q": "What is the chemical symbol for nobelium?", "o": ["Nb", "No", "N", "Nm"], "a": 1, "d": 3, "topic": "element symbols"}
+{"cat": "science", "q": "Charles's law: at constant pressure, gas volume varies with?", "o": ["Absolute temperature", "Mass", "Pressure", "Density"], "a": 0, "d": 2, "topic": "states of matter"}
+{"cat": "science", "q": "White phosphorus is stored under?", "o": ["Alcohol", "Kerosene", "Oil of vitriol", "Water"], "a": 3, "d": 2, "topic": "metals"}

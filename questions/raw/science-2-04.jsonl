@@ -1,0 +1,100 @@
+{"cat": "science", "q": "Döbereiner grouped elements in sets of how many?", "o": ["2", "3", "4", "8"], "a": 1, "d": 2, "topic": "periodic table"}
+{"cat": "science", "q": "How many electrons can an s orbital hold?", "o": ["6", "2", "8", "1"], "a": 1, "d": 2, "topic": "periodic table"}
+{"cat": "science", "q": "Which principle says position and momentum can't both be exact?", "o": ["Aufbau principle", "Le Chatelier's", "Exclusion principle", "Uncertainty principle"], "a": 3, "d": 2, "topic": "chemists"}
+{"cat": "science", "q": "Liquid bromine is what colour?", "o": ["Blue", "Green", "Reddish brown", "Colourless"], "a": 2, "d": 2, "topic": "elements"}
+{"cat": "science", "q": "Which element is the most abundant in the human body by mass?", "o": ["Nitrogen", "Oxygen", "Hydrogen", "Carbon"], "a": 1, "d": 2, "topic": "periodic table"}
+{"cat": "science", "q": "What is Epsom salt chemically?", "o": ["Potassium nitrate", "Magnesium sulphate", "Sodium sulphate", "Calcium sulphate"], "a": 1, "d": 2, "topic": "compounds"}
+{"cat": "science", "q": "What is the atomic number of phosphorus?", "o": ["31", "15", "17", "14"], "a": 1, "d": 2, "topic": "atomic numbers"}
+{"cat": "science", "q": "What is the atomic number of manganese?", "o": ["25", "27", "23", "55"], "a": 0, "d": 3, "topic": "atomic numbers"}
+{"cat": "science", "q": "Burning methane gives carbon dioxide and?", "o": ["Hydrogen", "Ozone", "Water", "Oxygen"], "a": 2, "d": 1, "topic": "everyday chemistry"}
+{"cat": "science", "q": "Who invented dynamite?", "o": ["Thomas Edison", "Fritz Haber", "John Dalton", "Alfred Nobel"], "a": 3, "d": 1, "topic": "chemists"}
+{"cat": "science", "q": "Which element has atomic number 36?", "o": ["Bromine", "Krypton", "Xenon", "Argon"], "a": 1, "d": 3, "topic": "atomic numbers"}
+{"cat": "science", "q": "Going down a group, the size of atoms?", "o": ["Halves", "Decreases", "Increases", "Stays the same"], "a": 2, "d": 2, "topic": "periodic table"}
+{"cat": "science", "q": "Which should never be used on an electrical fire?", "o": ["Dry powder", "Water", "Sand", "CO2 extinguisher"], "a": 1, "d": 1, "topic": "everyday chemistry"}
+{"cat": "science", "q": "Gunpowder is saltpetre, charcoal and?", "o": ["Sulphur", "Sand", "Sugar", "Salt"], "a": 0, "d": 1, "topic": "compounds"}
+{"cat": "science", "q": "How are the coloured components of ink separated?", "o": ["Chromatography", "Filtration", "Distillation", "Sublimation"], "a": 0, "d": 1, "topic": "states of matter"}
+{"cat": "science", "q": "What is the chemical symbol for francium?", "o": ["Fa", "Fm", "Fr", "F"], "a": 2, "d": 2, "topic": "element symbols"}
+{"cat": "science", "q": "Which gas is filled in packets of chips?", "o": ["Chlorine", "Oxygen", "Nitrogen", "Hydrogen"], "a": 2, "d": 1, "topic": "compounds"}
+{"cat": "science", "q": "What is the chemical symbol for zinc?", "o": ["Zn", "Zc", "Z", "Zi"], "a": 0, "d": 1, "topic": "element symbols"}
+{"cat": "science", "q": "Which element has the chemical symbol Tl?", "o": ["Tantalum", "Titanium", "Thallium", "Tellurium"], "a": 2, "d": 3, "topic": "element symbols"}
+{"cat": "science", "q": "What does CNG stand for?", "o": ["Compressed natural gas", "Carbon natural gas", "Common natural gas", "Cooled natural gas"], "a": 0, "d": 1, "topic": "everyday chemistry"}
+{"cat": "science", "q": "What is the hardest natural substance?", "o": ["Diamond", "Corundum", "Quartz", "Topaz"], "a": 0, "d": 1, "topic": "compounds"}
+{"cat": "science", "q": "What is the chemical name of aspirin?", "o": ["Acetylsalicylic acid", "Ascorbic acid", "Acetic acid", "Salicylic acid"], "a": 0, "d": 2, "topic": "compounds"}
+{"cat": "science", "q": "Iodised salt in India usually contains?", "o": ["Iodine crystals", "Potassium iodate", "Silver iodide", "Sodium iodide"], "a": 1, "d": 3, "topic": "everyday chemistry"}
+{"cat": "science", "q": "Polymers are made by joining many small units called?", "o": ["Isotopes", "Monomers", "Isomers", "Ions"], "a": 1, "d": 1, "topic": "polymers"}
+{"cat": "science", "q": "Otto Hahn is famous for discovering?", "o": ["The electron", "Radioactivity", "Isotopes", "Nuclear fission"], "a": 3, "d": 2, "topic": "chemists"}
+{"cat": "science", "q": "The 1987 Montreal Protocol protects the?", "o": ["Ozone layer", "Oceans", "Wetlands", "Forests"], "a": 0, "d": 2, "topic": "chemists"}
+{"cat": "science", "q": "Who discovered radioactivity in 1896?", "o": ["Ernest Rutherford", "Wilhelm Röntgen", "Marie Curie", "Henri Becquerel"], "a": 3, "d": 2, "topic": "chemists"}
+{"cat": "science", "q": "Which metal is mixed with gold to make rose gold?", "o": ["Copper", "Iron", "Zinc", "Aluminium"], "a": 0, "d": 2, "topic": "metals"}
+{"cat": "science", "q": "Which element gives fireworks a blue colour?", "o": ["Sodium", "Barium", "Strontium", "Copper"], "a": 3, "d": 3, "topic": "metals"}
+{"cat": "science", "q": "What is the chemical symbol for iodine?", "o": ["Io", "I", "In", "Id"], "a": 1, "d": 1, "topic": "element symbols"}
+{"cat": "science", "q": "Nickel is used as a catalyst for hydrogenating?", "o": ["Salt", "Vegetable oils", "Water", "Sugar"], "a": 1, "d": 2, "topic": "metals"}
+{"cat": "science", "q": "What is the chemical symbol for gallium?", "o": ["Ga", "Gl", "Gm", "G"], "a": 0, "d": 2, "topic": "element symbols"}
+{"cat": "science", "q": "Which metal is a key catalyst in car catalytic converters?", "o": ["Platinum", "Lead", "Tin", "Copper"], "a": 0, "d": 2, "topic": "metals"}
+{"cat": "science", "q": "What is caustic potash chemically?", "o": ["Potassium nitrate", "Potassium chloride", "Potassium hydroxide", "Sodium hydroxide"], "a": 2, "d": 2, "topic": "compounds"}
+{"cat": "science", "q": "What is the chemical formula of ammonia?", "o": ["NH3", "NH4", "NO3", "N2H4"], "a": 0, "d": 1, "topic": "compounds"}
+{"cat": "science", "q": "Marie Curie discovered polonium and?", "o": ["Thorium", "Radon", "Uranium", "Radium"], "a": 3, "d": 1, "topic": "chemists"}
+{"cat": "science", "q": "Pure water is obtained from salty water by?", "o": ["Filtration", "Sedimentation", "Distillation", "Decantation"], "a": 2, "d": 1, "topic": "states of matter"}
+{"cat": "science", "q": "What is the chemical symbol for oganesson?", "o": ["Og", "O", "On", "Os"], "a": 0, "d": 3, "topic": "element symbols"}
+{"cat": "science", "q": "Absolute zero is about?", "o": ["-459 °C", "-273 °C", "-100 °C", "0 °C"], "a": 1, "d": 2, "topic": "states of matter"}
+{"cat": "science", "q": "Soap-making gives which useful by-product?", "o": ["Methane", "Urea", "Ethanol", "Glycerol"], "a": 3, "d": 2, "topic": "compounds"}
+{"cat": "science", "q": "What is the chemical formula of nitric acid?", "o": ["H2NO3", "HNO2", "NH3", "HNO3"], "a": 3, "d": 1, "topic": "compounds"}
+{"cat": "science", "q": "Dry HCl gas does not change dry litmus because it needs?", "o": ["Light", "Oxygen", "Heat", "Water"], "a": 3, "d": 3, "topic": "acids and bases"}
+{"cat": "science", "q": "What is the freezing point of water in Fahrenheit?", "o": ["100 °F", "0 °F", "32 °F", "-32 °F"], "a": 2, "d": 2, "topic": "states of matter"}
+{"cat": "science", "q": "A solution that can dissolve no more solute is?", "o": ["Saturated", "Unsaturated", "Neutral", "Dilute"], "a": 0, "d": 1, "topic": "states of matter"}
+{"cat": "science", "q": "Who invented Bakelite?", "o": ["Wallace Carothers", "William Perkin", "Leo Baekeland", "Charles Goodyear"], "a": 2, "d": 2, "topic": "chemists"}
+{"cat": "science", "q": "Which gas is burnt with oxygen in gas welding?", "o": ["Argon", "Carbon dioxide", "Nitrogen", "Acetylene"], "a": 3, "d": 2, "topic": "compounds"}
+{"cat": "science", "q": "What is photographers' 'hypo' chemically?", "o": ["Sodium sulphate", "Sodium sulphite", "Sodium thiosulphate", "Silver bromide"], "a": 2, "d": 3, "topic": "compounds"}
+{"cat": "science", "q": "What is the melting point of pure ice?", "o": ["-4 °C", "4 °C", "0 °C", "10 °C"], "a": 2, "d": 1, "topic": "states of matter"}
+{"cat": "science", "q": "Evaporation of a liquid causes?", "o": ["Melting", "Heating", "Condensation", "Cooling"], "a": 3, "d": 1, "topic": "states of matter"}
+{"cat": "science", "q": "What is the chemical symbol for phosphorus?", "o": ["Pr", "Po", "P", "Ph"], "a": 2, "d": 1, "topic": "element symbols"}
+{"cat": "science", "q": "In a pressure cooker, the boiling point of water?", "o": ["Drops to 0 °C", "Stays at 100 °C", "Falls", "Rises"], "a": 3, "d": 1, "topic": "states of matter"}
+{"cat": "science", "q": "Minamata disease is caused by poisoning from?", "o": ["Lead", "Arsenic", "Mercury", "Cadmium"], "a": 2, "d": 2, "topic": "metals"}
+{"cat": "science", "q": "Car airbags inflate with which gas?", "o": ["Hydrogen", "Nitrogen", "Oxygen", "Helium"], "a": 1, "d": 3, "topic": "everyday chemistry"}
+{"cat": "science", "q": "A liquid turning to gas at its surface, below boiling, is?", "o": ["Evaporation", "Condensation", "Fusion", "Sublimation"], "a": 0, "d": 1, "topic": "states of matter"}
+{"cat": "science", "q": "The Haber process manufactures?", "o": ["Methane", "Nitric acid", "Ammonia", "Urea"], "a": 2, "d": 1, "topic": "acids and bases"}
+{"cat": "science", "q": "Element 109 honours which physicist?", "o": ["Rosalind Franklin", "Marie Curie", "Lise Meitner", "Irène Curie"], "a": 2, "d": 3, "topic": "chemists"}
+{"cat": "science", "q": "What is the atomic number of germanium?", "o": ["34", "30", "73", "32"], "a": 3, "d": 3, "topic": "atomic numbers"}
+{"cat": "science", "q": "Which element has the chemical symbol W?", "o": ["Xenon", "Titanium", "Vanadium", "Tungsten"], "a": 3, "d": 2, "topic": "element symbols"}
+{"cat": "science", "q": "Aluminium resists corrosion because of a thin layer of?", "o": ["Rust", "Aluminium chloride", "Grease", "Aluminium oxide"], "a": 3, "d": 2, "topic": "metals"}
+{"cat": "science", "q": "The 'lead' in a pencil is actually?", "o": ["Lead", "Graphite", "Charcoal", "Coal"], "a": 1, "d": 1, "topic": "compounds"}
+{"cat": "science", "q": "What is the chemical formula of nitrous oxide?", "o": ["NO2", "NO", "N2O5", "N2O"], "a": 3, "d": 2, "topic": "compounds"}
+{"cat": "science", "q": "Oil of vitriol is the old name of?", "o": ["Hydrochloric acid", "Sulphuric acid", "Acetic acid", "Nitric acid"], "a": 1, "d": 2, "topic": "compounds"}
+{"cat": "science", "q": "Where solid, liquid and gas coexist in equilibrium is the?", "o": ["Dew point", "Triple point", "Boiling point", "Critical point"], "a": 1, "d": 2, "topic": "states of matter"}
+{"cat": "science", "q": "Indian gooseberry (amla) is rich in which acid?", "o": ["Formic acid", "Ascorbic acid", "Uric acid", "Butyric acid"], "a": 1, "d": 2, "topic": "acids and bases"}
+{"cat": "science", "q": "Magnesium ribbon burns with a?", "o": ["Dazzling white flame", "Red flame", "Green flame", "Blue flame"], "a": 0, "d": 1, "topic": "metals"}
+{"cat": "science", "q": "In the Brønsted theory, an acid is a proton?", "o": ["Acceptor", "Carrier", "Donor", "Sink"], "a": 2, "d": 2, "topic": "acids and bases"}
+{"cat": "science", "q": "A carbon dioxide fire extinguisher works by?", "o": ["Cutting off oxygen", "Raising heat", "Adding fuel", "Making hydrogen"], "a": 0, "d": 1, "topic": "everyday chemistry"}
+{"cat": "science", "q": "As a liquid is heated, its viscosity usually?", "o": ["Increases", "Decreases", "Doubles", "Stays the same"], "a": 1, "d": 2, "topic": "states of matter"}
+{"cat": "science", "q": "Ammonium hydroxide is a?", "o": ["Weak acid", "Weak base", "Strong acid", "Strong base"], "a": 1, "d": 2, "topic": "acids and bases"}
+{"cat": "science", "q": "Which element has the chemical symbol B?", "o": ["Boron", "Barium", "Bromine", "Bismuth"], "a": 0, "d": 2, "topic": "element symbols"}
+{"cat": "science", "q": "Selenium is named after the Greek word for?", "o": ["Sun", "Moon", "Earth", "Star"], "a": 1, "d": 3, "topic": "periodic table"}
+{"cat": "science", "q": "Temperature measures the average of particles'?", "o": ["Volume", "Mass", "Charge", "Kinetic energy"], "a": 3, "d": 2, "topic": "states of matter"}
+{"cat": "science", "q": "Which chemist known for solid-state chemistry got the Bharat Ratna?", "o": ["S.S. Bhatnagar", "Homi Bhabha", "P.C. Ray", "C.N.R. Rao"], "a": 3, "d": 2, "topic": "chemists"}
+{"cat": "science", "q": "Salts of hydrochloric acid are called?", "o": ["Nitrates", "Carbonates", "Chlorides", "Sulphates"], "a": 2, "d": 1, "topic": "acids and bases"}
+{"cat": "science", "q": "What is the chemical symbol for arsenic?", "o": ["As", "Ar", "An", "A"], "a": 0, "d": 2, "topic": "element symbols"}
+{"cat": "science", "q": "What is the chemical symbol for bismuth?", "o": ["Bi", "Bm", "B", "Bs"], "a": 0, "d": 2, "topic": "element symbols"}
+{"cat": "science", "q": "Fire needs fuel, heat and?", "o": ["Nitrogen", "Carbon dioxide", "Oxygen", "Water"], "a": 2, "d": 1, "topic": "everyday chemistry"}
+{"cat": "science", "q": "Which element has the chemical symbol Nb?", "o": ["Neodymium", "Niobium", "Nobelium", "Nitrogen"], "a": 1, "d": 3, "topic": "element symbols"}
+{"cat": "science", "q": "What is the chemical symbol for fermium?", "o": ["F", "Fe", "Fr", "Fm"], "a": 3, "d": 3, "topic": "element symbols"}
+{"cat": "science", "q": "The symbol Pb comes from which Latin word?", "o": ["Ferrum", "Stannum", "Plumbum", "Cuprum"], "a": 2, "d": 2, "topic": "periodic table"}
+{"cat": "science", "q": "Elements of groups 3 to 12 are known as?", "o": ["Alkali metals", "Halogens", "Transition metals", "Noble gases"], "a": 2, "d": 2, "topic": "periodic table"}
+{"cat": "science", "q": "Who first isolated fluorine, in 1886?", "o": ["Humphry Davy", "Marie Curie", "Henri Moissan", "John Dalton"], "a": 2, "d": 3, "topic": "chemists"}
+{"cat": "science", "q": "Ytterby, the village that named 4 elements, is in?", "o": ["Sweden", "Norway", "Finland", "Denmark"], "a": 0, "d": 3, "topic": "periodic table"}
+{"cat": "science", "q": "Which of these is a metalloid?", "o": ["Sulphur", "Arsenic", "Sodium", "Iron"], "a": 1, "d": 2, "topic": "metals"}
+{"cat": "science", "q": "What is the atomic number of helium?", "o": ["1", "4", "2", "3"], "a": 2, "d": 1, "topic": "atomic numbers"}
+{"cat": "science", "q": "What is the chemical symbol for zirconium?", "o": ["Zr", "Zn", "Z", "Zi"], "a": 0, "d": 3, "topic": "element symbols"}
+{"cat": "science", "q": "How many valence electrons does neon have?", "o": ["6", "10", "2", "8"], "a": 3, "d": 2, "topic": "periodic table"}
+{"cat": "science", "q": "What is the atomic number of radon?", "o": ["84", "222", "88", "86"], "a": 3, "d": 3, "topic": "atomic numbers"}
+{"cat": "science", "q": "Adding water to quicklime gives out a lot of?", "o": ["Light", "Smoke", "Heat", "Sound"], "a": 2, "d": 2, "topic": "everyday chemistry"}
+{"cat": "science", "q": "Random zigzag motion of tiny particles in a fluid is?", "o": ["Convection", "Osmosis", "Sublimation", "Brownian motion"], "a": 3, "d": 2, "topic": "states of matter"}
+{"cat": "science", "q": "Which gas leaked in the 1984 Bhopal disaster?", "o": ["Phosgene", "Methyl isocyanate", "Ammonia", "Chlorine"], "a": 1, "d": 1, "topic": "compounds"}
+{"cat": "science", "q": "Which metal has the lowest melting point among these?", "o": ["Copper", "Iron", "Tin", "Tungsten"], "a": 2, "d": 2, "topic": "metals"}
+{"cat": "science", "q": "What is the chemical symbol for germanium?", "o": ["Ge", "Gm", "G", "Gr"], "a": 0, "d": 2, "topic": "element symbols"}
+{"cat": "science", "q": "The reaction of an acid with a base is called?", "o": ["Neutralisation", "Oxidation", "Fermentation", "Sublimation"], "a": 0, "d": 1, "topic": "acids and bases"}
+{"cat": "science", "q": "Surface tension makes small drops of water?", "o": ["Flat", "Conical", "Cubic", "Spherical"], "a": 3, "d": 2, "topic": "states of matter"}
+{"cat": "science", "q": "What colour is phenolphthalein in an acid?", "o": ["Pink", "Colourless", "Blue", "Red"], "a": 1, "d": 2, "topic": "acids and bases"}
+{"cat": "science", "q": "Liquids that mix completely with each other are?", "o": ["Miscible", "Saturated", "Volatile", "Immiscible"], "a": 0, "d": 2, "topic": "states of matter"}
+{"cat": "science", "q": "The octane rating of petrol measures resistance to?", "o": ["Evaporation", "Rusting", "Freezing", "Knocking"], "a": 3, "d": 2, "topic": "compounds"}
+{"cat": "science", "q": "What is the atomic number of caesium?", "o": ["57", "133", "53", "55"], "a": 3, "d": 3, "topic": "atomic numbers"}
+{"cat": "science", "q": "Which Indian-born scientist shared the 2009 Chemistry Nobel?", "o": ["S. Chandrasekhar", "V. Ramakrishnan", "Har Gobind Khorana", "C.N.R. Rao"], "a": 1, "d": 2, "topic": "chemists"}

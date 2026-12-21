@@ -1,0 +1,100 @@
+{"cat": "india", "q": "Who is called the 'Father of the Indian Renaissance'?", "o": ["Vidyasagar", "Raja Ram Mohan Roy", "Swami Vivekananda", "Jyotirao Phule"], "a": 1, "d": 1, "topic": "Reformers"}
+{"cat": "india", "q": "Which Mughal emperor gave Ram Mohan Roy the title 'Raja'?", "o": ["Shah Alam II", "Bahadur Shah Zafar", "Jahandar Shah", "Akbar II"], "a": 3, "d": 2, "topic": "Reformers"}
+{"cat": "india", "q": "In which city did Raja Ram Mohan Roy die in 1833?", "o": ["London", "Bristol", "Calcutta", "Paris"], "a": 1, "d": 2, "topic": "Reformers"}
+{"cat": "india", "q": "Ishwar Chandra Vidyasagar campaigned mainly for?", "o": ["Widow remarriage", "Abolition of Sati", "Temperance", "Abolition of slavery"], "a": 0, "d": 1, "topic": "Reformers"}
+{"cat": "india", "q": "In which year was widow remarriage made legal in British India?", "o": ["1829", "1872", "1856", "1891"], "a": 2, "d": 2, "topic": "Reformers"}
+{"cat": "india", "q": "What is the name of Vidyasagar's famous Bengali primer?", "o": ["Anandamath", "Neel Darpan", "Barnaparichay", "Bangadarshan"], "a": 2, "d": 2, "topic": "Reformers"}
+{"cat": "india", "q": "What was Ishwar Chandra Vidyasagar's family surname?", "o": ["Chattopadhyay", "Mukhopadhyay", "Gangopadhyay", "Bandyopadhyay"], "a": 3, "d": 3, "topic": "Reformers"}
+{"cat": "india", "q": "Vidyasagar was the principal of which Calcutta college?", "o": ["Presidency College", "Sanskrit College", "Fort William College", "Scottish Church College"], "a": 1, "d": 3, "topic": "Reformers"}
+{"cat": "india", "q": "Jyotirao Phule opened a school for girls in 1848 in which city?", "o": ["Bombay", "Nagpur", "Pune", "Kolhapur"], "a": 2, "d": 2, "topic": "Reformers"}
+{"cat": "india", "q": "Who is often called India's first woman teacher?", "o": ["Pandita Ramabai", "Anandibai Joshi", "Ramabai Ranade", "Savitribai Phule"], "a": 3, "d": 1, "topic": "Reformers"}
+{"cat": "india", "q": "Savitribai Phule died in 1897 while nursing patients of?", "o": ["Cholera", "Smallpox", "Malaria", "Plague"], "a": 3, "d": 3, "topic": "Reformers"}
+{"cat": "india", "q": "Who founded the Sharada Sadan for widows in 1889?", "o": ["Pandita Ramabai", "Savitribai Phule", "Ramabai Ranade", "Sister Nivedita"], "a": 0, "d": 2, "topic": "Reformers"}
+{"cat": "india", "q": "Who wrote 'Stri Purush Tulana' (1882) on women's rights?", "o": ["Pandita Ramabai", "Tarabai Shinde", "Savitribai Phule", "Rukhmabai"], "a": 1, "d": 3, "topic": "Reformers"}
+{"cat": "india", "q": "Ramabai Ranade co-founded which women's body in Pune in 1909?", "o": ["Sharada Sadan", "Seva Sadan", "Mahila Mandal", "Arya Mahila Samaj"], "a": 1, "d": 3, "topic": "Reformers"}
+{"cat": "india", "q": "Who founded the Bharat Stree Mahamandal in 1910?", "o": ["Sarojini Naidu", "Sarala Devi Chaudhurani", "Annie Besant", "Kamala Nehru"], "a": 1, "d": 3, "topic": "Reformers"}
+{"cat": "india", "q": "Which reformer campaigned for the Age of Consent Act of 1891?", "o": ["M.G. Ranade", "Behramji Malabari", "Jyotirao Phule", "Keshab Chandra Sen"], "a": 1, "d": 2, "topic": "Reformers"}
+{"cat": "india", "q": "The Sarda Act of 1929 dealt with?", "o": ["Widow remarriage", "Child marriage", "Sati", "Female education"], "a": 1, "d": 2, "topic": "Reformers"}
+{"cat": "india", "q": "The 1880s Rukhmabai case was about?", "o": ["Sati", "Untouchability", "Slavery", "Child marriage"], "a": 3, "d": 3, "topic": "Reformers"}
+{"cat": "india", "q": "Who founded a widows' home and later the SNDT women's university?", "o": ["D.K. Karve", "M.G. Ranade", "G.K. Gokhale", "Jyotirao Phule"], "a": 0, "d": 2, "topic": "Reformers"}
+{"cat": "india", "q": "Who led the Young Bengal movement?", "o": ["Keshab Chandra Sen", "Vidyasagar", "Henry Derozio", "Ram Mohan Roy"], "a": 2, "d": 2, "topic": "Reformers"}
+{"cat": "india", "q": "Gopal Hari Deshmukh wrote under which pen name?", "o": ["Agarkar", "Lokahitawadi", "Sudharak", "Kesari"], "a": 1, "d": 3, "topic": "Reformers"}
+{"cat": "india", "q": "Slavery was abolished in British India by an Act of?", "o": ["1843", "1829", "1856", "1872"], "a": 0, "d": 3, "topic": "Reformers"}
+{"cat": "india", "q": "Which girls' school was founded in Calcutta in 1849?", "o": ["Bethune School", "Loreto House", "La Martiniere", "Victoria School"], "a": 0, "d": 3, "topic": "Reformers"}
+{"cat": "india", "q": "National Youth Day (12 January) marks whose birthday?", "o": ["Subhas Chandra Bose", "Bhagat Singh", "Swami Vivekananda", "Rabindranath Tagore"], "a": 2, "d": 1, "topic": "Youth"}
+{"cat": "india", "q": "Who founded the All India Women's Conference in 1927?", "o": ["Annie Besant", "Sarojini Naidu", "Sister Nivedita", "Margaret Cousins"], "a": 3, "d": 2, "topic": "Women"}
+{"cat": "india", "q": "Who was the first woman to contest a legislative election in India?", "o": ["Kamaladevi Chattopadhyay", "Sarojini Naidu", "Annie Besant", "Muthulakshmi Reddy"], "a": 0, "d": 3, "topic": "Women"}
+{"cat": "india", "q": "Who became the first woman legislator in British India in 1927?", "o": ["Sarojini Naidu", "Muthulakshmi Reddy", "Annie Besant", "Aruna Asaf Ali"], "a": 1, "d": 3, "topic": "Women"}
+{"cat": "india", "q": "Who was the first Indian woman to earn a medical degree in the USA?", "o": ["Anandibai Joshi", "Kadambini Ganguly", "Rukhmabai", "Pandita Ramabai"], "a": 0, "d": 2, "topic": "Women"}
+{"cat": "india", "q": "Who was India's first woman lawyer?", "o": ["Sarojini Naidu", "Anna Chandy", "Cornelia Sorabji", "Violet Alva"], "a": 2, "d": 2, "topic": "Women"}
+{"cat": "india", "q": "Who was the first Indian woman to earn a pilot's licence, in 1936?", "o": ["Durga Banerjee", "Sarla Thakral", "Prem Mathur", "Indra Lal Roy"], "a": 1, "d": 3, "topic": "Women"}
+{"cat": "india", "q": "Who founded Visva-Bharati at Santiniketan?", "o": ["Ashutosh Mukherjee", "J.C. Bose", "Rabindranath Tagore", "Madan Mohan Malaviya"], "a": 2, "d": 1, "topic": "Education"}
+{"cat": "india", "q": "The Sadler Commission of 1917 studied?", "o": ["University education", "Famine relief", "Police reform", "Irrigation"], "a": 0, "d": 3, "topic": "Education"}
+{"cat": "india", "q": "Whose vision led to the Indian Institute of Science in Bengaluru?", "o": ["J.R.D. Tata", "C.V. Raman", "M. Visvesvaraya", "Jamsetji Tata"], "a": 3, "d": 2, "topic": "Science"}
+{"cat": "india", "q": "In which year was the Tata Iron and Steel Company founded?", "o": ["1907", "1857", "1921", "1947"], "a": 0, "d": 2, "topic": "Industry"}
+{"cat": "india", "q": "Which city grew around Tata's steel plant?", "o": ["Bhilai", "Jamshedpur", "Rourkela", "Durgapur"], "a": 1, "d": 1, "topic": "Industry"}
+{"cat": "india", "q": "In which year was India's first jute mill set up near Calcutta?", "o": ["1818", "1875", "1855", "1905"], "a": 2, "d": 3, "topic": "Industry"}
+{"cat": "india", "q": "Walchand Hirachand set up which shipping company in 1919?", "o": ["Great Eastern Shipping", "Shipping Corporation", "Scindia Steam Navigation", "Bombay Steam Company"], "a": 2, "d": 3, "topic": "Industry"}
+{"cat": "india", "q": "Who founded the Bose Institute in Calcutta in 1917?", "o": ["J.C. Bose", "S.N. Bose", "C.V. Raman", "P.C. Ray"], "a": 0, "d": 2, "topic": "Science"}
+{"cat": "india", "q": "Which Indian scientist invented the crescograph?", "o": ["C.V. Raman", "Meghnad Saha", "J.C. Bose", "S.N. Bose"], "a": 2, "d": 2, "topic": "Science"}
+{"cat": "india", "q": "In which year did C.V. Raman win the Nobel Prize in Physics?", "o": ["1930", "1913", "1928", "1947"], "a": 0, "d": 2, "topic": "Science"}
+{"cat": "india", "q": "National Science Day (28 February) marks the discovery of?", "o": ["Bose statistics", "Raman effect", "Saha equation", "Zero"], "a": 1, "d": 1, "topic": "Science"}
+{"cat": "india", "q": "C.V. Raman made his Nobel discovery at which Calcutta body?", "o": ["Presidency College", "Bose Institute", "Asiatic Society", "IACS"], "a": 3, "d": 3, "topic": "Science"}
+{"cat": "india", "q": "Who founded the Indian Association for the Cultivation of Science?", "o": ["C.V. Raman", "J.C. Bose", "Mahendralal Sarkar", "Ashutosh Mukherjee"], "a": 2, "d": 3, "topic": "Science"}
+{"cat": "india", "q": "Which scientist was among the first Bharat Ratna awardees in 1954?", "o": ["Homi Bhabha", "J.C. Bose", "C.V. Raman", "Vikram Sarabhai"], "a": 2, "d": 2, "topic": "Science"}
+{"cat": "india", "q": "Who founded the Indian Statistical Institute?", "o": ["C.R. Rao", "S.N. Bose", "P.C. Mahalanobis", "M. Visvesvaraya"], "a": 2, "d": 2, "topic": "Science"}
+{"cat": "india", "q": "Srinivasa Ramanujan worked at Cambridge with?", "o": ["Isaac Newton", "Bertrand Russell", "Alan Turing", "G.H. Hardy"], "a": 3, "d": 2, "topic": "Science"}
+{"cat": "india", "q": "National Mathematics Day (22 December) honours?", "o": ["Aryabhata", "C.R. Rao", "P.C. Mahalanobis", "Srinivasa Ramanujan"], "a": 3, "d": 1, "topic": "Science"}
+{"cat": "india", "q": "In which year was Ramanujan elected a Fellow of the Royal Society?", "o": ["1913", "1920", "1930", "1918"], "a": 3, "d": 3, "topic": "Science"}
+{"cat": "india", "q": "Which Indian physicist worked with Einstein on statistics of 'bosons'?", "o": ["J.C. Bose", "C.V. Raman", "S.N. Bose", "Meghnad Saha"], "a": 2, "d": 2, "topic": "Science"}
+{"cat": "india", "q": "Which Indian scientist gave the thermal ionisation equation?", "o": ["S.N. Bose", "C.V. Raman", "Homi Bhabha", "Meghnad Saha"], "a": 3, "d": 2, "topic": "Science"}
+{"cat": "india", "q": "Birbal Sahni is famous for work in?", "o": ["Astronomy", "Palaeobotany", "Nuclear physics", "Statistics"], "a": 1, "d": 2, "topic": "Science"}
+{"cat": "india", "q": "Upendranath Brahmachari found a drug against which disease?", "o": ["Malaria", "Plague", "Kala-azar", "Cholera"], "a": 2, "d": 3, "topic": "Science"}
+{"cat": "india", "q": "Who is known as the 'Birdman of India'?", "o": ["Jim Corbett", "Salim Ali", "M. Krishnan", "Birbal Sahni"], "a": 1, "d": 1, "topic": "Science"}
+{"cat": "india", "q": "Who was the first Indian elected a Fellow of the Royal Society?", "o": ["Ardaseer Cursetjee", "Srinivasa Ramanujan", "J.C. Bose", "C.V. Raman"], "a": 0, "d": 3, "topic": "Science"}
+{"cat": "india", "q": "In 1897 Ronald Ross showed that mosquitoes carry malaria, working at?", "o": ["Secunderabad", "Calcutta", "Madras", "Bombay"], "a": 0, "d": 3, "topic": "Science"}
+{"cat": "india", "q": "Who developed a plague vaccine in Bombay in 1897?", "o": ["Ronald Ross", "Robert Koch", "Louis Pasteur", "Waldemar Haffkine"], "a": 3, "d": 2, "topic": "Science"}
+{"cat": "india", "q": "In which year was the first Indian Science Congress held?", "o": ["1900", "1928", "1947", "1914"], "a": 3, "d": 3, "topic": "Science"}
+{"cat": "india", "q": "Who is called the 'Father of Indian Planning'?", "o": ["M. Visvesvaraya", "P.C. Mahalanobis", "Jawaharlal Nehru", "V.K.R.V. Rao"], "a": 0, "d": 2, "topic": "Planning"}
+{"cat": "india", "q": "Who was the first Indian on the Viceroy's Executive Council?", "o": ["Dadabhai Naoroji", "G.K. Gokhale", "Pherozeshah Mehta", "S.P. Sinha"], "a": 3, "d": 3, "topic": "Firsts"}
+{"cat": "india", "q": "In which year did India's state radio get the name 'All India Radio'?", "o": ["1923", "1927", "1936", "1947"], "a": 2, "d": 2, "topic": "Firsts"}
+{"cat": "india", "q": "India's first radio broadcast was by the Radio Club of Bombay in?", "o": ["1911", "1936", "1947", "1923"], "a": 3, "d": 3, "topic": "Firsts"}
+{"cat": "india", "q": "India's first official airmail flew in 1911 from Allahabad to?", "o": ["Lucknow", "Naini", "Kanpur", "Varanasi"], "a": 1, "d": 3, "topic": "Firsts"}
+{"cat": "india", "q": "Who flew India's first commercial airmail flight in 1932?", "o": ["Jamsetji Tata", "J.R.D. Tata", "Biju Patnaik", "Walchand Hirachand"], "a": 1, "d": 2, "topic": "Firsts"}
+{"cat": "india", "q": "Tata Airlines was renamed in 1946 as?", "o": ["Indian Airlines", "Vayudoot", "Air Deccan", "Air India"], "a": 3, "d": 1, "topic": "Firsts"}
+{"cat": "india", "q": "India's first hydroelectric plant opened in 1897 near?", "o": ["Darjeeling", "Shimla", "Mysore", "Ooty"], "a": 0, "d": 3, "topic": "Firsts"}
+{"cat": "india", "q": "In which year did telephone service begin in Calcutta?", "o": ["1882", "1851", "1901", "1923"], "a": 0, "d": 3, "topic": "Firsts"}
+{"cat": "india", "q": "Calcutta's first horse-drawn tram ran in?", "o": ["1873", "1853", "1902", "1857"], "a": 0, "d": 3, "topic": "Firsts"}
+{"cat": "india", "q": "Which company ran India's first passenger train in 1853?", "o": ["East Indian Railway", "Madras Railway", "BB&CI Railway", "GIP Railway"], "a": 3, "d": 3, "topic": "Firsts"}
+{"cat": "india", "q": "Mount Everest is named after which Surveyor General of India?", "o": ["William Lambton", "James Rennell", "George Everest", "Colin Mackenzie"], "a": 2, "d": 1, "topic": "Survey"}
+{"cat": "india", "q": "Who began the Great Trigonometrical Survey of India in 1802?", "o": ["George Everest", "James Rennell", "Thomas Munro", "William Lambton"], "a": 3, "d": 3, "topic": "Survey"}
+{"cat": "india", "q": "Which Indian computed that Peak XV was the world's highest?", "o": ["Nain Singh", "Kishen Singh", "C.V. Raman", "Radhanath Sikdar"], "a": 3, "d": 2, "topic": "Survey"}
+{"cat": "india", "q": "In which year was the Survey of India founded?", "o": ["1802", "1767", "1851", "1875"], "a": 1, "d": 3, "topic": "Survey"}
+{"cat": "india", "q": "In which year was the Geological Survey of India founded?", "o": ["1767", "1875", "1851", "1916"], "a": 2, "d": 3, "topic": "Institutions"}
+{"cat": "india", "q": "In which year was the India Meteorological Department set up?", "o": ["1851", "1875", "1905", "1947"], "a": 1, "d": 3, "topic": "Institutions"}
+{"cat": "india", "q": "In which year was the Zoological Survey of India set up?", "o": ["1890", "1875", "1916", "1947"], "a": 2, "d": 3, "topic": "Institutions"}
+{"cat": "india", "q": "In which year was the Botanical Survey of India set up?", "o": ["1851", "1890", "1916", "1767"], "a": 1, "d": 3, "topic": "Institutions"}
+{"cat": "india", "q": "Who founded the botanical garden at Calcutta in 1787?", "o": ["William Roxburgh", "Joseph Hooker", "Robert Kyd", "William Jones"], "a": 2, "d": 3, "topic": "Institutions"}
+{"cat": "india", "q": "India's oldest museum, the Indian Museum (1814), is in?", "o": ["Kolkata", "Mumbai", "Chennai", "Delhi"], "a": 0, "d": 3, "topic": "Institutions"}
+{"cat": "india", "q": "India's National Library is located in?", "o": ["Kolkata", "New Delhi", "Mumbai", "Chennai"], "a": 0, "d": 2, "topic": "Institutions"}
+{"cat": "india", "q": "Which painter popularised oleograph prints of Indian art in the 1890s?", "o": ["Raja Ravi Varma", "Abanindranath Tagore", "Nandalal Bose", "Amrita Sher-Gil"], "a": 0, "d": 2, "topic": "Art"}
+{"cat": "india", "q": "Under the Sarda Act, the minimum marriage age for girls was?", "o": ["14", "12", "16", "18"], "a": 0, "d": 2, "topic": "Reformers"}
+{"cat": "india", "q": "What does the title 'Vidyasagar' mean?", "o": ["Light of wisdom", "Ocean of learning", "King of scholars", "Lord of speech"], "a": 1, "d": 2, "topic": "Reformers"}
+{"cat": "india", "q": "Who was the first Indian Vice-Chancellor of Calcutta University?", "o": ["Ashutosh Mukherjee", "Surendranath Banerjee", "Gurudas Banerjee", "W.C. Bonnerjee"], "a": 2, "d": 3, "topic": "Education"}
+{"cat": "india", "q": "Ashutosh Mukherjee was a noted Vice-Chancellor of which university?", "o": ["Bombay", "Madras", "Allahabad", "Calcutta"], "a": 3, "d": 3, "topic": "Education"}
+{"cat": "india", "q": "Who was the first woman to earn a DSc from an Indian university?", "o": ["Asima Chatterjee", "Janaki Ammal", "Kamala Sohonie", "Anna Mani"], "a": 0, "d": 3, "topic": "Science"}
+{"cat": "india", "q": "Botanist E.K. Janaki Ammal is known for her work on?", "o": ["Tea", "Sugarcane", "Rubber", "Cotton"], "a": 1, "d": 3, "topic": "Science"}
+{"cat": "india", "q": "Who founded the Indian Academy of Sciences in 1934?", "o": ["Meghnad Saha", "Homi Bhabha", "C.V. Raman", "S.S. Bhatnagar"], "a": 2, "d": 2, "topic": "Science"}
+{"cat": "india", "q": "Which compound did Prafulla Chandra Ray discover in 1896?", "o": ["Sodium nitrate", "Silver bromide", "Calcium carbide", "Mercurous nitrite"], "a": 3, "d": 3, "topic": "Science"}
+{"cat": "india", "q": "Who was the first Indian to dissect a human body, in 1836?", "o": ["Madhusudan Gupta", "Kadambini Ganguly", "Upendranath Brahmachari", "Mahendralal Sarkar"], "a": 0, "d": 3, "topic": "Medicine"}
+{"cat": "india", "q": "Asia's oldest stock exchange, founded in 1875, is in?", "o": ["Kolkata", "Mumbai", "Chennai", "Delhi"], "a": 1, "d": 1, "topic": "Firsts"}
+{"cat": "india", "q": "In which year was the Imperial Bank of India formed?", "o": ["1906", "1935", "1921", "1947"], "a": 2, "d": 3, "topic": "Firsts"}
+{"cat": "india", "q": "India's first electric train ran in 1925 from Bombay VT to?", "o": ["Thane", "Andheri", "Bandra", "Kurla"], "a": 3, "d": 3, "topic": "Firsts"}
+{"cat": "india", "q": "In which year did the Deccan Queen train first run?", "o": ["1930", "1910", "1947", "1953"], "a": 0, "d": 3, "topic": "Firsts"}
+{"cat": "india", "q": "Who is called the father of Indian geography?", "o": ["George Everest", "James Rennell", "William Lambton", "Colin Mackenzie"], "a": 1, "d": 3, "topic": "Survey"}
+{"cat": "india", "q": "Who led the first excavations at Harappa in 1921?", "o": ["R.D. Banerji", "John Marshall", "Daya Ram Sahni", "Mortimer Wheeler"], "a": 2, "d": 3, "topic": "Archaeology"}
+{"cat": "india", "q": "Who discovered Mohenjo-daro in 1922?", "o": ["Daya Ram Sahni", "John Marshall", "Alexander Cunningham", "R.D. Banerji"], "a": 3, "d": 2, "topic": "Archaeology"}
+{"cat": "india", "q": "Who headed the ASI when the Indus Valley sites were found?", "o": ["John Marshall", "Alexander Cunningham", "Mortimer Wheeler", "James Prinsep"], "a": 0, "d": 2, "topic": "Archaeology"}
+{"cat": "india", "q": "J.C. Bose did pioneering research on which kind of waves?", "o": ["Sound waves", "Radio waves", "Gamma rays", "Seismic waves"], "a": 1, "d": 2, "topic": "Science"}
+{"cat": "india", "q": "Who was the first Indian to win the Victoria Cross?", "o": ["Indra Lal Roy", "Mohan Singh", "Khudadad Khan", "K.M. Cariappa"], "a": 2, "d": 3, "topic": "Firsts"}
+{"cat": "india", "q": "Which Indian was a WWI flying ace?", "o": ["Subroto Mukerjee", "J.R.D. Tata", "Khudadad Khan", "Indra Lal Roy"], "a": 3, "d": 3, "topic": "Firsts"}

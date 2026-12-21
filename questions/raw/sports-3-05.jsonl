@@ -1,0 +1,100 @@
+{"cat": "sports", "q": "How many gold medals did Jesse Owens win at the 1936 Olympics?", "o": ["3", "4", "5", "2"], "a": 1, "d": 2, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Which American matched Jesse Owens with four golds in 1984?", "o": ["Edwin Moses", "Carl Lewis", "Michael Johnson", "Florence Joyner"], "a": 1, "d": 2, "topic": "Athletics legends"}
+{"cat": "sports", "q": "How many Olympic long jump golds in a row did Carl Lewis win?", "o": ["3", "4", "2", "5"], "a": 1, "d": 3, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Which sprinter was stripped of the 1988 Olympic 100 m gold?", "o": ["Carl Lewis", "Linford Christie", "Ben Johnson", "Calvin Smith"], "a": 2, "d": 2, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Donovan Bailey won 1996 Olympic 100 m gold for which country?", "o": ["United States", "Canada", "Jamaica", "Britain"], "a": 1, "d": 3, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Usain Bolt represented which country?", "o": ["United States", "Jamaica", "Trinidad and Tobago", "Bahamas"], "a": 1, "d": 1, "topic": "Athletics legends"}
+{"cat": "sports", "q": "How many Olympic 100 m golds did Usain Bolt win?", "o": ["2", "3", "4", "1"], "a": 1, "d": 2, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Which sprinter is nicknamed \"Lightning Bolt\"?", "o": ["Yohan Blake", "Usain Bolt", "Asafa Powell", "Tyson Gay"], "a": 1, "d": 1, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Marcell Jacobs won Tokyo 2020 100 m gold for which country?", "o": ["Spain", "Italy", "France", "Portugal"], "a": 1, "d": 2, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Who won the men's Olympic 100 m gold at Paris 2024?", "o": ["Noah Lyles", "Kishane Thompson", "Fred Kerley", "Marcell Jacobs"], "a": 0, "d": 2, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Letsile Tebogo won Paris 2024 200 m gold for which country?", "o": ["Botswana", "Kenya", "Nigeria", "South Africa"], "a": 0, "d": 3, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Which man won the 200 m and 400 m double at the 1996 Olympics?", "o": ["Carl Lewis", "Frankie Fredericks", "Michael Johnson", "Ato Boldon"], "a": 2, "d": 2, "topic": "Athletics legends"}
+{"cat": "sports", "q": "What was sprinter Florence Griffith-Joyner's nickname?", "o": ["Jo-Jo", "Flash", "Flo-Jo", "Fly-Jo"], "a": 2, "d": 2, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Which Jamaican won women's Olympic 100 m gold in 2008 and 2012?", "o": ["Veronica Campbell", "Shelly-Ann Fraser-Pryce", "Merlene Ottey", "Elaine Thompson"], "a": 1, "d": 2, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Who won women's 100 m and 200 m golds at both Rio 2016 and Tokyo 2020?", "o": ["Elaine Thompson-Herah", "Shericka Jackson", "Dafne Schippers", "Allyson Felix"], "a": 0, "d": 3, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Julien Alfred won Paris 2024 100 m gold for which country?", "o": ["Jamaica", "Barbados", "Bahamas", "Saint Lucia"], "a": 3, "d": 2, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Which American won three sprint golds at the 1960 Rome Olympics?", "o": ["Babe Didrikson", "Wyomia Tyus", "Wilma Rudolph", "Betty Cuthbert"], "a": 2, "d": 2, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Who was nicknamed the \"Flying Housewife\" at the 1948 Olympics?", "o": ["Wilma Rudolph", "Babe Didrikson", "Fanny Blankers-Koen", "Betty Cuthbert"], "a": 2, "d": 3, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Which runner was called the \"Flying Finn\"?", "o": ["Emil Zatopek", "Abebe Bikila", "Paavo Nurmi", "Jesse Owens"], "a": 2, "d": 2, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Who won 5000 m, 10,000 m and marathon golds at the 1952 Olympics?", "o": ["Paavo Nurmi", "Emil Zatopek", "Lasse Viren", "Abebe Bikila"], "a": 1, "d": 2, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Who won the 1960 Olympic marathon running barefoot?", "o": ["Mamo Wolde", "Kip Keino", "Abebe Bikila", "Frank Shorter"], "a": 2, "d": 2, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Abebe Bikila won Olympic marathons in 1960 and which other year?", "o": ["1968", "1964", "1956", "1972"], "a": 1, "d": 3, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Who won the Olympic marathon at Rio 2016 and Tokyo 2020?", "o": ["Kenenisa Bekele", "Eliud Kipchoge", "Mo Farah", "Haile Gebrselassie"], "a": 1, "d": 2, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Marathon great Eliud Kipchoge represents which country?", "o": ["Kenya", "Ethiopia", "Uganda", "Tanzania"], "a": 0, "d": 1, "topic": "Athletics legends"}
+{"cat": "sports", "q": "In which city did Kipchoge run a sub-2-hour marathon in 2019?", "o": ["Vienna", "Berlin", "London", "Monza"], "a": 0, "d": 2, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Tamirat Tola won the Paris 2024 marathon for which country?", "o": ["Kenya", "Ethiopia", "Eritrea", "Uganda"], "a": 1, "d": 3, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Who won the first women's Olympic marathon in 1984?", "o": ["Grete Waitz", "Joan Benoit", "Rosa Mota", "Ingrid Kristiansen"], "a": 1, "d": 3, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Who ran the first mile under four minutes in 1954?", "o": ["Roger Bannister", "John Landy", "Chris Chataway", "Sebastian Coe"], "a": 0, "d": 2, "topic": "Athletics legends"}
+{"cat": "sports", "q": "In which city did Roger Bannister run the first sub-4-minute mile?", "o": ["London", "Cambridge", "Manchester", "Oxford"], "a": 3, "d": 3, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Bob Beamon's famous 8.90 m long jump came at which Games?", "o": ["1964 Tokyo", "1972 Munich", "1968 Mexico City", "1976 Montreal"], "a": 2, "d": 2, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Sergey Bubka was a legend of which athletics event?", "o": ["Pole vault", "High jump", "Long jump", "Triple jump"], "a": 0, "d": 2, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Armand Duplantis won Olympic pole vault golds for which country?", "o": ["Norway", "United States", "France", "Sweden"], "a": 3, "d": 2, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Mutaz Barshim shared Tokyo 2020 high jump gold with whom?", "o": ["Maksim Nedasekau", "Derek Drouin", "Ivan Ukhov", "Gianmarco Tamberi"], "a": 3, "d": 2, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Jim Thorpe won 1912 Olympic golds in pentathlon and which event?", "o": ["Decathlon", "Long jump", "Marathon", "Shot put"], "a": 0, "d": 3, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Which Briton won Olympic decathlon gold in 1980 and 1984?", "o": ["Steve Ovett", "Sebastian Coe", "Daley Thompson", "Linford Christie"], "a": 2, "d": 3, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Who won Olympic heptathlon gold in 1988 and 1992?", "o": ["Jackie Joyner-Kersee", "Jessica Ennis", "Carolina Kluft", "Florence Joyner"], "a": 0, "d": 3, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Jan Zelezny won three Olympic golds in which event?", "o": ["Discus throw", "Javelin throw", "Shot put", "Hammer throw"], "a": 1, "d": 3, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Who won the men's javelin gold at Paris 2024?", "o": ["Neeraj Chopra", "Arshad Nadeem", "Anderson Peters", "Julian Weber"], "a": 1, "d": 2, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Haile Gebrselassie won Olympic golds for which country?", "o": ["Ethiopia", "Kenya", "Morocco", "Eritrea"], "a": 0, "d": 2, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Who won 5000 m and 10,000 m golds at both London 2012 and Rio 2016?", "o": ["Kenenisa Bekele", "Galen Rupp", "Mo Farah", "Paul Tergat"], "a": 2, "d": 2, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Edwin Moses won Olympic golds in which event?", "o": ["400 m hurdles", "110 m hurdles", "400 m", "800 m"], "a": 0, "d": 3, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Wayde van Niekerk won Rio 2016 gold in which event?", "o": ["200 m", "800 m", "400 m hurdles", "400 m"], "a": 3, "d": 3, "topic": "Athletics legends"}
+{"cat": "sports", "q": "David Rudisha won Olympic golds in which event?", "o": ["1500 m", "400 m", "5000 m", "800 m"], "a": 3, "d": 3, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Which runner was disqualified in the 1908 marathon after being helped?", "o": ["Johnny Hayes", "Spyridon Louis", "Dorando Pietri", "Tom Longboat"], "a": 2, "d": 3, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Women first competed in Olympic athletics in which year?", "o": ["1928", "1900", "1912", "1948"], "a": 0, "d": 3, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Faith Kipyegon won Olympic 1500 m golds for which country?", "o": ["Ethiopia", "Kenya", "Uganda", "Eritrea"], "a": 1, "d": 2, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Liu Xiang won 2004 Olympic gold in which event?", "o": ["100 m", "110 m hurdles", "Long jump", "400 m hurdles"], "a": 1, "d": 3, "topic": "Athletics legends"}
+{"cat": "sports", "q": "How many rounds are there in an Olympic boxing bout?", "o": ["4", "3", "5", "6"], "a": 1, "d": 2, "topic": "Boxing rules"}
+{"cat": "sports", "q": "How long is each round in Olympic boxing?", "o": ["2 minutes", "4 minutes", "5 minutes", "3 minutes"], "a": 3, "d": 2, "topic": "Boxing rules"}
+{"cat": "sports", "q": "How long is the rest between boxing rounds?", "o": ["30 seconds", "2 minutes", "3 minutes", "1 minute"], "a": 3, "d": 2, "topic": "Boxing rules"}
+{"cat": "sports", "q": "To what number does a referee count for a knockout?", "o": ["8", "10", "5", "12"], "a": 1, "d": 1, "topic": "Boxing rules"}
+{"cat": "sports", "q": "In boxing, what does KO stand for?", "o": ["Knockout", "Kick out", "Keep off", "Key opening"], "a": 0, "d": 1, "topic": "Boxing terms"}
+{"cat": "sports", "q": "In boxing, what does TKO stand for?", "o": ["Total knockout", "Timed knockout", "Technical knockout", "Title knockout"], "a": 2, "d": 1, "topic": "Boxing terms"}
+{"cat": "sports", "q": "What is a left-handed boxer called?", "o": ["Southpaw", "Orthodox", "Slugger", "Counterpuncher"], "a": 0, "d": 1, "topic": "Boxing terms"}
+{"cat": "sports", "q": "What is the standard right-handed boxing stance called?", "o": ["Orthodox", "Southpaw", "Peekaboo", "Crouch"], "a": 0, "d": 2, "topic": "Boxing terms"}
+{"cat": "sports", "q": "What is a quick straight punch with the lead hand called?", "o": ["Hook", "Jab", "Uppercut", "Cross"], "a": 1, "d": 2, "topic": "Boxing terms"}
+{"cat": "sports", "q": "Which punch travels upward towards the opponent's chin?", "o": ["Jab", "Hook", "Cross", "Uppercut"], "a": 3, "d": 1, "topic": "Boxing terms"}
+{"cat": "sports", "q": "What is it called when boxers hold each other to stop punches?", "o": ["Feint", "Parry", "Slip", "Clinch"], "a": 3, "d": 2, "topic": "Boxing terms"}
+{"cat": "sports", "q": "In boxing, a punch below which line is illegal?", "o": ["The chin", "The chest", "The knee", "The belt"], "a": 3, "d": 1, "topic": "Boxing rules"}
+{"cat": "sports", "q": "What are the two corner colours in amateur boxing?", "o": ["Red and green", "Black and white", "Blue and yellow", "Red and blue"], "a": 3, "d": 1, "topic": "Boxing rules"}
+{"cat": "sports", "q": "What does a boxer's corner throw in to stop a fight?", "o": ["Glove", "Flag", "Bucket", "Towel"], "a": 3, "d": 1, "topic": "Boxing terms"}
+{"cat": "sports", "q": "What shape is a boxing ring?", "o": ["Circle", "Square", "Hexagon", "Octagon"], "a": 1, "d": 1, "topic": "Boxing rules"}
+{"cat": "sports", "q": "What do boxers wear to protect their teeth?", "o": ["Headguard", "Hand wrap", "Mouthguard", "Face mask"], "a": 2, "d": 1, "topic": "Boxing gear"}
+{"cat": "sports", "q": "From which Games did men stop wearing headguards in Olympic boxing?", "o": ["2012 London", "2008 Beijing", "2016 Rio", "2020 Tokyo"], "a": 2, "d": 3, "topic": "Boxing history"}
+{"cat": "sports", "q": "Women's boxing made its Olympic debut at which Games?", "o": ["2008 Beijing", "2012 London", "2016 Rio", "2004 Athens"], "a": 1, "d": 2, "topic": "Boxing history"}
+{"cat": "sports", "q": "Boxing made its modern Olympic debut at which Games?", "o": ["1904 St Louis", "1896 Athens", "1908 London", "1920 Antwerp"], "a": 0, "d": 3, "topic": "Boxing history"}
+{"cat": "sports", "q": "The rules of modern boxing are named after which Marquess?", "o": ["Wellington", "Salisbury", "Queensberry", "Bath"], "a": 2, "d": 2, "topic": "Boxing history"}
+{"cat": "sports", "q": "Who wrote the Queensberry rules of boxing?", "o": ["Jack Broughton", "James Figg", "John Graham Chambers", "Daniel Mendoza"], "a": 2, "d": 3, "topic": "Boxing history"}
+{"cat": "sports", "q": "Boxing without gloves is known as what?", "o": ["Shadow boxing", "Kickboxing", "Sparring", "Bare-knuckle"], "a": 3, "d": 2, "topic": "Boxing terms"}
+{"cat": "sports", "q": "Which is the lightest of these boxing weight classes?", "o": ["Featherweight", "Welterweight", "Middleweight", "Flyweight"], "a": 3, "d": 2, "topic": "Boxing weights"}
+{"cat": "sports", "q": "Which boxing weight class is just above middleweight?", "o": ["Light heavyweight", "Welterweight", "Featherweight", "Bantamweight"], "a": 0, "d": 2, "topic": "Boxing weights"}
+{"cat": "sports", "q": "Which class lies between bantamweight and lightweight?", "o": ["Flyweight", "Welterweight", "Middleweight", "Featherweight"], "a": 3, "d": 3, "topic": "Boxing weights"}
+{"cat": "sports", "q": "The bantamweight class is named after what?", "o": ["A bird of prey", "A small dog", "A small chicken", "A light hammer"], "a": 2, "d": 3, "topic": "Boxing weights"}
+{"cat": "sports", "q": "What is the heaviest men's Olympic boxing class called?", "o": ["Super heavyweight", "Cruiserweight", "Heavyweight", "Ultra heavyweight"], "a": 0, "d": 2, "topic": "Boxing weights"}
+{"cat": "sports", "q": "Professional boxing judges score rounds with which system?", "o": ["10-point must", "5-point plus", "Golden point", "Best of three"], "a": 0, "d": 3, "topic": "Boxing rules"}
+{"cat": "sports", "q": "What is a count given to a boxer still on their feet called?", "o": ["Rolling count", "Short count", "Standing eight count", "Mandatory ten"], "a": 2, "d": 3, "topic": "Boxing terms"}
+{"cat": "sports", "q": "Boxing gloves are sized by weight in which unit?", "o": ["Grams", "Kilograms", "Carats", "Ounces"], "a": 3, "d": 2, "topic": "Boxing gear"}
+{"cat": "sports", "q": "How many rounds are there in a professional world title fight?", "o": ["10", "15", "8", "12"], "a": 3, "d": 2, "topic": "Boxing rules"}
+{"cat": "sports", "q": "A boxer holding all major world titles in a class is called?", "o": ["Unified champion", "Interim champion", "Undisputed champion", "Lineal challenger"], "a": 2, "d": 2, "topic": "Boxing terms"}
+{"cat": "sports", "q": "Which old word is another name for boxing?", "o": ["Fencing", "Grappling", "Pugilism", "Jousting"], "a": 2, "d": 2, "topic": "Boxing terms"}
+{"cat": "sports", "q": "Throwing punches at no opponent for practice is called what?", "o": ["Sparring", "Clinching", "Shadow boxing", "Feinting"], "a": 2, "d": 1, "topic": "Boxing terms"}
+{"cat": "sports", "q": "Practice fighting with a partner in boxing is called what?", "o": ["Sparring", "Shadow boxing", "Weigh-in", "Roadwork"], "a": 0, "d": 1, "topic": "Boxing terms"}
+{"cat": "sports", "q": "Which cornerman treats a boxer's cuts during a fight?", "o": ["Second", "Trainer", "Cutman", "Referee"], "a": 2, "d": 2, "topic": "Boxing terms"}
+{"cat": "sports", "q": "A win where the judges disagree is called what?", "o": ["Unanimous decision", "Technical draw", "No contest", "Split decision"], "a": 3, "d": 2, "topic": "Boxing terms"}
+{"cat": "sports", "q": "What was Muhammad Ali's birth name?", "o": ["Joe Frazier", "Sonny Liston", "Floyd Patterson", "Cassius Clay"], "a": 3, "d": 1, "topic": "Boxing legends"}
+{"cat": "sports", "q": "Muhammad Ali won Olympic gold at which Games?", "o": ["1964 Tokyo", "1956 Melbourne", "1960 Rome", "1968 Mexico City"], "a": 2, "d": 2, "topic": "Boxing legends"}
+{"cat": "sports", "q": "In which weight class did Ali win Olympic gold?", "o": ["Light heavyweight", "Heavyweight", "Middleweight", "Super heavyweight"], "a": 0, "d": 3, "topic": "Boxing legends"}
+{"cat": "sports", "q": "Who said \"Float like a butterfly, sting like a bee\"?", "o": ["Mike Tyson", "Joe Frazier", "George Foreman", "Muhammad Ali"], "a": 3, "d": 1, "topic": "Boxing legends"}
+{"cat": "sports", "q": "Which boxer was known as \"The Greatest\"?", "o": ["Muhammad Ali", "Joe Louis", "Rocky Marciano", "Mike Tyson"], "a": 0, "d": 1, "topic": "Boxing legends"}
+{"cat": "sports", "q": "Muhammad Ali fought whom in the \"Rumble in the Jungle\"?", "o": ["Joe Frazier", "Sonny Liston", "George Foreman", "Ken Norton"], "a": 2, "d": 2, "topic": "Boxing legends"}
+{"cat": "sports", "q": "In which city was the \"Rumble in the Jungle\" held in 1974?", "o": ["Lagos", "Nairobi", "Accra", "Kinshasa"], "a": 3, "d": 3, "topic": "Boxing legends"}
+{"cat": "sports", "q": "Muhammad Ali fought whom in the \"Thrilla in Manila\"?", "o": ["Joe Frazier", "George Foreman", "Ken Norton", "Larry Holmes"], "a": 0, "d": 2, "topic": "Boxing legends"}
+{"cat": "sports", "q": "What tactic did Ali use against Foreman in 1974?", "o": ["Peekaboo", "Rope-a-dope", "Bob and weave", "Philly shell"], "a": 1, "d": 2, "topic": "Boxing legends"}
+{"cat": "sports", "q": "Who won the 1971 \"Fight of the Century\" against Ali?", "o": ["Joe Frazier", "George Foreman", "Ken Norton", "Sonny Liston"], "a": 0, "d": 3, "topic": "Boxing legends"}
+{"cat": "sports", "q": "Joe Frazier won Olympic heavyweight gold at which Games?", "o": ["1960 Rome", "1964 Tokyo", "1968 Mexico City", "1972 Munich"], "a": 1, "d": 3, "topic": "Boxing legends"}
+{"cat": "sports", "q": "George Foreman won Olympic heavyweight gold at which Games?", "o": ["1964 Tokyo", "1972 Munich", "1960 Rome", "1968 Mexico City"], "a": 3, "d": 3, "topic": "Boxing legends"}
+{"cat": "sports", "q": "Which heavyweight retired unbeaten at 49-0?", "o": ["Joe Louis", "Muhammad Ali", "Larry Holmes", "Rocky Marciano"], "a": 3, "d": 2, "topic": "Boxing legends"}
+{"cat": "sports", "q": "Which boxer retired with a 50-0 professional record?", "o": ["Manny Pacquiao", "Rocky Marciano", "Floyd Mayweather", "Oscar De La Hoya"], "a": 2, "d": 2, "topic": "Boxing legends"}
+{"cat": "sports", "q": "Which heavyweight was called the \"Brown Bomber\"?", "o": ["Joe Louis", "Jack Johnson", "Joe Frazier", "Sonny Liston"], "a": 0, "d": 2, "topic": "Boxing legends"}
+{"cat": "sports", "q": "Which heavyweight was nicknamed \"Iron Mike\"?", "o": ["Michael Spinks", "Mike Weaver", "Mike McCallum", "Mike Tyson"], "a": 3, "d": 1, "topic": "Boxing legends"}

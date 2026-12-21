@@ -1,0 +1,100 @@
+{"cat": "gk", "q": "In which year was the World Health Organization founded?", "o": ["1945", "1948", "1950", "1955"], "a": 1, "d": 2, "topic": "UN bodies"}
+{"cat": "gk", "q": "The 2010 Physics Nobel honoured work on which material?", "o": ["Nanotubes", "Fullerene", "Silicon", "Graphene"], "a": 3, "d": 2, "topic": "Nobel Prize"}
+{"cat": "gk", "q": "What does 'HC' in UNHCR stand for?", "o": ["High Commissioner", "Health Committee", "Human Care", "Humanitarian Council"], "a": 0, "d": 2, "topic": "acronyms"}
+{"cat": "gk", "q": "Watson and Crick shared the 1962 Nobel Prize with?", "o": ["Linus Pauling", "Francis Galton", "Rosalind Franklin", "Maurice Wilkins"], "a": 3, "d": 3, "topic": "Nobel Prize"}
+{"cat": "gk", "q": "On which date is Human Rights Day observed?", "o": ["10 December", "24 October", "1 December", "8 March"], "a": 0, "d": 2, "topic": "UN days"}
+{"cat": "gk", "q": "Nobel-winning poet Pablo Neruda was from which country?", "o": ["Peru", "Spain", "Argentina", "Chile"], "a": 3, "d": 2, "topic": "Nobel Prize"}
+{"cat": "gk", "q": "What is the currency of Malaysia?", "o": ["Rupiah", "Baht", "Dong", "Ringgit"], "a": 3, "d": 2, "topic": "currencies"}
+{"cat": "gk", "q": "In UNICEF's original name, what did the 'E' stand for?", "o": ["Emergency", "Equality", "Education", "Economic"], "a": 0, "d": 3, "topic": "acronyms"}
+{"cat": "gk", "q": "Which Russian tsar, called 'the Great', founded St Petersburg?", "o": ["Alexander II", "Nicholas I", "Peter I", "Ivan IV"], "a": 2, "d": 2, "topic": "nicknames"}
+{"cat": "gk", "q": "What does the first 'A' in IAEA stand for?", "o": ["Asian", "Applied", "Allied", "Atomic"], "a": 3, "d": 2, "topic": "acronyms"}
+{"cat": "gk", "q": "What surrounds the world map on the UN emblem?", "o": ["Olive branches", "Laurel leaves", "Wheat ears", "Oak leaves"], "a": 0, "d": 2, "topic": "UN bodies"}
+{"cat": "gk", "q": "In military slang, AWOL means 'absent without'?", "o": ["Licence", "Law", "Leave", "Lieutenant"], "a": 2, "d": 3, "topic": "acronyms"}
+{"cat": "gk", "q": "What is the currency of China?", "o": ["Baht", "Won", "Yen", "Yuan"], "a": 3, "d": 1, "topic": "currencies"}
+{"cat": "gk", "q": "By which name is Rome's first emperor, Octavian, best known?", "o": ["Caligula", "Augustus", "Nero", "Tiberius"], "a": 1, "d": 2, "topic": "titles"}
+{"cat": "gk", "q": "What is the currency of the Maldives?", "o": ["Rufiyaa", "Taka", "Rupee", "Ngultrum"], "a": 0, "d": 2, "topic": "currencies"}
+{"cat": "gk", "q": "What does the 'I' in IPO stand for?", "o": ["Internal", "Initial", "Investor", "Interim"], "a": 1, "d": 2, "topic": "acronyms"}
+{"cat": "gk", "q": "'QED' at the end of a proof comes from which language?", "o": ["Latin", "Greek", "German", "French"], "a": 0, "d": 2, "topic": "acronyms"}
+{"cat": "gk", "q": "What does the 'R' in SAARC stand for?", "o": ["Republic", "Rural", "Resource", "Regional"], "a": 3, "d": 2, "topic": "acronyms"}
+{"cat": "gk", "q": "What is the currency of Russia?", "o": ["Lira", "Zloty", "Rouble", "Dinar"], "a": 2, "d": 1, "topic": "currencies"}
+{"cat": "gk", "q": "Gabriel García Márquez, Nobel 1982, was from which country?", "o": ["Colombia", "Mexico", "Argentina", "Chile"], "a": 0, "d": 2, "topic": "Nobel Prize"}
+{"cat": "gk", "q": "What does the 'S' in SIM card stand for?", "o": ["System", "Subscriber", "Signal", "Security"], "a": 1, "d": 2, "topic": "acronyms"}
+{"cat": "gk", "q": "Which monarch was called the 'Virgin Queen'?", "o": ["Victoria", "Anne", "Elizabeth I", "Mary I"], "a": 2, "d": 2, "topic": "nicknames"}
+{"cat": "gk", "q": "Which leader was called 'Il Duce'?", "o": ["Francisco Franco", "Giuseppe Garibaldi", "Victor Emmanuel III", "Benito Mussolini"], "a": 3, "d": 2, "topic": "nicknames"}
+{"cat": "gk", "q": "The Medal of Honor is the top military award of which country?", "o": ["Canada", "France", "United Kingdom", "United States"], "a": 3, "d": 2, "topic": "awards"}
+{"cat": "gk", "q": "Theodore Roosevelt won the 1906 Peace Prize for ending which war?", "o": ["Spanish-American War", "Russo-Japanese War", "Boer War", "Crimean War"], "a": 1, "d": 3, "topic": "Nobel Prize"}
+{"cat": "gk", "q": "What does the 'R' in CPR stand for?", "o": ["Respiration", "Recovery", "Resuscitation", "Reflex"], "a": 2, "d": 2, "topic": "acronyms"}
+{"cat": "gk", "q": "What does the 'S' in USB stand for?", "o": ["Serial", "Storage", "System", "Standard"], "a": 0, "d": 2, "topic": "acronyms"}
+{"cat": "gk", "q": "Which leader was given the surname 'Atatürk'?", "o": ["Abdul Hamid II", "Enver Pasha", "Talat Pasha", "Mustafa Kemal"], "a": 3, "d": 2, "topic": "nicknames"}
+{"cat": "gk", "q": "Marie Curie's second Nobel Prize, in 1911, was in?", "o": ["Medicine", "Physics", "Chemistry", "Peace"], "a": 2, "d": 2, "topic": "Nobel Prize"}
+{"cat": "gk", "q": "What does the 'C' in BBC stand for?", "o": ["Council", "Corporation", "Channel", "Company"], "a": 1, "d": 1, "topic": "acronyms"}
+{"cat": "gk", "q": "Where is the International Labour Organization headquartered?", "o": ["Geneva", "Vienna", "Brussels", "Rome"], "a": 0, "d": 2, "topic": "organisations"}
+{"cat": "gk", "q": "UN peacekeepers are popularly known as the?", "o": ["Red Berets", "White Caps", "Green Berets", "Blue Helmets"], "a": 3, "d": 2, "topic": "UN bodies"}
+{"cat": "gk", "q": "What is the currency of Switzerland?", "o": ["Schilling", "Krone", "Swiss franc", "Euro"], "a": 2, "d": 1, "topic": "currencies"}
+{"cat": "gk", "q": "What is the currency of the United Kingdom?", "o": ["Krone", "Pound sterling", "Dollar", "Euro"], "a": 1, "d": 1, "topic": "currencies"}
+{"cat": "gk", "q": "In which year was the League of Nations dissolved?", "o": ["1939", "1942", "1946", "1950"], "a": 2, "d": 3, "topic": "organisations"}
+{"cat": "gk", "q": "What is the currency of Myanmar?", "o": ["Kyat", "Kip", "Taka", "Baht"], "a": 0, "d": 2, "topic": "currencies"}
+{"cat": "gk", "q": "In which year was the Universal Declaration of Human Rights adopted?", "o": ["1945", "1948", "1950", "1966"], "a": 1, "d": 2, "topic": "UN bodies"}
+{"cat": "gk", "q": "Which body has won the Nobel Peace Prize 3 times?", "o": ["UNHCR", "ICRC", "UNICEF", "Amnesty International"], "a": 1, "d": 3, "topic": "Nobel Prize"}
+{"cat": "gk", "q": "Where is the World Trade Organization based?", "o": ["New York", "Washington DC", "Geneva", "Brussels"], "a": 2, "d": 2, "topic": "organisations"}
+{"cat": "gk", "q": "The World Economic Forum holds its annual meeting in?", "o": ["Davos", "Lausanne", "Geneva", "Zurich"], "a": 0, "d": 2, "topic": "organisations"}
+{"cat": "gk", "q": "What is the currency of Nigeria?", "o": ["Cedi", "Rand", "Shilling", "Naira"], "a": 3, "d": 2, "topic": "currencies"}
+{"cat": "gk", "q": "Which US leader is called the 'Father of His Country'?", "o": ["Benjamin Franklin", "Abraham Lincoln", "George Washington", "Thomas Jefferson"], "a": 2, "d": 2, "topic": "nicknames"}
+{"cat": "gk", "q": "Who was nicknamed 'The Little Corporal'?", "o": ["Louis XIV", "Horatio Nelson", "Duke of Wellington", "Napoleon Bonaparte"], "a": 3, "d": 2, "topic": "nicknames"}
+{"cat": "gk", "q": "Who is known as the 'Father of Geometry'?", "o": ["Thales", "Euclid", "Pythagoras", "Archimedes"], "a": 1, "d": 2, "topic": "nicknames"}
+{"cat": "gk", "q": "The word 'pixel' is short for?", "o": ["Picture element", "Picture cell", "Pixelated cell", "Point element"], "a": 0, "d": 2, "topic": "acronyms"}
+{"cat": "gk", "q": "Who won the first Nobel Prize in Chemistry?", "o": ["J. H. van 't Hoff", "Marie Curie", "Svante Arrhenius", "Ernest Rutherford"], "a": 0, "d": 3, "topic": "Nobel Prize"}
+{"cat": "gk", "q": "Which WWI pilot was known as the 'Red Baron'?", "o": ["Max Immelmann", "Manfred von Richthofen", "Oswald Boelcke", "Hermann Göring"], "a": 1, "d": 2, "topic": "nicknames"}
+{"cat": "gk", "q": "Where is the International Monetary Fund headquartered?", "o": ["London", "Geneva", "New York", "Washington DC"], "a": 3, "d": 2, "topic": "organisations"}
+{"cat": "gk", "q": "Niels Bohr won the Nobel Prize in which field?", "o": ["Peace", "Chemistry", "Physics", "Medicine"], "a": 2, "d": 2, "topic": "Nobel Prize"}
+{"cat": "gk", "q": "The Abel Prize in mathematics is awarded by which country?", "o": ["Finland", "Denmark", "Norway", "Sweden"], "a": 2, "d": 3, "topic": "awards"}
+{"cat": "gk", "q": "What does the 'A' in CIA stand for?", "o": ["Agency", "Administration", "Authority", "Association"], "a": 0, "d": 1, "topic": "acronyms"}
+{"cat": "gk", "q": "Which English king was called 'the Lionheart'?", "o": ["Edward I", "Richard I", "John", "Henry VIII"], "a": 1, "d": 2, "topic": "nicknames"}
+{"cat": "gk", "q": "What does the 'C' in LCD stand for?", "o": ["Circuit", "Cell", "Colour", "Crystal"], "a": 3, "d": 2, "topic": "acronyms"}
+{"cat": "gk", "q": "Who is called the 'Father of Modern Chemistry'?", "o": ["John Dalton", "Antoine Lavoisier", "Humphry Davy", "Dmitri Mendeleev"], "a": 1, "d": 2, "topic": "nicknames"}
+{"cat": "gk", "q": "In SONAR, what does the first 'S' stand for?", "o": ["Signal", "Surface", "Sea", "Sound"], "a": 3, "d": 2, "topic": "acronyms"}
+{"cat": "gk", "q": "In which year did German hyperinflation reach its peak?", "o": ["1919", "1923", "1929", "1933"], "a": 1, "d": 3, "topic": "currencies"}
+{"cat": "gk", "q": "Which leader was called the 'Great Helmsman'?", "o": ["Mao Zedong", "Chiang Kai-shek", "Deng Xiaoping", "Zhou Enlai"], "a": 0, "d": 3, "topic": "nicknames"}
+{"cat": "gk", "q": "The 'Ph' in PhD stands for?", "o": ["Physiology", "Pharmacy", "Philosophy", "Physics"], "a": 2, "d": 2, "topic": "acronyms"}
+{"cat": "gk", "q": "What is the currency of Mexico?", "o": ["Dollar", "Real", "Sol", "Peso"], "a": 3, "d": 1, "topic": "currencies"}
+{"cat": "gk", "q": "Ronald Ross won the 1902 Nobel Prize for his work on?", "o": ["Malaria", "Plague", "Cholera", "Tuberculosis"], "a": 0, "d": 2, "topic": "Nobel Prize"}
+{"cat": "gk", "q": "What does the 'M' in WMO stand for?", "o": ["Monetary", "Meteorological", "Mining", "Maritime"], "a": 1, "d": 2, "topic": "acronyms"}
+{"cat": "gk", "q": "Where are NATO's headquarters?", "o": ["Washington DC", "London", "Brussels", "Paris"], "a": 2, "d": 2, "topic": "organisations"}
+{"cat": "gk", "q": "What does the 'L' in LPG stand for?", "o": ["Lean", "Low", "Light", "Liquefied"], "a": 3, "d": 2, "topic": "acronyms"}
+{"cat": "gk", "q": "Which leader is called 'Quaid-e-Azam'?", "o": ["Allama Iqbal", "Muhammad Ali Jinnah", "Liaquat Ali Khan", "Ayub Khan"], "a": 1, "d": 2, "topic": "nicknames"}
+{"cat": "gk", "q": "What is the currency of Hungary?", "o": ["Koruna", "Zloty", "Forint", "Leu"], "a": 2, "d": 3, "topic": "currencies"}
+{"cat": "gk", "q": "UN Secretary-General Dag Hammarskjöld was from which country?", "o": ["Sweden", "Denmark", "Finland", "Norway"], "a": 0, "d": 3, "topic": "UN bodies"}
+{"cat": "gk", "q": "In which year was the International Labour Organization founded?", "o": ["1919", "1929", "1945", "1950"], "a": 0, "d": 2, "topic": "organisations"}
+{"cat": "gk", "q": "What does the 'E' in CEO stand for?", "o": ["Economic", "Executive", "Enterprise", "Elected"], "a": 1, "d": 1, "topic": "acronyms"}
+{"cat": "gk", "q": "The 'loonie' is a one-dollar coin of which country?", "o": ["Ireland", "New Zealand", "Australia", "Canada"], "a": 3, "d": 3, "topic": "currencies"}
+{"cat": "gk", "q": "Which author was forced to decline the 1958 Literature Nobel?", "o": ["Boris Pasternak", "Leo Tolstoy", "Ivan Bunin", "Maxim Gorky"], "a": 0, "d": 3, "topic": "Nobel Prize"}
+{"cat": "gk", "q": "How many members in all sit on the UN Security Council?", "o": ["10", "12", "15", "20"], "a": 2, "d": 2, "topic": "UN bodies"}
+{"cat": "gk", "q": "Who is called the 'Father of the Atomic Bomb'?", "o": ["Albert Einstein", "Enrico Fermi", "J. Robert Oppenheimer", "Niels Bohr"], "a": 2, "d": 2, "topic": "nicknames"}
+{"cat": "gk", "q": "Who won the first Nobel Prize in Literature?", "o": ["Leo Tolstoy", "Rudyard Kipling", "Sully Prudhomme", "Henrik Ibsen"], "a": 2, "d": 3, "topic": "Nobel Prize"}
+{"cat": "gk", "q": "What does the 'I' in ICU stand for?", "o": ["Intensive", "Immediate", "Internal", "Infant"], "a": 0, "d": 1, "topic": "acronyms"}
+{"cat": "gk", "q": "Where is the International Olympic Committee based?", "o": ["Zurich", "Lausanne", "Paris", "Geneva"], "a": 1, "d": 2, "topic": "organisations"}
+{"cat": "gk", "q": "Which US president was called the 'Great Emancipator'?", "o": ["Thomas Jefferson", "Ulysses S. Grant", "George Washington", "Abraham Lincoln"], "a": 3, "d": 2, "topic": "nicknames"}
+{"cat": "gk", "q": "Who is regarded as the 'Father of Psychoanalysis'?", "o": ["Carl Jung", "Sigmund Freud", "Alfred Adler", "Ivan Pavlov"], "a": 1, "d": 1, "topic": "nicknames"}
+{"cat": "gk", "q": "In which year did Malala Yousafzai win the Nobel Peace Prize?", "o": ["2012", "2013", "2014", "2016"], "a": 2, "d": 2, "topic": "Nobel Prize"}
+{"cat": "gk", "q": "In which year did Peter Higgs win the Nobel Prize in Physics?", "o": ["2008", "2012", "2013", "2015"], "a": 2, "d": 3, "topic": "Nobel Prize"}
+{"cat": "gk", "q": "In which city does the International Court of Justice sit?", "o": ["Geneva", "Brussels", "Strasbourg", "The Hague"], "a": 3, "d": 2, "topic": "UN bodies"}
+{"cat": "gk", "q": "'Shogun' was the title of military rulers of which country?", "o": ["Mongolia", "Korea", "Japan", "China"], "a": 2, "d": 2, "topic": "titles"}
+{"cat": "gk", "q": "Where is the African Union headquartered?", "o": ["Addis Ababa", "Johannesburg", "Nairobi", "Cairo"], "a": 0, "d": 2, "topic": "organisations"}
+{"cat": "gk", "q": "Which king of Wessex is known as 'the Great'?", "o": ["Alfred", "Athelstan", "Egbert", "Edgar"], "a": 0, "d": 2, "topic": "nicknames"}
+{"cat": "gk", "q": "What does the 'R' in RAM stand for?", "o": ["Remote", "Rapid", "Random", "Read"], "a": 2, "d": 1, "topic": "acronyms"}
+{"cat": "gk", "q": "Where is the SAARC Secretariat located?", "o": ["Colombo", "Kathmandu", "Dhaka", "Thimphu"], "a": 1, "d": 2, "topic": "organisations"}
+{"cat": "gk", "q": "Which 'Jungle Book' author won the 1907 Literature Nobel?", "o": ["Oscar Wilde", "Lewis Carroll", "R. L. Stevenson", "Rudyard Kipling"], "a": 3, "d": 2, "topic": "Nobel Prize"}
+{"cat": "gk", "q": "In which year did euro notes and coins enter circulation?", "o": ["2000", "2002", "2004", "2006"], "a": 1, "d": 2, "topic": "currencies"}
+{"cat": "gk", "q": "Which of these is an official language of the UN?", "o": ["Arabic", "German", "Japanese", "Italian"], "a": 0, "d": 2, "topic": "UN bodies"}
+{"cat": "gk", "q": "At most how many people can share one Nobel Prize?", "o": ["2", "3", "4", "5"], "a": 1, "d": 2, "topic": "Nobel Prize"}
+{"cat": "gk", "q": "Otto Hahn won the Chemistry Nobel for discovering?", "o": ["Isotopes", "Nuclear fission", "Neutron", "Radium"], "a": 1, "d": 2, "topic": "Nobel Prize"}
+{"cat": "gk", "q": "Who was known as the 'Iron Duke'?", "o": ["Duke of York", "Duke of Marlborough", "Duke of Wellington", "Horatio Nelson"], "a": 2, "d": 2, "topic": "nicknames"}
+{"cat": "gk", "q": "Who is called the 'Father of the Modern Olympics'?", "o": ["Jim Thorpe", "Juan Antonio Samaranch", "Avery Brundage", "Pierre de Coubertin"], "a": 3, "d": 2, "topic": "nicknames"}
+{"cat": "gk", "q": "Who won unshared Nobel Prizes in Chemistry and Peace?", "o": ["Marie Curie", "Niels Bohr", "Albert Schweitzer", "Linus Pauling"], "a": 3, "d": 3, "topic": "Nobel Prize"}
+{"cat": "gk", "q": "What does the 'V' in VAT stand for?", "o": ["Value", "Volume", "Variable", "Vendor"], "a": 0, "d": 1, "topic": "acronyms"}
+{"cat": "gk", "q": "The Montreal Protocol is meant to protect the?", "o": ["Wetlands", "Coral reefs", "Ozone layer", "Whales"], "a": 2, "d": 2, "topic": "organisations"}
+{"cat": "gk", "q": "Which is the oldest UN specialised agency?", "o": ["UPU", "ITU", "WHO", "ILO"], "a": 1, "d": 3, "topic": "UN bodies"}
+{"cat": "gk", "q": "What does the 'P' in HTTP stand for?", "o": ["Process", "Program", "Page", "Protocol"], "a": 3, "d": 2, "topic": "acronyms"}
+{"cat": "gk", "q": "Which currency did Italy use before the euro?", "o": ["Escudo", "Peseta", "Lira", "Drachma"], "a": 2, "d": 2, "topic": "currencies"}
+{"cat": "gk", "q": "Frederick Banting shared the 1923 Nobel for discovering?", "o": ["Vitamin C", "Insulin", "Adrenaline", "Penicillin"], "a": 1, "d": 2, "topic": "Nobel Prize"}
+{"cat": "gk", "q": "Which playwright won the 1925 Nobel Prize in Literature?", "o": ["George Bernard Shaw", "Oscar Wilde", "Henrik Ibsen", "Anton Chekhov"], "a": 0, "d": 3, "topic": "Nobel Prize"}

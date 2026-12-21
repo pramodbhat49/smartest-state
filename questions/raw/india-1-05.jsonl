@@ -1,0 +1,100 @@
+{"cat": "india", "q": "India's Parliament consists of the President and?", "o": ["Three Houses", "Two Houses", "Union Cabinet", "Lok Sabha only"], "a": 1, "d": 1, "topic": "Parliament"}
+{"cat": "india", "q": "What is the normal term of a state Legislative Assembly?", "o": ["3 years", "4 years", "5 years", "6 years"], "a": 2, "d": 1, "topic": "State Legislature"}
+{"cat": "india", "q": "An ordinance has the same force as an?", "o": ["Court verdict", "Cabinet note", "Act of Parliament", "Executive order"], "a": 2, "d": 2, "topic": "President"}
+{"cat": "india", "q": "The Ashoka Chakra on the flag is taken from the?", "o": ["Sanchi Stupa", "Konark Temple", "Sarnath Lion Capital", "Ajanta Caves"], "a": 2, "d": 2, "topic": "National Flag"}
+{"cat": "india", "q": "Who elects the Speaker of the Lok Sabha?", "o": ["Both Houses", "Prime Minister", "President", "Lok Sabha members"], "a": 3, "d": 1, "topic": "Speaker"}
+{"cat": "india", "q": "Supplementary questions can be asked on which kind of question?", "o": ["Lapsed", "Starred", "Unstarred", "Written"], "a": 1, "d": 3, "topic": "Parliament"}
+{"cat": "india", "q": "Which word joined 'Socialist' and 'Secular' in the Preamble in 1976?", "o": ["Republic", "Integrity", "Sovereign", "Fraternity"], "a": 1, "d": 2, "topic": "Preamble"}
+{"cat": "india", "q": "The Government of India Act 1935 proposed an All-India?", "o": ["Monarchy", "Confederacy", "Federation", "Republic"], "a": 2, "d": 3, "topic": "Sources"}
+{"cat": "india", "q": "Who appoints the Chief Election Commissioner?", "o": ["Prime Minister", "President", "Speaker", "Chief Justice"], "a": 1, "d": 1, "topic": "Election Commission"}
+{"cat": "india", "q": "What is the minimum age to be appointed Governor?", "o": ["25 years", "30 years", "35 years", "40 years"], "a": 2, "d": 2, "topic": "Governor"}
+{"cat": "india", "q": "Which House of Parliament has more members?", "o": ["Legislative Council", "Both equal", "Rajya Sabha", "Lok Sabha"], "a": 3, "d": 1, "topic": "Lok Sabha"}
+{"cat": "india", "q": "Who moved the Objectives Resolution in the Constituent Assembly?", "o": ["Rajendra Prasad", "Jawaharlal Nehru", "Sardar Patel", "B.R. Ambedkar"], "a": 1, "d": 1, "topic": "Objectives Resolution"}
+{"cat": "india", "q": "Which Act made the Constituent Assembly fully sovereign?", "o": ["Indian Independence Act", "Regulating Act", "Indian Councils Act", "Govt of India Act 1935"], "a": 0, "d": 3, "topic": "Constituent Assembly"}
+{"cat": "india", "q": "Which article protects life and personal liberty?", "o": ["Article 19", "Article 21", "Article 14", "Article 32"], "a": 1, "d": 1, "topic": "Fundamental Rights"}
+{"cat": "india", "q": "In which year was the Kesavananda Bharati case decided?", "o": ["1967", "1973", "1978", "1980"], "a": 1, "d": 2, "topic": "Amendments"}
+{"cat": "india", "q": "What is the maximum gap allowed between two sessions of Parliament?", "o": ["3 months", "1 year", "6 months", "4 months"], "a": 2, "d": 2, "topic": "Parliament"}
+{"cat": "india", "q": "The 1928 Nehru Report demanded what status for India?", "o": ["Dominion status", "Full independence", "Provincial autonomy", "Princely rule"], "a": 0, "d": 3, "topic": "Nehru Report"}
+{"cat": "india", "q": "The three colour bands of the National Flag are of?", "o": ["White widest", "Green widest", "Saffron widest", "Equal width"], "a": 3, "d": 1, "topic": "National Flag"}
+{"cat": "india", "q": "Electricity is a subject in which list?", "o": ["State List", "Concurrent List", "Residuary", "Union List"], "a": 1, "d": 3, "topic": "Seventh Schedule"}
+{"cat": "india", "q": "Atomic energy is a subject in which list?", "o": ["State List", "Union List", "Concurrent List", "Residuary"], "a": 1, "d": 2, "topic": "Seventh Schedule"}
+{"cat": "india", "q": "A no-confidence motion can be moved only in the?", "o": ["Lok Sabha", "Rajya Sabha", "Joint sitting", "Either House"], "a": 0, "d": 2, "topic": "Parliament"}
+{"cat": "india", "q": "Who presides over a joint sitting of Parliament?", "o": ["President", "Vice-President", "Speaker", "Prime Minister"], "a": 2, "d": 2, "topic": "Parliament"}
+{"cat": "india", "q": "Which article provides for the Speaker and Deputy Speaker?", "o": ["Article 79", "Article 108", "Article 89", "Article 93"], "a": 3, "d": 3, "topic": "Speaker"}
+{"cat": "india", "q": "During Question Hour, MPs ask questions of?", "o": ["Ministers", "Judges", "Journalists", "Governors"], "a": 0, "d": 1, "topic": "Parliament"}
+{"cat": "india", "q": "Which article provides for the Attorney General?", "o": ["Article 148", "Article 165", "Article 124", "Article 76"], "a": 3, "d": 2, "topic": "Attorney General"}
+{"cat": "india", "q": "The Constituent Assembly met in what is now called the?", "o": ["Central Hall", "Ashoka Hall", "Durbar Hall", "Vigyan Bhawan"], "a": 0, "d": 2, "topic": "Constituent Assembly"}
+{"cat": "india", "q": "How many Lok Sabha MPs must sign a motion to remove a judge?", "o": ["25", "50", "100", "200"], "a": 2, "d": 3, "topic": "Parliament"}
+{"cat": "india", "q": "Currency and coinage are in which list?", "o": ["Residuary", "State List", "Union List", "Concurrent List"], "a": 2, "d": 1, "topic": "Seventh Schedule"}
+{"cat": "india", "q": "Joint sitting of the two Houses was borrowed from?", "o": ["UK", "Canada", "Australia", "USA"], "a": 2, "d": 3, "topic": "Sources"}
+{"cat": "india", "q": "What is the official residence of the President of India?", "o": ["Raj Bhavan", "Teen Murti Bhavan", "Hyderabad House", "Rashtrapati Bhavan"], "a": 3, "d": 1, "topic": "President"}
+{"cat": "india", "q": "Which Schedule allocates Rajya Sabha seats?", "o": ["Third", "Fourth", "Fifth", "Second"], "a": 1, "d": 3, "topic": "Schedules"}
+{"cat": "india", "q": "Exams for the IAS are conducted by the?", "o": ["Election Commission", "State PSC", "UPSC", "SSC"], "a": 2, "d": 1, "topic": "UPSC"}
+{"cat": "india", "q": "After 1947 the Constituent Assembly also worked as the?", "o": ["Union Cabinet", "Supreme Court", "Central legislature", "Election Commission"], "a": 2, "d": 2, "topic": "Constituent Assembly"}
+{"cat": "india", "q": "The village assembly of all registered voters is the?", "o": ["Gram Sabha", "Panchayat Samiti", "Zila Parishad", "Gram Panchayat"], "a": 0, "d": 2, "topic": "Local Government"}
+{"cat": "india", "q": "Which 1999 committee reviewed how to put duties into practice?", "o": ["Punchhi Commission", "Sarkaria Commission", "Swaran Singh Committee", "Verma Committee"], "a": 3, "d": 3, "topic": "Fundamental Duties"}
+{"cat": "india", "q": "When was the State Emblem adopted?", "o": ["15 August 1947", "22 July 1947", "24 January 1950", "26 January 1950"], "a": 3, "d": 2, "topic": "National Emblem"}
+{"cat": "india", "q": "What is India's national currency called?", "o": ["Dinar", "Peso", "Taka", "Rupee"], "a": 3, "d": 1, "topic": "National symbols"}
+{"cat": "india", "q": "A bill passed by Parliament becomes law after whose assent?", "o": ["President", "Prime Minister", "Speaker", "Chief Justice"], "a": 0, "d": 1, "topic": "President"}
+{"cat": "india", "q": "Freedom of trade and commerce across states came from?", "o": ["UK", "Australia", "Canada", "USA"], "a": 1, "d": 3, "topic": "Sources"}
+{"cat": "india", "q": "Part VIII of the Constitution deals with?", "o": ["The States", "Panchayats", "Municipalities", "Union Territories"], "a": 3, "d": 2, "topic": "Parts"}
+{"cat": "india", "q": "India's judicial system is described as?", "o": ["Integrated", "Dual", "Federal", "Separate"], "a": 0, "d": 2, "topic": "Constitution features"}
+{"cat": "india", "q": "In which year did the Leader of Opposition get statutory recognition?", "o": ["1952", "1969", "1977", "1985"], "a": 2, "d": 3, "topic": "Parliament"}
+{"cat": "india", "q": "Salaries of Supreme Court judges are charged on the?", "o": ["Reserve Fund", "Consolidated Fund", "Public Account", "Contingency Fund"], "a": 1, "d": 3, "topic": "Supreme Court"}
+{"cat": "india", "q": "How many Rajya Sabha members sit on the Public Accounts Committee?", "o": ["5", "7", "10", "15"], "a": 1, "d": 3, "topic": "Committees"}
+{"cat": "india", "q": "On how many days did the Constituent Assembly sit?", "o": ["114", "165", "200", "365"], "a": 1, "d": 3, "topic": "Constituent Assembly"}
+{"cat": "india", "q": "The lower house of a state legislature is called the?", "o": ["Vidhan Sabha", "Vidhan Parishad", "Lok Sabha", "Rajya Sabha"], "a": 0, "d": 1, "topic": "State Legislature"}
+{"cat": "india", "q": "Who adjourns a sitting of the Lok Sabha?", "o": ["President", "Speaker", "Leader of the House", "Prime Minister"], "a": 1, "d": 2, "topic": "Parliament"}
+{"cat": "india", "q": "In Parliament, the Attorney General has every right except to?", "o": ["Vote", "Attend sittings", "Join committees", "Speak"], "a": 0, "d": 2, "topic": "Attorney General"}
+{"cat": "india", "q": "The right to equality covers which articles?", "o": ["14 to 18", "19 to 22", "32 to 35", "23 to 24"], "a": 0, "d": 2, "topic": "Fundamental Rights"}
+{"cat": "india", "q": "Which article gives the President the power to pardon?", "o": ["Article 74", "Article 123", "Article 72", "Article 161"], "a": 2, "d": 2, "topic": "President"}
+{"cat": "india", "q": "At most, how many Lok Sabha members can come from states?", "o": ["500", "530", "545", "550"], "a": 1, "d": 3, "topic": "Lok Sabha"}
+{"cat": "india", "q": "Who can pardon a sentence passed by a court martial?", "o": ["President", "Defence Minister", "Governor", "Army Chief"], "a": 0, "d": 2, "topic": "President"}
+{"cat": "india", "q": "In which languages is the original Constitution written?", "o": ["Hindi only", "Hindi and English", "English only", "English and Urdu"], "a": 1, "d": 2, "topic": "Original Constitution"}
+{"cat": "india", "q": "Who wrote 'Vande Mataram'?", "o": ["Bankim Chandra", "Rabindranath Tagore", "Sri Aurobindo", "Subramania Bharati"], "a": 0, "d": 1, "topic": "National Song"}
+{"cat": "india", "q": "Which article provides for a joint sitting of Parliament?", "o": ["Article 123", "Article 108", "Article 118", "Article 110"], "a": 1, "d": 2, "topic": "Parliament"}
+{"cat": "india", "q": "Which article directs the State to provide free legal aid?", "o": ["Article 21A", "Article 41", "Article 39", "Article 39A"], "a": 3, "d": 3, "topic": "DPSP"}
+{"cat": "india", "q": "Salaries of the President and judges are in which Schedule?", "o": ["Second", "Third", "Fourth", "First"], "a": 0, "d": 3, "topic": "Schedules"}
+{"cat": "india", "q": "What does 'Vande Mataram' mean?", "o": ["Long live the nation", "Glory to the land", "I bow to thee, Mother", "Victory to India"], "a": 2, "d": 2, "topic": "National Song"}
+{"cat": "india", "q": "The first hour of a sitting of Parliament is usually?", "o": ["Zero Hour", "Private Members' Hour", "Lunch Hour", "Question Hour"], "a": 3, "d": 1, "topic": "Parliament"}
+{"cat": "india", "q": "A Chief Minister's resignation is addressed to the?", "o": ["Governor", "Chief Justice", "Speaker", "President"], "a": 0, "d": 2, "topic": "Governor"}
+{"cat": "india", "q": "Platanista gangetica is the scientific name of the national?", "o": ["Bird", "Animal", "Heritage animal", "Aquatic animal"], "a": 3, "d": 3, "topic": "National symbols"}
+{"cat": "india", "q": "After 1992, the Constitution provides for how many tiers of government?", "o": ["2", "3", "4", "5"], "a": 1, "d": 2, "topic": "Local Government"}
+{"cat": "india", "q": "What is the supreme law of India?", "o": ["Parliament's rules", "Union Budget", "Constitution", "Indian Penal Code"], "a": 2, "d": 1, "topic": "Constitution features"}
+{"cat": "india", "q": "Who presides over a state Legislative Assembly?", "o": ["Chief Minister", "Speaker", "Governor", "Chief Justice"], "a": 1, "d": 1, "topic": "State Legislature"}
+{"cat": "india", "q": "How many Lok Sabha seats were at stake in the first general election?", "o": ["489", "500", "525", "545"], "a": 0, "d": 3, "topic": "Lok Sabha"}
+{"cat": "india", "q": "Who chaired the Advisory Committee on Fundamental Rights?", "o": ["K.M. Munshi", "B.R. Ambedkar", "Jawaharlal Nehru", "Sardar Patel"], "a": 3, "d": 2, "topic": "CA committees"}
+{"cat": "india", "q": "Which 1986 committee recommended constitutional status for panchayats?", "o": ["L.M. Singhvi", "G.V.K. Rao", "Balwant Rai Mehta", "Ashok Mehta"], "a": 0, "d": 3, "topic": "Local Government"}
+{"cat": "india", "q": "Rajya Sabha members from states are elected by?", "o": ["Elected MLAs", "The people", "Lok Sabha members", "Governors"], "a": 0, "d": 2, "topic": "Rajya Sabha"}
+{"cat": "india", "q": "How many lions are on the original Lion Capital?", "o": ["2", "3", "4", "5"], "a": 2, "d": 2, "topic": "National Emblem"}
+{"cat": "india", "q": "A Governor's resignation is addressed to the?", "o": ["Chief Justice", "Chief Minister", "Speaker", "President"], "a": 3, "d": 2, "topic": "Governor"}
+{"cat": "india", "q": "Which article provides for elections by adult suffrage?", "o": ["Article 325", "Article 329", "Article 324", "Article 326"], "a": 3, "d": 3, "topic": "Election Commission"}
+{"cat": "india", "q": "Tagore also wrote the national anthem of which country?", "o": ["Myanmar", "Bhutan", "Bangladesh", "Nepal"], "a": 2, "d": 1, "topic": "National Anthem"}
+{"cat": "india", "q": "Who called Directive Principles 'a cheque payable at the bank's convenience'?", "o": ["K.T. Shah", "N.A. Palkhivala", "B.R. Ambedkar", "K.C. Wheare"], "a": 0, "d": 3, "topic": "DPSP"}
+{"cat": "india", "q": "Banking is a subject in which list?", "o": ["Concurrent List", "Residuary", "State List", "Union List"], "a": 3, "d": 2, "topic": "Seventh Schedule"}
+{"cat": "india", "q": "The Balwant Rai Mehta Committee reviewed which programme?", "o": ["Land Reforms", "Green Revolution", "Community Development", "Five-Year Plans"], "a": 2, "d": 3, "topic": "Local Government"}
+{"cat": "india", "q": "Reducing a sentence's period without changing its type is called?", "o": ["Respite", "Remission", "Reprieve", "Commutation"], "a": 1, "d": 3, "topic": "President"}
+{"cat": "india", "q": "Which song is India's National Song?", "o": ["Saare Jahan Se Achha", "Vande Mataram", "Raghupati Raghav", "Jana Gana Mana"], "a": 1, "d": 1, "topic": "National Song"}
+{"cat": "india", "q": "India's first general elections were held in?", "o": ["1951-52", "1947-48", "1955-56", "1949"], "a": 0, "d": 1, "topic": "Lok Sabha"}
+{"cat": "india", "q": "The President's resignation letter is addressed to the?", "o": ["Speaker", "Prime Minister", "Chief Justice", "Vice-President"], "a": 3, "d": 2, "topic": "President"}
+{"cat": "india", "q": "Which article covers the President's assent to bills?", "o": ["Article 123", "Article 110", "Article 200", "Article 111"], "a": 3, "d": 3, "topic": "Parliament"}
+{"cat": "india", "q": "Which article deals with impeachment of the President?", "o": ["Article 72", "Article 56", "Article 61", "Article 352"], "a": 2, "d": 2, "topic": "President"}
+{"cat": "india", "q": "Which motion is moved when a minister misleads the House?", "o": ["Privilege motion", "Censure motion", "Cut motion", "Adjournment motion"], "a": 0, "d": 3, "topic": "Parliament"}
+{"cat": "india", "q": "On a money bill, the Rajya Sabha can only?", "o": ["Amend it", "Reject it", "Veto it", "Make recommendations"], "a": 3, "d": 2, "topic": "Parliament"}
+{"cat": "india", "q": "Part V of the Constitution deals with?", "o": ["The States", "Elections", "Citizenship", "The Union"], "a": 3, "d": 2, "topic": "Parts"}
+{"cat": "india", "q": "Article 40 on village panchayats is which kind of Directive Principle?", "o": ["Gandhian", "Liberal", "Economic", "Socialist"], "a": 0, "d": 3, "topic": "DPSP"}
+{"cat": "india", "q": "Which amendment made the President's assent to amendment bills compulsory?", "o": ["24th", "26th", "42nd", "44th"], "a": 0, "d": 3, "topic": "Amendments"}
+{"cat": "india", "q": "How many members did the Drafting Committee have?", "o": ["5", "7", "9", "11"], "a": 1, "d": 2, "topic": "Drafting Committee"}
+{"cat": "india", "q": "Who called the Indian Constitution 'quasi-federal'?", "o": ["Ivor Jennings", "Granville Austin", "K.C. Wheare", "Ernest Barker"], "a": 2, "d": 3, "topic": "Constitution features"}
+{"cat": "india", "q": "The national tree is known for its spreading?", "o": ["Seeds", "Aerial roots", "Flowers", "Thorns"], "a": 1, "d": 2, "topic": "National symbols"}
+{"cat": "india", "q": "A bill passed by Parliament and signed by the President becomes an?", "o": ["Rule", "Order", "Ordinance", "Act"], "a": 3, "d": 1, "topic": "Parliament"}
+{"cat": "india", "q": "Which writ stops a lower court from going beyond its jurisdiction?", "o": ["Quo warranto", "Habeas corpus", "Prohibition", "Mandamus"], "a": 2, "d": 3, "topic": "Writs"}
+{"cat": "india", "q": "Who is called the 'friend, philosopher and guide' of the PAC?", "o": ["Speaker", "Finance Minister", "Attorney General", "CAG"], "a": 3, "d": 3, "topic": "Committees"}
+{"cat": "india", "q": "Under Article 310, Union civil servants hold office at whose pleasure?", "o": ["Parliament", "UPSC Chairman", "Prime Minister", "President"], "a": 3, "d": 3, "topic": "UPSC"}
+{"cat": "india", "q": "At most, how many Rajya Sabha members represent states and UTs?", "o": ["233", "238", "245", "250"], "a": 1, "d": 3, "topic": "Rajya Sabha"}
+{"cat": "india", "q": "Who can dissolve the Lok Sabha?", "o": ["Speaker", "Chief Justice", "Prime Minister", "President"], "a": 3, "d": 1, "topic": "Parliament"}
+{"cat": "india", "q": "How many subjects does the Eleventh Schedule list?", "o": ["18", "22", "29", "47"], "a": 2, "d": 3, "topic": "Schedules"}
+{"cat": "india", "q": "All executive action of the Government of India is taken in whose name?", "o": ["President", "Union Cabinet", "Prime Minister", "Parliament"], "a": 0, "d": 2, "topic": "President"}
+{"cat": "india", "q": "What is the normal term of a municipality?", "o": ["3 years", "4 years", "5 years", "6 years"], "a": 2, "d": 2, "topic": "Local Government"}
+{"cat": "india", "q": "Who was the only Indian Governor-General of India?", "o": ["C. Rajagopalachari", "S. Radhakrishnan", "Sardar Patel", "Rajendra Prasad"], "a": 0, "d": 2, "topic": "Constitution makers"}
+{"cat": "india", "q": "Which article deals with a National Emergency?", "o": ["Article 360", "Article 365", "Article 352", "Article 356"], "a": 2, "d": 2, "topic": "Emergency"}

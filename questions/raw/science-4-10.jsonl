@@ -1,0 +1,100 @@
+{"cat": "science", "q": "The changing shapes of the Moon seen from Earth are called?", "o": ["Eclipses", "Orbits", "Phases", "Tides"], "a": 2, "d": 1, "topic": "moon"}
+{"cat": "science", "q": "A natural or artificial object that orbits a planet is a?", "o": ["Comet", "Star", "Satellite", "Meteor"], "a": 2, "d": 1, "topic": "space"}
+{"cat": "science", "q": "Which planet is farthest from the Sun?", "o": ["Neptune", "Uranus", "Saturn", "Jupiter"], "a": 0, "d": 1, "topic": "planets"}
+{"cat": "science", "q": "Which planet is fifth from the Sun?", "o": ["Saturn", "Mars", "Jupiter", "Uranus"], "a": 2, "d": 1, "topic": "planets"}
+{"cat": "science", "q": "Which planet is sixth from the Sun?", "o": ["Jupiter", "Saturn", "Uranus", "Neptune"], "a": 1, "d": 2, "topic": "planets"}
+{"cat": "science", "q": "Which planet is second from the Sun?", "o": ["Mercury", "Venus", "Earth", "Mars"], "a": 1, "d": 1, "topic": "planets"}
+{"cat": "science", "q": "What does an astronaut wear to go outside a spacecraft?", "o": ["Wetsuit", "Raincoat", "Life jacket", "Spacesuit"], "a": 3, "d": 1, "topic": "space missions"}
+{"cat": "science", "q": "A second full moon in one calendar month is called a?", "o": ["Harvest moon", "New moon", "Blue moon", "Supermoon"], "a": 2, "d": 2, "topic": "moon"}
+{"cat": "science", "q": "A full moon that looks larger because it is closest to Earth is a?", "o": ["Blue moon", "Harvest moon", "Supermoon", "New moon"], "a": 2, "d": 2, "topic": "moon"}
+{"cat": "science", "q": "During a total lunar eclipse, the Moon often looks?", "o": ["Green", "Blue", "Bright white", "Reddish"], "a": 3, "d": 2, "topic": "eclipses"}
+{"cat": "science", "q": "A Moon that looks less than half lit is called a?", "o": ["Crescent", "Gibbous", "Full moon", "Half moon"], "a": 0, "d": 2, "topic": "moon"}
+{"cat": "science", "q": "Which is the second largest planet in the solar system?", "o": ["Uranus", "Neptune", "Earth", "Saturn"], "a": 3, "d": 1, "topic": "planets"}
+{"cat": "science", "q": "The scientific study of stars and planets is called?", "o": ["Astrology", "Geology", "Cosmetology", "Astronomy"], "a": 3, "d": 1, "topic": "space"}
+{"cat": "science", "q": "The Hubble Space Telescope orbits which body?", "o": ["The Sun", "The Moon", "Earth", "Mars"], "a": 2, "d": 2, "topic": "space missions"}
+{"cat": "science", "q": "What shields Earth from most charged particles from the Sun?", "o": ["Ozone layer", "Clouds", "Magnetic field", "Oceans"], "a": 2, "d": 2, "topic": "space"}
+{"cat": "science", "q": "The Kuiper Belt lies beyond the orbit of which planet?", "o": ["Neptune", "Saturn", "Jupiter", "Mars"], "a": 0, "d": 2, "topic": "dwarf planets"}
+{"cat": "science", "q": "ISRO's INSAT satellites are mainly used for?", "o": ["Communication", "Mars study", "Moon mapping", "Star gazing"], "a": 0, "d": 2, "topic": "space missions"}
+{"cat": "science", "q": "What is the average distance between Earth and the Sun?", "o": ["15 million km", "150 million km", "1.5 billion km", "384,000 km"], "a": 1, "d": 2, "topic": "units"}
+{"cat": "science", "q": "The Vikram lander of Chandrayaan is named after?", "o": ["Vikram Sarabhai", "Vikram Seth", "Vikramaditya", "Vikram Batra"], "a": 0, "d": 2, "topic": "space missions"}
+{"cat": "science", "q": "The satellite Aryabhata was named after an ancient Indian?", "o": ["Astronomer", "King", "Poet", "Warrior"], "a": 0, "d": 1, "topic": "space missions"}
+{"cat": "science", "q": "Rakesh Sharma went to space on a mission of which country?", "o": ["USA", "Soviet Union", "France", "Japan"], "a": 1, "d": 2, "topic": "space missions"}
+{"cat": "science", "q": "A huge system of billions of stars held by gravity is a?", "o": ["Constellation", "Nebula", "Solar system", "Galaxy"], "a": 3, "d": 1, "topic": "galaxies"}
+{"cat": "science", "q": "A comet is made mostly of?", "o": ["Molten rock", "Pure iron", "Liquid water", "Ice and dust"], "a": 3, "d": 2, "topic": "comets"}
+{"cat": "science", "q": "Asteroids are made mostly of?", "o": ["Ice and gas", "Hydrogen gas", "Liquid water", "Rock and metal"], "a": 3, "d": 2, "topic": "asteroids"}
+{"cat": "science", "q": "The 1908 Tunguska explosion happened in which country?", "o": ["Canada", "Mexico", "Russia", "Australia"], "a": 2, "d": 3, "topic": "asteroids"}
+{"cat": "science", "q": "The monsoon winds that bring most of India's rain blow from the?", "o": ["South-west", "North-east", "North-west", "South-east"], "a": 0, "d": 2, "topic": "weather"}
+{"cat": "science", "q": "Which scale measures wind strength from observed effects?", "o": ["Beaufort scale", "Richter scale", "Mohs scale", "Kelvin scale"], "a": 0, "d": 2, "topic": "weather"}
+{"cat": "science", "q": "Snowflakes usually have how many sides?", "o": ["4", "5", "6", "8"], "a": 2, "d": 2, "topic": "weather"}
+{"cat": "science", "q": "A sudden, very heavy downpour over a small area is a?", "o": ["Drizzle", "Blizzard", "Sandstorm", "Cloudburst"], "a": 3, "d": 2, "topic": "weather"}
+{"cat": "science", "q": "Frost forms when surfaces cool below about?", "o": ["10 °C", "-20 °C", "4 °C", "0 °C"], "a": 3, "d": 2, "topic": "weather"}
+{"cat": "science", "q": "Scientists study Earth's deep interior mainly using?", "o": ["Seismic waves", "Deep drilling", "Satellite photos", "Volcano lava"], "a": 0, "d": 2, "topic": "earth layers"}
+{"cat": "science", "q": "The calm belt of light winds near the Equator is the?", "o": ["Horse latitudes", "Trade winds", "Doldrums", "Westerlies"], "a": 2, "d": 2, "topic": "weather"}
+{"cat": "science", "q": "Which is the hottest layer of the Earth?", "o": ["Outer core", "Inner core", "Mantle", "Crust"], "a": 1, "d": 2, "topic": "earth layers"}
+{"cat": "science", "q": "All the water on Earth together is called the?", "o": ["Hydrosphere", "Atmosphere", "Lithosphere", "Biosphere"], "a": 0, "d": 2, "topic": "earth"}
+{"cat": "science", "q": "The imaginary line around the middle of the Earth is the?", "o": ["Prime Meridian", "Tropic of Cancer", "Equator", "Arctic Circle"], "a": 2, "d": 1, "topic": "earth"}
+{"cat": "science", "q": "Earth's crust is thinnest under the?", "o": ["Mountains", "Deserts", "Plains", "Oceans"], "a": 3, "d": 2, "topic": "earth layers"}
+{"cat": "science", "q": "The place where a river begins is called its?", "o": ["Mouth", "Source", "Delta", "Bank"], "a": 1, "d": 1, "topic": "rivers"}
+{"cat": "science", "q": "A smaller stream that joins a larger river is a?", "o": ["Distributary", "Tributary", "Delta", "Estuary"], "a": 1, "d": 1, "topic": "rivers"}
+{"cat": "science", "q": "Channels that branch out from a river near its delta are?", "o": ["Tributaries", "Distributaries", "Meanders", "Oxbow lakes"], "a": 1, "d": 2, "topic": "rivers"}
+{"cat": "science", "q": "River water falling steeply over a cliff forms a?", "o": ["Delta", "Meander", "Waterfall", "Gorge"], "a": 2, "d": 1, "topic": "rivers"}
+{"cat": "science", "q": "Water found beneath the ground is called?", "o": ["Surface water", "Rainwater", "Groundwater", "Sea water"], "a": 2, "d": 1, "topic": "water"}
+{"cat": "science", "q": "A wall built across a river to store water is a?", "o": ["Dam", "Canal", "Levee", "Jetty"], "a": 0, "d": 1, "topic": "water"}
+{"cat": "science", "q": "A sudden flood after very heavy rain is called a?", "o": ["Drought", "Tsunami", "Heatwave", "Flash flood"], "a": 3, "d": 2, "topic": "weather"}
+{"cat": "science", "q": "A long spell of unusually hot weather is a?", "o": ["Heatwave", "Cold wave", "Drought", "Monsoon"], "a": 0, "d": 1, "topic": "weather"}
+{"cat": "science", "q": "Doppler weather radars are used to track?", "o": ["Earthquakes", "Tides", "Ocean depth", "Storms and rainfall"], "a": 3, "d": 2, "topic": "weather"}
+{"cat": "science", "q": "Land surrounded by water on three sides is a?", "o": ["Island", "Isthmus", "Peninsula", "Strait"], "a": 2, "d": 1, "topic": "landforms"}
+{"cat": "science", "q": "Earth's outer shell is broken into large pieces called?", "o": ["Continents", "Faults", "Tectonic plates", "Ridges"], "a": 2, "d": 1, "topic": "earth"}
+{"cat": "science", "q": "The study of Earth's rocks, structure and history is?", "o": ["Ecology", "Biology", "Geology", "Astronomy"], "a": 2, "d": 1, "topic": "earth"}
+{"cat": "science", "q": "A deep hole dug to reach groundwater is a?", "o": ["Dam", "Canal", "Pond", "Well"], "a": 3, "d": 1, "topic": "water"}
+{"cat": "science", "q": "The '@' symbol in email addresses is read as?", "o": ["At", "And", "About", "Address"], "a": 0, "d": 1, "topic": "terms"}
+{"cat": "science", "q": "A picture of what is on your screen is called a?", "o": ["Screenshot", "Wallpaper", "Thumbnail", "Icon"], "a": 0, "d": 1, "topic": "terms"}
+{"cat": "science", "q": "A small picture that stands for a program on screen is an?", "o": ["Cursor", "Icon", "Pixel", "Widget"], "a": 1, "d": 1, "topic": "terms"}
+{"cat": "science", "q": "The blinking line showing where text will appear is the?", "o": ["Icon", "Cursor", "Taskbar", "Scrollbar"], "a": 1, "d": 2, "topic": "terms"}
+{"cat": "science", "q": "The instructions a programmer writes are called?", "o": ["Firmware", "Hardware", "Source code", "Cookies"], "a": 2, "d": 2, "topic": "terms"}
+{"cat": "science", "q": "Finding and fixing errors in a program is called?", "o": ["Booting", "Formatting", "Encrypting", "Debugging"], "a": 3, "d": 1, "topic": "terms"}
+{"cat": "science", "q": "A person who breaks into computer systems is a?", "o": ["Hacker", "Blogger", "Gamer", "Coder"], "a": 0, "d": 1, "topic": "security"}
+{"cat": "science", "q": "A strong password mixes letters, numbers and?", "o": ["Your name", "Symbols", "Your birthday", "Repeated letters"], "a": 1, "d": 1, "topic": "security"}
+{"cat": "science", "q": "CERN, where the web was born, is near which city?", "o": ["Zurich", "Geneva", "Paris", "Vienna"], "a": 1, "d": 2, "topic": "internet"}
+{"cat": "science", "q": "India's supercomputer series built by C-DAC is called?", "o": ["Anupam", "PARAM", "Aditya", "Pratyush"], "a": 1, "d": 2, "topic": "history"}
+{"cat": "science", "q": "A web page showing 'Error 404' means the page was?", "o": ["Too slow", "Hacked", "Paid only", "Not found"], "a": 3, "d": 2, "topic": "internet"}
+{"cat": "science", "q": "In most browsers, which key reloads the web page?", "o": ["F5", "F1", "F12", "Esc"], "a": 0, "d": 2, "topic": "terms"}
+{"cat": "science", "q": "In most programs, pressing F1 usually opens?", "o": ["Print", "Save", "Search", "Help"], "a": 3, "d": 2, "topic": "terms"}
+{"cat": "science", "q": "A program used for typing letters and documents is a?", "o": ["Spreadsheet", "Database", "Word processor", "Browser"], "a": 2, "d": 1, "topic": "terms"}
+{"cat": "science", "q": "Software that protects a computer from viruses is?", "o": ["Compiler", "Antivirus", "Browser", "Spreadsheet"], "a": 1, "d": 1, "topic": "security"}
+{"cat": "science", "q": "On Windows, the Recycle Bin holds?", "o": ["Deleted files", "New downloads", "Emails", "Passwords"], "a": 0, "d": 1, "topic": "terms"}
+{"cat": "science", "q": "The shortcut Ctrl+S is commonly used to?", "o": ["Search", "Select all", "Send", "Save"], "a": 3, "d": 1, "topic": "terms"}
+{"cat": "science", "q": "One gigabyte is roughly how many bytes?", "o": ["1 million", "1 thousand", "1 trillion", "1 billion"], "a": 3, "d": 2, "topic": "units"}
+{"cat": "science", "q": "Emails you have sent are kept in which folder?", "o": ["Sent", "Inbox", "Drafts", "Spam"], "a": 0, "d": 1, "topic": "internet"}
+{"cat": "science", "q": "Computers linked together to share data form a?", "o": ["Folder", "Network", "Font", "Monitor"], "a": 1, "d": 1, "topic": "terms"}
+{"cat": "science", "q": "The shortcut Ctrl+A is commonly used to?", "o": ["Save", "Undo", "Print", "Select all"], "a": 3, "d": 1, "topic": "terms"}
+{"cat": "science", "q": "The main screen of a computer, with icons, is the?", "o": ["Taskbar", "Folder", "Desktop", "Cursor"], "a": 2, "d": 1, "topic": "terms"}
+{"cat": "science", "q": "About 1,000 gigabytes make one?", "o": ["Petabyte", "Megabyte", "Terabyte", "Kilobyte"], "a": 2, "d": 2, "topic": "units"}
+{"cat": "science", "q": "Machine language is made up of?", "o": ["0s and 1s", "Letters only", "English words", "Pictures"], "a": 0, "d": 2, "topic": "terms"}
+{"cat": "science", "q": "The first IBM Personal Computer was launched in?", "o": ["1975", "1991", "1981", "1971"], "a": 2, "d": 3, "topic": "history"}
+{"cat": "science", "q": "Which of these helps cut air pollution in cities?", "o": ["More private cars", "Public transport", "Burning leaves", "Diesel generators"], "a": 1, "d": 1, "topic": "pollution"}
+{"cat": "science", "q": "Collecting and storing rain for later use is called?", "o": ["Cloud seeding", "Rainwater harvesting", "Desalination", "Irrigation"], "a": 1, "d": 1, "topic": "water"}
+{"cat": "science", "q": "Removing salt from sea water to make it drinkable is called?", "o": ["Desalination", "Chlorination", "Sedimentation", "Aeration"], "a": 0, "d": 2, "topic": "water"}
+{"cat": "science", "q": "Drip irrigation mainly helps farmers to?", "o": ["Save water", "Kill pests", "Warm the soil", "Remove salt"], "a": 0, "d": 1, "topic": "water"}
+{"cat": "science", "q": "Chlorine is added to drinking water to?", "o": ["Add taste", "Remove salt", "Soften it", "Kill germs"], "a": 3, "d": 1, "topic": "water"}
+{"cat": "science", "q": "Who wrote 'On the Origin of Species'?", "o": ["Gregor Mendel", "Ernst Haeckel", "Charles Darwin", "Alfred Wegener"], "a": 2, "d": 1, "topic": "ecology"}
+{"cat": "science", "q": "Wind pollination is common in which plants?", "o": ["Roses", "Sunflowers", "Orchids", "Grasses"], "a": 3, "d": 2, "topic": "ecology"}
+{"cat": "science", "q": "Which plant's seeds float away on the wind with tiny parachutes?", "o": ["Mango", "Dandelion", "Coconut", "Pea"], "a": 1, "d": 1, "topic": "ecology"}
+{"cat": "science", "q": "Coconuts are spread to new places mainly by?", "o": ["Wind", "Birds", "Water", "Ants"], "a": 2, "d": 2, "topic": "ecology"}
+{"cat": "science", "q": "Organisms that make their own food are called?", "o": ["Heterotrophs", "Saprophytes", "Autotrophs", "Parasites"], "a": 2, "d": 2, "topic": "food chains"}
+{"cat": "science", "q": "Fungi that feed on dead and decaying matter are called?", "o": ["Saprophytes", "Parasites", "Autotrophs", "Predators"], "a": 0, "d": 2, "topic": "ecology"}
+{"cat": "science", "q": "Which of these helps fight climate change?", "o": ["Burning coal", "Planting trees", "Cutting forests", "Flaring gas"], "a": 1, "d": 1, "topic": "greenhouse"}
+{"cat": "science", "q": "Living things and their surroundings working together form an?", "o": ["Habitat", "Ecosystem", "Population", "Species"], "a": 1, "d": 1, "topic": "ecology"}
+{"cat": "science", "q": "Biodegradable kitchen waste is usually called?", "o": ["Wet waste", "Dry waste", "E-waste", "Hazardous waste"], "a": 0, "d": 1, "topic": "waste"}
+{"cat": "science", "q": "Which plant traps and digests insects?", "o": ["Cactus", "Lotus", "Banyan", "Pitcher plant"], "a": 3, "d": 1, "topic": "ecology"}
+{"cat": "science", "q": "Mistletoe, which grows on trees and takes their food, is a?", "o": ["Carnivorous plant", "Parasitic plant", "Aquatic plant", "Desert plant"], "a": 1, "d": 2, "topic": "ecology"}
+{"cat": "science", "q": "Which of these is easy to recycle again and again?", "o": ["Used tissues", "Food scraps", "Broken ceramics", "Glass bottles"], "a": 3, "d": 1, "topic": "waste"}
+{"cat": "science", "q": "Which of these is a producer in a food chain?", "o": ["Grass", "Goat", "Lion", "Mushroom"], "a": 0, "d": 1, "topic": "ecology"}
+{"cat": "science", "q": "Mangrove forests protect coasts mainly from?", "o": ["Earthquakes", "Cyclones and erosion", "Volcanoes", "Droughts"], "a": 1, "d": 2, "topic": "ecology"}
+{"cat": "science", "q": "Which flying mammal pollinates some plants at night?", "o": ["Owl", "Bat", "Mole", "Squirrel"], "a": 1, "d": 2, "topic": "ecology"}
+{"cat": "science", "q": "Illegal hunting of wild animals is called?", "o": ["Poaching", "Grazing", "Foraging", "Herding"], "a": 0, "d": 1, "topic": "conservation"}
+{"cat": "science", "q": "The illegal ivory trade mainly threatens?", "o": ["Tigers", "Elephants", "Pandas", "Deer"], "a": 1, "d": 1, "topic": "conservation"}
+{"cat": "science", "q": "Rhinos are poached mainly for their?", "o": ["Skin", "Teeth", "Bones", "Horns"], "a": 3, "d": 1, "topic": "conservation"}
+{"cat": "science", "q": "Burning crop leftovers in fields after harvest is called?", "o": ["Crop rotation", "Mulching", "Composting", "Stubble burning"], "a": 3, "d": 2, "topic": "pollution"}
+{"cat": "science", "q": "Growing different crops in turn on the same land is?", "o": ["Monoculture", "Terracing", "Crop rotation", "Mulching"], "a": 2, "d": 2, "topic": "ecology"}
+{"cat": "science", "q": "Which natural material is the main ingredient for making glass?", "o": ["Clay", "Sand", "Marble", "Coal"], "a": 1, "d": 2, "topic": "rocks"}

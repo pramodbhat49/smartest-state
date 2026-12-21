@@ -1,0 +1,100 @@
+{"cat": "geography", "q": "Vanuatu was formerly called what?", "o": ["New Hebrides", "New Caledonia", "Ellice Islands", "Gilbert Islands"], "a": 0, "d": 3, "topic": "islands"}
+{"cat": "geography", "q": "Mount Everest is on which continent?", "o": ["Europe", "Africa", "South America", "Asia"], "a": 3, "d": 1, "topic": "mountains"}
+{"cat": "geography", "q": "Lake Balkhash is in which country?", "o": ["Mongolia", "Kazakhstan", "Uzbekistan", "Iran"], "a": 1, "d": 2, "topic": "lakes"}
+{"cat": "geography", "q": "The island of Sardinia belongs to which country?", "o": ["France", "Spain", "Malta", "Italy"], "a": 3, "d": 1, "topic": "islands"}
+{"cat": "geography", "q": "The Bristol Channel separates Wales from?", "o": ["England", "Ireland", "Scotland", "France"], "a": 0, "d": 2, "topic": "gulfs"}
+{"cat": "geography", "q": "The Grand Canyon is in which US state?", "o": ["Arizona", "Nevada", "Utah", "Colorado"], "a": 0, "d": 1, "topic": "landforms"}
+{"cat": "geography", "q": "The Great Salt Lake is in which US state?", "o": ["Nevada", "Utah", "Arizona", "Colorado"], "a": 1, "d": 2, "topic": "lakes"}
+{"cat": "geography", "q": "The Lofoten Islands belong to which country?", "o": ["Norway", "Sweden", "Iceland", "Denmark"], "a": 0, "d": 2, "topic": "islands"}
+{"cat": "geography", "q": "Which mountain range separates France and Spain?", "o": ["Alps", "Apennines", "Jura", "Pyrenees"], "a": 3, "d": 1, "topic": "mountains"}
+{"cat": "geography", "q": "The Java Sea lies between Java and which island?", "o": ["Borneo", "Sumatra", "Bali", "Luzon"], "a": 0, "d": 2, "topic": "seas"}
+{"cat": "geography", "q": "Which country has the longest coastline in the world?", "o": ["Russia", "Canada", "Australia", "Indonesia"], "a": 1, "d": 1, "topic": "landforms"}
+{"cat": "geography", "q": "Desert sand dunes are shaped mainly by?", "o": ["Rivers", "Glaciers", "Wind", "Volcanoes"], "a": 2, "d": 1, "topic": "landforms"}
+{"cat": "geography", "q": "The Hauraki Gulf lies beside which city?", "o": ["Wellington", "Sydney", "Auckland", "Hobart"], "a": 2, "d": 3, "topic": "gulfs"}
+{"cat": "geography", "q": "Which is the highest peak of the Appalachians?", "o": ["Mount Washington", "Clingmans Dome", "Mount Marcy", "Mount Mitchell"], "a": 3, "d": 3, "topic": "mountains"}
+{"cat": "geography", "q": "The Gobi is best described as a what?", "o": ["Cold desert", "Hot desert", "Coastal desert", "Polar desert"], "a": 0, "d": 1, "topic": "deserts"}
+{"cat": "geography", "q": "St Helena, Napoleon's last place of exile, is in which ocean?", "o": ["Atlantic", "Indian", "Pacific", "Arctic"], "a": 0, "d": 2, "topic": "islands"}
+{"cat": "geography", "q": "Lake Ladoga lies near which Russian city?", "o": ["Moscow", "Kazan", "Murmansk", "St Petersburg"], "a": 3, "d": 2, "topic": "lakes"}
+{"cat": "geography", "q": "The Rio Grande rises in which US state?", "o": ["Colorado", "Texas", "Arizona", "Utah"], "a": 0, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "The Yellow River is also known by which name?", "o": ["Chang Jiang", "Huang He", "Mekong", "Amur"], "a": 1, "d": 1, "topic": "rivers"}
+{"cat": "geography", "q": "Which is the longest river in the UK?", "o": ["Severn", "Thames", "Trent", "Tay"], "a": 0, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "The Kalahari Desert is on which continent?", "o": ["Asia", "Africa", "Australia", "South America"], "a": 1, "d": 1, "topic": "deserts"}
+{"cat": "geography", "q": "The Arenal volcano is in which country?", "o": ["Panama", "Honduras", "Costa Rica", "Cuba"], "a": 2, "d": 3, "topic": "volcanoes"}
+{"cat": "geography", "q": "Which is the largest island in the Baltic Sea?", "o": ["Gotland", "Bornholm", "Saaremaa", "Öland"], "a": 0, "d": 2, "topic": "islands"}
+{"cat": "geography", "q": "The Orinoco flows mainly through which country?", "o": ["Peru", "Venezuela", "Chile", "Ecuador"], "a": 1, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "The Douro meets the Atlantic at which city?", "o": ["Lisbon", "Faro", "Coimbra", "Porto"], "a": 3, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "The island of Socotra belongs to which country?", "o": ["Oman", "Somalia", "Egypt", "Yemen"], "a": 3, "d": 3, "topic": "islands"}
+{"cat": "geography", "q": "Which is the largest of the Hawaiian Islands?", "o": ["Maui", "Oahu", "Hawaii (Big Island)", "Kauai"], "a": 2, "d": 2, "topic": "islands"}
+{"cat": "geography", "q": "Which is the highest and largest plateau in the world?", "o": ["Altiplano", "Colorado Plateau", "Deccan Plateau", "Tibetan Plateau"], "a": 3, "d": 1, "topic": "plateaus"}
+{"cat": "geography", "q": "The Columbia River rises in which country?", "o": ["USA", "Mexico", "Russia", "Canada"], "a": 3, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "The Rhône flows out of which lake?", "o": ["Lake Constance", "Lake Como", "Lake Geneva", "Lake Garda"], "a": 2, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "The Orinoco flows into which ocean?", "o": ["Pacific", "Indian", "Arctic", "Atlantic"], "a": 3, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "An isolated rocky hill rising from a flat plain is an?", "o": ["Atoll", "Inselberg", "Esker", "Fjord"], "a": 1, "d": 3, "topic": "deserts"}
+{"cat": "geography", "q": "In which country does the Euphrates rise?", "o": ["Iraq", "Turkey", "Syria", "Iran"], "a": 1, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "Lake Tana is in which country?", "o": ["Ethiopia", "Kenya", "Sudan", "Somalia"], "a": 0, "d": 2, "topic": "lakes"}
+{"cat": "geography", "q": "The Pamir Mountains lie mainly in which country?", "o": ["Mongolia", "Turkey", "Iran", "Tajikistan"], "a": 3, "d": 3, "topic": "mountains"}
+{"cat": "geography", "q": "Popocatépetl lies near which capital city?", "o": ["Lima", "Bogotá", "Mexico City", "Quito"], "a": 2, "d": 2, "topic": "volcanoes"}
+{"cat": "geography", "q": "Which ocean lies off Somalia's coast?", "o": ["Atlantic", "Pacific", "Arctic", "Indian"], "a": 3, "d": 1, "topic": "oceans"}
+{"cat": "geography", "q": "The Snowy Mountains are in which country?", "o": ["New Zealand", "Australia", "Canada", "Norway"], "a": 1, "d": 2, "topic": "mountains"}
+{"cat": "geography", "q": "A volcanic vent that gives off steam and gases is called?", "o": ["Geyser", "Fumarole", "Caldera", "Crater"], "a": 1, "d": 2, "topic": "volcanoes"}
+{"cat": "geography", "q": "Fiji lies in which ocean?", "o": ["Pacific", "Atlantic", "Indian", "Arctic"], "a": 0, "d": 1, "topic": "islands"}
+{"cat": "geography", "q": "The Okavango River rises in which country?", "o": ["Angola", "Botswana", "Namibia", "Zambia"], "a": 0, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "The \"Devil's Throat\" is part of which waterfall?", "o": ["Iguazu Falls", "Niagara Falls", "Victoria Falls", "Angel Falls"], "a": 0, "d": 2, "topic": "waterfalls"}
+{"cat": "geography", "q": "The Channel Islands lie closest to which country's coast?", "o": ["Belgium", "France", "Ireland", "Netherlands"], "a": 1, "d": 2, "topic": "islands"}
+{"cat": "geography", "q": "The Magdalena flows into which sea?", "o": ["Coral Sea", "Caribbean", "Red Sea", "Java Sea"], "a": 1, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "Charles Darwin famously studied wildlife on which islands?", "o": ["Canary Islands", "Azores", "Galápagos", "Falklands"], "a": 2, "d": 1, "topic": "islands"}
+{"cat": "geography", "q": "The North China Plain was built up mainly by which river?", "o": ["Mekong", "Amur", "Yellow River", "Pearl River"], "a": 2, "d": 3, "topic": "plains"}
+{"cat": "geography", "q": "Ben Nevis is the highest mountain in which country?", "o": ["Wales", "Ireland", "Scotland", "Norway"], "a": 2, "d": 1, "topic": "mountains"}
+{"cat": "geography", "q": "Which is the largest lake in Central America?", "o": ["Lake Atitlán", "Lake Nicaragua", "Lake Gatun", "Lake Managua"], "a": 1, "d": 2, "topic": "lakes"}
+{"cat": "geography", "q": "The height above which trees cannot grow is the?", "o": ["Snow line", "Tree line", "Contour line", "Horizon"], "a": 1, "d": 1, "topic": "mountains"}
+{"cat": "geography", "q": "In ancient times the Dardanelles were called the?", "o": ["Bosporus", "Hellespont", "Propontis", "Euxine"], "a": 1, "d": 3, "topic": "straits"}
+{"cat": "geography", "q": "Madagascar ranks where among the world's largest islands?", "o": ["2nd", "3rd", "6th", "4th"], "a": 3, "d": 2, "topic": "islands"}
+{"cat": "geography", "q": "Martha's Vineyard lies off which US state?", "o": ["Massachusetts", "Maine", "Florida", "California"], "a": 0, "d": 3, "topic": "islands"}
+{"cat": "geography", "q": "Which is the largest island of Scotland?", "o": ["Skye", "Mull", "Islay", "Lewis and Harris"], "a": 3, "d": 3, "topic": "islands"}
+{"cat": "geography", "q": "The Bonneville Salt Flats are in which US state?", "o": ["Nevada", "Arizona", "Texas", "Utah"], "a": 3, "d": 2, "topic": "deserts"}
+{"cat": "geography", "q": "Which strait separates Spain from Morocco?", "o": ["Strait of Hormuz", "Bosporus", "Strait of Dover", "Strait of Gibraltar"], "a": 3, "d": 1, "topic": "straits"}
+{"cat": "geography", "q": "The Yellow River empties into which sea?", "o": ["Java Sea", "Coral Sea", "Bohai Sea", "Red Sea"], "a": 2, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "The Ngorongoro Crater is in which country?", "o": ["Kenya", "Ethiopia", "Tanzania", "Uganda"], "a": 2, "d": 2, "topic": "landforms"}
+{"cat": "geography", "q": "The Celtic Sea lies south of which country?", "o": ["Scotland", "Norway", "Ireland", "Iceland"], "a": 2, "d": 2, "topic": "seas"}
+{"cat": "geography", "q": "The Amazon rises in which mountain range?", "o": ["Rockies", "Alps", "Atlas", "Andes"], "a": 3, "d": 1, "topic": "rivers"}
+{"cat": "geography", "q": "Which is the highest mountain in England?", "o": ["Scafell Pike", "Snowdon", "Ben Nevis", "Helvellyn"], "a": 0, "d": 3, "topic": "mountains"}
+{"cat": "geography", "q": "Which strait separates New Zealand's two main islands?", "o": ["Bass Strait", "Torres Strait", "Cook Strait", "Foveaux Strait"], "a": 2, "d": 2, "topic": "straits"}
+{"cat": "geography", "q": "The Altiplano plateau lies mainly in which country?", "o": ["Brazil", "Bolivia", "Colombia", "Venezuela"], "a": 1, "d": 2, "topic": "plateaus"}
+{"cat": "geography", "q": "The Danakil Depression, one of the hottest places, is in?", "o": ["Egypt", "Sudan", "Ethiopia", "Kenya"], "a": 2, "d": 3, "topic": "deserts"}
+{"cat": "geography", "q": "Chesapeake Bay lies on which coast of the USA?", "o": ["West", "North", "East", "South"], "a": 2, "d": 2, "topic": "gulfs"}
+{"cat": "geography", "q": "The St Gotthard Pass is in which country?", "o": ["Austria", "Switzerland", "France", "Italy"], "a": 1, "d": 2, "topic": "mountains"}
+{"cat": "geography", "q": "Saaremaa is the largest island of which country?", "o": ["Latvia", "Finland", "Sweden", "Estonia"], "a": 3, "d": 3, "topic": "islands"}
+{"cat": "geography", "q": "The Cordillera Blanca range is in which country?", "o": ["Peru", "Chile", "Bolivia", "Colombia"], "a": 0, "d": 3, "topic": "mountains"}
+{"cat": "geography", "q": "Which mountain range lies along the Chile-Argentina border?", "o": ["Rockies", "Alps", "Atlas", "Andes"], "a": 3, "d": 1, "topic": "mountains"}
+{"cat": "geography", "q": "A hole in a cliff top through which sea spray shoots is a?", "o": ["Geyser", "Sinkhole", "Crater", "Blowhole"], "a": 3, "d": 3, "topic": "landforms"}
+{"cat": "geography", "q": "The Oder forms part of Germany's border with which country?", "o": ["Czechia", "Austria", "Poland", "Denmark"], "a": 2, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "The Erta Ale volcano, with a lava lake, is in which country?", "o": ["Ethiopia", "Kenya", "Tanzania", "Sudan"], "a": 0, "d": 3, "topic": "volcanoes"}
+{"cat": "geography", "q": "Lake Superior borders which Canadian province?", "o": ["Quebec", "Manitoba", "Ontario", "Alberta"], "a": 2, "d": 2, "topic": "lakes"}
+{"cat": "geography", "q": "The Makassar Strait separates Borneo from?", "o": ["Java", "Sumatra", "Sulawesi", "Bali"], "a": 2, "d": 3, "topic": "straits"}
+{"cat": "geography", "q": "The Southern Alps are in which country?", "o": ["Australia", "New Zealand", "Chile", "Argentina"], "a": 1, "d": 1, "topic": "mountains"}
+{"cat": "geography", "q": "The Volga River is in which country?", "o": ["Poland", "Russia", "Germany", "Turkey"], "a": 1, "d": 1, "topic": "rivers"}
+{"cat": "geography", "q": "Lake Kivu lies between Rwanda and which country?", "o": ["Uganda", "Tanzania", "DR Congo", "Burundi"], "a": 2, "d": 3, "topic": "lakes"}
+{"cat": "geography", "q": "Which Great Lake lies entirely within the USA?", "o": ["Lake Michigan", "Lake Erie", "Lake Huron", "Lake Ontario"], "a": 0, "d": 2, "topic": "lakes"}
+{"cat": "geography", "q": "The Bay of Plenty is in which country?", "o": ["Australia", "Canada", "South Africa", "New Zealand"], "a": 3, "d": 2, "topic": "gulfs"}
+{"cat": "geography", "q": "The Colorado River rises in which mountains?", "o": ["Appalachians", "Rockies", "Andes", "Alps"], "a": 1, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "The giant saguaro cactus grows wild in which desert?", "o": ["Sonoran", "Gobi", "Namib", "Atacama"], "a": 0, "d": 2, "topic": "deserts"}
+{"cat": "geography", "q": "Which is the largest island in Canada?", "o": ["Baffin Island", "Victoria Island", "Ellesmere Island", "Newfoundland"], "a": 0, "d": 2, "topic": "islands"}
+{"cat": "geography", "q": "Which volcano destroyed St Pierre on Martinique in 1902?", "o": ["Soufrière Hills", "Mount Pelée", "Mount Etna", "Krakatoa"], "a": 1, "d": 3, "topic": "volcanoes"}
+{"cat": "geography", "q": "Tristan da Cunha, a remote island group, is in which ocean?", "o": ["Pacific", "Indian", "Atlantic", "Arctic"], "a": 2, "d": 2, "topic": "islands"}
+{"cat": "geography", "q": "Bryce Canyon's rock spires (hoodoos) are in which US state?", "o": ["Texas", "Utah", "Florida", "Ohio"], "a": 1, "d": 3, "topic": "landforms"}
+{"cat": "geography", "q": "Which is the largest of the Balearic Islands?", "o": ["Ibiza", "Menorca", "Formentera", "Majorca"], "a": 3, "d": 2, "topic": "islands"}
+{"cat": "geography", "q": "Lake Constance borders Germany, Switzerland and which country?", "o": ["Austria", "France", "Italy", "Liechtenstein"], "a": 0, "d": 2, "topic": "lakes"}
+{"cat": "geography", "q": "As you climb a mountain, the temperature usually?", "o": ["Rises", "Stays the same", "Falls", "Doubles"], "a": 2, "d": 1, "topic": "mountains"}
+{"cat": "geography", "q": "The Ural Mountains are in which country?", "o": ["Russia", "Ukraine", "Poland", "Finland"], "a": 0, "d": 1, "topic": "mountains"}
+{"cat": "geography", "q": "Which is the largest lake in China?", "o": ["Poyang Lake", "Dongting Lake", "Qinghai Lake", "Taihu Lake"], "a": 2, "d": 3, "topic": "lakes"}
+{"cat": "geography", "q": "A drowned river valley along a coast is called a?", "o": ["Ria", "Fjord", "Delta", "Wadi"], "a": 0, "d": 3, "topic": "landforms"}
+{"cat": "geography", "q": "Mount Fuji stands on which Japanese island?", "o": ["Hokkaido", "Kyushu", "Shikoku", "Honshu"], "a": 3, "d": 2, "topic": "volcanoes"}
+{"cat": "geography", "q": "Krakatoa lies in which strait?", "o": ["Strait of Malacca", "Lombok Strait", "Sunda Strait", "Makassar Strait"], "a": 2, "d": 2, "topic": "volcanoes"}
+{"cat": "geography", "q": "The Strait of Gibraltar links the Mediterranean with which ocean?", "o": ["Indian", "Pacific", "Atlantic", "Arctic"], "a": 2, "d": 1, "topic": "straits"}
+{"cat": "geography", "q": "The Great Plains are on which continent?", "o": ["Africa", "North America", "Europe", "Australia"], "a": 1, "d": 1, "topic": "plains"}
+{"cat": "geography", "q": "The Everglades wetlands are in which US state?", "o": ["Texas", "Louisiana", "Florida", "Georgia"], "a": 2, "d": 1, "topic": "landforms"}
+{"cat": "geography", "q": "The 2022 Hunga Tonga eruption took place in which ocean?", "o": ["Indian", "Atlantic", "Arctic", "Pacific"], "a": 3, "d": 2, "topic": "volcanoes"}
+{"cat": "geography", "q": "The Isle of Skye is the largest of which island group?", "o": ["Orkney", "Inner Hebrides", "Shetland", "Outer Hebrides"], "a": 1, "d": 2, "topic": "islands"}
+{"cat": "geography", "q": "Which sea lies west of Greece and south of Italy's heel?", "o": ["Ligurian", "Ionian", "Aegean", "Tyrrhenian"], "a": 1, "d": 2, "topic": "seas"}
+{"cat": "geography", "q": "The Tatra Mountains lie on Poland's border with which country?", "o": ["Germany", "Lithuania", "Belarus", "Slovakia"], "a": 3, "d": 2, "topic": "mountains"}
+{"cat": "geography", "q": "Which volcano is called the \"Lighthouse of the Mediterranean\"?", "o": ["Stromboli", "Etna", "Vesuvius", "Vulcano"], "a": 0, "d": 2, "topic": "volcanoes"}

@@ -1,0 +1,100 @@
+{"cat": "sports", "q": "Which city hosted the first modern Olympics in 1896?", "o": ["Paris", "London", "Rome", "Athens"], "a": 3, "d": 1, "topic": "Olympic hosts"}
+{"cat": "sports", "q": "Which city hosted the 1900 Summer Olympics?", "o": ["London", "Athens", "Brussels", "Paris"], "a": 3, "d": 2, "topic": "Olympic hosts"}
+{"cat": "sports", "q": "Which US city hosted the 1904 Summer Olympics?", "o": ["St Louis", "Chicago", "New York", "Boston"], "a": 0, "d": 3, "topic": "Olympic hosts"}
+{"cat": "sports", "q": "Which city hosted the 1908 Summer Olympics?", "o": ["Paris", "Berlin", "Stockholm", "London"], "a": 3, "d": 2, "topic": "Olympic hosts"}
+{"cat": "sports", "q": "Which city gave up the 1908 Olympics after Mount Vesuvius erupted?", "o": ["Rome", "Naples", "Milan", "Athens"], "a": 0, "d": 3, "topic": "Olympic history"}
+{"cat": "sports", "q": "Which city hosted the 1912 Summer Olympics?", "o": ["Stockholm", "Oslo", "Helsinki", "Copenhagen"], "a": 0, "d": 2, "topic": "Olympic hosts"}
+{"cat": "sports", "q": "Which city hosted the 1920 Summer Olympics?", "o": ["Brussels", "Amsterdam", "Geneva", "Antwerp"], "a": 3, "d": 2, "topic": "Olympic hosts"}
+{"cat": "sports", "q": "Which city hosted the 1924 Summer Olympics?", "o": ["Amsterdam", "Berlin", "Paris", "Vienna"], "a": 2, "d": 2, "topic": "Olympic hosts"}
+{"cat": "sports", "q": "Which city hosted the 1928 Summer Olympics?", "o": ["Antwerp", "Amsterdam", "Paris", "Berlin"], "a": 1, "d": 2, "topic": "Olympic hosts"}
+{"cat": "sports", "q": "Which city hosted the 1932 Summer Olympics?", "o": ["San Francisco", "St Louis", "New York", "Los Angeles"], "a": 3, "d": 2, "topic": "Olympic hosts"}
+{"cat": "sports", "q": "Which city hosted the 1936 Summer Olympics?", "o": ["Munich", "Rome", "Berlin", "Vienna"], "a": 2, "d": 1, "topic": "Olympic hosts"}
+{"cat": "sports", "q": "Which city hosted the 1948 Summer Olympics?", "o": ["Paris", "Helsinki", "Amsterdam", "London"], "a": 3, "d": 2, "topic": "Olympic hosts"}
+{"cat": "sports", "q": "Which city hosted the 1952 Summer Olympics?", "o": ["Oslo", "Helsinki", "Stockholm", "Copenhagen"], "a": 1, "d": 2, "topic": "Olympic hosts"}
+{"cat": "sports", "q": "Which city hosted the 1956 Summer Olympics?", "o": ["Sydney", "Rome", "Auckland", "Melbourne"], "a": 3, "d": 2, "topic": "Olympic hosts"}
+{"cat": "sports", "q": "Which city hosted the 1960 Summer Olympics?", "o": ["Rome", "Milan", "Madrid", "Munich"], "a": 0, "d": 2, "topic": "Olympic hosts"}
+{"cat": "sports", "q": "Which city hosted the 1964 Summer Olympics?", "o": ["Seoul", "Tokyo", "Osaka", "Beijing"], "a": 1, "d": 2, "topic": "Olympic hosts"}
+{"cat": "sports", "q": "Which city hosted the 1968 Summer Olympics?", "o": ["Montreal", "Buenos Aires", "Havana", "Mexico City"], "a": 3, "d": 2, "topic": "Olympic hosts"}
+{"cat": "sports", "q": "Which city hosted the 1972 Summer Olympics?", "o": ["Berlin", "Vienna", "Zurich", "Munich"], "a": 3, "d": 2, "topic": "Olympic hosts"}
+{"cat": "sports", "q": "Which city hosted the 1976 Summer Olympics?", "o": ["Montreal", "Toronto", "Vancouver", "Calgary"], "a": 0, "d": 2, "topic": "Olympic hosts"}
+{"cat": "sports", "q": "Which city hosted the 1980 Summer Olympics?", "o": ["Kyiv", "Warsaw", "Prague", "Moscow"], "a": 3, "d": 1, "topic": "Olympic hosts"}
+{"cat": "sports", "q": "Which city hosted the 1984 Summer Olympics?", "o": ["Atlanta", "Chicago", "Los Angeles", "Houston"], "a": 2, "d": 2, "topic": "Olympic hosts"}
+{"cat": "sports", "q": "Which city hosted the 1988 Summer Olympics?", "o": ["Seoul", "Tokyo", "Beijing", "Bangkok"], "a": 0, "d": 1, "topic": "Olympic hosts"}
+{"cat": "sports", "q": "Which city hosted the 1992 Summer Olympics?", "o": ["Madrid", "Lisbon", "Seville", "Barcelona"], "a": 3, "d": 1, "topic": "Olympic hosts"}
+{"cat": "sports", "q": "Which city hosted the 1996 Summer Olympics?", "o": ["Atlanta", "Chicago", "Houston", "Dallas"], "a": 0, "d": 2, "topic": "Olympic hosts"}
+{"cat": "sports", "q": "Which city hosted the 2000 Summer Olympics?", "o": ["Melbourne", "Auckland", "Sydney", "Perth"], "a": 2, "d": 1, "topic": "Olympic hosts"}
+{"cat": "sports", "q": "Which city hosted the 2004 Summer Olympics?", "o": ["Athens", "Rome", "Madrid", "Istanbul"], "a": 0, "d": 1, "topic": "Olympic hosts"}
+{"cat": "sports", "q": "Which city hosted the 2008 Summer Olympics?", "o": ["Shanghai", "Beijing", "Tokyo", "Seoul"], "a": 1, "d": 1, "topic": "Olympic hosts"}
+{"cat": "sports", "q": "Which city hosted the 2012 Summer Olympics?", "o": ["Paris", "London", "Madrid", "Berlin"], "a": 1, "d": 1, "topic": "Olympic hosts"}
+{"cat": "sports", "q": "Which city hosted the 2016 Summer Olympics?", "o": ["Sao Paulo", "Buenos Aires", "Rio de Janeiro", "Lima"], "a": 2, "d": 1, "topic": "Olympic hosts"}
+{"cat": "sports", "q": "Which city hosted the 2020 Summer Olympics?", "o": ["Beijing", "Seoul", "Tokyo", "Osaka"], "a": 2, "d": 1, "topic": "Olympic hosts"}
+{"cat": "sports", "q": "Which city hosted the 2024 Summer Olympics?", "o": ["London", "Paris", "Rome", "Madrid"], "a": 1, "d": 1, "topic": "Olympic hosts"}
+{"cat": "sports", "q": "In which year were the Tokyo 2020 Olympics actually held?", "o": ["2020", "2021", "2022", "2019"], "a": 1, "d": 1, "topic": "Olympic history"}
+{"cat": "sports", "q": "The 1956 Olympic equestrian events were held in which city?", "o": ["London", "Helsinki", "Stockholm", "Oslo"], "a": 2, "d": 3, "topic": "Olympic history"}
+{"cat": "sports", "q": "The 1916 Olympics were cancelled because of what?", "o": ["World War II", "Spanish flu", "Great Depression", "World War I"], "a": 3, "d": 2, "topic": "Olympic history"}
+{"cat": "sports", "q": "Which city hosted the first Olympics held in Asia?", "o": ["Tokyo", "Seoul", "Beijing", "Manila"], "a": 0, "d": 2, "topic": "Olympic history"}
+{"cat": "sports", "q": "Which city hosted the first Olympics in South America?", "o": ["Rio de Janeiro", "Buenos Aires", "Santiago", "Bogota"], "a": 0, "d": 1, "topic": "Olympic history"}
+{"cat": "sports", "q": "Which city hosted the first Olympics in the southern hemisphere?", "o": ["Sydney", "Melbourne", "Rio de Janeiro", "Cape Town"], "a": 1, "d": 2, "topic": "Olympic history"}
+{"cat": "sports", "q": "Which was the first city to host the Summer Olympics three times?", "o": ["Paris", "Athens", "Los Angeles", "London"], "a": 3, "d": 2, "topic": "Olympic history"}
+{"cat": "sports", "q": "Which city has hosted both the Summer and Winter Olympics?", "o": ["Tokyo", "Beijing", "Paris", "Seoul"], "a": 1, "d": 2, "topic": "Olympic history"}
+{"cat": "sports", "q": "Which country led the boycott of the 1980 Moscow Olympics?", "o": ["China", "France", "United States", "Japan"], "a": 2, "d": 1, "topic": "Olympic history"}
+{"cat": "sports", "q": "Which country led the boycott of the 1984 Los Angeles Olympics?", "o": ["China", "Japan", "Soviet Union", "France"], "a": 2, "d": 2, "topic": "Olympic history"}
+{"cat": "sports", "q": "Where in Greece were the ancient Olympic Games held?", "o": ["Athens", "Sparta", "Olympia", "Delphi"], "a": 2, "d": 1, "topic": "Ancient Olympics"}
+{"cat": "sports", "q": "The ancient Olympics were held in honour of which god?", "o": ["Apollo", "Zeus", "Poseidon", "Ares"], "a": 1, "d": 1, "topic": "Ancient Olympics"}
+{"cat": "sports", "q": "The ancient Olympics are traditionally dated from which year?", "o": ["490 BC", "776 BC", "1200 BC", "336 BC"], "a": 1, "d": 2, "topic": "Ancient Olympics"}
+{"cat": "sports", "q": "What did winners at the ancient Olympics receive?", "o": ["Olive wreath", "Gold medal", "Silver cup", "Bronze shield"], "a": 0, "d": 1, "topic": "Ancient Olympics"}
+{"cat": "sports", "q": "What was the only event at the earliest ancient Olympics?", "o": ["Wrestling", "A foot race", "Chariot race", "Discus throw"], "a": 1, "d": 3, "topic": "Ancient Olympics"}
+{"cat": "sports", "q": "Who is the first recorded ancient Olympic champion?", "o": ["Milo", "Coroebus", "Leonidas", "Pericles"], "a": 1, "d": 3, "topic": "Ancient Olympics"}
+{"cat": "sports", "q": "Who founded the modern Olympic Games?", "o": ["Avery Brundage", "Demetrios Vikelas", "Spyridon Louis", "Pierre de Coubertin"], "a": 3, "d": 1, "topic": "Olympic founder"}
+{"cat": "sports", "q": "Pierre de Coubertin came from which country?", "o": ["Greece", "Belgium", "France", "Switzerland"], "a": 2, "d": 2, "topic": "Olympic founder"}
+{"cat": "sports", "q": "In which year was the International Olympic Committee founded?", "o": ["1894", "1896", "1900", "1888"], "a": 0, "d": 2, "topic": "IOC"}
+{"cat": "sports", "q": "In which city was the IOC founded in 1894?", "o": ["Paris", "Athens", "Lausanne", "London"], "a": 0, "d": 3, "topic": "IOC"}
+{"cat": "sports", "q": "In which city is the IOC headquartered?", "o": ["Geneva", "Paris", "Zurich", "Lausanne"], "a": 3, "d": 2, "topic": "IOC"}
+{"cat": "sports", "q": "Who was the first president of the IOC?", "o": ["Pierre de Coubertin", "Avery Brundage", "Sigfrid Edstrom", "Demetrios Vikelas"], "a": 3, "d": 3, "topic": "IOC"}
+{"cat": "sports", "q": "Olympic Day is celebrated on which date?", "o": ["29 August", "7 April", "23 June", "5 June"], "a": 2, "d": 2, "topic": "Olympic symbols"}
+{"cat": "sports", "q": "Who became the first modern Olympic champion in 1896?", "o": ["Spyridon Louis", "James Connolly", "Thomas Burke", "Edwin Flack"], "a": 1, "d": 3, "topic": "Olympic history"}
+{"cat": "sports", "q": "Who won the first modern Olympic marathon in 1896?", "o": ["James Connolly", "Spyridon Louis", "Edwin Flack", "Dorando Pietri"], "a": 1, "d": 2, "topic": "Olympic history"}
+{"cat": "sports", "q": "In which year did women first compete at the modern Olympics?", "o": ["1896", "1912", "1900", "1928"], "a": 2, "d": 2, "topic": "Olympic history"}
+{"cat": "sports", "q": "Who won the women's tennis singles at the 1900 Olympics?", "o": ["Suzanne Lenglen", "Charlotte Cooper", "Helen Wills", "Lottie Dod"], "a": 1, "d": 3, "topic": "Olympic history"}
+{"cat": "sports", "q": "Gold, silver and bronze medals were first awarded at which Games?", "o": ["1896 Athens", "1904 St Louis", "1900 Paris", "1908 London"], "a": 1, "d": 3, "topic": "Olympic history"}
+{"cat": "sports", "q": "How often are the Summer Olympics normally held?", "o": ["Every 2 years", "Every 3 years", "Every 5 years", "Every 4 years"], "a": 3, "d": 1, "topic": "Olympic symbols"}
+{"cat": "sports", "q": "What is the four-year period between Olympic Games called?", "o": ["Jubilee", "Decade", "Era", "Olympiad"], "a": 3, "d": 2, "topic": "Olympic symbols"}
+{"cat": "sports", "q": "The 1948 London Olympics were nicknamed what?", "o": ["Austerity Games", "Peace Games", "Friendly Games", "Green Games"], "a": 0, "d": 3, "topic": "Olympic history"}
+{"cat": "sports", "q": "The Olympic torch relay was first held for which Games?", "o": ["1928 Amsterdam", "1936 Berlin", "1948 London", "1912 Stockholm"], "a": 1, "d": 2, "topic": "Olympic symbols"}
+{"cat": "sports", "q": "At which Games did an Olympic flame first burn?", "o": ["1936 Berlin", "1920 Antwerp", "1928 Amsterdam", "1896 Athens"], "a": 2, "d": 3, "topic": "Olympic symbols"}
+{"cat": "sports", "q": "Where is the Olympic flame lit before each Games?", "o": ["Athens, Greece", "Lausanne, Switzerland", "Olympia, Greece", "Rome, Italy"], "a": 2, "d": 1, "topic": "Olympic symbols"}
+{"cat": "sports", "q": "What is used to light the Olympic flame at Olympia?", "o": ["A gas lighter", "Flint stones", "A parabolic mirror", "A matchstick"], "a": 2, "d": 2, "topic": "Olympic symbols"}
+{"cat": "sports", "q": "The Olympic oath was first taken at which Games?", "o": ["1896 Athens", "1908 London", "1936 Berlin", "1920 Antwerp"], "a": 3, "d": 3, "topic": "Olympic symbols"}
+{"cat": "sports", "q": "The Olympic rings flag was first flown at which Games?", "o": ["1896 Athens", "1912 Stockholm", "1928 Amsterdam", "1920 Antwerp"], "a": 3, "d": 3, "topic": "Olympic symbols"}
+{"cat": "sports", "q": "How many rings are there in the Olympic symbol?", "o": ["5", "4", "6", "7"], "a": 0, "d": 1, "topic": "Olympic symbols"}
+{"cat": "sports", "q": "What is the background colour of the Olympic flag?", "o": ["Blue", "Gold", "White", "Black"], "a": 2, "d": 1, "topic": "Olympic symbols"}
+{"cat": "sports", "q": "Who designed the Olympic rings?", "o": ["Avery Brundage", "Henri Didon", "Pierre de Coubertin", "Jacques Rogge"], "a": 2, "d": 2, "topic": "Olympic symbols"}
+{"cat": "sports", "q": "The five Olympic rings stand for what?", "o": ["Five oceans", "Five sports", "Five founders", "Five continents"], "a": 3, "d": 1, "topic": "Olympic symbols"}
+{"cat": "sports", "q": "What is the Olympic motto?", "o": ["Veni, Vidi, Vici", "Carpe Diem", "Citius, Altius, Fortius", "Pax et Lux"], "a": 2, "d": 1, "topic": "Olympic motto"}
+{"cat": "sports", "q": "The Olympic motto is written in which language?", "o": ["Greek", "Latin", "French", "English"], "a": 1, "d": 1, "topic": "Olympic motto"}
+{"cat": "sports", "q": "What does \"Citius\" in the Olympic motto mean?", "o": ["Faster", "Higher", "Stronger", "Together"], "a": 0, "d": 2, "topic": "Olympic motto"}
+{"cat": "sports", "q": "Which word was added to the Olympic motto in 2021?", "o": ["Peace", "Together", "Unity", "Friendship"], "a": 1, "d": 2, "topic": "Olympic motto"}
+{"cat": "sports", "q": "Who coined the motto \"Citius, Altius, Fortius\"?", "o": ["Pierre de Coubertin", "Demetrios Vikelas", "Henri Didon", "Avery Brundage"], "a": 2, "d": 3, "topic": "Olympic motto"}
+{"cat": "sports", "q": "Waldi, the first official Olympic mascot, was which dog breed?", "o": ["Dachshund", "Beagle", "Poodle", "Labrador"], "a": 0, "d": 3, "topic": "Olympic mascots"}
+{"cat": "sports", "q": "Misha, the 1980 Moscow Olympic mascot, was which animal?", "o": ["Wolf", "Bear", "Tiger", "Eagle"], "a": 1, "d": 2, "topic": "Olympic mascots"}
+{"cat": "sports", "q": "Hodori, the 1988 Seoul Olympic mascot, was which animal?", "o": ["Bear", "Panda", "Dragon", "Tiger"], "a": 3, "d": 2, "topic": "Olympic mascots"}
+{"cat": "sports", "q": "Sam, the 1984 Los Angeles Olympic mascot, was which bird?", "o": ["Eagle", "Owl", "Hawk", "Parrot"], "a": 0, "d": 2, "topic": "Olympic mascots"}
+{"cat": "sports", "q": "What were the 2008 Beijing Olympic mascots called?", "o": ["Hodori", "Misha", "Fuwa", "Cobi"], "a": 2, "d": 3, "topic": "Olympic mascots"}
+{"cat": "sports", "q": "What were the 2012 London Olympic mascots called?", "o": ["Wenlock and Mandeville", "Phryges", "Miraitowa", "Vinicius"], "a": 0, "d": 3, "topic": "Olympic mascots"}
+{"cat": "sports", "q": "The Paris 2024 mascots, the Phryges, were shaped like what?", "o": ["A rooster", "A cap", "A tower", "A croissant"], "a": 1, "d": 2, "topic": "Olympic mascots"}
+{"cat": "sports", "q": "What was the Tokyo 2020 Olympic mascot called?", "o": ["Miraitowa", "Cobi", "Hodori", "Fuwa"], "a": 0, "d": 3, "topic": "Olympic mascots"}
+{"cat": "sports", "q": "Which city hosted the first Youth Olympic Games in 2010?", "o": ["Nanjing", "Buenos Aires", "Singapore", "Kuala Lumpur"], "a": 2, "d": 2, "topic": "Youth Olympics"}
+{"cat": "sports", "q": "IOC president Juan Antonio Samaranch was from which country?", "o": ["Italy", "Portugal", "Mexico", "Spain"], "a": 3, "d": 2, "topic": "IOC"}
+{"cat": "sports", "q": "IOC president Jacques Rogge was from which country?", "o": ["France", "Netherlands", "Belgium", "Switzerland"], "a": 2, "d": 2, "topic": "IOC"}
+{"cat": "sports", "q": "Which team leads the Parade of Nations at Olympic openings?", "o": ["Greece", "Host nation", "France", "Italy"], "a": 0, "d": 2, "topic": "Opening ceremony"}
+{"cat": "sports", "q": "Who scored the first perfect 10 in Olympic gymnastics, in 1976?", "o": ["Nadia Comaneci", "Olga Korbut", "Simone Biles", "Larisa Latynina"], "a": 0, "d": 2, "topic": "Olympic history"}
+{"cat": "sports", "q": "At which Games did a Refugee Olympic Team first compete?", "o": ["2012 London", "2016 Rio", "2020 Tokyo", "2008 Beijing"], "a": 1, "d": 2, "topic": "Olympic history"}
+{"cat": "sports", "q": "South Africa was banned from the Olympics for decades over what?", "o": ["Doping", "Unpaid fees", "Boycotts", "Apartheid"], "a": 3, "d": 2, "topic": "Olympic history"}
+{"cat": "sports", "q": "What were the Tokyo 2020 Olympic medals made from?", "o": ["Recycled electronics", "Melted coins", "Meteorite iron", "Ocean plastic"], "a": 0, "d": 2, "topic": "Olympic history"}
+{"cat": "sports", "q": "Paris 2024 medals held iron from which monument?", "o": ["Eiffel Tower", "Arc de Triomphe", "Notre-Dame", "Louvre Pyramid"], "a": 0, "d": 2, "topic": "Olympic history"}
+{"cat": "sports", "q": "The Paris 2024 opening ceremony was held along which river?", "o": ["Rhine", "Loire", "Seine", "Thames"], "a": 2, "d": 1, "topic": "Olympic history"}
+{"cat": "sports", "q": "Who lit the Olympic cauldron at the 1996 Atlanta Games?", "o": ["Carl Lewis", "Michael Johnson", "Jesse Owens", "Muhammad Ali"], "a": 3, "d": 2, "topic": "Olympic history"}
+{"cat": "sports", "q": "Who lit the cauldron at Sydney 2000 and then won 400 m gold?", "o": ["Marion Jones", "Cathy Freeman", "Ian Thorpe", "Dawn Fraser"], "a": 1, "d": 2, "topic": "Olympic history"}
+{"cat": "sports", "q": "In which year was cricket first played at the Olympics?", "o": ["1896", "1900", "1908", "1924"], "a": 1, "d": 2, "topic": "Olympic history"}
+{"cat": "sports", "q": "Which country won the 1900 Olympic cricket match?", "o": ["Great Britain", "France", "Belgium", "Netherlands"], "a": 0, "d": 3, "topic": "Olympic history"}
+{"cat": "sports", "q": "Which sport was part of the Olympics from 1900 to 1920?", "o": ["Kabaddi", "Squash", "Tug of war", "Snooker"], "a": 2, "d": 2, "topic": "Olympic history"}

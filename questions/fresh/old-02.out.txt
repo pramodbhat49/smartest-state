@@ -1,0 +1,320 @@
+5433	DROP	minor space-race trivia
+5434	DROP	obscure 1961 space trivia
+5435	DROP	minor astronaut
+5472	DROP	obscure WWI timing detail
+5473	KEEP	well-known city rename
+5474	KEEP	famous WWII event
+5561	KEEP	basic unit fact
+5652	KEEP	basic unit fact
+5656	KEEP	basic fact
+5668	KEEP	basic Roman numeral
+5754	KEEP	basic unit fact
+5755	KEEP	basic unit fact
+5758	KEEP	basic fact
+5766	KEEP	basic Roman numeral
+5857	KEEP	common fact
+5865	KEEP	basic Roman numeral
+5929	DROP	obscure 1928 reform
+5955	KEEP	basic prefix
+5964	KEEP	basic Roman numeral
+6048	KEEP	useful unit fact
+6056	KEEP	basic Indian numbering
+6148	KEEP	standard unit fact
+6149	KEEP	basic Indian numbering
+6246	KEEP	basic time fact
+6443	KEEP	basic fact
+6444	KEEP	basic unit fact
+6467	DROP	obscure founding year
+6470	KEEP	famous Nobel, Mandela
+6471	DROP	obscure founding year
+6481	DROP	minor co-laureate
+6482	DROP	obscure first-award year
+6492	KEEP	modern, well known
+6510	KEEP	famous invention, radio
+6511	DROP	Nobel year trivia
+6518	DROP	obscure venue
+6541	KEEP	landmark health event
+6543	DROP	obscure literary trivia
+6548	KEEP	school-taught, World Health Day
+6551	DROP	minor co-laureate
+6568	DROP	obscure old Nobel
+6572	KEEP	famous scientist
+6578	DROP	obscure date
+6579	KEEP	Human Rights Day, school GK
+6598	DROP	obscure old statistic
+6602	KEEP	school-taught, malaria
+6609	DROP	obscure founding year
+6612	DROP	obscure literary trivia
+6628	KEEP	famous author, India link
+6640	KEEP	famous discovery, insulin
+6641	DROP	old Nobel trivia
+6644	KEEP	famous discovery, blood groups
+6659	DROP	obscure conference year
+6661	DROP	minor foreign figure
+6666	DROP	obscure founding year
+6687	DROP	old literary Nobel trivia
+6693	KEEP	India-relevant, school GK
+6701	DROP	obscure first-award year
+6705	KEEP	famous discovery, TB
+6709	KEEP	modern, well-known body
+6710	KEEP	school physics, neutron
+6714	DROP	obscure laureate
+6724	KEEP	famous physicist
+6732	DROP	obscure laureate
+6733	DROP	obscure old first
+6738	KEEP	famous world figure
+6739	DROP	obscure Nobel trivia
+6741	DROP	minor laureate
+6748	KEEP	school physics
+6752	DROP	minor person
+6759	DROP	obscure US history
+6761	DROP	obscure, trap answer
+6762	DROP	obscure founding year
+6767	DROP	minor Nobel detail
+6768	DROP	minor person
+6770	DROP	treaty year trivia
+6776	DROP	minor laureate
+6796	DROP	obscure statistic
+6798	DROP	minor laureate
+6806	KEEP	famous invention, transistor
+6808	DROP	obscure UN detail
+6814	DROP	minor conference venue
+6818	KEEP	well-known summit
+6821	KEEP	school physics, electron
+6832	DROP	minor Nobel trivia
+6835	KEEP	school chemistry, Haber
+6838	DROP	obscure founding year
+6848	DROP	minor laureate
+6859	DROP	minor laureate
+6861	DROP	obscure founding year
+6914	KEEP	India-relevant, school GK
+6919	DROP	minor laureate
+6926	DROP	old literary Nobel trivia
+6929	DROP	minor Nobel trivia
+6933	DROP	obscure laureate
+6936	KEEP	basic currency fact
+6937	DROP	minor Nobel trivia
+6943	DROP	minor laureates
+6945	DROP	obscure WWII trivia
+6955	DROP	minor Nobel detail
+6965	DROP	obscure treaty year
+6967	DROP	minor old Nobel
+6968	DROP	obscure laureate
+6974	DROP	obscure venue
+6983	KEEP	famous Curies, radioactivity
+6989	DROP	minor laureate
+6992	DROP	minor foreign figure
+6996	KEEP	school biology, Krebs cycle
+6997	DROP	obscure Nobel trivia
+7020	DROP	old literary Nobel trivia
+7032	DROP	obscure old currency fact
+7042	DROP	old literary Nobel trivia
+7046	DROP	obscure founding year
+7054	DROP	obscure Nobel trivia
+7055	DROP	obscure old date
+7062	DROP	minor foreign figure
+7064	DROP	obscure founding year
+7081	DROP	minor laureate
+7086	DROP	obscure agency detail
+7092	DROP	obscure laureate
+7119	DROP	obscure, trap answer
+7120	KEEP	famous Indian Nobel
+7126	DROP	obscure laureate
+7141	DROP	obscure first-award year
+7148	DROP	old Nobel trivia
+7152	DROP	obscure Nobel trivia
+7158	DROP	obscure economic date
+7164	KEEP	famous Indian-origin Nobel
+7170	DROP	Nobel year trivia
+7189	DROP	minor person
+7198	KEEP	famous Indian Nobel
+7203	DROP	old literary Nobel trivia
+7205	DROP	obscure laureate
+7210	KEEP	famous discovery, penicillin
+7213	DROP	old minor pact
+7215	KEEP	famous Indian-origin Nobel
+7219	DROP	obscure Nobel trivia
+7260	DROP	Nobel year trivia
+7266	KEEP	school physics
+7282	DROP	obscure venue
+7283	DROP	old literary Nobel trivia
+7286	DROP	old literary Nobel trivia
+7304	DROP	obscure old first
+7305	KEEP	school physics, oil drop
+7315	KEEP	India link, school-taught
+7357	DROP	obscure first award
+7360	DROP	obscure treaty statistic
+7368	DROP	obscure venue
+7380	DROP	minor laureate
+7383	DROP	minor old laureate
+7384	DROP	obscure old statistic
+7405	DROP	minor laureate
+7406	DROP	obscure laureate
+7409	DROP	obscure founding city
+7416	DROP	obscure old laureate
+7421	DROP	minor old laureate
+7430	DROP	obscure conference
+7431	DROP	obscure old Nobel
+7443	DROP	obscure date
+7445	KEEP	freedom struggle
+7455	DROP	obscure date, confusing
+7482	DROP	obscure date
+7499	DROP	minor act date
+7507	DROP	obscure procedure
+7512	KEEP	key Constitution date
+7523	DROP	obscure date
+7532	DROP	minor event
+7534	DROP	obscure date
+7543	DROP	obscure date
+7551	DROP	minor scheme year
+7564	DROP	minor act year
+7565	DROP	obscure legal detail
+7573	KEEP	states reorganisation, syllabus
+7606	DROP	obscure date
+7608	DROP	minor act detail
+7631	KEEP	school civics
+7639	DROP	obscure date
+7648	KEEP	school history
+7649	DROP	minor court case
+7650	KEEP	school civics
+7659	DROP	obscure date
+7662	KEEP	freedom struggle milestone
+7671	DROP	minor offer
+7677	DROP	obscure date
+7681	DROP	obscure date
+7682	KEEP	modern, well known
+7683	DROP	minor court case
+7689	KEEP	well-known POSH case
+7738	DROP	obscure event
+7743	KEEP	school civics
+7764	KEEP	key national symbol date
+7766	KEEP	school civics
+7769	DROP	obscure article number
+7772	DROP	minor person
+7774	KEEP	Emergency, well known
+7781	KEEP	key national symbol date
+7782	KEEP	school history
+7799	DROP	obscure statistic
+7814	DROP	minor committee
+7829	KEEP	key Constitution date
+7840	KEEP	school civics, Preamble
+7841	DROP	minor act detail
+7846	DROP	obscure legal detail
+7848	DROP	court case year
+7850	KEEP	freedom struggle
+7866	DROP	obscure detail
+7868	DROP	minor committee
+7869	KEEP	key national symbol date
+7875	DROP	minor act date
+7895	KEEP	school civics
+7900	DROP	minor committee
+7911	KEEP	landmark election
+7939	DROP	obscure date
+7943	DROP	minor act detail
+7945	DROP	minor person
+7957	DROP	minor court case
+7962	DROP	minor committee
+7969	KEEP	school civics
+7972	DROP	obscure detail
+7974	DROP	obscure year
+7983	DROP	obscure quote detail
+7985	KEEP	school civics
+7986	KEEP	school civics
+7994	DROP	obscure date
+7999	KEEP	freedom struggle
+8001	DROP	obscure date
+8007	DROP	obscure statistic
+8008	KEEP	national anthem history
+8019	DROP	obscure date
+8020	DROP	minor act year
+8028	KEEP	Emergency, well known
+8035	KEEP	freedom struggle
+8043	KEEP	recent, well known
+8048	DROP	obscure date
+8052	DROP	minor court case
+8053	DROP	obscure date
+8054	DROP	obscure date
+8056	KEEP	landmark first Lok Sabha
+8059	KEEP	well-known commission
+8084	DROP	obscure year
+8085	KEEP	first budget, GK staple
+8129	DROP	obscure event
+8137	DROP	obscure procedure
+8149	DROP	obscure date
+8157	DROP	obscure date
+8174	DROP	obscure date
+8189	KEEP	landmark amendment
+8193	DROP	minor act detail
+8199	DROP	minor person
+8203	KEEP	key national symbol date
+8214	KEEP	school civics
+8232	KEEP	key Constitution date
+8243	DROP	minor event
+8244	KEEP	school civics
+8257	DROP	obscure legal detail
+8266	KEEP	freedom struggle milestone
+8269	DROP	obscure procedure
+8274	KEEP	notable fact
+8278	KEEP	well-known emergency
+8296	DROP	minor act year
+8298	DROP	minor act year
+8299	DROP	obscure date
+8302	KEEP	well known
+8304	KEEP	freedom struggle
+8306	DROP	minor amendment
+8311	DROP	minor election detail
+8318	DROP	minor act year
+8327	KEEP	well-known act
+8336	DROP	minor event
+8342	DROP	obscure venue
+8345	DROP	obscure detail
+8367	DROP	minor court case
+8370	KEEP	well-known emergency
+8377	DROP	obscure date
+8394	DROP	obscure date
+8403	DROP	minor convention
+8420	DROP	obscure date
+8428	DROP	minor event
+8434	KEEP	school history
+8435	KEEP	school history
+8460	DROP	obscure dating
+8464	DROP	minor detail
+8490	KEEP	school history
+8547	DROP	obscure statistic
+8555	KEEP	school history
+8560	DROP	obscure edict
+8703	DROP	obscure anecdote
+8711	DROP	heritage year trivia
+8715	KEEP	famous Indian scientist
+8723	KEEP	famous Indian first
+8727	DROP	minor old detail
+8754	KEEP	school history
+8755	DROP	minor person
+8760	KEEP	landmark event
+8763	KEEP	school history
+8791	DROP	heritage year trivia
+8815	KEEP	school history
+8819	DROP	minor ruler
+8821	DROP	obscure date
+8835	KEEP	famous temple
+8856	KEEP	recent, well known
+8870	DROP	heritage year trivia
+8874	KEEP	famous battle
+8875	KEEP	famous battle
+8879	DROP	minor battle date
+8881	DROP	obscure detail
+8882	DROP	obscure date
+8895	DROP	heritage year trivia
+8897	KEEP	state history, Assam
+8907	KEEP	well-known anecdote
+8926	DROP	minor person
+8930	DROP	heritage year trivia
+8933	DROP	obscure date
+8937	KEEP	well-known event
+8944	DROP	obscure raid
+8948	DROP	obscure date
+8953	DROP	obscure raid
+8960	DROP	obscure detail
+8963	DROP	obscure date
+8972	DROP	obscure place
+8983	KEEP	famous invasion

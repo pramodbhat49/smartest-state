@@ -1,0 +1,100 @@
+{"cat": "science", "q": "A group of stars forming a pattern in the sky is a?", "o": ["Galaxy", "Nebula", "Constellation", "Comet"], "a": 2, "d": 1, "topic": "space"}
+{"cat": "science", "q": "Russian astronauts are often called?", "o": ["Taikonauts", "Cosmonauts", "Aquanauts", "Argonauts"], "a": 1, "d": 2, "topic": "space"}
+{"cat": "science", "q": "The path of a planet around the Sun is called its?", "o": ["Axis", "Equator", "Pole", "Orbit"], "a": 3, "d": 1, "topic": "space"}
+{"cat": "science", "q": "Earth spins around an imaginary line called its?", "o": ["Orbit", "Axis", "Equator", "Meridian"], "a": 1, "d": 1, "topic": "space"}
+{"cat": "science", "q": "Day and night are caused by Earth's?", "o": ["Revolution", "Tilt", "Rotation", "Orbit size"], "a": 2, "d": 1, "topic": "space"}
+{"cat": "science", "q": "Earth takes about how long to go once around the Sun?", "o": ["365 days", "30 days", "24 hours", "100 days"], "a": 0, "d": 1, "topic": "space"}
+{"cat": "science", "q": "Kepler's first law says planets orbit the Sun in?", "o": ["Circles", "Ellipses", "Spirals", "Straight lines"], "a": 1, "d": 2, "topic": "astronomers"}
+{"cat": "science", "q": "A planet that orbits a star other than the Sun is an?", "o": ["Exoplanet", "Dwarf planet", "Moon", "Asteroid"], "a": 0, "d": 1, "topic": "exoplanets"}
+{"cat": "science", "q": "NASA's Kepler space telescope was built to find?", "o": ["Exoplanets", "Black holes", "Comets", "Asteroids"], "a": 0, "d": 2, "topic": "exoplanets"}
+{"cat": "science", "q": "The first exoplanet around a Sun-like star was found in?", "o": ["1985", "2005", "1995", "1975"], "a": 2, "d": 3, "topic": "exoplanets"}
+{"cat": "science", "q": "What shape is the Milky Way galaxy?", "o": ["Elliptical", "Irregular", "Spiral", "Ring"], "a": 2, "d": 1, "topic": "galaxies"}
+{"cat": "science", "q": "What lies at the centre of the Milky Way?", "o": ["The Sun", "A white dwarf", "Supermassive black hole", "A nebula"], "a": 2, "d": 2, "topic": "galaxies"}
+{"cat": "science", "q": "Space is often said to begin at the Kármán line, about?", "o": ["10 km up", "100 km up", "1,000 km up", "36,000 km up"], "a": 1, "d": 2, "topic": "space science"}
+{"cat": "science", "q": "A geostationary satellite takes how long to orbit Earth once?", "o": ["12 hours", "90 minutes", "7 days", "24 hours"], "a": 3, "d": 2, "topic": "space science"}
+{"cat": "science", "q": "Geostationary satellites orbit at a height of about?", "o": ["36,000 km", "3,600 km", "400 km", "1,000 km"], "a": 0, "d": 3, "topic": "space science"}
+{"cat": "science", "q": "Escape velocity from Earth's surface is about?", "o": ["7.9 km/s", "3.0 km/s", "30 km/s", "11.2 km/s"], "a": 3, "d": 2, "topic": "space science"}
+{"cat": "science", "q": "Rockets work on which of Newton's laws of motion?", "o": ["First law", "Third law", "Second law", "Law of gravitation"], "a": 1, "d": 2, "topic": "space science"}
+{"cat": "science", "q": "Who launched the first liquid-fuelled rocket, in 1926?", "o": ["Robert Goddard", "Wernher von Braun", "Konstantin Tsiolkovsky", "Hermann Oberth"], "a": 0, "d": 3, "topic": "space science"}
+{"cat": "science", "q": "A satellite's closest point to Earth in its orbit is its?", "o": ["Apogee", "Perigee", "Perihelion", "Aphelion"], "a": 1, "d": 3, "topic": "space science"}
+{"cat": "science", "q": "Astronauts on the ISS float mainly because they are?", "o": ["Beyond Earth's gravity", "In free fall", "In a vacuum", "Too far up"], "a": 1, "d": 3, "topic": "space science"}
+{"cat": "science", "q": "Stars twinkle mainly because of?", "o": ["Earth's atmosphere", "Their rotation", "Passing planets", "Solar wind"], "a": 0, "d": 2, "topic": "stars"}
+{"cat": "science", "q": "What is the star at the centre of our solar system?", "o": ["The Sun", "Polaris", "Sirius", "Vega"], "a": 0, "d": 1, "topic": "stars"}
+{"cat": "science", "q": "Jupiter and Saturn are known as?", "o": ["Gas giants", "Ice giants", "Rocky planets", "Dwarf planets"], "a": 0, "d": 2, "topic": "planets"}
+{"cat": "science", "q": "Along with Uranus, which planet is called an 'ice giant'?", "o": ["Neptune", "Saturn", "Jupiter", "Mars"], "a": 0, "d": 2, "topic": "planets"}
+{"cat": "science", "q": "The time from one full moon to the next is about?", "o": ["20 days", "35 days", "29.5 days", "14 days"], "a": 2, "d": 2, "topic": "moons"}
+{"cat": "science", "q": "Earth is the only planet known to support?", "o": ["Moons", "Life", "Rings", "Clouds"], "a": 1, "d": 1, "topic": "earth"}
+{"cat": "science", "q": "Which instrument measures temperature?", "o": ["Barometer", "Hygrometer", "Anemometer", "Thermometer"], "a": 3, "d": 1, "topic": "weather"}
+{"cat": "science", "q": "Scientists who study and forecast weather are called?", "o": ["Geologists", "Astronomers", "Meteorologists", "Botanists"], "a": 2, "d": 1, "topic": "weather"}
+{"cat": "science", "q": "A long period with little or no rain is a?", "o": ["Flood", "Cyclone", "Drought", "Monsoon"], "a": 2, "d": 1, "topic": "weather"}
+{"cat": "science", "q": "A mass of rock and soil sliding down a slope is a?", "o": ["Landslide", "Avalanche", "Tsunami", "Blizzard"], "a": 0, "d": 1, "topic": "landforms"}
+{"cat": "science", "q": "A large mass of snow rushing down a mountain is an?", "o": ["Landslide", "Glacier", "Avalanche", "Blizzard"], "a": 2, "d": 1, "topic": "landforms"}
+{"cat": "science", "q": "Rainbows appear when sunlight passes through?", "o": ["Dust", "Raindrops", "Smoke", "Snowflakes"], "a": 1, "d": 1, "topic": "weather"}
+{"cat": "science", "q": "The amount of water vapour in the air is called?", "o": ["Pressure", "Humidity", "Precipitation", "Albedo"], "a": 1, "d": 1, "topic": "weather"}
+{"cat": "science", "q": "Smaller quakes that follow a big earthquake are called?", "o": ["Foreshocks", "Aftershocks", "Landslides", "Tsunamis"], "a": 1, "d": 1, "topic": "earthquakes"}
+{"cat": "science", "q": "A volcano that is quiet now but may erupt again is?", "o": ["Extinct", "Active", "Dormant", "Shield"], "a": 2, "d": 1, "topic": "volcanoes"}
+{"cat": "science", "q": "The study of volcanoes is called?", "o": ["Seismology", "Petrology", "Meteorology", "Volcanology"], "a": 3, "d": 1, "topic": "geology"}
+{"cat": "science", "q": "A compass needle points towards Earth's?", "o": ["Equator", "Geographic South Pole", "Magnetic north pole", "Nearest ocean"], "a": 2, "d": 1, "topic": "magnetism"}
+{"cat": "science", "q": "The Taj Mahal is built mainly of which rock?", "o": ["Marble", "Granite", "Slate", "Sandstone"], "a": 0, "d": 1, "topic": "rocks"}
+{"cat": "science", "q": "Removal of topsoil by wind and water is called?", "o": ["Weathering", "Deposition", "Leaching", "Soil erosion"], "a": 3, "d": 1, "topic": "soil"}
+{"cat": "science", "q": "Soil with a good mix of sand, silt and clay is called?", "o": ["Peat", "Gravel", "Shale", "Loam"], "a": 3, "d": 2, "topic": "soil"}
+{"cat": "science", "q": "Which type of soil holds the most water?", "o": ["Sand", "Gravel", "Pebbles", "Clay"], "a": 3, "d": 2, "topic": "soil"}
+{"cat": "science", "q": "Soil deposited by rivers is called?", "o": ["Laterite", "Loess", "Alluvium", "Regur"], "a": 2, "d": 2, "topic": "soil"}
+{"cat": "science", "q": "Red soil gets its colour mainly from?", "o": ["Copper", "Humus", "Iron oxide", "Clay"], "a": 2, "d": 2, "topic": "soil"}
+{"cat": "science", "q": "Which rock splits into thin sheets, once used for writing boards?", "o": ["Marble", "Granite", "Slate", "Basalt"], "a": 2, "d": 2, "topic": "rocks"}
+{"cat": "science", "q": "Graphite and diamond are both forms of?", "o": ["Silicon", "Sulphur", "Iron", "Carbon"], "a": 3, "d": 2, "topic": "minerals"}
+{"cat": "science", "q": "Gypsum is used to make?", "o": ["Glass", "Plaster of Paris", "Steel", "Rubber"], "a": 1, "d": 2, "topic": "minerals"}
+{"cat": "science", "q": "'Fool's gold' is the common name of which mineral?", "o": ["Pyrite", "Mica", "Galena", "Calcite"], "a": 0, "d": 2, "topic": "minerals"}
+{"cat": "science", "q": "Most earthquakes happen along?", "o": ["The equator", "River valleys", "Deserts", "Plate boundaries"], "a": 3, "d": 2, "topic": "earthquakes"}
+{"cat": "science", "q": "A crack in Earth's crust along which rocks move is a?", "o": ["Fold", "Ridge", "Fault", "Vein"], "a": 2, "d": 2, "topic": "earthquakes"}
+{"cat": "science", "q": "The Bhuj earthquake struck India in which year?", "o": ["1993", "2005", "1991", "2001"], "a": 3, "d": 2, "topic": "earthquakes"}
+{"cat": "science", "q": "Which device moves a pointer on the screen?", "o": ["Mouse", "Monitor", "Speaker", "Printer"], "a": 0, "d": 1, "topic": "devices"}
+{"cat": "science", "q": "Which device is used for video calls on a computer?", "o": ["Scanner", "Webcam", "Plotter", "Projector"], "a": 1, "d": 1, "topic": "devices"}
+{"cat": "science", "q": "Which device shows a computer screen on a large wall?", "o": ["Plotter", "Projector", "Scanner", "Router"], "a": 1, "d": 1, "topic": "devices"}
+{"cat": "science", "q": "Which device lets a computer record your voice?", "o": ["Microphone", "Speaker", "Monitor", "Printer"], "a": 0, "d": 1, "topic": "devices"}
+{"cat": "science", "q": "A joystick is mainly used for?", "o": ["Typing text", "Playing games", "Printing", "Scanning"], "a": 1, "d": 1, "topic": "devices"}
+{"cat": "science", "q": "A portable, battery-powered folding computer is a?", "o": ["Mainframe", "Server", "Supercomputer", "Laptop"], "a": 3, "d": 1, "topic": "devices"}
+{"cat": "science", "q": "Very powerful computers used for weather forecasting are?", "o": ["Laptops", "Tablets", "Supercomputers", "Smartwatches"], "a": 2, "d": 1, "topic": "devices"}
+{"cat": "science", "q": "The main circuit board of a computer is the?", "o": ["Hard disk", "Monitor", "Keyboard", "Motherboard"], "a": 3, "d": 1, "topic": "devices"}
+{"cat": "science", "q": "Which of these is a storage device?", "o": ["Pen drive", "Mouse", "Monitor", "Speaker"], "a": 0, "d": 1, "topic": "devices"}
+{"cat": "science", "q": "Which device reads striped codes on shop products?", "o": ["QR printer", "Plotter", "Barcode reader", "Webcam"], "a": 2, "d": 1, "topic": "devices"}
+{"cat": "science", "q": "CDs and DVDs are read using a?", "o": ["Magnet", "Needle", "Camera", "Laser"], "a": 3, "d": 2, "topic": "devices"}
+{"cat": "science", "q": "A traditional hard disk drive stores data using?", "o": ["Magnetism", "Light", "Sound", "Static charge"], "a": 0, "d": 2, "topic": "devices"}
+{"cat": "science", "q": "USB pen drives store data in?", "o": ["Magnetic tape", "Flash memory", "Optical discs", "Vacuum tubes"], "a": 1, "d": 2, "topic": "devices"}
+{"cat": "science", "q": "A touchscreen works as both an?", "o": ["Storage and memory unit", "CPU and RAM", "Printer and scanner", "Input and output device"], "a": 3, "d": 2, "topic": "devices"}
+{"cat": "science", "q": "A UPS gives a computer?", "o": ["Backup power", "Extra memory", "Faster internet", "Better graphics"], "a": 0, "d": 2, "topic": "devices"}
+{"cat": "science", "q": "OCR software is used to?", "o": ["Play music", "Read printed text", "Edit videos", "Block viruses"], "a": 1, "d": 2, "topic": "devices"}
+{"cat": "science", "q": "A plotter is mainly used to print?", "o": ["Large drawings", "Photos", "Music", "Receipts"], "a": 0, "d": 2, "topic": "devices"}
+{"cat": "science", "q": "In 'ALU', what does the 'A' stand for?", "o": ["Analog", "Address", "Arithmetic", "Automatic"], "a": 2, "d": 2, "topic": "devices"}
+{"cat": "science", "q": "What does 'OS' stand for?", "o": ["Output Source", "Open Software", "Online Service", "Operating System"], "a": 3, "d": 1, "topic": "terms"}
+{"cat": "science", "q": "What does 'PC' stand for?", "o": ["Public Computer", "Portable Console", "Private Circuit", "Personal Computer"], "a": 3, "d": 1, "topic": "terms"}
+{"cat": "science", "q": "What does 'IoT' stand for?", "o": ["Input of Technology", "Internet of Text", "Internet of Things", "Intranet of Tools"], "a": 2, "d": 2, "topic": "terms"}
+{"cat": "science", "q": "What does 'HDD' stand for?", "o": ["High Data Disk", "Hard Data Device", "Hard Disk Drive", "Hybrid Disk Drive"], "a": 2, "d": 2, "topic": "terms"}
+{"cat": "science", "q": "What does 'OTP' stand for?", "o": ["Online Transfer Pin", "One Time Password", "One Touch Payment", "Open Text Protocol"], "a": 1, "d": 1, "topic": "terms"}
+{"cat": "science", "q": "What does 'ATM' stand for?", "o": ["Any Time Money", "Automatic Transfer Mode", "Automated Ticket Machine", "Automated Teller Machine"], "a": 3, "d": 1, "topic": "terms"}
+{"cat": "science", "q": "In 'e-commerce', what does the 'e' stand for?", "o": ["Easy", "Express", "Exchange", "Electronic"], "a": 3, "d": 1, "topic": "terms"}
+{"cat": "science", "q": "Which of these animals is a herbivore?", "o": ["Lion", "Tiger", "Deer", "Eagle"], "a": 2, "d": 1, "topic": "ecology"}
+{"cat": "science", "q": "Which of these animals is a carnivore?", "o": ["Lion", "Cow", "Deer", "Rabbit"], "a": 0, "d": 1, "topic": "ecology"}
+{"cat": "science", "q": "Which of these animals is an omnivore?", "o": ["Cow", "Bear", "Deer", "Horse"], "a": 1, "d": 1, "topic": "ecology"}
+{"cat": "science", "q": "Which bird is a well-known scavenger?", "o": ["Parrot", "Sparrow", "Peacock", "Vulture"], "a": 3, "d": 1, "topic": "ecology"}
+{"cat": "science", "q": "In a food chain, the arrows show the flow of?", "o": ["Water", "Energy", "Oxygen", "Soil"], "a": 1, "d": 2, "topic": "food chains"}
+{"cat": "science", "q": "In 'grass → deer → tiger', the tiger is the?", "o": ["Primary consumer", "Producer", "Secondary consumer", "Decomposer"], "a": 2, "d": 2, "topic": "food chains"}
+{"cat": "science", "q": "In a food chain, herbivores are which consumers?", "o": ["Primary", "Secondary", "Tertiary", "Top"], "a": 0, "d": 2, "topic": "food chains"}
+{"cat": "science", "q": "Food chains usually have no more than how many levels?", "o": ["8 or 9", "4 or 5", "12 or 13", "20 or more"], "a": 1, "d": 3, "topic": "food chains"}
+{"cat": "science", "q": "Animals at the top of a food chain with no natural predators are?", "o": ["Primary consumers", "Apex predators", "Producers", "Decomposers"], "a": 1, "d": 2, "topic": "food chains"}
+{"cat": "science", "q": "At each step of a food chain, most energy is lost as?", "o": ["Heat", "Light", "Sound", "Electricity"], "a": 0, "d": 2, "topic": "food chains"}
+{"cat": "science", "q": "A species with no living members left is?", "o": ["Endangered", "Extinct", "Vulnerable", "Endemic"], "a": 1, "d": 1, "topic": "conservation"}
+{"cat": "science", "q": "Protected natural areas in India include national parks and?", "o": ["Wildlife sanctuaries", "Circuses", "Museums", "Aquariums"], "a": 0, "d": 1, "topic": "conservation"}
+{"cat": "science", "q": "The one-horned rhinoceros is found mainly in?", "o": ["Africa", "Australia", "South America", "India and Nepal"], "a": 3, "d": 2, "topic": "conservation"}
+{"cat": "science", "q": "The snow leopard lives mainly in?", "o": ["Rainforests", "Deserts", "Mangroves", "High mountains"], "a": 3, "d": 1, "topic": "conservation"}
+{"cat": "science", "q": "Red pandas live in which mountain range?", "o": ["Andes", "Himalayas", "Alps", "Rockies"], "a": 1, "d": 2, "topic": "conservation"}
+{"cat": "science", "q": "The Great Indian Bustard lives mainly in?", "o": ["Grasslands", "Rainforests", "Mangroves", "Glaciers"], "a": 0, "d": 2, "topic": "conservation"}
+{"cat": "science", "q": "The mass nesting of olive ridley turtles is called?", "o": ["Calving", "Spawning", "Swarming", "Arribada"], "a": 3, "d": 3, "topic": "conservation"}
+{"cat": "science", "q": "Krill are the main food of which giant animal?", "o": ["Blue whale", "Great white shark", "Dolphin", "Sea turtle"], "a": 0, "d": 2, "topic": "ecology"}
+{"cat": "science", "q": "Which bird lays its eggs in other birds' nests?", "o": ["Crow", "Sparrow", "Cuckoo", "Pigeon"], "a": 2, "d": 1, "topic": "ecology"}
+{"cat": "science", "q": "Termites can digest wood thanks to?", "o": ["Gut microbes", "Strong teeth", "Acid saliva", "Sunlight"], "a": 0, "d": 3, "topic": "ecology"}
+{"cat": "science", "q": "Clownfish living safely among sea anemones is an example of?", "o": ["Parasitism", "Predation", "Mutualism", "Competition"], "a": 2, "d": 2, "topic": "ecology"}
+{"cat": "science", "q": "Ticks and lice living on animals are examples of?", "o": ["Predators", "Producers", "Parasites", "Decomposers"], "a": 2, "d": 1, "topic": "ecology"}
+{"cat": "science", "q": "Mycorrhiza is a partnership between fungi and?", "o": ["Algae", "Plant roots", "Insects", "Bacteria"], "a": 1, "d": 3, "topic": "ecology"}
+{"cat": "science", "q": "Deserts usually get less than how much rain a year?", "o": ["250 cm", "100 cm", "500 cm", "25 cm"], "a": 3, "d": 3, "topic": "biomes"}
+{"cat": "science", "q": "Bees collect which sweet liquid from flowers?", "o": ["Resin", "Sap", "Latex", "Nectar"], "a": 3, "d": 1, "topic": "ecology"}

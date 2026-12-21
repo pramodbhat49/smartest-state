@@ -1,0 +1,57 @@
+{"cat": "geography", "q": "Older alluvium of the northern plains is called?", "o": ["Terai", "Bhabar", "Khadar", "Bhangar"], "a": 3, "d": 2, "topic": "plains"}
+{"cat": "geography", "q": "In Tibet, the Brahmaputra flows mainly in which direction?", "o": ["North", "South", "East", "West"], "a": 2, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "The Thar Desert is also called?", "o": ["Deccan Desert", "Great Indian Desert", "Cold Desert", "Malwa Desert"], "a": 1, "d": 1, "topic": "desert"}
+{"cat": "geography", "q": "The Ken is a tributary of which river?", "o": ["Narmada", "Yamuna", "Ganga", "Son"], "a": 1, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "Srinagar lies on the banks of which river?", "o": ["Ravi", "Indus", "Jhelum", "Chenab"], "a": 2, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "The Narmada flows through which type of valley?", "o": ["Rift valley", "Glacial valley", "U-shaped valley", "Hanging valley"], "a": 0, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "The Subansiri is a tributary of which river?", "o": ["Teesta", "Barak", "Brahmaputra", "Ganga"], "a": 2, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "The layers of a soil profile are called?", "o": ["Veins", "Horizons", "Strata", "Beds"], "a": 1, "d": 2, "topic": "soils"}
+{"cat": "geography", "q": "The Pong Dam is built on which river?", "o": ["Beas", "Chenab", "Sutlej", "Ravi"], "a": 0, "d": 3, "topic": "dams"}
+{"cat": "geography", "q": "The ruins of Hampi lie on which river?", "o": ["Tungabhadra", "Godavari", "Krishna", "Kaveri"], "a": 0, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "The Indus meets the sea near which city?", "o": ["Lahore", "Multan", "Karachi", "Quetta"], "a": 2, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "The Deccan plateau is roughly what shape?", "o": ["Circular", "Rectangular", "Triangular", "Oval"], "a": 2, "d": 2, "topic": "plateaus"}
+{"cat": "geography", "q": "Which sea lies east of the Andaman islands?", "o": ["Java Sea", "Andaman Sea", "Laccadive Sea", "Arabian Sea"], "a": 1, "d": 2, "topic": "seas"}
+{"cat": "geography", "q": "The Mahi river empties into which gulf?", "o": ["Gulf of Mannar", "Palk Bay", "Gulf of Kutch", "Gulf of Khambhat"], "a": 3, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "Soil rich in decaying organic matter in waterlogged areas?", "o": ["Peaty", "Red", "Arid", "Laterite"], "a": 0, "d": 3, "topic": "soils"}
+{"cat": "geography", "q": "Covering bare soil with plant residue is called?", "o": ["Grazing", "Leaching", "Terracing", "Mulching"], "a": 3, "d": 2, "topic": "soils"}
+{"cat": "geography", "q": "Indian Standard Time is ahead of GMT by?", "o": ["5 h 30 min", "5 h", "6 h", "4 h 30 min"], "a": 0, "d": 1, "topic": "ist"}
+{"cat": "geography", "q": "Which agency issues India's official monsoon forecasts?", "o": ["ISRO", "DRDO", "NASA", "IMD"], "a": 3, "d": 1, "topic": "climate"}
+{"cat": "geography", "q": "The coast between Mumbai and Goa is called?", "o": ["Kanara", "Konkan", "Coromandel", "Malabar"], "a": 1, "d": 2, "topic": "coasts"}
+{"cat": "geography", "q": "Narcondam island in the Andaman Sea is a?", "o": ["Sandbar", "Coral atoll", "Mangrove isle", "Dormant volcano"], "a": 3, "d": 3, "topic": "islands"}
+{"cat": "geography", "q": "The ancient Grand Anicut (Kallanai) is on which river?", "o": ["Godavari", "Kaveri", "Vaigai", "Krishna"], "a": 1, "d": 3, "topic": "dams"}
+{"cat": "geography", "q": "Places near the sea usually have which type of climate?", "o": ["Arid", "Extreme", "Polar", "Equable"], "a": 3, "d": 2, "topic": "climate"}
+{"cat": "geography", "q": "Kathmandu lies on the banks of which river?", "o": ["Bagmati", "Arun", "Narayani", "Karnali"], "a": 0, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "The area drained by a river and its tributaries is its?", "o": ["Delta", "Gorge", "Estuary", "Basin"], "a": 3, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "Long dry spells during the rainy season are called?", "o": ["Break in monsoon", "October heat", "Mango showers", "Monsoon burst"], "a": 0, "d": 2, "topic": "monsoon"}
+{"cat": "geography", "q": "Growing crops in alternate strips to cut erosion is?", "o": ["Contour ploughing", "Strip cropping", "Crop rotation", "Terrace farming"], "a": 1, "d": 3, "topic": "soils"}
+{"cat": "geography", "q": "Which Indian computed the height of Mount Everest in 1852?", "o": ["Radhanath Sikdar", "C V Raman", "Kishen Singh", "Nain Singh"], "a": 0, "d": 3, "topic": "peaks"}
+{"cat": "geography", "q": "The Tawi is a tributary of which river?", "o": ["Jhelum", "Chenab", "Ravi", "Beas"], "a": 1, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "In most of India, the rainiest month is?", "o": ["July", "October", "January", "May"], "a": 0, "d": 2, "topic": "climate"}
+{"cat": "geography", "q": "The eastern hills of the Himalayan system are called?", "o": ["Himadri", "Shiwalik", "Sahyadri", "Purvachal"], "a": 3, "d": 2, "topic": "ranges"}
+{"cat": "geography", "q": "The Cardamom Hills lie at which end of the Western Ghats?", "o": ["Eastern edge", "Central part", "Northern end", "Southern end"], "a": 3, "d": 3, "topic": "ranges"}
+{"cat": "geography", "q": "The sea between Lakshadweep and the Kerala coast is the?", "o": ["Andaman Sea", "Banda Sea", "Laccadive Sea", "Java Sea"], "a": 2, "d": 3, "topic": "seas"}
+{"cat": "geography", "q": "The Bhavani is a tributary of which river?", "o": ["Vaigai", "Kaveri", "Krishna", "Penna"], "a": 1, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "Number of Indian states along the Myanmar border?", "o": ["6", "4", "5", "2"], "a": 1, "d": 3, "topic": "borders"}
+{"cat": "geography", "q": "Rows of trees planted to cut wind speed are called?", "o": ["Contours", "Terraces", "Bunds", "Shelter belts"], "a": 3, "d": 2, "topic": "soils"}
+{"cat": "geography", "q": "The coldest months in north India are?", "o": ["August-September", "March-April", "December-January", "May-June"], "a": 2, "d": 1, "topic": "climate"}
+{"cat": "geography", "q": "How many Indian states have a sea coast?", "o": ["11", "9", "7", "13"], "a": 1, "d": 2, "topic": "coasts"}
+{"cat": "geography", "q": "Pulses improve soil fertility by adding?", "o": ["Nitrogen", "Sand", "Iron", "Salt"], "a": 0, "d": 1, "topic": "soils"}
+{"cat": "geography", "q": "Which plateau is called the mineral heartland of India?", "o": ["Malwa", "Bundelkhand", "Chota Nagpur", "Deccan"], "a": 2, "d": 2, "topic": "plateaus"}
+{"cat": "geography", "q": "Currency of Bangladesh?", "o": ["Ngultrum", "Taka", "Baht", "Kyat"], "a": 1, "d": 2, "topic": "neighbours"}
+{"cat": "geography", "q": "The India Meteorological Department was set up in?", "o": ["1905", "1952", "1947", "1875"], "a": 3, "d": 3, "topic": "climate"}
+{"cat": "geography", "q": "At Rudraprayag, the Alaknanda meets which river?", "o": ["Mandakini", "Pindar", "Bhagirathi", "Dhauliganga"], "a": 0, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "Which mineral is added to reclaim saline-alkaline soils?", "o": ["Urea", "Sand", "Common salt", "Gypsum"], "a": 3, "d": 3, "topic": "soils"}
+{"cat": "geography", "q": "Which hill station lies in the Aravalli range?", "o": ["Ooty", "Darjeeling", "Mount Abu", "Shimla"], "a": 2, "d": 2, "topic": "hills"}
+{"cat": "geography", "q": "Ahmedabad lies on the banks of which river?", "o": ["Tapi", "Narmada", "Sabarmati", "Mahi"], "a": 2, "d": 1, "topic": "rivers"}
+{"cat": "geography", "q": "What is the National River of India?", "o": ["Yamuna", "Godavari", "Brahmaputra", "Ganga"], "a": 3, "d": 1, "topic": "rivers"}
+{"cat": "geography", "q": "The Indus rises in which region?", "o": ["Nepal", "Afghanistan", "Tibet", "Bhutan"], "a": 2, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "The Brahmaputra rises from which glacier?", "o": ["Zemu", "Chemayungdung", "Gangotri", "Siachen"], "a": 1, "d": 3, "topic": "glaciers"}
+{"cat": "geography", "q": "World Soil Day is observed on?", "o": ["22 March", "5 December", "22 April", "5 June"], "a": 1, "d": 2, "topic": "soils"}
+{"cat": "geography", "q": "Which strait separates India from Sri Lanka?", "o": ["Bab-el-Mandeb", "Strait of Hormuz", "Palk Strait", "Strait of Malacca"], "a": 2, "d": 1, "topic": "seas"}
+{"cat": "geography", "q": "The Banihal Pass links Jammu with?", "o": ["Shimla", "Amritsar", "Leh", "Srinagar"], "a": 3, "d": 2, "topic": "passes"}
+{"cat": "geography", "q": "Saramati peak lies on India's border with?", "o": ["Bhutan", "Myanmar", "Bangladesh", "China"], "a": 1, "d": 3, "topic": "peaks"}
+{"cat": "geography", "q": "Which Indian gulf has the highest tidal range?", "o": ["Gulf of Mannar", "Gulf of Kutch", "Gulf of Khambhat", "Palk Bay"], "a": 2, "d": 3, "topic": "seas"}
+{"cat": "geography", "q": "\"Laterite\" comes from the Latin word for?", "o": ["Brick", "Iron", "Red", "Rock"], "a": 0, "d": 3, "topic": "soils"}
+{"cat": "geography", "q": "Summer monsoon winds reach India from the?", "o": ["South-west", "North-east", "South-east", "North-west"], "a": 0, "d": 1, "topic": "monsoon"}
+{"cat": "geography", "q": "Which is the largest river basin in India?", "o": ["Ganga", "Godavari", "Indus", "Brahmaputra"], "a": 0, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "The sudden onset of heavy monsoon rain is called?", "o": ["Mango showers", "Break in monsoon", "Burst of monsoon", "October heat"], "a": 2, "d": 2, "topic": "monsoon"}

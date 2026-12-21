@@ -1,0 +1,100 @@
+{"cat": "gk", "q": "Which country printed a 100-trillion-dollar banknote?", "o": ["Hungary", "Germany", "Venezuela", "Zimbabwe"], "a": 3, "d": 2, "topic": "currencies"}
+{"cat": "gk", "q": "UN Secretary-General Boutros Boutros-Ghali was from?", "o": ["Jordan", "Lebanon", "Morocco", "Egypt"], "a": 3, "d": 2, "topic": "UN bodies"}
+{"cat": "gk", "q": "What does the 'A' in AM radio stand for?", "o": ["Amplitude", "Audio", "Analog", "Antenna"], "a": 0, "d": 2, "topic": "acronyms"}
+{"cat": "gk", "q": "Who was popularly known as 'Loknayak'?", "o": ["Ram Manohar Lohia", "Morarji Desai", "Jayaprakash Narayan", "Vinoba Bhave"], "a": 2, "d": 2, "topic": "nicknames"}
+{"cat": "gk", "q": "Which union won the 2012 Nobel Peace Prize?", "o": ["African Union", "Postal Union", "Customs Union", "European Union"], "a": 3, "d": 2, "topic": "Nobel Prize"}
+{"cat": "gk", "q": "Which 'The Outsider' author won the 1957 Literature Nobel?", "o": ["Albert Camus", "Victor Hugo", "André Gide", "Jean-Paul Sartre"], "a": 0, "d": 2, "topic": "Nobel Prize"}
+{"cat": "gk", "q": "A US 'dime' coin is worth how many cents?", "o": ["5", "10", "20", "25"], "a": 1, "d": 2, "topic": "currencies"}
+{"cat": "gk", "q": "In the US agency NSA, what does the 'S' stand for?", "o": ["Security", "Service", "Space", "Strategic"], "a": 0, "d": 2, "topic": "acronyms"}
+{"cat": "gk", "q": "In 'AI', what does the 'A' stand for?", "o": ["Analytical", "Advanced", "Automated", "Artificial"], "a": 3, "d": 1, "topic": "acronyms"}
+{"cat": "gk", "q": "In which year was the African Union launched?", "o": ["1963", "1994", "2002", "2010"], "a": 2, "d": 2, "topic": "organisations"}
+{"cat": "gk", "q": "The United Nations replaced which earlier body?", "o": ["Concert of Europe", "Warsaw Pact", "League of Nations", "Triple Entente"], "a": 2, "d": 1, "topic": "UN bodies"}
+{"cat": "gk", "q": "Before adopting the euro, Belgium's currency was the?", "o": ["Franc", "Guilder", "Krone", "Mark"], "a": 0, "d": 2, "topic": "currencies"}
+{"cat": "gk", "q": "Who is called the 'Father of the Green Revolution in India'?", "o": ["Verghese Kurien", "Homi Bhabha", "M. S. Swaminathan", "Vikram Sarabhai"], "a": 2, "d": 2, "topic": "nicknames"}
+{"cat": "gk", "q": "Which currency uses the symbol ₦?", "o": ["Rand", "Naira", "Birr", "Cedi"], "a": 1, "d": 2, "topic": "currencies"}
+{"cat": "gk", "q": "What does the 'G' in GMT stand for?", "o": ["Greater", "General", "Global", "Greenwich"], "a": 3, "d": 1, "topic": "acronyms"}
+{"cat": "gk", "q": "The LLB degree is a Bachelor of?", "o": ["Letters", "Laws", "Languages", "Literature"], "a": 1, "d": 2, "topic": "acronyms"}
+{"cat": "gk", "q": "Kofi Annan shared the 2001 Nobel Peace Prize with?", "o": ["The United Nations", "UNICEF", "UNHCR", "Red Cross"], "a": 0, "d": 2, "topic": "Nobel Prize"}
+{"cat": "gk", "q": "Which UN agency won the 1965 Nobel Peace Prize?", "o": ["UNESCO", "WHO", "UNICEF", "FAO"], "a": 2, "d": 3, "topic": "Nobel Prize"}
+{"cat": "gk", "q": "In which year was the Victoria Cross instituted?", "o": ["1815", "1856", "1901", "1914"], "a": 1, "d": 3, "topic": "awards"}
+{"cat": "gk", "q": "A US 'nickel' coin is worth how many cents?", "o": ["1", "5", "10", "25"], "a": 1, "d": 2, "topic": "currencies"}
+{"cat": "gk", "q": "Who is called the 'Father of India's Nuclear Programme'?", "o": ["Vikram Sarabhai", "A. P. J. Abdul Kalam", "Raja Ramanna", "Homi Bhabha"], "a": 3, "d": 2, "topic": "nicknames"}
+{"cat": "gk", "q": "Who is called the 'Father of the Indian Renaissance'?", "o": ["Dadabhai Naoroji", "Raja Ram Mohan Roy", "Swami Vivekananda", "Rabindranath Tagore"], "a": 1, "d": 2, "topic": "nicknames"}
+{"cat": "gk", "q": "Which UN organ includes every member state?", "o": ["ECOSOC", "Trusteeship Council", "General Assembly", "Security Council"], "a": 2, "d": 2, "topic": "UN bodies"}
+{"cat": "gk", "q": "Which British WWII field marshal was nicknamed 'Monty'?", "o": ["Bernard Montgomery", "Alan Brooke", "Archibald Wavell", "Harold Alexander"], "a": 0, "d": 2, "topic": "nicknames"}
+{"cat": "gk", "q": "On which date is the International Day of Yoga?", "o": ["5 June", "21 March", "21 December", "21 June"], "a": 3, "d": 1, "topic": "UN days"}
+{"cat": "gk", "q": "Which German chancellor won the 1971 Nobel Peace Prize?", "o": ["Helmut Schmidt", "Willy Brandt", "Konrad Adenauer", "Helmut Kohl"], "a": 1, "d": 3, "topic": "Nobel Prize"}
+{"cat": "gk", "q": "What title did the heir to the French throne hold?", "o": ["Infante", "Tsarevich", "Dauphin", "Prince of Wales"], "a": 2, "d": 2, "topic": "titles"}
+{"cat": "gk", "q": "In which year was CERN founded?", "o": ["1945", "1954", "1964", "1971"], "a": 1, "d": 3, "topic": "organisations"}
+{"cat": "gk", "q": "Where is the European Commission headquartered?", "o": ["Brussels", "Luxembourg", "Frankfurt", "Strasbourg"], "a": 0, "d": 2, "topic": "organisations"}
+{"cat": "gk", "q": "The Booker Prize is awarded for which kind of writing?", "o": ["Poetry", "Journalism", "Drama", "Fiction"], "a": 3, "d": 2, "topic": "awards"}
+{"cat": "gk", "q": "The conqueror Tamerlane is also known as?", "o": ["Osman", "Timur", "Babur", "Kublai"], "a": 1, "d": 3, "topic": "nicknames"}
+{"cat": "gk", "q": "The World Bank and which other body were born at Bretton Woods?", "o": ["WTO", "OECD", "IMF", "UN"], "a": 2, "d": 2, "topic": "organisations"}
+{"cat": "gk", "q": "What does the 'D' in HD video stand for?", "o": ["Definition", "Digital", "Density", "Display"], "a": 0, "d": 1, "topic": "acronyms"}
+{"cat": "gk", "q": "'John Bull' is a symbol of which country?", "o": ["France", "Germany", "United States", "United Kingdom"], "a": 3, "d": 2, "topic": "nicknames"}
+{"cat": "gk", "q": "Who is called the 'Father of the White Revolution' in India?", "o": ["Vikram Sarabhai", "M. S. Swaminathan", "Norman Borlaug", "Verghese Kurien"], "a": 3, "d": 2, "topic": "nicknames"}
+{"cat": "gk", "q": "Marie Curie was born in which country?", "o": ["Austria", "Poland", "France", "Germany"], "a": 1, "d": 2, "topic": "Nobel Prize"}
+{"cat": "gk", "q": "The group of EU countries using the euro is called the?", "o": ["Euro Union", "Schengen Area", "Eurozone", "Benelux"], "a": 2, "d": 1, "topic": "currencies"}
+{"cat": "gk", "q": "Who was called the 'Prince of Humanists'?", "o": ["Erasmus", "Thomas More", "Machiavelli", "Petrarch"], "a": 0, "d": 3, "topic": "nicknames"}
+{"cat": "gk", "q": "A US 'quarter' coin is worth how many cents?", "o": ["10", "20", "25", "50"], "a": 2, "d": 1, "topic": "currencies"}
+{"cat": "gk", "q": "What does the 'U' in UEFA stand for?", "o": ["Union", "Universal", "Unified", "United"], "a": 0, "d": 2, "topic": "acronyms"}
+{"cat": "gk", "q": "Who is called the 'Father of the Indian Space Programme'?", "o": ["A. P. J. Abdul Kalam", "Homi Bhabha", "Vikram Sarabhai", "Satish Dhawan"], "a": 2, "d": 1, "topic": "nicknames"}
+{"cat": "gk", "q": "Daniel Kahneman, 2002 Economics laureate, was trained as a?", "o": ["Lawyer", "Psychologist", "Mathematician", "Physicist"], "a": 1, "d": 3, "topic": "Nobel Prize"}
+{"cat": "gk", "q": "What does 'AKA' stand for?", "o": ["Also kept as", "As known also", "Alias known as", "Also known as"], "a": 3, "d": 1, "topic": "acronyms"}
+{"cat": "gk", "q": "Which body governs world football?", "o": ["IOC", "UEFA", "FIFA", "ICC"], "a": 2, "d": 1, "topic": "organisations"}
+{"cat": "gk", "q": "Which UN agency deals with weather and climate?", "o": ["IMO", "WHO", "UNEP", "WMO"], "a": 3, "d": 2, "topic": "UN bodies"}
+{"cat": "gk", "q": "Which Austrian economist won the 1974 Economics Nobel?", "o": ["Carl Menger", "Friedrich Hayek", "Joseph Schumpeter", "Ludwig von Mises"], "a": 1, "d": 3, "topic": "Nobel Prize"}
+{"cat": "gk", "q": "What does the 'P' in OTP stand for?", "o": ["Password", "Profile", "Protocol", "Process"], "a": 0, "d": 1, "topic": "acronyms"}
+{"cat": "gk", "q": "The currency code JPY stands for which currency?", "o": ["Jordanian dinar", "Chinese yuan", "Korean won", "Japanese yen"], "a": 3, "d": 2, "topic": "currencies"}
+{"cat": "gk", "q": "Who is called the 'Father of the Indian Constitution'?", "o": ["Jawaharlal Nehru", "Sardar Patel", "B. R. Ambedkar", "Rajendra Prasad"], "a": 2, "d": 1, "topic": "nicknames"}
+{"cat": "gk", "q": "Which group brings together major oil-exporting countries?", "o": ["OPEC", "OECD", "ASEAN", "APEC"], "a": 0, "d": 1, "topic": "organisations"}
+{"cat": "gk", "q": "The IPCC was set up in 1988 by UNEP and which body?", "o": ["FAO", "WMO", "IAEA", "WHO"], "a": 1, "d": 3, "topic": "organisations"}
+{"cat": "gk", "q": "In a 'B.Com' degree, what does 'Com' stand for?", "o": ["Computing", "Communication", "Company", "Commerce"], "a": 3, "d": 1, "topic": "acronyms"}
+{"cat": "gk", "q": "Which currency uses the symbol ฿?", "o": ["Kip", "Baht", "Dong", "Riel"], "a": 1, "d": 2, "topic": "currencies"}
+{"cat": "gk", "q": "On which date is International Youth Day observed?", "o": ["12 August", "15 August", "12 January", "1 June"], "a": 0, "d": 2, "topic": "UN days"}
+{"cat": "gk", "q": "Which leader was popularly called 'Rajaji'?", "o": ["Rajendra Prasad", "K. Kamaraj", "C. Rajagopalachari", "Rajguru"], "a": 2, "d": 2, "topic": "nicknames"}
+{"cat": "gk", "q": "Mario Vargas Llosa, Nobel 2010, was born in which country?", "o": ["Colombia", "Chile", "Bolivia", "Peru"], "a": 3, "d": 3, "topic": "Nobel Prize"}
+{"cat": "gk", "q": "Which 'The Tin Drum' author won the 1999 Literature Nobel?", "o": ["Heinrich Böll", "Günter Grass", "Thomas Mann", "Hermann Hesse"], "a": 1, "d": 3, "topic": "Nobel Prize"}
+{"cat": "gk", "q": "Prince Henry 'the Navigator' was a prince of which country?", "o": ["Portugal", "France", "England", "Spain"], "a": 0, "d": 2, "topic": "nicknames"}
+{"cat": "gk", "q": "What is the currency of Mauritius?", "o": ["Franc", "Rand", "Mauritian rupee", "Shilling"], "a": 2, "d": 2, "topic": "currencies"}
+{"cat": "gk", "q": "Alice Munro, 2013 Nobel laureate, was famed for which form?", "o": ["Epic poems", "Short stories", "Plays", "Biographies"], "a": 1, "d": 3, "topic": "Nobel Prize"}
+{"cat": "gk", "q": "Nobel-winning poet Octavio Paz was from which country?", "o": ["Spain", "Argentina", "Mexico", "Cuba"], "a": 2, "d": 3, "topic": "Nobel Prize"}
+{"cat": "gk", "q": "Which body organises the modern Olympic Games?", "o": ["IOC", "UNESCO", "WADA", "FIFA"], "a": 0, "d": 1, "topic": "organisations"}
+{"cat": "gk", "q": "Jan Tinbergen shared the first Economics Nobel with?", "o": ["Kenneth Arrow", "Paul Samuelson", "Simon Kuznets", "Ragnar Frisch"], "a": 3, "d": 3, "topic": "Nobel Prize"}
+{"cat": "gk", "q": "Interpol is the International Criminal ___ Organization?", "o": ["Prison", "Prosecution", "Policy", "Police"], "a": 3, "d": 1, "topic": "acronyms"}
+{"cat": "gk", "q": "Which UN agency leads global efforts against hunger?", "o": ["UNEP", "UNIDO", "FAO", "WHO"], "a": 2, "d": 1, "topic": "UN bodies"}
+{"cat": "gk", "q": "What does the 'T' in ATP stand for?", "o": ["Transfer", "Triphosphate", "Transport", "Thiamine"], "a": 1, "d": 2, "topic": "acronyms"}
+{"cat": "gk", "q": "An EEG records the electrical activity of which organ?", "o": ["Brain", "Eyes", "Heart", "Muscles"], "a": 0, "d": 2, "topic": "acronyms"}
+{"cat": "gk", "q": "In which UN body do 5 members hold a veto?", "o": ["Secretariat", "ECOSOC", "Security Council", "General Assembly"], "a": 2, "d": 1, "topic": "UN bodies"}
+{"cat": "gk", "q": "What does the 'A' in OAS stand for?", "o": ["American", "Asian", "African", "Atlantic"], "a": 0, "d": 1, "topic": "acronyms"}
+{"cat": "gk", "q": "Patrick Modiano, 2014 Literature laureate, is from which country?", "o": ["Belgium", "Switzerland", "Italy", "France"], "a": 3, "d": 3, "topic": "Nobel Prize"}
+{"cat": "gk", "q": "What does the 'T' in IATA stand for?", "o": ["Travel", "Transport", "Trade", "Tourism"], "a": 1, "d": 2, "topic": "acronyms"}
+{"cat": "gk", "q": "In currency markets, the 'Kiwi' refers to which currency?", "o": ["Canadian dollar", "Australian dollar", "New Zealand dollar", "Singapore dollar"], "a": 2, "d": 3, "topic": "currencies"}
+{"cat": "gk", "q": "What does the 'V' in VHF stand for?", "o": ["Very", "Vertical", "Visual", "Variable"], "a": 0, "d": 2, "topic": "acronyms"}
+{"cat": "gk", "q": "'Marianne' is the national symbol of which country?", "o": ["Belgium", "Spain", "Italy", "France"], "a": 3, "d": 2, "topic": "nicknames"}
+{"cat": "gk", "q": "Where is UNDP headquartered?", "o": ["Nairobi", "New York", "Paris", "Geneva"], "a": 1, "d": 3, "topic": "UN bodies"}
+{"cat": "gk", "q": "How many votes does each member have in the UN General Assembly?", "o": ["1", "2", "3", "5"], "a": 0, "d": 2, "topic": "UN bodies"}
+{"cat": "gk", "q": "What does the 'S' in NYSE stand for?", "o": ["Securities", "Stock", "State", "Standard"], "a": 1, "d": 1, "topic": "acronyms"}
+{"cat": "gk", "q": "What does the 'D' in 3D stand for?", "o": ["Digital", "Display", "Degree", "Dimensional"], "a": 3, "d": 1, "topic": "acronyms"}
+{"cat": "gk", "q": "Which currency did Croatia use before adopting the euro?", "o": ["Tolar", "Dinar", "Kuna", "Lev"], "a": 2, "d": 3, "topic": "currencies"}
+{"cat": "gk", "q": "Which Mauryan emperor is called 'the Great'?", "o": ["Ashoka", "Chandragupta", "Bindusara", "Brihadratha"], "a": 0, "d": 1, "topic": "nicknames"}
+{"cat": "gk", "q": "Which artist was called 'Il Divino'?", "o": ["Titian", "Michelangelo", "Leonardo da Vinci", "Raphael"], "a": 1, "d": 3, "topic": "nicknames"}
+{"cat": "gk", "q": "Which Mughal emperor is called 'the Great'?", "o": ["Babur", "Shah Jahan", "Aurangzeb", "Akbar"], "a": 3, "d": 1, "topic": "nicknames"}
+{"cat": "gk", "q": "What does the 'P' in ISP stand for?", "o": ["Platform", "Portal", "Provider", "Protocol"], "a": 2, "d": 2, "topic": "acronyms"}
+{"cat": "gk", "q": "Who won the first Turing Award, in 1966?", "o": ["Alan Perlis", "Alan Turing", "Donald Knuth", "John McCarthy"], "a": 0, "d": 3, "topic": "awards"}
+{"cat": "gk", "q": "Tagore won the 1913 Nobel Prize mainly for which work?", "o": ["Kabuliwala", "Gora", "Chokher Bali", "Gitanjali"], "a": 3, "d": 1, "topic": "Nobel Prize"}
+{"cat": "gk", "q": "Most Commonwealth members were once part of the?", "o": ["British Empire", "French Empire", "Ottoman Empire", "Roman Empire"], "a": 0, "d": 1, "topic": "organisations"}
+{"cat": "gk", "q": "Who was the first Irish writer to win the Literature Nobel?", "o": ["Seamus Heaney", "Oscar Wilde", "W. B. Yeats", "James Joyce"], "a": 2, "d": 3, "topic": "Nobel Prize"}
+{"cat": "gk", "q": "What does the 'T' in IoT stand for?", "o": ["Transfer", "Things", "Tools", "Technology"], "a": 1, "d": 1, "topic": "acronyms"}
+{"cat": "gk", "q": "Which ruler is called the 'Napoleon of India'?", "o": ["Chandragupta Maurya", "Akbar", "Ashoka", "Samudragupta"], "a": 3, "d": 2, "topic": "nicknames"}
+{"cat": "gk", "q": "On which date is Earth Day observed?", "o": ["5 June", "22 March", "22 April", "16 September"], "a": 2, "d": 1, "topic": "UN days"}
+{"cat": "gk", "q": "Which 'Beloved' author won the 1993 Literature Nobel?", "o": ["Maya Angelou", "Toni Morrison", "Alice Walker", "Zora Neale Hurston"], "a": 1, "d": 2, "topic": "Nobel Prize"}
+{"cat": "gk", "q": "What does the 'S' in SCO stand for?", "o": ["Shanghai", "Seoul", "Singapore", "Security"], "a": 0, "d": 1, "topic": "acronyms"}
+{"cat": "gk", "q": "Which Holy Roman Emperor was nicknamed 'Barbarossa'?", "o": ["Otto I", "Frederick I", "Charles V", "Henry IV"], "a": 1, "d": 3, "topic": "nicknames"}
+{"cat": "gk", "q": "The two chief magistrates of the Roman Republic were called?", "o": ["Tribunes", "Praetors", "Consuls", "Senators"], "a": 2, "d": 2, "topic": "titles"}
+{"cat": "gk", "q": "FIFA's full name is in which language?", "o": ["French", "English", "Spanish", "German"], "a": 0, "d": 2, "topic": "acronyms"}
+{"cat": "gk", "q": "What does the 'V' in VR stand for?", "o": ["Video", "Visual", "Vivid", "Virtual"], "a": 3, "d": 1, "topic": "acronyms"}
+{"cat": "gk", "q": "Which US president was nicknamed 'Honest Abe'?", "o": ["Abraham Lincoln", "John Adams", "James Madison", "Andrew Jackson"], "a": 0, "d": 1, "topic": "nicknames"}
+{"cat": "gk", "q": "What is the title of the head of the UN?", "o": ["President", "Chairman", "Chancellor", "Secretary-General"], "a": 3, "d": 1, "topic": "UN bodies"}
+{"cat": "gk", "q": "What does the 'P' in PC stand for?", "o": ["Portable", "Personal", "Private", "Programmable"], "a": 1, "d": 1, "topic": "acronyms"}
+{"cat": "gk", "q": "Which UN agency sets rules for civil aviation?", "o": ["IMO", "IATA", "ICAO", "ITU"], "a": 2, "d": 2, "topic": "UN bodies"}

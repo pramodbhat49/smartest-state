@@ -1,0 +1,100 @@
+{"cat": "science", "q": "What is the chemical symbol for silicon?", "o": ["Sc", "Sl", "S", "Si"], "a": 3, "d": 2, "topic": "element symbols"}
+{"cat": "science", "q": "In Rutherford's famous experiment, alpha particles were fired at a foil of?", "o": ["Copper", "Gold", "Aluminium", "Silver"], "a": 1, "d": 2, "topic": "chemists"}
+{"cat": "science", "q": "The temperature at which water vapour in air condenses is?", "o": ["Dew point", "Melting point", "Triple point", "Boiling point"], "a": 0, "d": 2, "topic": "states of matter"}
+{"cat": "science", "q": "Neutralisation reactions usually give out?", "o": ["Heat", "Sound", "Light", "Electricity"], "a": 0, "d": 2, "topic": "acids and bases"}
+{"cat": "science", "q": "Which class of compounds has the -OH group?", "o": ["Aldehydes", "Esters", "Ketones", "Alcohols"], "a": 3, "d": 1, "topic": "compounds"}
+{"cat": "science", "q": "Which element has atomic number 43?", "o": ["Technetium", "Niobium", "Ruthenium", "Molybdenum"], "a": 0, "d": 3, "topic": "atomic numbers"}
+{"cat": "science", "q": "What is the chemical symbol for californium?", "o": ["Cl", "Cf", "C", "Ca"], "a": 1, "d": 2, "topic": "element symbols"}
+{"cat": "science", "q": "What is the chemical formula of sulphur dioxide?", "o": ["S2O", "SO3", "H2S", "SO2"], "a": 3, "d": 1, "topic": "compounds"}
+{"cat": "science", "q": "A liquid that evaporates easily is called?", "o": ["Viscous", "Inert", "Volatile", "Miscible"], "a": 2, "d": 2, "topic": "states of matter"}
+{"cat": "science", "q": "What is the chemical formula of butane?", "o": ["C4H8", "C5H12", "C3H8", "C4H10"], "a": 3, "d": 2, "topic": "compounds"}
+{"cat": "science", "q": "The half-life of carbon-14 is about?", "o": ["1600 years", "24000 years", "50 years", "5730 years"], "a": 3, "d": 3, "topic": "radioactivity"}
+{"cat": "science", "q": "What is the atomic number of titanium?", "o": ["20", "24", "22", "48"], "a": 2, "d": 3, "topic": "atomic numbers"}
+{"cat": "science", "q": "Which chemicals mainly damage the ozone layer?", "o": ["Oxygen", "Nitrogen", "Argon", "CFCs"], "a": 3, "d": 1, "topic": "everyday chemistry"}
+{"cat": "science", "q": "What is the chemical symbol for cadmium?", "o": ["Ca", "Cd", "Cm", "C"], "a": 1, "d": 2, "topic": "element symbols"}
+{"cat": "science", "q": "What is the chemical symbol for caesium?", "o": ["Ce", "Ca", "Cs", "C"], "a": 2, "d": 2, "topic": "element symbols"}
+{"cat": "science", "q": "Rubbing alcohol is usually?", "o": ["Isopropyl alcohol", "Acetone", "Methanol", "Glycerol"], "a": 0, "d": 2, "topic": "everyday chemistry"}
+{"cat": "science", "q": "Sand is mainly made of which compound?", "o": ["Sodium chloride", "Aluminium oxide", "Calcium carbonate", "Silicon dioxide"], "a": 3, "d": 1, "topic": "compounds"}
+{"cat": "science", "q": "Aqua regia is famous for dissolving?", "o": ["Gold", "Glass", "Diamond", "Quartz"], "a": 0, "d": 2, "topic": "compounds"}
+{"cat": "science", "q": "Many car antifreezes are based on?", "o": ["Glycerol", "Ethanol", "Acetone", "Ethylene glycol"], "a": 3, "d": 3, "topic": "everyday chemistry"}
+{"cat": "science", "q": "How many valence electrons does an alkali metal atom have?", "o": ["8", "7", "1", "2"], "a": 2, "d": 1, "topic": "periodic table"}
+{"cat": "science", "q": "In which year did Marie Curie win the Nobel Prize in Chemistry?", "o": ["1903", "1921", "1911", "1935"], "a": 2, "d": 3, "topic": "chemists"}
+{"cat": "science", "q": "What is the atomic number of aluminium?", "o": ["12", "27", "14", "13"], "a": 3, "d": 2, "topic": "atomic numbers"}
+{"cat": "science", "q": "Fog is an example of which type of colloid?", "o": ["Aerosol", "Gel", "Foam", "Emulsion"], "a": 0, "d": 2, "topic": "states of matter"}
+{"cat": "science", "q": "What is the chemical formula of potassium permanganate?", "o": ["KMgO4", "KMnO4", "KMnO3", "K2MnO4"], "a": 1, "d": 2, "topic": "compounds"}
+{"cat": "science", "q": "What is the atomic number of oxygen?", "o": ["8", "10", "6", "16"], "a": 0, "d": 1, "topic": "atomic numbers"}
+{"cat": "science", "q": "A drop of 1 on the pH scale means how many times more acidic?", "o": ["10", "2", "100", "5"], "a": 0, "d": 2, "topic": "acids and bases"}
+{"cat": "science", "q": "What is the molar mass of sodium chloride?", "o": ["23 g", "58.5 g", "35.5 g", "60 g"], "a": 1, "d": 2, "topic": "states of matter"}
+{"cat": "science", "q": "Gas solubility rises with pressure: which law?", "o": ["Boyle's law", "Charles's law", "Henry's law", "Raoult's law"], "a": 2, "d": 2, "topic": "states of matter"}
+{"cat": "science", "q": "Instant cold packs work by which kind of reaction?", "o": ["Endothermic", "Combustion", "Exothermic", "Neutralisation"], "a": 0, "d": 2, "topic": "everyday chemistry"}
+{"cat": "science", "q": "How many orbitals are in a p subshell?", "o": ["5", "1", "7", "3"], "a": 3, "d": 2, "topic": "periodic table"}
+{"cat": "science", "q": "Marie Curie's husband and co-worker was?", "o": ["Frédéric Joliot", "Paul Langevin", "Henri Becquerel", "Pierre Curie"], "a": 3, "d": 1, "topic": "chemists"}
+{"cat": "science", "q": "Tellurium is named after the Latin word for?", "o": ["Earth", "Sun", "Sky", "Moon"], "a": 0, "d": 3, "topic": "periodic table"}
+{"cat": "science", "q": "Respiration in our cells is which kind of reaction?", "o": ["Sublimation", "Exothermic", "Endothermic", "Neutralisation"], "a": 1, "d": 2, "topic": "everyday chemistry"}
+{"cat": "science", "q": "What is the chemical symbol for titanium?", "o": ["Ti", "Tt", "T", "Tn"], "a": 0, "d": 2, "topic": "element symbols"}
+{"cat": "science", "q": "The boiling point of ethanol is about?", "o": ["100 °C", "120 °C", "78 °C", "56 °C"], "a": 2, "d": 3, "topic": "states of matter"}
+{"cat": "science", "q": "Turmeric turns what colour in a base?", "o": ["Yellow", "Reddish brown", "Green", "Blue"], "a": 1, "d": 2, "topic": "acids and bases"}
+{"cat": "science", "q": "The symbol Sn comes from which Latin word?", "o": ["Argentum", "Stannum", "Plumbum", "Ferrum"], "a": 1, "d": 3, "topic": "periodic table"}
+{"cat": "science", "q": "Cutting onions releases irritating compounds of?", "o": ["Iodine", "Sulphur", "Nitrogen", "Chlorine"], "a": 1, "d": 3, "topic": "everyday chemistry"}
+{"cat": "science", "q": "What is the atomic number of vanadium?", "o": ["21", "23", "51", "25"], "a": 1, "d": 3, "topic": "atomic numbers"}
+{"cat": "science", "q": "What is the chemical name of vitamin C?", "o": ["Folic acid", "Ascorbic acid", "Citric acid", "Acetic acid"], "a": 1, "d": 1, "topic": "compounds"}
+{"cat": "science", "q": "Le Chatelier's principle is about?", "o": ["Atomic structure", "Radioactivity", "Chemical equilibrium", "Gas diffusion"], "a": 2, "d": 2, "topic": "chemists"}
+{"cat": "science", "q": "What is the chemical name of baking soda?", "o": ["Sodium carbonate", "Sodium bicarbonate", "Calcium carbonate", "Sodium chloride"], "a": 1, "d": 1, "topic": "compounds"}
+{"cat": "science", "q": "Nail polish remover usually contains?", "o": ["Acetone", "Glycerol", "Vinegar", "Ammonia"], "a": 0, "d": 1, "topic": "compounds"}
+{"cat": "science", "q": "What is the chemical symbol for lithium?", "o": ["L", "Lt", "Li", "Lm"], "a": 2, "d": 2, "topic": "element symbols"}
+{"cat": "science", "q": "Bases that dissolve in water are called?", "o": ["Salts", "Acids", "Alkalis", "Esters"], "a": 2, "d": 1, "topic": "acids and bases"}
+{"cat": "science", "q": "How many elements are in period 1?", "o": ["18", "8", "1", "2"], "a": 3, "d": 2, "topic": "periodic table"}
+{"cat": "science", "q": "What is the chemical formula of common salt?", "o": ["NaOH", "NaCl", "Na2CO3", "KCl"], "a": 1, "d": 1, "topic": "compounds"}
+{"cat": "science", "q": "Concentration in moles of solute per litre is called?", "o": ["Normality", "Density", "Molarity", "Molality"], "a": 2, "d": 2, "topic": "states of matter"}
+{"cat": "science", "q": "Which element has atomic number 28?", "o": ["Cobalt", "Copper", "Iron", "Nickel"], "a": 3, "d": 3, "topic": "atomic numbers"}
+{"cat": "science", "q": "What are the group 18 elements called?", "o": ["Noble gases", "Alkali metals", "Metalloids", "Halogens"], "a": 0, "d": 1, "topic": "periodic table"}
+{"cat": "science", "q": "Heating a carbonate ore without air is called?", "o": ["Leaching", "Calcination", "Roasting", "Smelting"], "a": 1, "d": 2, "topic": "metals"}
+{"cat": "science", "q": "Tooth decay starts when mouth pH falls below about?", "o": ["5.5", "8.5", "7.5", "10"], "a": 0, "d": 3, "topic": "acids and bases"}
+{"cat": "science", "q": "Who first prepared chlorine gas, in 1774?", "o": ["Humphry Davy", "Carl Wilhelm Scheele", "John Dalton", "Antoine Lavoisier"], "a": 1, "d": 3, "topic": "chemists"}
+{"cat": "science", "q": "Acid solutions conduct electricity because they contain?", "o": ["Ions", "Isotopes", "Neutrons", "Alloys"], "a": 0, "d": 2, "topic": "acids and bases"}
+{"cat": "science", "q": "Decomposition of a compound by light is called?", "o": ["Photolysis", "Hydrolysis", "Thermolysis", "Electrolysis"], "a": 0, "d": 3, "topic": "reactions"}
+{"cat": "science", "q": "Wilhelm Ostwald's process makes nitric acid from?", "o": ["Coal", "Sulphur", "Salt", "Ammonia"], "a": 3, "d": 2, "topic": "chemists"}
+{"cat": "science", "q": "Antacids are mild?", "o": ["Sugars", "Acids", "Alcohols", "Bases"], "a": 3, "d": 1, "topic": "acids and bases"}
+{"cat": "science", "q": "Which acid gives rancid butter its smell?", "o": ["Lactic acid", "Butyric acid", "Malic acid", "Citric acid"], "a": 1, "d": 3, "topic": "acids and bases"}
+{"cat": "science", "q": "What is the atomic number of uranium?", "o": ["238", "94", "92", "90"], "a": 2, "d": 2, "topic": "atomic numbers"}
+{"cat": "science", "q": "What is the change from gas to liquid called?", "o": ["Condensation", "Evaporation", "Sublimation", "Melting"], "a": 0, "d": 1, "topic": "states of matter"}
+{"cat": "science", "q": "What is the chemical symbol for strontium?", "o": ["Sr", "S", "Sn", "St"], "a": 0, "d": 2, "topic": "element symbols"}
+{"cat": "science", "q": "Ernest Rutherford was born in which country?", "o": ["New Zealand", "Australia", "Canada", "England"], "a": 0, "d": 2, "topic": "chemists"}
+{"cat": "science", "q": "Who coined the name 'electron'?", "o": ["Michael Faraday", "J.J. Thomson", "Ernest Rutherford", "George Stoney"], "a": 3, "d": 3, "topic": "chemists"}
+{"cat": "science", "q": "What is the chemical symbol for helium?", "o": ["He", "H", "Hm", "Hl"], "a": 0, "d": 1, "topic": "element symbols"}
+{"cat": "science", "q": "Which metal does not react with dilute hydrochloric acid?", "o": ["Magnesium", "Iron", "Copper", "Zinc"], "a": 2, "d": 2, "topic": "metals"}
+{"cat": "science", "q": "The element francium is named after which country?", "o": ["Finland", "Spain", "Italy", "France"], "a": 3, "d": 1, "topic": "periodic table"}
+{"cat": "science", "q": "What is the atomic number of copper?", "o": ["64", "27", "29", "31"], "a": 2, "d": 2, "topic": "atomic numbers"}
+{"cat": "science", "q": "Element 104 is named after which scientist?", "o": ["Albert Einstein", "Enrico Fermi", "Ernest Rutherford", "Niels Bohr"], "a": 2, "d": 2, "topic": "chemists"}
+{"cat": "science", "q": "Oxides of metals are generally?", "o": ["Amphoteric", "Neutral", "Basic", "Acidic"], "a": 2, "d": 2, "topic": "acids and bases"}
+{"cat": "science", "q": "Petroleum is often called?", "o": ["Liquid silver", "White gold", "Black gold", "Green gold"], "a": 2, "d": 1, "topic": "everyday chemistry"}
+{"cat": "science", "q": "In which year was the neutron discovered?", "o": ["1945", "1911", "1932", "1897"], "a": 2, "d": 3, "topic": "chemists"}
+{"cat": "science", "q": "Louis Pasteur separated mirror-image crystals of which acid?", "o": ["Lactic acid", "Acetic acid", "Citric acid", "Tartaric acid"], "a": 3, "d": 3, "topic": "chemists"}
+{"cat": "science", "q": "In which year were the first Nobel Prizes awarded?", "o": ["1895", "1921", "1901", "1911"], "a": 2, "d": 2, "topic": "chemists"}
+{"cat": "science", "q": "What is the change from solid directly to gas called?", "o": ["Evaporation", "Sublimation", "Condensation", "Deposition"], "a": 1, "d": 1, "topic": "states of matter"}
+{"cat": "science", "q": "Dental amalgam fillings are mainly mercury and?", "o": ["Gold", "Silver", "Iron", "Lead"], "a": 1, "d": 2, "topic": "metals"}
+{"cat": "science", "q": "Hand sanitisers mainly contain?", "o": ["Alcohol", "Ammonia", "Vinegar", "Bleach"], "a": 0, "d": 1, "topic": "everyday chemistry"}
+{"cat": "science", "q": "Atoms with the same mass number but different atomic numbers are?", "o": ["Isotones", "Isotopes", "Isomers", "Isobars"], "a": 3, "d": 2, "topic": "periodic table"}
+{"cat": "science", "q": "Who discovered deuterium, the heavy isotope of hydrogen?", "o": ["Harold Urey", "Linus Pauling", "Glenn Seaborg", "Otto Hahn"], "a": 0, "d": 3, "topic": "chemists"}
+{"cat": "science", "q": "Who discovered ozone?", "o": ["Antoine Lavoisier", "Henry Cavendish", "Christian Schönbein", "Joseph Priestley"], "a": 2, "d": 3, "topic": "chemists"}
+{"cat": "science", "q": "What is the chemical formula of chloroform?", "o": ["CCl4", "CHCl3", "CH3Cl", "CH2Cl2"], "a": 1, "d": 2, "topic": "compounds"}
+{"cat": "science", "q": "Plutonium is named after?", "o": ["Pluto", "Mercury", "Venus", "Mars"], "a": 0, "d": 1, "topic": "periodic table"}
+{"cat": "science", "q": "Which acid is used in car batteries?", "o": ["Nitric acid", "Citric acid", "Sulphuric acid", "Hydrochloric acid"], "a": 2, "d": 1, "topic": "acids and bases"}
+{"cat": "science", "q": "The name 'argon' comes from the Greek word for?", "o": ["New", "Hidden", "Stranger", "Lazy"], "a": 3, "d": 3, "topic": "element names"}
+{"cat": "science", "q": "Who stated the law of conservation of mass?", "o": ["John Dalton", "Antoine Lavoisier", "Robert Boyle", "Joseph Priestley"], "a": 1, "d": 2, "topic": "chemists"}
+{"cat": "science", "q": "Which iron ore is strongly magnetic?", "o": ["Magnetite", "Haematite", "Siderite", "Limonite"], "a": 0, "d": 2, "topic": "metals"}
+{"cat": "science", "q": "An acid reacts with a base to give a salt and?", "o": ["Oxygen", "Water", "Hydrogen", "Carbon dioxide"], "a": 1, "d": 1, "topic": "acids and bases"}
+{"cat": "science", "q": "What is the chemical symbol for hydrogen?", "o": ["H", "Hd", "Hy", "Hg"], "a": 0, "d": 1, "topic": "element symbols"}
+{"cat": "science", "q": "Iron is extracted from its ore in a?", "o": ["Centrifuge", "Blast furnace", "Kiln", "Reactor"], "a": 1, "d": 1, "topic": "metals"}
+{"cat": "science", "q": "What is the chemical formula of propane?", "o": ["C3H6", "C4H10", "C3H4", "C3H8"], "a": 3, "d": 2, "topic": "compounds"}
+{"cat": "science", "q": "Heavy particles settling at the bottom of a liquid is?", "o": ["Decantation", "Sublimation", "Sedimentation", "Evaporation"], "a": 2, "d": 1, "topic": "separation"}
+{"cat": "science", "q": "Who devised the electronegativity scale used today?", "o": ["Gilbert Lewis", "Niels Bohr", "John Dalton", "Linus Pauling"], "a": 3, "d": 2, "topic": "chemists"}
+{"cat": "science", "q": "What is the chemical formula of hydrochloric acid?", "o": ["H2Cl", "Cl2", "HClO", "HCl"], "a": 3, "d": 1, "topic": "compounds"}
+{"cat": "science", "q": "Who first liquefied chlorine gas, in 1823?", "o": ["Humphry Davy", "Michael Faraday", "John Dalton", "Robert Boyle"], "a": 1, "d": 3, "topic": "chemists"}
+{"cat": "science", "q": "Cryogenic rocket engines burn liquid oxygen with?", "o": ["Coal gas", "Diesel", "Liquid hydrogen", "Petrol"], "a": 2, "d": 2, "topic": "compounds"}
+{"cat": "science", "q": "What is the chemical formula of methane?", "o": ["C2H4", "CH4", "C2H6", "CH3"], "a": 1, "d": 1, "topic": "compounds"}
+{"cat": "science", "q": "The pH scale normally runs from 0 to?", "o": ["7", "14", "10", "100"], "a": 1, "d": 1, "topic": "acids and bases"}
+{"cat": "science", "q": "What is the chemical symbol for lanthanum?", "o": ["Ln", "L", "La", "Lt"], "a": 2, "d": 3, "topic": "element symbols"}
+{"cat": "science", "q": "Iodine vapour is what colour?", "o": ["Green", "Red", "Yellow", "Violet"], "a": 3, "d": 2, "topic": "elements"}
+{"cat": "science", "q": "Pure acetic acid, which freezes in cold weather, is called?", "o": ["Dry acetic acid", "Crystal acid", "Solid vinegar", "Glacial acetic acid"], "a": 3, "d": 3, "topic": "acids and bases"}
+{"cat": "science", "q": "In a blast furnace, coke acts as the?", "o": ["Catalyst", "Oxidising agent", "Reducing agent", "Flux"], "a": 2, "d": 2, "topic": "metals"}

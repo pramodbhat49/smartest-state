@@ -1,0 +1,100 @@
+{"cat": "gk", "q": "Which month is named after Julius Caesar?", "o": ["July", "June", "March", "August"], "a": 0, "d": 1, "topic": "ancient rome"}
+{"cat": "gk", "q": "Which month is named after Emperor Augustus?", "o": ["April", "August", "July", "October"], "a": 1, "d": 1, "topic": "ancient rome"}
+{"cat": "gk", "q": "The word 'volcano' comes from which Roman god?", "o": ["Vesuvius", "Mars", "Neptune", "Vulcan"], "a": 3, "d": 1, "topic": "roman myth"}
+{"cat": "gk", "q": "The Gunpowder Plot of 1605 tried to blow up what?", "o": ["Tower of London", "Buckingham Palace", "Parliament", "London Bridge"], "a": 2, "d": 1, "topic": "britain"}
+{"cat": "gk", "q": "Tenzing Norgay belonged to which mountain people?", "o": ["Gurkha", "Lepcha", "Sherpa", "Kalash"], "a": 2, "d": 1, "topic": "mountaineering"}
+{"cat": "gk", "q": "From which US state did Apollo 11 launch?", "o": ["Texas", "Florida", "California", "Nevada"], "a": 1, "d": 1, "topic": "space race"}
+{"cat": "gk", "q": "What does the Statue of Liberty hold in her left arm?", "o": ["Shield", "Torch", "Sword", "Tablet"], "a": 3, "d": 1, "topic": "monuments"}
+{"cat": "gk", "q": "Which month is said to be named after the goddess Juno?", "o": ["June", "July", "January", "May"], "a": 0, "d": 2, "topic": "roman myth"}
+{"cat": "gk", "q": "Which English word comes from the god Pan?", "o": ["Panic", "Pantry", "Pancake", "Panel"], "a": 0, "d": 2, "topic": "greek myth"}
+{"cat": "gk", "q": "Which everyday word comes from the goddess Ceres?", "o": ["Ceramic", "Certain", "Ceremony", "Cereal"], "a": 3, "d": 2, "topic": "roman myth"}
+{"cat": "gk", "q": "A book of maps is named after which Titan?", "o": ["Cronus", "Atlas", "Hyperion", "Oceanus"], "a": 1, "d": 2, "topic": "greek myth"}
+{"cat": "gk", "q": "Which painkiller is named after the god of dreams?", "o": ["Aspirin", "Codeine", "Morphine", "Opium"], "a": 2, "d": 2, "topic": "greek myth"}
+{"cat": "gk", "q": "Which Queen of England was nicknamed 'Bloody Mary'?", "o": ["Mary II", "Mary, Queen of Scots", "Mary of Teck", "Mary I"], "a": 3, "d": 2, "topic": "britain"}
+{"cat": "gk", "q": "Who was caught guarding the gunpowder under Parliament in 1605?", "o": ["Guy Fawkes", "Robert Catesby", "Thomas Percy", "Walter Raleigh"], "a": 0, "d": 2, "topic": "britain"}
+{"cat": "gk", "q": "Which royal house came after the Tudors in England?", "o": ["Windsor", "Stuart", "York", "Hanover"], "a": 1, "d": 2, "topic": "britain"}
+{"cat": "gk", "q": "Who first ruled both England and Scotland, from 1603?", "o": ["Charles I", "William III", "James I", "Henry VIII"], "a": 2, "d": 2, "topic": "britain"}
+{"cat": "gk", "q": "Who was England's queen in Shakespeare's early career?", "o": ["Mary I", "Victoria", "Elizabeth I", "Anne"], "a": 2, "d": 2, "topic": "britain"}
+{"cat": "gk", "q": "Which emperor began building the Colosseum?", "o": ["Nero", "Augustus", "Trajan", "Vespasian"], "a": 3, "d": 3, "topic": "ancient rome"}
+{"cat": "gk", "q": "Who was Roman emperor when Vesuvius buried Pompeii?", "o": ["Titus", "Nero", "Caligula", "Hadrian"], "a": 0, "d": 3, "topic": "ancient rome"}
+{"cat": "gk", "q": "What were large Roman public baths called?", "o": ["Forum", "Thermae", "Basilica", "Atrium"], "a": 1, "d": 3, "topic": "ancient rome"}
+{"cat": "gk", "q": "Which 1805 battle is called Napoleon's greatest victory?", "o": ["Austerlitz", "Waterloo", "Borodino", "Jena"], "a": 0, "d": 3, "topic": "napoleon"}
+{"cat": "gk", "q": "Who was the first Emperor of Brazil?", "o": ["Pedro II", "João VI", "Pedro I", "Maximilian"], "a": 2, "d": 3, "topic": "latin america"}
+{"cat": "gk", "q": "Which famous route did US settlers take west to Oregon?", "o": ["Silk Road", "Route 66", "Santa Fe Line", "Oregon Trail"], "a": 3, "d": 2, "topic": "usa history"}
+{"cat": "gk", "q": "Custer's Last Stand was fought at which river battle?", "o": ["Wounded Knee", "Little Bighorn", "Gettysburg", "Alamo"], "a": 1, "d": 2, "topic": "usa history"}
+{"cat": "gk", "q": "Which US city was wrecked by the 1906 earthquake?", "o": ["San Francisco", "Los Angeles", "Seattle", "Chicago"], "a": 0, "d": 2, "topic": "usa history"}
+{"cat": "gk", "q": "Who was the first US President to live in the White House?", "o": ["George Washington", "John Adams", "Thomas Jefferson", "James Madison"], "a": 1, "d": 3, "topic": "usa history"}
+{"cat": "gk", "q": "Which US Commodore forced Japan to open its ports in 1854?", "o": ["George Dewey", "Oliver Perry", "David Farragut", "Matthew Perry"], "a": 3, "d": 3, "topic": "japan"}
+{"cat": "gk", "q": "Which mystic gained huge influence over the last Tsar's family?", "o": ["Trotsky", "Tolstoy", "Rasputin", "Kerensky"], "a": 2, "d": 2, "topic": "russia"}
+{"cat": "gk", "q": "Which Egyptian king built the second pyramid at Giza?", "o": ["Khufu", "Menkaure", "Khafre", "Djoser"], "a": 2, "d": 2, "topic": "ancient egypt"}
+{"cat": "gk", "q": "Which pharaoh built Egypt's oldest pyramid, at Saqqara?", "o": ["Khufu", "Djoser", "Sneferu", "Khafre"], "a": 1, "d": 3, "topic": "ancient egypt"}
+{"cat": "gk", "q": "Which Athenian general won the naval battle of Salamis?", "o": ["Themistocles", "Pericles", "Miltiades", "Alcibiades"], "a": 0, "d": 2, "topic": "ancient greece"}
+{"cat": "gk", "q": "Which battle of 480 BC was a great Greek naval win?", "o": ["Marathon", "Actium", "Lepanto", "Salamis"], "a": 3, "d": 3, "topic": "ancient greece"}
+{"cat": "gk", "q": "At which 31 BC sea battle was Mark Antony defeated?", "o": ["Actium", "Salamis", "Lepanto", "Trafalgar"], "a": 0, "d": 3, "topic": "ancient rome"}
+{"cat": "gk", "q": "At which 1571 sea battle was the Ottoman fleet defeated?", "o": ["Actium", "Salamis", "Lepanto", "Navarino"], "a": 2, "d": 3, "topic": "ottomans"}
+{"cat": "gk", "q": "Which city was the capital of Genghis Khan's empire?", "o": ["Samarkand", "Beijing", "Bukhara", "Karakorum"], "a": 3, "d": 3, "topic": "mongols"}
+{"cat": "gk", "q": "The Silk Road city of Samarkand is in which country?", "o": ["Kazakhstan", "Uzbekistan", "Iran", "Afghanistan"], "a": 1, "d": 3, "topic": "ancient world"}
+{"cat": "gk", "q": "What was the Viking name for their law assembly?", "o": ["Thing", "Moot", "Senate", "Witan"], "a": 0, "d": 2, "topic": "vikings"}
+{"cat": "gk", "q": "Jørn Utzon designed which famous building?", "o": ["Louvre Pyramid", "Burj Khalifa", "Eiffel Tower", "Sydney Opera House"], "a": 3, "d": 2, "topic": "monuments"}
+{"cat": "gk", "q": "Who designed the Fallingwater house?", "o": ["Le Corbusier", "Frank Gehry", "Frank Lloyd Wright", "Mies van der Rohe"], "a": 2, "d": 3, "topic": "monuments"}
+{"cat": "gk", "q": "Who designed the Guggenheim Museum in Bilbao?", "o": ["I M Pei", "Frank Gehry", "Zaha Hadid", "Renzo Piano"], "a": 1, "d": 3, "topic": "monuments"}
+{"cat": "gk", "q": "Which architect designed most of Brasília's great buildings?", "o": ["Antoni Gaudí", "Le Corbusier", "Lúcio Costa", "Oscar Niemeyer"], "a": 3, "d": 3, "topic": "monuments"}
+{"cat": "gk", "q": "Which city became Brazil's capital in 1960?", "o": ["Rio de Janeiro", "Brasília", "São Paulo", "Salvador"], "a": 1, "d": 2, "topic": "monuments"}
+{"cat": "gk", "q": "The Obelisco is a famous landmark of which city?", "o": ["Santiago", "Lima", "Buenos Aires", "Montevideo"], "a": 2, "d": 3, "topic": "monuments"}
+{"cat": "gk", "q": "The Grand-Place square is the heart of which city?", "o": ["Brussels", "Amsterdam", "Bruges", "Antwerp"], "a": 0, "d": 3, "topic": "monuments"}
+{"cat": "gk", "q": "How many rays are on the Statue of Liberty's crown?", "o": ["5", "9", "7", "13"], "a": 2, "d": 3, "topic": "monuments"}
+{"cat": "gk", "q": "The Hall of Supreme Harmony is in which palace complex?", "o": ["Potala Palace", "Kremlin", "Topkapı Palace", "Forbidden City"], "a": 3, "d": 3, "topic": "monuments"}
+{"cat": "gk", "q": "The main pyramid at Chichen Itza is known as?", "o": ["El Castillo", "Templo Mayor", "Pyramid of the Sun", "Tikal I"], "a": 0, "d": 3, "topic": "monuments"}
+{"cat": "gk", "q": "What colour are the Kremlin's walls?", "o": ["White", "Red", "Grey", "Yellow"], "a": 1, "d": 2, "topic": "monuments"}
+{"cat": "gk", "q": "The Brandenburg Gate is topped by a chariot with how many horses?", "o": ["2", "6", "4", "8"], "a": 2, "d": 2, "topic": "monuments"}
+{"cat": "gk", "q": "Which explorer gave his name to Pikes Peak?", "o": ["John Frémont", "Zebulon Pike", "Kit Carson", "William Clark"], "a": 1, "d": 3, "topic": "explorers"}
+{"cat": "gk", "q": "Which Scot traced the Blue Nile's source in 1770?", "o": ["Mungo Park", "David Livingstone", "John Speke", "James Bruce"], "a": 3, "d": 3, "topic": "explorers"}
+{"cat": "gk", "q": "Walter Raleigh sponsored the lost colony of?", "o": ["Roanoke", "Jamestown", "Plymouth", "Quebec"], "a": 0, "d": 3, "topic": "explorers"}
+{"cat": "gk", "q": "Which Frenchwoman reached Lhasa in disguise in 1924?", "o": ["Isabella Bird", "Gertrude Bell", "Alexandra David-Néel", "Freya Stark"], "a": 2, "d": 3, "topic": "explorers"}
+{"cat": "gk", "q": "Auguste Piccard first reached the stratosphere in a?", "o": ["Balloon", "Rocket plane", "Glider", "Airship"], "a": 0, "d": 3, "topic": "aviation"}
+{"cat": "gk", "q": "Which explorer is called the first European to reach Hawaii?", "o": ["Magellan", "Abel Tasman", "Francis Drake", "James Cook"], "a": 3, "d": 2, "topic": "explorers"}
+{"cat": "gk", "q": "Which ship took Captain Cook on his second and third voyages?", "o": ["Endeavour", "Resolution", "Beagle", "Bounty"], "a": 1, "d": 2, "topic": "voyages"}
+{"cat": "gk", "q": "Which Soviet crewed spacecraft series first flew in 1967?", "o": ["Vostok", "Voskhod", "Soyuz", "Buran"], "a": 2, "d": 2, "topic": "space race"}
+{"cat": "gk", "q": "What was the name of the first US satellite, launched in 1958?", "o": ["Explorer 1", "Sputnik 1", "Vanguard 1", "Telstar"], "a": 0, "d": 2, "topic": "space race"}
+{"cat": "gk", "q": "What kind of animal was Ham, flown into space by NASA in 1961?", "o": ["Dog", "Cat", "Mouse", "Chimpanzee"], "a": 3, "d": 2, "topic": "space race"}
+{"cat": "gk", "q": "Which American made the first US spacewalk in 1965?", "o": ["John Glenn", "Alan Shepard", "Ed White", "Gus Grissom"], "a": 2, "d": 3, "topic": "space race"}
+{"cat": "gk", "q": "Which was the first jet airliner to fly passengers?", "o": ["De Havilland Comet", "Boeing 707", "Concorde", "Douglas DC-3"], "a": 0, "d": 2, "topic": "aviation"}
+{"cat": "gk", "q": "Into what did Apollo turn Midas's ears?", "o": ["Cat ears", "Pig ears", "Wolf ears", "Donkey ears"], "a": 3, "d": 3, "topic": "greek myth"}
+{"cat": "gk", "q": "Who guarded the golden apples of Hera's garden?", "o": ["Muses", "Hesperides", "Graces", "Fates"], "a": 1, "d": 3, "topic": "greek myth"}
+{"cat": "gk", "q": "Which twin brothers became the constellation Gemini?", "o": ["Romulus and Remus", "Apollo and Hermes", "Castor and Pollux", "Ares and Eros"], "a": 2, "d": 3, "topic": "greek myth"}
+{"cat": "gk", "q": "Which statue did Aphrodite bring to life for Pygmalion?", "o": ["Pandora", "Psyche", "Andromeda", "Galatea"], "a": 3, "d": 3, "topic": "greek myth"}
+{"cat": "gk", "q": "Theseus forgot to change his ship's black sail to?", "o": ["White", "Red", "Gold", "Blue"], "a": 0, "d": 3, "topic": "greek myth"}
+{"cat": "gk", "q": "Which mortal princess did Eros fall in love with?", "o": ["Helen", "Ariadne", "Medea", "Psyche"], "a": 3, "d": 3, "topic": "greek myth"}
+{"cat": "gk", "q": "Which maiden did Zeus turn into a white cow?", "o": ["Io", "Europa", "Leda", "Danaë"], "a": 0, "d": 3, "topic": "greek myth"}
+{"cat": "gk", "q": "Which serpent did Apollo kill at Delphi?", "o": ["Hydra", "Ladon", "Python", "Typhon"], "a": 2, "d": 3, "topic": "greek myth"}
+{"cat": "gk", "q": "Who was the wife of Hephaestus?", "o": ["Athena", "Aphrodite", "Hera", "Hestia"], "a": 1, "d": 3, "topic": "greek myth"}
+{"cat": "gk", "q": "Which blind prophet of Thebes advised Odysseus?", "o": ["Calchas", "Laocoön", "Tiresias", "Cassandra"], "a": 2, "d": 3, "topic": "greek myth"}
+{"cat": "gk", "q": "Who is the Greek god of sleep?", "o": ["Hypnos", "Morpheus", "Thanatos", "Nyx"], "a": 0, "d": 3, "topic": "greek myth"}
+{"cat": "gk", "q": "Who is the Greek god of the north wind?", "o": ["Zephyrus", "Boreas", "Notus", "Eurus"], "a": 1, "d": 3, "topic": "greek myth"}
+{"cat": "gk", "q": "Which sea monster did Perseus kill to save Andromeda?", "o": ["Kraken", "Scylla", "Hydra", "Cetus"], "a": 3, "d": 3, "topic": "greek myth"}
+{"cat": "gk", "q": "Which nymph kept Odysseus on her island for seven years?", "o": ["Circe", "Calypso", "Nausicaa", "Scylla"], "a": 1, "d": 3, "topic": "greek myth"}
+{"cat": "gk", "q": "What was the name of Odysseus's faithful dog?", "o": ["Cerberus", "Laelaps", "Argos", "Orthrus"], "a": 2, "d": 3, "topic": "greek myth"}
+{"cat": "gk", "q": "What is the Roman name for the sun god Helios?", "o": ["Apollo", "Janus", "Saturn", "Sol"], "a": 3, "d": 3, "topic": "roman myth"}
+{"cat": "gk", "q": "What is the Roman name for Pan?", "o": ["Faunus", "Silvanus", "Liber", "Picus"], "a": 0, "d": 3, "topic": "roman myth"}
+{"cat": "gk", "q": "What were Roman household guardian spirits called?", "o": ["Muses", "Lares", "Furies", "Nymphs"], "a": 1, "d": 3, "topic": "roman myth"}
+{"cat": "gk", "q": "Whose horn, Gjallarhorn, will announce Ragnarok?", "o": ["Thor", "Odin", "Heimdall", "Tyr"], "a": 2, "d": 3, "topic": "norse myth"}
+{"cat": "gk", "q": "At whose well did Odin give his eye for wisdom?", "o": ["Ymir", "Surtr", "Bragi", "Mimir"], "a": 3, "d": 3, "topic": "norse myth"}
+{"cat": "gk", "q": "What was Draupnir, Odin's magic treasure?", "o": ["Ring", "Spear", "Helmet", "Cup"], "a": 0, "d": 3, "topic": "norse myth"}
+{"cat": "gk", "q": "Who is Freya's twin brother?", "o": ["Baldur", "Heimdall", "Bragi", "Freyr"], "a": 3, "d": 3, "topic": "norse myth"}
+{"cat": "gk", "q": "On which tree did Odin hang to learn the runes?", "o": ["Yggdrasil", "Elm", "Oak", "Rowan"], "a": 0, "d": 3, "topic": "norse myth"}
+{"cat": "gk", "q": "Which Egyptian god was the creator god of Memphis?", "o": ["Ra", "Amun", "Ptah", "Atum"], "a": 2, "d": 3, "topic": "egyptian myth"}
+{"cat": "gk", "q": "Which Egyptian goddess of childbirth was part hippo?", "o": ["Hathor", "Taweret", "Bastet", "Nut"], "a": 1, "d": 3, "topic": "egyptian myth"}
+{"cat": "gk", "q": "Which sacred bull was worshipped at Memphis?", "o": ["Mnevis", "Buchis", "Ammit", "Apis"], "a": 3, "d": 3, "topic": "egyptian myth"}
+{"cat": "gk", "q": "Which Egyptian god stood for the Nile's yearly flood?", "o": ["Hapi", "Sobek", "Geb", "Shu"], "a": 0, "d": 3, "topic": "egyptian myth"}
+{"cat": "gk", "q": "Who was the sister of Isis and wife of Set?", "o": ["Hathor", "Nephthys", "Sekhmet", "Maat"], "a": 1, "d": 3, "topic": "egyptian myth"}
+{"cat": "gk", "q": "Which Roman numeral stands for 100?", "o": ["M", "D", "C", "L"], "a": 2, "d": 1, "topic": "ancient rome"}
+{"cat": "gk", "q": "What were the letters of the Viking alphabet called?", "o": ["Runes", "Hieroglyphs", "Glyphs", "Cuneiform"], "a": 0, "d": 1, "topic": "vikings"}
+{"cat": "gk", "q": "Which flower is worn to remember World War I's dead?", "o": ["Rose", "Lily", "Tulip", "Poppy"], "a": 3, "d": 1, "topic": "world war 1"}
+{"cat": "gk", "q": "Which ocean did Vasco da Gama cross to reach India?", "o": ["Pacific", "Indian", "Arctic", "Southern"], "a": 1, "d": 1, "topic": "explorers"}
+{"cat": "gk", "q": "What was the code of conduct of medieval knights called?", "o": ["Bushido", "Chivalry", "Feudalism", "Heraldry"], "a": 1, "d": 1, "topic": "medieval"}
+{"cat": "gk", "q": "What prize did winners get at the ancient Olympics?", "o": ["Gold medal", "Silver cup", "Olive wreath", "Bag of coins"], "a": 2, "d": 2, "topic": "ancient greece"}
+{"cat": "gk", "q": "In which sanctuary were the ancient Olympic Games held?", "o": ["Delphi", "Athens", "Corinth", "Olympia"], "a": 3, "d": 2, "topic": "ancient greece"}
+{"cat": "gk", "q": "At what hour on 11 November 1918 did the Armistice begin?", "o": ["11 am", "9 am", "Noon", "6 am"], "a": 0, "d": 2, "topic": "world war 1"}
+{"cat": "gk", "q": "Saigon was renamed as which city in 1976?", "o": ["Hanoi", "Da Nang", "Hue", "Ho Chi Minh City"], "a": 3, "d": 2, "topic": "world history"}
+{"cat": "gk", "q": "Which capital did the Allies liberate in August 1944?", "o": ["Rome", "Paris", "Brussels", "Berlin"], "a": 1, "d": 2, "topic": "world war 2"}
+{"cat": "gk", "q": "Which Greek god carries the staff called the caduceus?", "o": ["Apollo", "Asclepius", "Hermes", "Dionysus"], "a": 2, "d": 3, "topic": "greek myth"}

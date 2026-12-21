@@ -1,0 +1,320 @@
+9881	DROP	obscure founding date
+9882	DROP	minor official
+9883	DROP	minor 1909 event
+9903	DROP	obscure founding date
+9905	DROP	minor bill
+9906	DROP	minor venue
+9907	DROP	minor 1910 detail
+9908	KEEP	key 1935 Act fact
+9909	KEEP	syllabus fact
+9910	DROP	obscure statistic
+9911	DROP	minor election date
+9912	KEEP	RBI founding, known
+9917	DROP	obscure date
+9918	DROP	minor commission
+9919	DROP	minor committee
+9920	DROP	obscure date
+9921	DROP	obscure date
+9922	KEEP	IAF founding, known
+9925	DROP	minor session
+9926	KEEP	famous Bose-Gandhi episode
+9927	DROP	minor session
+9928	DROP	obscure office-holder
+9929	DROP	minor committee
+9930	DROP	minor plan
+9931	DROP	obscure date
+9933	DROP	obscure date
+9934	KEEP	famous Bose anecdote
+9935	DROP	minor offer
+9937	KEEP	syllabus fact
+9938	DROP	minor detail
+9939	KEEP	freedom-struggle milestone
+9941	KEEP	landmark year
+9942	KEEP	August Kranti date
+9946	KEEP	well-known fact
+9947	DROP	obscure date
+9948	DROP	minor detail
+9949	DROP	minor place
+9951	DROP	minor place
+9952	DROP	minor event
+9953	KEEP	major event
+9955	DROP	minor person
+9957	KEEP	INA milestone
+9960	KEEP	famous Red Fort trials
+9962	KEEP	syllabus milestone
+9963	DROP	minor ship name
+9964	KEEP	known fact
+9965	DROP	minor conference detail
+9967	KEEP	independence milestone
+9968	KEEP	well-known
+9970	DROP	obscure date
+9972	KEEP	3 June Plan, syllabus
+9973	KEEP	landmark date
+9975	KEEP	Radcliffe Line, known
+9976	DROP	obscure date
+9977	KEEP	landmark act
+9978	DROP	obscure month
+9981	KEEP	famous fact
+9990	KEEP	INA Imphal, known
+9991	DROP	obscure date
+9993	DROP	minor detail
+9995	DROP	obscure month
+9996	DROP	obscure date
+9998	KEEP	syllabus fact
+9999	KEEP	Patel as Home Minister
+10001	KEEP	known INA fact
+10004	DROP	minor detail
+10006	KEEP	syllabus reform
+10010	KEEP	known reform fact
+10012	DROP	minor detail
+10013	DROP	minor institution
+10014	DROP	minor book
+10015	DROP	minor body
+10016	DROP	minor body
+10017	DROP	minor person
+10018	KEEP	syllabus act
+10023	DROP	obscure date
+10024	DROP	minor school
+10026	DROP	minor detail
+10028	DROP	minor person
+10031	DROP	minor person
+10033	DROP	minor commission
+10035	DROP	obscure date
+10037	DROP	obscure date
+10038	DROP	minor company
+10039	KEEP	famous scientist
+10041	KEEP	Raman Nobel
+10045	KEEP	famous fact
+10049	DROP	obscure date
+10056	DROP	minor venue
+10057	DROP	minor person
+10058	DROP	obscure date
+10061	DROP	obscure date
+10062	DROP	obscure date
+10063	DROP	minor detail
+10064	KEEP	JRD Tata, known
+10065	KEEP	Air India, known
+10066	DROP	minor detail
+10067	DROP	obscure date
+10068	DROP	obscure date
+10069	DROP	minor detail
+10070	DROP	minor person
+10072	DROP	obscure date
+10073	DROP	obscure date
+10074	DROP	obscure date
+10075	DROP	obscure date
+10076	DROP	minor person
+10077	KEEP	known fact
+10086	DROP	minor detail
+10087	DROP	obscure compound
+10088	DROP	minor person
+10089	KEEP	BSE, known
+10090	DROP	obscure date
+10091	DROP	minor detail
+10092	DROP	minor train date
+10104	KEEP	Republic milestone
+10111	DROP	obscure date
+10115	KEEP	Hyderabad integration
+10116	KEEP	known Nizam
+10118	DROP	minor detail
+10119	KEEP	Goa liberation
+10120	KEEP	known operation
+10121	DROP	obscure date
+10122	KEEP	Sikkim statehood
+10123	KEEP	syllabus milestone
+10124	KEEP	Andhra, syllabus
+10125	KEEP	first election
+10128	KEEP	Constitution milestone
+10129	KEEP	easy known fact
+10130	KEEP	popular trivia
+10131	KEEP	notable first
+10133	DROP	obscure date
+10136	KEEP	Bharat Ratna, known
+10142	KEEP	SBI, known
+10144	KEEP	LIC, known
+10145	KEEP	syllabus fact
+10146	KEEP	first IIT, known
+10148	DROP	obscure date
+10149	DROP	minor programme
+10150	KEEP	Panchayati Raj, syllabus
+10151	KEEP	Panchsheel, known
+10152	KEEP	UN founding member
+10155	KEEP	Preamble fact
+10159	DROP	obscure date
+10163	DROP	minor commission
+10164	DROP	minor commission
+10165	DROP	minor commission
+10166	DROP	minor committee
+10167	DROP	minor declaration
+10169	DROP	confusing, obscure date
+10170	KEEP	First Plan, syllabus
+10175	KEEP	Planning Commission, known
+10178	DROP	obscure period
+10179	DROP	obscure period
+10180	DROP	obscure period
+10181	DROP	obscure date
+10187	DROP	obscure date
+10189	KEEP	Operation Flood, known
+10190	DROP	obscure date
+10191	KEEP	1969 nationalisation
+10192	DROP	minor statistic
+10193	DROP	obscure date
+10194	DROP	obscure date
+10195	DROP	obscure date
+10200	DROP	minor act
+10201	DROP	minor act
+10202	DROP	obscure date
+10203	DROP	obscure date
+10204	KEEP	ISRO founding
+10207	KEEP	first satellite
+10209	DROP	minor satellite
+10210	KEEP	Thumba, known
+10211	DROP	minor satellite
+10213	DROP	minor satellite
+10215	KEEP	Rakesh Sharma
+10217	KEEP	landmark event
+10218	KEEP	Pokhran, known
+10219	KEEP	famous code name
+10220	DROP	minor person
+10222	DROP	obscure date
+10224	DROP	obscure date
+10225	DROP	minor detail
+10226	KEEP	Bhabha, known
+10227	DROP	obscure date
+10228	DROP	obscure date
+10229	DROP	obscure date
+10231	KEEP	syllabus act
+10232	KEEP	Chipko, known
+10235	KEEP	Jim Corbett, known
+10236	KEEP	syllabus act
+10237	KEEP	Bhopal tragedy
+10239	DROP	obscure date
+10240	DROP	obscure date
+10241	KEEP	Sam Pitroda, known
+10242	DROP	obscure date
+10243	KEEP	first metro
+10244	DROP	obscure date
+10245	DROP	obscure period
+10246	DROP	obscure period
+10250	DROP	obscure date
+10251	DROP	obscure date
+10252	DROP	obscure date
+10253	DROP	obscure date
+10254	DROP	obscure date
+10255	DROP	obscure date
+10256	DROP	minor satellite
+10257	DROP	minor programme
+10261	DROP	obscure date
+10262	KEEP	well-known
+10263	DROP	obscure date
+10266	KEEP	landmark war
+10267	KEEP	well-known
+10268	KEEP	known fact
+10269	KEEP	well-known
+10270	KEEP	syllabus fact
+10271	DROP	obscure date
+10274	KEEP	famous hero
+10275	KEEP	famous Air Marshal
+10276	KEEP	well-known
+10277	KEEP	landmark outcome
+10278	KEEP	Vijay Diwas
+10279	KEEP	known surrender fact
+10280	KEEP	famous surrender photo
+10281	KEEP	Manekshaw, famous
+10284	KEEP	Mujib, known
+10285	KEEP	syllabus treaty
+10286	KEEP	Karachi strike, known
+10287	KEEP	known loss
+10288	KEEP	famous PVC hero
+10289	KEEP	Simla Agreement
+10291	DROP	obscure date
+10293	KEEP	NAM, syllabus
+10297	DROP	obscure date
+10298	DROP	minor detail
+10299	DROP	minor conference
+10301	DROP	obscure date
+10302	KEEP	IPKF, known
+10303	KEEP	known operation
+10305	KEEP	Emergency, landmark
+10306	KEEP	JP, known
+10309	KEEP	well-known
+10310	KEEP	well-known
+10313	DROP	minor detail
+10314	DROP	obscure date
+10315	DROP	minor detail
+10316	DROP	obscure date
+10317	DROP	minor person
+10318	KEEP	syllabus act
+10319	DROP	old act, replaced 2019
+10320	DROP	minor person
+10321	DROP	minor person
+10322	DROP	minor person
+10323	DROP	minor person
+10324	DROP	obscure date
+10325	KEEP	Navy Day, known
+10327	KEEP	Longewala, famous
+10329	DROP	minor person
+10330	KEEP	well-known fact
+10331	KEEP	Mukti Bahini, known
+10332	KEEP	PNS Ghazi, known
+10333	KEEP	known fact
+10334	KEEP	known fact
+10335	DROP	minor person
+10336	KEEP	Nixon, known
+10341	DROP	minor detail
+10342	DROP	minor detail
+10343	DROP	obscure date
+10344	DROP	obscure date
+10345	KEEP	R&AW, known
+10346	DROP	obscure date
+10347	DROP	minor visit
+10348	DROP	minor visit
+10349	DROP	minor commission
+10350	KEEP	well-known
+10352	KEEP	well-known
+10353	KEEP	well-known
+10354	KEEP	well-known
+10355	DROP	obscure date
+10356	KEEP	known President
+10357	DROP	minor detail
+10358	KEEP	Kiran Bedi, known
+10359	KEEP	Bachendri Pal, known
+10362	KEEP	JRD Tata, known
+10363	DROP	obscure date
+10365	DROP	obscure book
+10384	DROP	minor venue
+10385	KEEP	First Plan, syllabus
+10392	KEEP	famous Booker win
+10399	KEEP	known operation
+10401	KEEP	famous hero
+10404	KEEP	1969 nationalisation
+10406	DROP	obscure stamp
+10407	DROP	minor person
+10431	DROP	minor person
+10432	KEEP	Voters' Day date
+10437	DROP	minor person
+10438	DROP	obscure book
+10440	KEEP	Rezang La, famous
+10444	DROP	minor award detail
+10446	DROP	obscure date
+10447	DROP	minor satellite
+10452	DROP	obscure date
+10457	KEEP	famous battle
+10458	DROP	minor institution
+10461	KEEP	famous MS fact
+10462	KEEP	Mother Teresa Nobel
+10471	DROP	obscure date
+10472	DROP	minor detail
+10473	DROP	obscure date
+10475	KEEP	first IIT, known
+10489	DROP	obscure date
+10490	KEEP	syllabus fact
+10491	DROP	obscure date
+10492	DROP	obscure date
+10495	KEEP	landmark first train
+10503	KEEP	known name
+10504	KEEP	first Bharat Ratna
+10511	DROP	obscure date
+10516	DROP	obscure date
+10531	DROP	minor detail
+10540	DROP	obscure date

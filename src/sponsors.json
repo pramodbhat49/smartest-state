@@ -1,0 +1,13 @@
+{
+  "note": "Ten slots. house (ResultsIQ) always holds one; brands are up to 9 paid sponsors, one slot each. Games rotate among ResultsIQ and the signed brands, so early sponsors get a bigger share. Each brand needs name (30 chars max), tagline (60 max), logo (a file in public/sponsors/ or an https URL; square, 256x256 or larger, under 100 KB) and an https link; details (120 max, shown on the result screen card) and line (90 max) are optional. Entries that break a limit are skipped. contactEmail is shown to brands under the sponsor card. See README, Sponsors.",
+  "contactEmail": "contact@smarteststate.in",
+  "house": {
+    "name": "ResultsIQ",
+    "logo": "/sponsors/resultsiq.svg",
+    "tagline": "Every quarterly result, scored",
+    "line": "This game is sponsored by ResultsIQ, the investment research tool for Indian stocks.",
+    "link": "https://resultsiq.in/?utm_source=smarteststate&utm_medium=sponsor&utm_campaign=launch",
+    "details": "Every quarterly result from Indian listed companies, scored so you can see what changed in seconds."
+  },
+  "brands": []
+}

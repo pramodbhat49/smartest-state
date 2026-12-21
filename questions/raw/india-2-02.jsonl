@@ -1,0 +1,100 @@
+{"cat": "india", "q": "Who founded the Maurya Empire?", "o": ["Ashoka", "Chandragupta Maurya", "Bindusara", "Bimbisara"], "a": 1, "d": 1, "topic": "Mauryas"}
+{"cat": "india", "q": "Who was Chandragupta Maurya's chief adviser?", "o": ["Megasthenes", "Kalidasa", "Panini", "Chanakya"], "a": 3, "d": 1, "topic": "Mauryas"}
+{"cat": "india", "q": "Chanakya is also known by which name?", "o": ["Kautilya", "Charaka", "Panini", "Patanjali"], "a": 0, "d": 1, "topic": "Mauryas"}
+{"cat": "india", "q": "The Arthashastra is credited to?", "o": ["Kalidasa", "Kautilya", "Banabhatta", "Vishakhadatta"], "a": 1, "d": 1, "topic": "Mauryas"}
+{"cat": "india", "q": "The Arthashastra is mainly a book on?", "o": ["Medicine", "Statecraft", "Astronomy", "Grammar"], "a": 1, "d": 1, "topic": "Mauryas"}
+{"cat": "india", "q": "What was the capital of the Maurya Empire?", "o": ["Pataliputra", "Ujjain", "Taxila", "Kannauj"], "a": 0, "d": 1, "topic": "Mauryas"}
+{"cat": "india", "q": "Which Greek ruler fought Chandragupta Maurya around 305 BCE?", "o": ["Seleucus Nicator", "Ptolemy I", "Antiochus III", "Menander"], "a": 0, "d": 2, "topic": "Mauryas"}
+{"cat": "india", "q": "Seleucus sent which envoy to Chandragupta's court?", "o": ["Deimachus", "Dionysius", "Megasthenes", "Herodotus"], "a": 2, "d": 1, "topic": "Mauryas"}
+{"cat": "india", "q": "Megasthenes wrote which book about India?", "o": ["Geographia", "Histories", "Natural History", "Indica"], "a": 3, "d": 1, "topic": "Mauryas"}
+{"cat": "india", "q": "Deimachus was the Greek envoy to which Maurya king?", "o": ["Ashoka", "Bindusara", "Chandragupta", "Brihadratha"], "a": 1, "d": 3, "topic": "Mauryas"}
+{"cat": "india", "q": "Who succeeded Chandragupta Maurya?", "o": ["Ashoka", "Kunala", "Dasharatha", "Bindusara"], "a": 3, "d": 1, "topic": "Mauryas"}
+{"cat": "india", "q": "Greek writers called Bindusara?", "o": ["Amitrochates", "Sandrocottus", "Xandrames", "Basileus"], "a": 0, "d": 3, "topic": "Mauryas"}
+{"cat": "india", "q": "Greek writers called Chandragupta Maurya?", "o": ["Amitrochates", "Xandrames", "Palibothros", "Sandrocottus"], "a": 3, "d": 3, "topic": "Mauryas"}
+{"cat": "india", "q": "How many elephants did Chandragupta give Seleucus?", "o": ["50", "500", "1000", "5000"], "a": 1, "d": 3, "topic": "Mauryas"}
+{"cat": "india", "q": "Which war made Ashoka give up military conquest?", "o": ["Hydaspes", "Kalinga War", "Tarain", "Panipat"], "a": 1, "d": 1, "topic": "Mauryas"}
+{"cat": "india", "q": "The Kalinga War is dated to around?", "o": ["326 BCE", "185 BCE", "261 BCE", "78 CE"], "a": 2, "d": 2, "topic": "Mauryas"}
+{"cat": "india", "q": "Which Ashokan rock edict describes the Kalinga War?", "o": ["Rock Edict XIII", "Rock Edict I", "Rock Edict V", "Rock Edict X"], "a": 0, "d": 3, "topic": "Mauryas"}
+{"cat": "india", "q": "Ashoka belonged to which dynasty?", "o": ["Gupta", "Nanda", "Shunga", "Maurya"], "a": 3, "d": 1, "topic": "Mauryas"}
+{"cat": "india", "q": "Ashoka was the grandson of?", "o": ["Bimbisara", "Harsha", "Kanishka", "Chandragupta Maurya"], "a": 3, "d": 1, "topic": "Mauryas"}
+{"cat": "india", "q": "Most of Ashoka's edicts are in which script?", "o": ["Devanagari", "Kharosthi", "Brahmi", "Grantha"], "a": 2, "d": 2, "topic": "Mauryas"}
+{"cat": "india", "q": "Most of Ashoka's edicts are in which language?", "o": ["Prakrit", "Sanskrit", "Tamil", "Persian"], "a": 0, "d": 2, "topic": "Mauryas"}
+{"cat": "india", "q": "Who deciphered the Brahmi script in 1837?", "o": ["William Jones", "Alexander Cunningham", "James Prinsep", "Max Muller"], "a": 2, "d": 2, "topic": "Mauryas"}
+{"cat": "india", "q": "Ashoka's Shahbazgarhi edict is in which script?", "o": ["Brahmi", "Kharosthi", "Greek", "Tamil-Brahmi"], "a": 1, "d": 3, "topic": "Mauryas"}
+{"cat": "india", "q": "Ashoka's Kandahar edict is in Greek and?", "o": ["Brahmi", "Kharosthi", "Aramaic", "Persian"], "a": 2, "d": 3, "topic": "Mauryas"}
+{"cat": "india", "q": "In his edicts Ashoka calls himself 'Devanampiya' and?", "o": ["Vikramaditya", "Chakravartin", "Mahabali", "Piyadasi"], "a": 3, "d": 2, "topic": "Mauryas"}
+{"cat": "india", "q": "Ashoka's title 'Devanampiya' means?", "o": ["Beloved of the gods", "King of kings", "Lord of the earth", "Son of heaven"], "a": 0, "d": 2, "topic": "Mauryas"}
+{"cat": "india", "q": "Which edict, found in 1915, gave Ashoka's own name?", "o": ["Girnar", "Kalsi", "Maski", "Dhauli"], "a": 2, "d": 3, "topic": "Mauryas"}
+{"cat": "india", "q": "India's national emblem is adapted from Ashoka's capital at?", "o": ["Sanchi", "Lumbini", "Sarnath", "Vaishali"], "a": 2, "d": 1, "topic": "Mauryas"}
+{"cat": "india", "q": "How many lions sit on the Sarnath lion capital?", "o": ["3", "2", "5", "4"], "a": 3, "d": 1, "topic": "Mauryas"}
+{"cat": "india", "q": "How many spokes does the Ashoka Chakra have?", "o": ["12", "24", "16", "32"], "a": 1, "d": 1, "topic": "Mauryas"}
+{"cat": "india", "q": "The Great Stupa at Sanchi was first built by?", "o": ["Kanishka", "Harsha", "Chandragupta II", "Ashoka"], "a": 3, "d": 1, "topic": "Mauryas"}
+{"cat": "india", "q": "The Dhauli rock edicts are near which city?", "o": ["Patna", "Bhubaneswar", "Varanasi", "Ujjain"], "a": 1, "d": 2, "topic": "Mauryas"}
+{"cat": "india", "q": "Ashoka's Girnar rock edict is near which city?", "o": ["Rajkot", "Bhuj", "Junagadh", "Dwarka"], "a": 2, "d": 3, "topic": "Mauryas"}
+{"cat": "india", "q": "Ashoka's policy of moral conduct was called?", "o": ["Digvijaya", "Ashvamedha", "Rajasuya", "Dhamma"], "a": 3, "d": 1, "topic": "Mauryas"}
+{"cat": "india", "q": "Ashoka's officers for spreading Dhamma were?", "o": ["Rajukas", "Dhamma Mahamattas", "Samahartas", "Gudhapurushas"], "a": 1, "d": 3, "topic": "Mauryas"}
+{"cat": "india", "q": "Who was the last Maurya ruler?", "o": ["Brihadratha", "Dasharatha", "Samprati", "Kunala"], "a": 0, "d": 2, "topic": "Mauryas"}
+{"cat": "india", "q": "Who founded the Shunga dynasty?", "o": ["Pushyamitra Shunga", "Agnimitra", "Vasudeva Kanva", "Simuka"], "a": 0, "d": 2, "topic": "Shungas"}
+{"cat": "india", "q": "Greek writers called Pataliputra?", "o": ["Ozene", "Palibothra", "Barygaza", "Taxila"], "a": 1, "d": 3, "topic": "Mauryas"}
+{"cat": "india", "q": "Barygaza was the Greek name of which port?", "o": ["Surat", "Cambay", "Sopara", "Bharuch"], "a": 3, "d": 3, "topic": "Mauryas"}
+{"cat": "india", "q": "In the Arthashastra, the 'Sannidhata' was the?", "o": ["Army chief", "Treasurer", "Chief judge", "Royal priest"], "a": 1, "d": 3, "topic": "Mauryas"}
+{"cat": "india", "q": "In the Arthashastra, the 'Samaharta' handled?", "o": ["Foreign envoys", "Elephants", "Revenue collection", "Temples"], "a": 2, "d": 3, "topic": "Mauryas"}
+{"cat": "india", "q": "Mauryan secret agents were called?", "o": ["Gudhapurushas", "Mahamattas", "Rajukas", "Kshatrapas"], "a": 0, "d": 3, "topic": "Mauryas"}
+{"cat": "india", "q": "Highly polished stone pillars mark which period's art?", "o": ["Gupta", "Mauryan", "Chola", "Mughal"], "a": 1, "d": 2, "topic": "Mauryas"}
+{"cat": "india", "q": "India's oldest rock-cut caves at Barabar date from the?", "o": ["Gupta period", "Chola period", "Maurya period", "Mughal period"], "a": 2, "d": 2, "topic": "Mauryas"}
+{"cat": "india", "q": "Sudarshana lake was first built in whose reign?", "o": ["Ashoka", "Rudradaman", "Skandagupta", "Chandragupta Maurya"], "a": 3, "d": 3, "topic": "Mauryas"}
+{"cat": "india", "q": "The play Mudrarakshasa, on Chandragupta, was written by?", "o": ["Kalidasa", "Bhasa", "Vishakhadatta", "Shudraka"], "a": 2, "d": 2, "topic": "Mauryas"}
+{"cat": "india", "q": "Megasthenes says Pataliputra was run by how many committees?", "o": ["4", "5", "6", "8"], "a": 2, "d": 3, "topic": "Mauryas"}
+{"cat": "india", "q": "Ancient Pataliputra stood where the Ganga met the?", "o": ["Son", "Yamuna", "Gandak", "Ghaghara"], "a": 0, "d": 3, "topic": "Mauryas"}
+{"cat": "india", "q": "The Arthashastra's silver coin was called the?", "o": ["Dinar", "Tanka", "Pana", "Rupiya"], "a": 2, "d": 3, "topic": "Mauryas"}
+{"cat": "india", "q": "The old trade route from Taxila to the Ganga valley?", "o": ["Dakshinapatha", "Uttarapatha", "Rajapatha", "Madhyapatha"], "a": 1, "d": 3, "topic": "Mauryas"}
+{"cat": "india", "q": "Firoz Shah Tughlaq moved Ashokan pillars to Delhi from Topra and?", "o": ["Sarnath", "Lauriya", "Meerut", "Sanchi"], "a": 2, "d": 3, "topic": "Mauryas"}
+{"cat": "india", "q": "The Prayag Prashasti on Ashoka's Allahabad pillar praises?", "o": ["Chandragupta II", "Harsha", "Kanishka", "Samudragupta"], "a": 3, "d": 2, "topic": "Mauryas"}
+{"cat": "india", "q": "Kalidasa's Malavikagnimitram features which Shunga king?", "o": ["Pushyamitra", "Agnimitra", "Vasumitra", "Devabhuti"], "a": 1, "d": 3, "topic": "Shungas"}
+{"cat": "india", "q": "Heliodorus, who set up the Besnagar pillar, was envoy of?", "o": ["Menander", "Demetrius", "Seleucus", "Antialcidas"], "a": 3, "d": 3, "topic": "Shungas"}
+{"cat": "india", "q": "Who founded the Kanva dynasty?", "o": ["Pushyamitra", "Simuka", "Kharavela", "Vasudeva Kanva"], "a": 3, "d": 3, "topic": "Kanvas"}
+{"cat": "india", "q": "The Hathigumpha inscription belongs to which king?", "o": ["Ashoka", "Rudradaman", "Kharavela", "Samudragupta"], "a": 2, "d": 2, "topic": "Kalinga"}
+{"cat": "india", "q": "Kharavela belonged to which dynasty?", "o": ["Satavahana", "Shunga", "Mahameghavahana", "Ikshvaku"], "a": 2, "d": 3, "topic": "Kalinga"}
+{"cat": "india", "q": "Who founded the Satavahana dynasty?", "o": ["Gautamiputra", "Hala", "Simuka", "Pulumavi"], "a": 2, "d": 2, "topic": "Satavahanas"}
+{"cat": "india", "q": "Which Satavahana king defeated the Shakas?", "o": ["Simuka", "Hala", "Yajna Satakarni", "Gautamiputra Satakarni"], "a": 3, "d": 2, "topic": "Satavahanas"}
+{"cat": "india", "q": "Satavahana kings like Gautamiputra were named after their?", "o": ["Mothers", "Fathers", "Gurus", "Rivers"], "a": 0, "d": 2, "topic": "Satavahanas"}
+{"cat": "india", "q": "Who issued the Nasik inscription praising Gautamiputra?", "o": ["Naganika", "Gautami Balashri", "Prabhavati", "Kumaradevi"], "a": 1, "d": 3, "topic": "Satavahanas"}
+{"cat": "india", "q": "Pratishthana, a Satavahana capital, is today's?", "o": ["Nashik", "Pune", "Paithan", "Kolhapur"], "a": 2, "d": 3, "topic": "Satavahanas"}
+{"cat": "india", "q": "The Satavahanas ruled mainly over the?", "o": ["Ganga valley", "Deccan", "Indus valley", "Far south"], "a": 1, "d": 2, "topic": "Satavahanas"}
+{"cat": "india", "q": "Gatha Saptashati, a Prakrit poetry collection, is linked to?", "o": ["Hala", "Simuka", "Kanishka", "Kharavela"], "a": 0, "d": 3, "topic": "Satavahanas"}
+{"cat": "india", "q": "The Indo-Greek kings came from which region?", "o": ["Bactria", "Persia", "Egypt", "Macedonia"], "a": 0, "d": 2, "topic": "Indo-Greeks"}
+{"cat": "india", "q": "Which Indo-Greek king features in Milindapanha?", "o": ["Menander", "Demetrius", "Antialcidas", "Eucratides"], "a": 0, "d": 2, "topic": "Indo-Greeks"}
+{"cat": "india", "q": "Menander's capital Sakala is today's?", "o": ["Lahore", "Peshawar", "Kabul", "Sialkot"], "a": 3, "d": 3, "topic": "Indo-Greeks"}
+{"cat": "india", "q": "Who first issued coins with rulers' portraits in India?", "o": ["Mauryas", "Indo-Greeks", "Nandas", "Guptas"], "a": 1, "d": 2, "topic": "Indo-Greeks"}
+{"cat": "india", "q": "Gandhara art blended Indian style with which style?", "o": ["Greek", "Chinese", "Persian", "Egyptian"], "a": 0, "d": 1, "topic": "Art"}
+{"cat": "india", "q": "The Mathura school of art mainly used?", "o": ["White marble", "Black basalt", "Red sandstone", "Granite"], "a": 2, "d": 2, "topic": "Art"}
+{"cat": "india", "q": "The Amaravati school of art mainly used?", "o": ["White marble", "Red sandstone", "Granite", "Black basalt"], "a": 0, "d": 2, "topic": "Art"}
+{"cat": "india", "q": "Shaka governors in India were called?", "o": ["Kshatrapas", "Sultans", "Nayakas", "Samantas"], "a": 0, "d": 2, "topic": "Shakas"}
+{"cat": "india", "q": "The Shaka era begins in which year?", "o": ["57 BCE", "320 CE", "606 CE", "78 CE"], "a": 3, "d": 2, "topic": "Shakas"}
+{"cat": "india", "q": "India's national calendar is based on which era?", "o": ["Vikram era", "Gupta era", "Kali era", "Shaka era"], "a": 3, "d": 2, "topic": "Shakas"}
+{"cat": "india", "q": "The Vikram Samvat era begins in?", "o": ["57 BCE", "78 CE", "320 CE", "326 BCE"], "a": 0, "d": 2, "topic": "Shakas"}
+{"cat": "india", "q": "Which Shaka ruler issued the Junagadh inscription?", "o": ["Rudradaman", "Nahapana", "Chashtana", "Maues"], "a": 0, "d": 2, "topic": "Shakas"}
+{"cat": "india", "q": "Rudradaman's Junagadh inscription is an early long text in?", "o": ["Sanskrit", "Prakrit", "Pali", "Greek"], "a": 0, "d": 2, "topic": "Shakas"}
+{"cat": "india", "q": "Who is the most famous Kushana king?", "o": ["Kujula Kadphises", "Kanishka", "Vima Kadphises", "Huvishka"], "a": 1, "d": 1, "topic": "Kushanas"}
+{"cat": "india", "q": "Kanishka's capital Purushapura is today's?", "o": ["Kabul", "Peshawar", "Lahore", "Taxila"], "a": 1, "d": 2, "topic": "Kushanas"}
+{"cat": "india", "q": "The Kushanas were a branch of which people?", "o": ["Huns", "Yuezhi", "Scythians", "Parthians"], "a": 1, "d": 3, "topic": "Kushanas"}
+{"cat": "india", "q": "Who founded the Kushana dynasty?", "o": ["Kanishka", "Kujula Kadphises", "Vima Kadphises", "Vasudeva I"], "a": 1, "d": 3, "topic": "Kushanas"}
+{"cat": "india", "q": "Kushana kings used the title 'Devaputra', meaning?", "o": ["King of kings", "Son of God", "Lord of horses", "Great warrior"], "a": 1, "d": 3, "topic": "Kushanas"}
+{"cat": "india", "q": "Which dynasty first issued gold coins widely in India?", "o": ["Kushanas", "Mauryas", "Shungas", "Satavahanas"], "a": 0, "d": 2, "topic": "Kushanas"}
+{"cat": "india", "q": "A famous headless statue of Kanishka was found near?", "o": ["Mathura", "Taxila", "Sarnath", "Peshawar"], "a": 0, "d": 2, "topic": "Kushanas"}
+{"cat": "india", "q": "Kanishka's Rabatak inscription was found in?", "o": ["Pakistan", "Iran", "Uzbekistan", "Afghanistan"], "a": 3, "d": 2, "topic": "Kushanas"}
+{"cat": "india", "q": "The Indo-Greek period followed the fall of which empire?", "o": ["Gupta", "Kushana", "Maurya", "Nanda"], "a": 2, "d": 2, "topic": "Indo-Greeks"}
+{"cat": "india", "q": "Chandragupta Maurya overthrew which dynasty?", "o": ["Shunga", "Haryanka", "Nanda", "Kanva"], "a": 2, "d": 1, "topic": "Mauryas"}
+{"cat": "india", "q": "Chandragupta Maurya's empire was founded around?", "o": ["185 BCE", "78 CE", "261 BCE", "321 BCE"], "a": 3, "d": 2, "topic": "Mauryas"}
+{"cat": "india", "q": "Which Maurya ruler is best known for spreading Dhamma?", "o": ["Bindusara", "Chandragupta", "Ashoka", "Brihadratha"], "a": 2, "d": 1, "topic": "Mauryas"}
+{"cat": "india", "q": "The Ashokan lion capital was carved from?", "o": ["Marble", "Granite", "Sandstone", "Basalt"], "a": 2, "d": 2, "topic": "Mauryas"}
+{"cat": "india", "q": "Which ancient dynasty is famous for ship-motif coins in the Deccan?", "o": ["Mauryas", "Mughals", "Lodis", "Satavahanas"], "a": 3, "d": 1, "topic": "Satavahanas"}
+{"cat": "india", "q": "Ashoka's edicts were carved mainly on rocks and?", "o": ["Coins", "Palm leaves", "Copper plates", "Pillars"], "a": 3, "d": 1, "topic": "Mauryas"}
+{"cat": "india", "q": "How many Major Rock Edicts of Ashoka are there?", "o": ["14", "10", "7", "21"], "a": 0, "d": 2, "topic": "Mauryas"}
+{"cat": "india", "q": "How many Major Pillar Edicts of Ashoka are there?", "o": ["14", "7", "5", "12"], "a": 1, "d": 3, "topic": "Mauryas"}
+{"cat": "india", "q": "The Kushanas controlled a big stretch of which trade route?", "o": ["Amber Road", "Incense Route", "Silk Road", "Tea Horse Road"], "a": 2, "d": 1, "topic": "Kushanas"}
+{"cat": "india", "q": "The ruins of ancient Taxila are in which country?", "o": ["Afghanistan", "Iran", "Nepal", "Pakistan"], "a": 3, "d": 1, "topic": "Mauryas"}
+{"cat": "india", "q": "Ancient Taxila was famous as a centre of?", "o": ["Learning", "Shipbuilding", "Diamond mining", "Silk weaving"], "a": 0, "d": 1, "topic": "Mauryas"}
+{"cat": "india", "q": "Satavahana inscriptions are mostly in which language?", "o": ["Sanskrit", "Prakrit", "Tamil", "Greek"], "a": 1, "d": 2, "topic": "Satavahanas"}
+{"cat": "india", "q": "The Shakas came to India from?", "o": ["Arabia", "North Africa", "Central Asia", "Southern Europe"], "a": 2, "d": 1, "topic": "Shakas"}
+{"cat": "india", "q": "The Hathigumpha inscription is in which caves?", "o": ["Ajanta", "Ellora", "Barabar", "Udayagiri"], "a": 3, "d": 3, "topic": "Kalinga"}

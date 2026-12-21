@@ -1,0 +1,100 @@
+{"cat": "science", "q": "Lack of vitamin C causes which disease?", "o": ["Rickets", "Beriberi", "Pellagra", "Scurvy"], "a": 3, "d": 1, "topic": "vitamins"}
+{"cat": "science", "q": "Lack of vitamin D in children causes?", "o": ["Scurvy", "Beriberi", "Rickets", "Goitre"], "a": 2, "d": 1, "topic": "vitamins"}
+{"cat": "science", "q": "Lack of vitamin A causes which eye problem?", "o": ["Night blindness", "Colour blindness", "Cataract", "Myopia"], "a": 0, "d": 1, "topic": "vitamins"}
+{"cat": "science", "q": "Lack of vitamin B1 (thiamine) causes?", "o": ["Pellagra", "Beriberi", "Scurvy", "Rickets"], "a": 1, "d": 2, "topic": "vitamins"}
+{"cat": "science", "q": "Lack of niacin (vitamin B3) causes?", "o": ["Pellagra", "Beriberi", "Scurvy", "Rickets"], "a": 0, "d": 2, "topic": "vitamins"}
+{"cat": "science", "q": "Lack of vitamin B12 causes which type of anaemia?", "o": ["Sickle cell anaemia", "Aplastic anaemia", "Thalassaemia", "Pernicious anaemia"], "a": 3, "d": 3, "topic": "vitamins"}
+{"cat": "science", "q": "Which vitamin helps blood to clot?", "o": ["Vitamin C", "Vitamin K", "Vitamin A", "Vitamin D"], "a": 1, "d": 2, "topic": "vitamins"}
+{"cat": "science", "q": "Which vitamin is called the sunshine vitamin?", "o": ["Vitamin A", "Vitamin C", "Vitamin D", "Vitamin K"], "a": 2, "d": 1, "topic": "vitamins"}
+{"cat": "science", "q": "Softening of bones in adults from lack of vitamin D is?", "o": ["Rickets", "Osteoporosis", "Arthritis", "Osteomalacia"], "a": 3, "d": 3, "topic": "vitamins"}
+{"cat": "science", "q": "Vitamin C is also called?", "o": ["Citric acid", "Folic acid", "Ascorbic acid", "Retinol"], "a": 2, "d": 2, "topic": "vitamins"}
+{"cat": "science", "q": "Vitamin A is also called?", "o": ["Thiamine", "Retinol", "Calciferol", "Tocopherol"], "a": 1, "d": 2, "topic": "vitamins"}
+{"cat": "science", "q": "Vitamin E is also called?", "o": ["Tocopherol", "Retinol", "Riboflavin", "Biotin"], "a": 0, "d": 3, "topic": "vitamins"}
+{"cat": "science", "q": "Vitamin B2 is also called?", "o": ["Riboflavin", "Thiamine", "Niacin", "Biotin"], "a": 0, "d": 3, "topic": "vitamins"}
+{"cat": "science", "q": "Vitamin D is chemically called?", "o": ["Tocopherol", "Calciferol", "Retinol", "Cobalamin"], "a": 1, "d": 3, "topic": "vitamins"}
+{"cat": "science", "q": "Vitamin B12 is also called?", "o": ["Pyridoxine", "Folic acid", "Niacin", "Cobalamin"], "a": 3, "d": 3, "topic": "vitamins"}
+{"cat": "science", "q": "Vitamin B9 is also called?", "o": ["Biotin", "Pyridoxine", "Folic acid", "Thiamine"], "a": 2, "d": 2, "topic": "vitamins"}
+{"cat": "science", "q": "Which vitamin contains the metal cobalt?", "o": ["Vitamin B12", "Vitamin C", "Vitamin K", "Vitamin A"], "a": 0, "d": 3, "topic": "vitamins"}
+{"cat": "science", "q": "Which vitamins are fat-soluble?", "o": ["B and C", "A, D, E and K", "A and C", "B, C and K"], "a": 1, "d": 2, "topic": "vitamins"}
+{"cat": "science", "q": "Amla is a very rich source of which vitamin?", "o": ["Vitamin D", "Vitamin B12", "Vitamin K", "Vitamin C"], "a": 3, "d": 1, "topic": "vitamins"}
+{"cat": "science", "q": "Carrots are a good source of which vitamin?", "o": ["Vitamin C", "Vitamin K", "Vitamin A", "Vitamin B12"], "a": 2, "d": 1, "topic": "vitamins"}
+{"cat": "science", "q": "Which vitamin is found almost only in animal foods?", "o": ["Vitamin B12", "Vitamin C", "Vitamin E", "Vitamin K"], "a": 0, "d": 3, "topic": "vitamins"}
+{"cat": "science", "q": "Folic acid is especially important during?", "o": ["Old age", "Exercise", "Sleep", "Pregnancy"], "a": 3, "d": 2, "topic": "vitamins"}
+{"cat": "science", "q": "Which vitamin is called the anti-sterility vitamin?", "o": ["Vitamin A", "Vitamin C", "Vitamin E", "Vitamin K"], "a": 2, "d": 3, "topic": "vitamins"}
+{"cat": "science", "q": "Who coined the word \"vitamin\" in 1912?", "o": ["Christiaan Eijkman", "Casimir Funk", "Frederick Hopkins", "Joseph Lister"], "a": 1, "d": 3, "topic": "vitamins"}
+{"cat": "science", "q": "Who showed that polished rice caused beriberi in hens?", "o": ["Christiaan Eijkman", "Casimir Funk", "James Lind", "Robert Koch"], "a": 0, "d": 3, "topic": "vitamins"}
+{"cat": "science", "q": "Who ran a 1747 trial curing scurvy with citrus fruit?", "o": ["Edward Jenner", "James Lind", "James Cook", "Joseph Lister"], "a": 1, "d": 3, "topic": "vitamins"}
+{"cat": "science", "q": "Which vitamin is most easily destroyed by cooking?", "o": ["Vitamin A", "Vitamin D", "Vitamin K", "Vitamin C"], "a": 3, "d": 2, "topic": "vitamins"}
+{"cat": "science", "q": "Cracks at the corners of the mouth come from lack of?", "o": ["Vitamin D", "Vitamin K", "Vitamin B2", "Vitamin E"], "a": 2, "d": 3, "topic": "vitamins"}
+{"cat": "science", "q": "Gut bacteria make vitamin K mainly in the?", "o": ["Large intestine", "Stomach", "Liver", "Mouth"], "a": 0, "d": 3, "topic": "vitamins"}
+{"cat": "science", "q": "Which oil is a classic natural source of vitamin D?", "o": ["Coconut oil", "Mustard oil", "Cod liver oil", "Olive oil"], "a": 2, "d": 2, "topic": "vitamins"}
+{"cat": "science", "q": "Which vitamin helps the body absorb iron from plants?", "o": ["Vitamin D", "Vitamin K", "Vitamin E", "Vitamin C"], "a": 3, "d": 3, "topic": "vitamins"}
+{"cat": "science", "q": "Which vitamin helps the body absorb calcium?", "o": ["Vitamin C", "Vitamin D", "Vitamin B1", "Vitamin K"], "a": 1, "d": 2, "topic": "vitamins"}
+{"cat": "science", "q": "Citrus fruits like oranges are rich in which vitamin?", "o": ["Vitamin C", "Vitamin D", "Vitamin B12", "Vitamin K"], "a": 0, "d": 1, "topic": "vitamins"}
+{"cat": "science", "q": "Lack of iodine causes which disease?", "o": ["Rickets", "Goitre", "Scurvy", "Anaemia"], "a": 1, "d": 1, "topic": "minerals"}
+{"cat": "science", "q": "Lack of which mineral is the commonest cause of anaemia?", "o": ["Calcium", "Iodine", "Sodium", "Iron"], "a": 3, "d": 1, "topic": "minerals"}
+{"cat": "science", "q": "Which mineral is most abundant in the human body?", "o": ["Iron", "Sodium", "Calcium", "Potassium"], "a": 2, "d": 2, "topic": "minerals"}
+{"cat": "science", "q": "Which mineral is needed for strong bones and teeth?", "o": ["Calcium", "Iodine", "Sodium", "Iron"], "a": 0, "d": 1, "topic": "minerals"}
+{"cat": "science", "q": "Which mineral in toothpaste helps prevent tooth decay?", "o": ["Chloride", "Fluoride", "Iodide", "Sulphide"], "a": 1, "d": 1, "topic": "minerals"}
+{"cat": "science", "q": "Too much fluoride in drinking water causes?", "o": ["Goitre", "Rickets", "Scurvy", "Fluorosis"], "a": 3, "d": 2, "topic": "minerals"}
+{"cat": "science", "q": "Common salt provides which two elements?", "o": ["Calcium and iron", "Potassium and iodine", "Sodium and chlorine", "Iron and zinc"], "a": 2, "d": 1, "topic": "minerals"}
+{"cat": "science", "q": "Bananas are a well-known source of which mineral?", "o": ["Iron", "Iodine", "Potassium", "Calcium"], "a": 2, "d": 1, "topic": "minerals"}
+{"cat": "science", "q": "Which element is a key part of the hormone thyroxine?", "o": ["Iron", "Zinc", "Calcium", "Iodine"], "a": 3, "d": 2, "topic": "minerals"}
+{"cat": "science", "q": "Wilson's disease is a build-up of which metal?", "o": ["Copper", "Iron", "Lead", "Zinc"], "a": 0, "d": 3, "topic": "minerals"}
+{"cat": "science", "q": "Too much salt in the diet is linked to?", "o": ["Night blindness", "High blood pressure", "Goitre", "Scurvy"], "a": 1, "d": 1, "topic": "minerals"}
+{"cat": "science", "q": "Iodine is commonly added to which food item?", "o": ["Sugar", "Rice", "Table salt", "Cooking oil"], "a": 2, "d": 1, "topic": "minerals"}
+{"cat": "science", "q": "Spinach is a good source of which mineral?", "o": ["Iodine", "Iron", "Sodium", "Fluorine"], "a": 1, "d": 1, "topic": "minerals"}
+{"cat": "science", "q": "Which nutrient is the body's main source of energy?", "o": ["Proteins", "Vitamins", "Minerals", "Carbohydrates"], "a": 3, "d": 1, "topic": "nutrients"}
+{"cat": "science", "q": "Which nutrient is called body-building food?", "o": ["Proteins", "Carbohydrates", "Fats", "Vitamins"], "a": 0, "d": 1, "topic": "nutrients"}
+{"cat": "science", "q": "Which nutrient gives the most energy per gram?", "o": ["Carbohydrates", "Proteins", "Vitamins", "Fats"], "a": 3, "d": 2, "topic": "nutrients"}
+{"cat": "science", "q": "About how many kilocalories does 1 g of fat give?", "o": ["4", "7", "9", "2"], "a": 2, "d": 3, "topic": "nutrients"}
+{"cat": "science", "q": "How many standard amino acids build human proteins?", "o": ["10", "20", "30", "64"], "a": 1, "d": 3, "topic": "nutrients"}
+{"cat": "science", "q": "Amino acids the body cannot make are called?", "o": ["Essential", "Non-essential", "Aromatic", "Synthetic"], "a": 0, "d": 2, "topic": "nutrients"}
+{"cat": "science", "q": "Which part of food helps prevent constipation?", "o": ["Fat", "Fibre", "Protein", "Sugar"], "a": 1, "d": 1, "topic": "nutrients"}
+{"cat": "science", "q": "Which of these foods is rich in protein?", "o": ["Rice", "Sugar", "Pulses", "Butter"], "a": 2, "d": 1, "topic": "nutrients"}
+{"cat": "science", "q": "Which of these foods is mainly carbohydrate?", "o": ["Paneer", "Egg", "Fish", "Rice"], "a": 3, "d": 1, "topic": "nutrients"}
+{"cat": "science", "q": "Which of these foods is richest in fat?", "o": ["Ghee", "Rice", "Spinach", "Apple"], "a": 0, "d": 1, "topic": "nutrients"}
+{"cat": "science", "q": "The sugar found in milk is called?", "o": ["Sucrose", "Lactose", "Fructose", "Maltose"], "a": 1, "d": 1, "topic": "nutrients"}
+{"cat": "science", "q": "The main sugar found in fruits is called?", "o": ["Fructose", "Lactose", "Sucrose", "Maltose"], "a": 0, "d": 2, "topic": "nutrients"}
+{"cat": "science", "q": "Table sugar is chemically called?", "o": ["Glucose", "Lactose", "Sucrose", "Fructose"], "a": 2, "d": 2, "topic": "nutrients"}
+{"cat": "science", "q": "Trouble digesting milk sugar is called?", "o": ["Coeliac disease", "Diabetes", "Gout", "Lactose intolerance"], "a": 3, "d": 2, "topic": "nutrients"}
+{"cat": "science", "q": "Coeliac disease is a reaction to which protein?", "o": ["Gluten", "Casein", "Albumin", "Keratin"], "a": 0, "d": 2, "topic": "nutrients"}
+{"cat": "science", "q": "Gluten is found in which grain?", "o": ["Rice", "Maize", "Wheat", "Ragi"], "a": 2, "d": 1, "topic": "nutrients"}
+{"cat": "science", "q": "Severe protein deficiency in children causes?", "o": ["Scurvy", "Rickets", "Goitre", "Kwashiorkor"], "a": 3, "d": 2, "topic": "nutrients"}
+{"cat": "science", "q": "Severe lack of both protein and calories causes?", "o": ["Kwashiorkor", "Marasmus", "Beriberi", "Pellagra"], "a": 1, "d": 3, "topic": "nutrients"}
+{"cat": "science", "q": "Which test is used to detect protein in food?", "o": ["Biuret test", "Iodine test", "Benedict's test", "Sudan III test"], "a": 0, "d": 3, "topic": "nutrients"}
+{"cat": "science", "q": "Benedict's test is used to detect?", "o": ["Protein", "Sugar", "Fat", "Starch"], "a": 1, "d": 2, "topic": "nutrients"}
+{"cat": "science", "q": "Cholesterol is a type of?", "o": ["Protein", "Carbohydrate", "Lipid", "Vitamin"], "a": 2, "d": 2, "topic": "nutrients"}
+{"cat": "science", "q": "Which type of cholesterol is called good cholesterol?", "o": ["LDL", "VLDL", "IDL", "HDL"], "a": 3, "d": 2, "topic": "nutrients"}
+{"cat": "science", "q": "Which organ stores glucose as glycogen?", "o": ["Kidney", "Heart", "Liver", "Lungs"], "a": 2, "d": 2, "topic": "nutrients"}
+{"cat": "science", "q": "Body mass index is weight divided by?", "o": ["Height", "Age", "Waist size", "Height squared"], "a": 3, "d": 2, "topic": "nutrients"}
+{"cat": "science", "q": "Egg white is rich in which protein?", "o": ["Keratin", "Albumin", "Gluten", "Casein"], "a": 1, "d": 3, "topic": "nutrients"}
+{"cat": "science", "q": "The main protein in milk is?", "o": ["Casein", "Albumin", "Gluten", "Keratin"], "a": 0, "d": 3, "topic": "nutrients"}
+{"cat": "science", "q": "Honey is mainly made of which sugars?", "o": ["Lactose and maltose", "Fructose and glucose", "Sucrose only", "Starch and fibre"], "a": 1, "d": 3, "topic": "nutrients"}
+{"cat": "science", "q": "Enzymes are mostly made of?", "o": ["Fats", "Sugars", "Proteins", "Minerals"], "a": 2, "d": 2, "topic": "nutrients"}
+{"cat": "science", "q": "Which food group gives most vitamins and minerals?", "o": ["Fruits and vegetables", "Sugars and sweets", "Oils and fats", "Cereals"], "a": 0, "d": 1, "topic": "nutrients"}
+{"cat": "science", "q": "The yellow pigment in turmeric is?", "o": ["Capsaicin", "Carotene", "Lycopene", "Curcumin"], "a": 3, "d": 2, "topic": "nutrients"}
+{"cat": "science", "q": "The red pigment in tomatoes is?", "o": ["Lycopene", "Carotene", "Curcumin", "Chlorophyll"], "a": 0, "d": 3, "topic": "nutrients"}
+{"cat": "science", "q": "Which stimulant is found in tea and coffee?", "o": ["Nicotine", "Morphine", "Quinine", "Caffeine"], "a": 3, "d": 1, "topic": "nutrients"}
+{"cat": "science", "q": "A vaccine usually contains weakened or killed?", "o": ["Antibodies", "Vitamins", "Germs", "Hormones"], "a": 2, "d": 1, "topic": "immunity"}
+{"cat": "science", "q": "Immunity from a vaccine is which type?", "o": ["Passive immunity", "Active immunity", "Innate immunity", "Herd immunity"], "a": 1, "d": 3, "topic": "immunity"}
+{"cat": "science", "q": "Protection of a community when most people are vaccinated is?", "o": ["Active immunity", "Passive immunity", "Innate immunity", "Herd immunity"], "a": 3, "d": 2, "topic": "immunity"}
+{"cat": "science", "q": "A substance that triggers antibody production is an?", "o": ["Antigen", "Antibody", "Enzyme", "Hormone"], "a": 0, "d": 2, "topic": "immunity"}
+{"cat": "science", "q": "An over-reaction of the body to pollen or dust is an?", "o": ["Infection", "Allergy", "Anaemia", "Ulcer"], "a": 1, "d": 1, "topic": "immunity"}
+{"cat": "science", "q": "Which chemical released in allergies causes itching and swelling?", "o": ["Insulin", "Adrenaline", "Histamine", "Melatonin"], "a": 2, "d": 2, "topic": "immunity"}
+{"cat": "science", "q": "The BCG vaccine protects against?", "o": ["Polio", "Measles", "Tetanus", "Tuberculosis"], "a": 3, "d": 2, "topic": "immunity"}
+{"cat": "science", "q": "Oral drops are given to children to protect against?", "o": ["Tuberculosis", "Polio", "Tetanus", "Measles"], "a": 1, "d": 1, "topic": "immunity"}
+{"cat": "science", "q": "The DPT vaccine protects against diphtheria, pertussis and?", "o": ["Tetanus", "Typhoid", "Tuberculosis", "Measles"], "a": 0, "d": 2, "topic": "immunity"}
+{"cat": "science", "q": "Pertussis is better known as?", "o": ["Lockjaw", "Measles", "Whooping cough", "Mumps"], "a": 2, "d": 2, "topic": "immunity"}
+{"cat": "science", "q": "The MMR vaccine protects against measles, mumps and?", "o": ["Rabies", "Rubella", "Rickets", "Malaria"], "a": 1, "d": 2, "topic": "immunity"}
+{"cat": "science", "q": "Rubella is also called?", "o": ["Chickenpox", "Mumps", "German measles", "Smallpox"], "a": 2, "d": 2, "topic": "immunity"}
+{"cat": "science", "q": "Mumps causes swelling of which glands?", "o": ["Thyroid gland", "Adrenal glands", "Sweat glands", "Salivary glands"], "a": 3, "d": 2, "topic": "immunity"}
+{"cat": "science", "q": "In which year was India declared free of polio?", "o": ["2014", "2004", "2011", "2020"], "a": 0, "d": 2, "topic": "immunity"}
+{"cat": "science", "q": "Interferons are made by cells mainly to fight?", "o": ["Viruses", "Bacteria", "Worms", "Fungi"], "a": 0, "d": 3, "topic": "immunity"}
+{"cat": "science", "q": "Small bean-shaped structures that filter lymph are?", "o": ["Kidneys", "Lymph nodes", "Tonsils", "Villi"], "a": 1, "d": 2, "topic": "immunity"}
+{"cat": "science", "q": "A transplanted organ may be rejected by the body's?", "o": ["Digestive system", "Nervous system", "Skeletal system", "Immune system"], "a": 3, "d": 2, "topic": "immunity"}
+{"cat": "science", "q": "Biotin is which vitamin?", "o": ["Vitamin B1", "Vitamin B12", "Vitamin B7", "Vitamin C"], "a": 2, "d": 3, "topic": "vitamins"}
+{"cat": "science", "q": "The sugar found in germinating grains and malt is?", "o": ["Maltose", "Lactose", "Fructose", "Sucrose"], "a": 0, "d": 3, "topic": "nutrients"}
+{"cat": "science", "q": "Saturated fats like butter are usually what at room temperature?", "o": ["Liquid", "Solid", "Gas", "Powder"], "a": 1, "d": 2, "topic": "nutrients"}
+{"cat": "science", "q": "Besides the liver, glycogen is stored mainly in?", "o": ["Bones", "Skin", "Muscles", "Brain"], "a": 2, "d": 2, "topic": "nutrients"}
+{"cat": "science", "q": "Which outer layer of the wheat grain is richest in fibre?", "o": ["Endosperm", "Germ", "Gluten", "Bran"], "a": 3, "d": 2, "topic": "nutrients"}

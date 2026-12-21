@@ -1,0 +1,100 @@
+{"cat": "sports", "q": "Who scored 149 in the 2007 World Cup final?", "o": ["Ricky Ponting", "Matthew Hayden", "Adam Gilchrist", "Andrew Symonds"], "a": 2, "d": 2, "topic": "2007 WC"}
+{"cat": "sports", "q": "At which ground did NZ beat India in the 2019 WC semi-final?", "o": ["Edgbaston", "Old Trafford", "Headingley", "Lord's"], "a": 1, "d": 2, "topic": "2019 WC"}
+{"cat": "sports", "q": "At which ground was the 2016 T20 World Cup final played?", "o": ["Eden Gardens", "Wankhede", "Chinnaswamy", "Feroz Shah Kotla"], "a": 0, "d": 2, "topic": "2016 T20 WC"}
+{"cat": "sports", "q": "A bowler's run to the crease is called the?", "o": ["Approach", "Take-off", "Lead-in", "Run-up"], "a": 3, "d": 1, "topic": "run-up"}
+{"cat": "sports", "q": "In which city is Newlands cricket ground?", "o": ["Pretoria", "Durban", "Johannesburg", "Cape Town"], "a": 3, "d": 2, "topic": "Newlands"}
+{"cat": "sports", "q": "The MCA Stadium at Gahunje is near which city?", "o": ["Pune", "Nashik", "Kolhapur", "Mumbai"], "a": 0, "d": 3, "topic": "Gahunje"}
+{"cat": "sports", "q": "Arbab Niaz Stadium is in which Pakistani city?", "o": ["Quetta", "Peshawar", "Faisalabad", "Multan"], "a": 1, "d": 3, "topic": "Arbab Niaz"}
+{"cat": "sports", "q": "Which boundary fielder stands square on the off side?", "o": ["Long on", "Deep midwicket", "Deep point", "Fine leg"], "a": 2, "d": 2, "topic": "deep point"}
+{"cat": "sports", "q": "Who checks run-out replays from off the field?", "o": ["Third umpire", "Fourth umpire", "Scorer", "Match referee"], "a": 0, "d": 1, "topic": "third umpire"}
+{"cat": "sports", "q": "Australia v Sri Lanka Tests are played for which trophy?", "o": ["Frank Worrell", "Benaud-Qadir", "Chappell-Hadlee", "Warne-Muralitharan"], "a": 3, "d": 3, "topic": "trophies"}
+{"cat": "sports", "q": "Gavaskar's famously slow 36* came at which World Cup?", "o": ["1983", "1975", "1987", "1979"], "a": 1, "d": 2, "topic": "1975 WC"}
+{"cat": "sports", "q": "In the IPL, the Orange Cap goes to the season's top?", "o": ["Wicket-taker", "Captain", "Run-scorer", "Fielder"], "a": 2, "d": 1, "topic": "IPL caps"}
+{"cat": "sports", "q": "Who was the first player to appear in 100 Tests?", "o": ["Sunil Gavaskar", "Geoffrey Boycott", "Garfield Sobers", "Colin Cowdrey"], "a": 3, "d": 3, "topic": "first 100 Tests"}
+{"cat": "sports", "q": "Which country founded the ICC with England and Australia?", "o": ["New Zealand", "South Africa", "West Indies", "India"], "a": 1, "d": 2, "topic": "ICC"}
+{"cat": "sports", "q": "How many Test centuries did Don Bradman score?", "o": ["29", "34", "19", "37"], "a": 0, "d": 3, "topic": "Bradman"}
+{"cat": "sports", "q": "Which team lost both the 2021 and 2023 WTC finals?", "o": ["Australia", "New Zealand", "India", "England"], "a": 2, "d": 1, "topic": "WTC"}
+{"cat": "sports", "q": "Which position lies between cover and mid-off?", "o": ["Short third", "Cover point", "Extra cover", "Gully"], "a": 2, "d": 2, "topic": "extra cover"}
+{"cat": "sports", "q": "How long is the tea interval in a normal day Test?", "o": ["10 minutes", "40 minutes", "30 minutes", "20 minutes"], "a": 3, "d": 3, "topic": "tea"}
+{"cat": "sports", "q": "Who scored the most runs at the 1983 World Cup?", "o": ["Graeme Fowler", "David Gower", "Viv Richards", "Kapil Dev"], "a": 1, "d": 3, "topic": "1983 WC"}
+{"cat": "sports", "q": "Which team won the 2009 IPL?", "o": ["Deccan Chargers", "Royal Challengers", "Chennai Super Kings", "Mumbai Indians"], "a": 0, "d": 2, "topic": "IPL"}
+{"cat": "sports", "q": "Which ground hosted the first Test in England, in 1880?", "o": ["Old Trafford", "The Oval", "Trent Bridge", "Lord's"], "a": 1, "d": 2, "topic": "Oval"}
+{"cat": "sports", "q": "The 2020 IPL season was played entirely in?", "o": ["England", "Sri Lanka", "South Africa", "UAE"], "a": 3, "d": 2, "topic": "IPL"}
+{"cat": "sports", "q": "Which team lost the 2019 World Cup final?", "o": ["Australia", "South Africa", "New Zealand", "India"], "a": 2, "d": 1, "topic": "2019 WC"}
+{"cat": "sports", "q": "The large board behind the bowler that helps batters see is the?", "o": ["Sightscreen", "Windbreak", "Backboard", "Scoreboard"], "a": 0, "d": 1, "topic": "sightscreen"}
+{"cat": "sports", "q": "India's first overseas Test series win, in 1968, was in?", "o": ["England", "West Indies", "New Zealand", "Australia"], "a": 2, "d": 2, "topic": "India history"}
+{"cat": "sports", "q": "What is the core of a cricket ball made of?", "o": ["Rubber", "Plastic", "Foam", "Cork"], "a": 3, "d": 2, "topic": "ball"}
+{"cat": "sports", "q": "Gavaskar reached 10,000 Test runs in 1987 against?", "o": ["Pakistan", "Australia", "England", "West Indies"], "a": 0, "d": 3, "topic": "first 10000"}
+{"cat": "sports", "q": "Who was Player of the Tournament at the 2003 World Cup?", "o": ["Ricky Ponting", "Sachin Tendulkar", "Glenn McGrath", "Sourav Ganguly"], "a": 1, "d": 2, "topic": "2003 WC"}
+{"cat": "sports", "q": "Which team lost the 2016 T20 World Cup final?", "o": ["England", "New Zealand", "India", "Australia"], "a": 0, "d": 2, "topic": "2016 T20 WC"}
+{"cat": "sports", "q": "India beat which team in the 2011 World Cup quarter-final?", "o": ["South Africa", "England", "West Indies", "Australia"], "a": 3, "d": 2, "topic": "2011 WC"}
+{"cat": "sports", "q": "Which West Indian batter calls himself the \"Universe Boss\"?", "o": ["Andre Russell", "Kieron Pollard", "Chris Gayle", "Brian Lara"], "a": 2, "d": 1, "topic": "nicknames"}
+{"cat": "sports", "q": "Which Sri Lankan spinner made the carrom ball famous in 2008?", "o": ["Rangana Herath", "Ajantha Mendis", "Muttiah Muralitharan", "Suraj Randiv"], "a": 1, "d": 2, "topic": "carrom ball"}
+{"cat": "sports", "q": "Which team beat India in the 2017 Women's World Cup final?", "o": ["New Zealand", "England", "Australia", "South Africa"], "a": 1, "d": 2, "topic": "women WC"}
+{"cat": "sports", "q": "A right-arm off-break turns which way to a right-hander?", "o": ["Upwards", "Straight on", "Into the batter", "Away from the batter"], "a": 2, "d": 2, "topic": "off-break"}
+{"cat": "sports", "q": "India's first Test series win in Australia came in?", "o": ["2018-19", "2007-08", "2003-04", "2020-21"], "a": 0, "d": 2, "topic": "India Australia"}
+{"cat": "sports", "q": "Cricket's only Olympic match, in 1900, was Great Britain against?", "o": ["USA", "Netherlands", "Belgium", "France"], "a": 3, "d": 2, "topic": "Olympics"}
+{"cat": "sports", "q": "Which score is called \"Nelson\" in cricket superstition?", "o": ["111", "222", "99", "87"], "a": 0, "d": 2, "topic": "nelson"}
+{"cat": "sports", "q": "A batter is safe from run-out when grounded behind which crease?", "o": ["Return crease", "Boundary line", "Bowling crease", "Popping crease"], "a": 3, "d": 2, "topic": "crease"}
+{"cat": "sports", "q": "Under the Laws, a bowler cannot bowl two consecutive?", "o": ["Maidens", "Overs", "Balls", "Spells"], "a": 1, "d": 2, "topic": "overs"}
+{"cat": "sports", "q": "Which region hosted the 2007 World Cup?", "o": ["England", "South Africa", "West Indies", "Asia"], "a": 2, "d": 2, "topic": "2007 WC"}
+{"cat": "sports", "q": "Sunil Gavaskar's only ODI century came at which World Cup?", "o": ["1979", "1975", "1983", "1987"], "a": 3, "d": 2, "topic": "1987 WC"}
+{"cat": "sports", "q": "Who was Player of the Match in the 2022 T20 WC final?", "o": ["Ben Stokes", "Sam Curran", "Adil Rashid", "Jos Buttler"], "a": 1, "d": 2, "topic": "2022 T20 WC"}
+{"cat": "sports", "q": "A limited-overs game washed out without a winner is a?", "o": ["Draw", "Walkover", "No result", "Tie"], "a": 2, "d": 2, "topic": "no result"}
+{"cat": "sports", "q": "In which city is Edgbaston cricket ground?", "o": ["Birmingham", "Bristol", "Nottingham", "Leicester"], "a": 0, "d": 2, "topic": "Edgbaston"}
+{"cat": "sports", "q": "In the 2001 Kolkata Test, India won after being made to?", "o": ["Forfeit", "Bat first", "Follow on", "Declare"], "a": 2, "d": 2, "topic": "Kolkata 2001"}
+{"cat": "sports", "q": "A batter who breaks their own wicket with the bat is out?", "o": ["Run out", "Stumped", "Bowled", "Hit wicket"], "a": 3, "d": 1, "topic": "hit wicket"}
+{"cat": "sports", "q": "Which Indian batter was called the \"God of the off side\"?", "o": ["Sourav Ganguly", "Rahul Dravid", "Mohammad Azharuddin", "VVS Laxman"], "a": 0, "d": 2, "topic": "nicknames"}
+{"cat": "sports", "q": "By how many runs did India win the 2024 T20 WC final?", "o": ["17", "7", "10", "5"], "a": 1, "d": 2, "topic": "2024 T20 WC"}
+{"cat": "sports", "q": "A batter edging to the wicketkeeper is said to be caught?", "o": ["Deep", "Behind", "Short", "Square"], "a": 1, "d": 1, "topic": "caught behind"}
+{"cat": "sports", "q": "What lead lets a side enforce the follow-on in a 5-day Test?", "o": ["150 runs", "250 runs", "200 runs", "100 runs"], "a": 2, "d": 2, "topic": "follow-on"}
+{"cat": "sports", "q": "Who scored the most runs at the 1999 World Cup?", "o": ["Rahul Dravid", "Steve Waugh", "Saeed Anwar", "Sourav Ganguly"], "a": 0, "d": 2, "topic": "1999 WC"}
+{"cat": "sports", "q": "Minimum overs per side for a result in a rain-hit T20I?", "o": ["10", "6", "8", "5"], "a": 3, "d": 3, "topic": "min overs"}
+{"cat": "sports", "q": "What is 50 runs by one batter in an innings called?", "o": ["Mini-century", "Semi-ton", "Half-century", "Quarter-century"], "a": 2, "d": 1, "topic": "fifty"}
+{"cat": "sports", "q": "Which national team is nicknamed the Tigers?", "o": ["Nepal", "Bangladesh", "Pakistan", "Sri Lanka"], "a": 1, "d": 1, "topic": "team nicknames"}
+{"cat": "sports", "q": "Which team lost the 1979 World Cup final?", "o": ["England", "New Zealand", "Pakistan", "Australia"], "a": 0, "d": 2, "topic": "1979 WC"}
+{"cat": "sports", "q": "Which country hosted the 2012 T20 World Cup?", "o": ["India", "West Indies", "Bangladesh", "Sri Lanka"], "a": 3, "d": 2, "topic": "2012 T20 WC"}
+{"cat": "sports", "q": "Who took 6/21 as Sri Lanka fell for 50 in the 2023 Asia Cup final?", "o": ["Hardik Pandya", "Mohammed Siraj", "Kuldeep Yadav", "Jasprit Bumrah"], "a": 1, "d": 1, "topic": "Asia Cup"}
+{"cat": "sports", "q": "In fielding names, what does the word \"silly\" mean?", "o": ["Behind", "Square", "Very deep", "Very close"], "a": 3, "d": 2, "topic": "silly"}
+{"cat": "sports", "q": "Who captained Australia to World Cup wins in 2003 and 2007?", "o": ["Steve Waugh", "Adam Gilchrist", "Ricky Ponting", "Michael Clarke"], "a": 2, "d": 1, "topic": "WC captains"}
+{"cat": "sports", "q": "Anil Kumble bowled with a broken jaw in a 2002 Test in?", "o": ["Antigua", "Trinidad", "Jamaica", "Barbados"], "a": 0, "d": 3, "topic": "Kumble"}
+{"cat": "sports", "q": "Pakistan's National Stadium Test ground is in which city?", "o": ["Karachi", "Peshawar", "Islamabad", "Lahore"], "a": 0, "d": 2, "topic": "National Stadium"}
+{"cat": "sports", "q": "The CPL T20 league is played in which region?", "o": ["Central Asia", "Canada", "Cyprus", "Caribbean"], "a": 3, "d": 2, "topic": "leagues"}
+{"cat": "sports", "q": "A bowler's front foot landing beyond the popping crease gives a?", "o": ["Dead ball", "Wide", "No-ball", "Bye"], "a": 2, "d": 1, "topic": "no-ball"}
+{"cat": "sports", "q": "The Iqbal Stadium Test ground is in which city?", "o": ["Hyderabad", "Faisalabad", "Multan", "Sialkot"], "a": 1, "d": 3, "topic": "grounds"}
+{"cat": "sports", "q": "The first three men's World Cups were called the?", "o": ["Reliance Cup", "Wills Cup", "Benson & Hedges Cup", "Prudential Cup"], "a": 3, "d": 2, "topic": "Prudential"}
+{"cat": "sports", "q": "Which team lost the 2017 Champions Trophy final?", "o": ["India", "England", "Bangladesh", "South Africa"], "a": 0, "d": 2, "topic": "Champions Trophy"}
+{"cat": "sports", "q": "A dry, crumbling pitch that helps spinners is called a?", "o": ["Featherbed", "Dustbowl", "Sticky wicket", "Green top"], "a": 1, "d": 2, "topic": "dustbowl"}
+{"cat": "sports", "q": "In which city did Yuvraj Singh hit 6 sixes in an over?", "o": ["Centurion", "Cape Town", "Durban", "Johannesburg"], "a": 2, "d": 2, "topic": "six sixes"}
+{"cat": "sports", "q": "Umpires may agree to play without what in very strong wind?", "o": ["Sightscreens", "Boundary rope", "Bails", "Helmets"], "a": 2, "d": 3, "topic": "bails"}
+{"cat": "sports", "q": "Which team won back-to-back Champions Trophies in 2006 and 2009?", "o": ["New Zealand", "India", "West Indies", "Australia"], "a": 3, "d": 2, "topic": "Champions Trophy"}
+{"cat": "sports", "q": "In which city is the MCG?", "o": ["Adelaide", "Melbourne", "Brisbane", "Sydney"], "a": 1, "d": 1, "topic": "MCG"}
+{"cat": "sports", "q": "An umpire raising an open palm above the head signals?", "o": ["Bye", "Out", "Six", "Leg bye"], "a": 0, "d": 2, "topic": "signals"}
+{"cat": "sports", "q": "India beat which team in the 1983 World Cup semi-final?", "o": ["New Zealand", "England", "Pakistan", "Australia"], "a": 1, "d": 2, "topic": "1983 WC"}
+{"cat": "sports", "q": "Which Pakistani all-rounder was nicknamed \"Boom Boom\"?", "o": ["Imran Nazir", "Abdul Razzaq", "Shoaib Malik", "Shahid Afridi"], "a": 3, "d": 1, "topic": "nicknames"}
+{"cat": "sports", "q": "Who was Player of the Match in the 2009 T20 World Cup final?", "o": ["Shahid Afridi", "Kamran Akmal", "Abdul Razzaq", "Umar Gul"], "a": 0, "d": 2, "topic": "2009 T20 WC"}
+{"cat": "sports", "q": "In which city is the WACA ground?", "o": ["Darwin", "Hobart", "Perth", "Adelaide"], "a": 2, "d": 2, "topic": "WACA"}
+{"cat": "sports", "q": "How many penalty runs for deliberate fake fielding?", "o": ["4", "6", "5", "2"], "a": 2, "d": 3, "topic": "fake fielding"}
+{"cat": "sports", "q": "Which colour ball is traditionally used in Test cricket?", "o": ["Yellow", "Red", "Pink", "White"], "a": 1, "d": 1, "topic": "ball"}
+{"cat": "sports", "q": "Who took the famous catch of Viv Richards in the 1983 final?", "o": ["Kapil Dev", "Syed Kirmani", "Yashpal Sharma", "Roger Binny"], "a": 0, "d": 1, "topic": "1983 WC"}
+{"cat": "sports", "q": "Who scored the most runs at the 1975 World Cup?", "o": ["Alan Turner", "Majid Khan", "Dennis Amiss", "Glenn Turner"], "a": 3, "d": 3, "topic": "1975 WC"}
+{"cat": "sports", "q": "The Nursery Ground is part of which cricket venue?", "o": ["The Oval", "Trent Bridge", "Lord's", "Old Trafford"], "a": 2, "d": 3, "topic": "Lord's"}
+{"cat": "sports", "q": "Who captained England to the 2022 T20 World Cup title?", "o": ["Moeen Ali", "Eoin Morgan", "Ben Stokes", "Jos Buttler"], "a": 3, "d": 2, "topic": "2022 T20 WC"}
+{"cat": "sports", "q": "Afghanistan's first ever World Cup win, in 2015, came against?", "o": ["Zimbabwe", "Scotland", "Bangladesh", "Ireland"], "a": 1, "d": 3, "topic": "2015 WC"}
+{"cat": "sports", "q": "The deflected overthrow off Stokes in the 2019 final gave England?", "o": ["6 runs", "5 runs", "2 runs", "4 runs"], "a": 0, "d": 3, "topic": "2019 WC"}
+{"cat": "sports", "q": "Which national team is nicknamed the Proteas?", "o": ["Namibia", "South Africa", "Zimbabwe", "Kenya"], "a": 1, "d": 1, "topic": "team nicknames"}
+{"cat": "sports", "q": "Which team won the 2016 Women's T20 World Cup?", "o": ["England", "Australia", "India", "West Indies"], "a": 3, "d": 3, "topic": "women T20 WC"}
+{"cat": "sports", "q": "Which position lies between point and cover?", "o": ["Cover point", "Gully", "Extra cover", "Silly point"], "a": 0, "d": 3, "topic": "cover point"}
+{"cat": "sports", "q": "Who first hit six sixes in a first-class over, in 1968?", "o": ["Viv Richards", "Rohan Kanhai", "Garfield Sobers", "Clive Lloyd"], "a": 2, "d": 2, "topic": "six sixes"}
+{"cat": "sports", "q": "Which colour ball is used in day-night Test matches?", "o": ["Orange", "White", "Red", "Pink"], "a": 3, "d": 2, "topic": "ball"}
+{"cat": "sports", "q": "Who scored the most runs at the 2007 World Cup?", "o": ["Matthew Hayden", "Ricky Ponting", "Jacques Kallis", "Mahela Jayawardene"], "a": 0, "d": 3, "topic": "2007 WC"}
+{"cat": "sports", "q": "How was the tied 2007 T20 WC India v Pakistan group game settled?", "o": ["Super Over", "Coin toss", "Bowl-out", "Shared points"], "a": 2, "d": 2, "topic": "bowl-out"}
+{"cat": "sports", "q": "In 2019, ICC gave all members international status in?", "o": ["The Hundred", "T20Is", "Tests", "ODIs"], "a": 1, "d": 3, "topic": "T20I status"}
+{"cat": "sports", "q": "Who captained India to the 2025 Women's World Cup title?", "o": ["Mithali Raj", "Harmanpreet Kaur", "Deepti Sharma", "Smriti Mandhana"], "a": 1, "d": 1, "topic": "women WC"}
+{"cat": "sports", "q": "At which ground was the 2025 WTC final played?", "o": ["Edgbaston", "The Oval", "Trent Bridge", "Lord's"], "a": 3, "d": 2, "topic": "WTC"}
+{"cat": "sports", "q": "Who captained Australia to the 2023 World Cup title?", "o": ["Pat Cummins", "Aaron Finch", "Mitchell Marsh", "Steve Smith"], "a": 0, "d": 1, "topic": "2023 WC"}
+{"cat": "sports", "q": "In which year did the World Test Championship begin?", "o": ["2015", "2021", "2019", "2017"], "a": 2, "d": 2, "topic": "WTC"}
+{"cat": "sports", "q": "Which country co-hosted the 2024 T20 WC with West Indies?", "o": ["USA", "Canada", "England", "Ireland"], "a": 0, "d": 2, "topic": "2024 T20 WC"}
+{"cat": "sports", "q": "Which Australian was nicknamed \"Mr Cricket\"?", "o": ["Ricky Ponting", "Steve Waugh", "Mark Taylor", "Michael Hussey"], "a": 3, "d": 2, "topic": "nicknames"}
+{"cat": "sports", "q": "India's women played their first Test, in 1976, against?", "o": ["Australia", "West Indies", "England", "New Zealand"], "a": 1, "d": 3, "topic": "women Test"}
+{"cat": "sports", "q": "How many runs when the ball bounces and crosses the boundary?", "o": ["6 runs", "3 runs", "4 runs", "5 runs"], "a": 2, "d": 1, "topic": "four"}

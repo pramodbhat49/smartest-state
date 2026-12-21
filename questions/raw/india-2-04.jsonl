@@ -1,0 +1,100 @@
+{"cat": "india", "q": "Which Chinese pilgrim visited India under Chandragupta II?", "o": ["Fa-Hien", "Hiuen Tsang", "I-Tsing", "Sung Yun"], "a": 0, "d": 2, "topic": "Travellers"}
+{"cat": "india", "q": "Hiuen Tsang visited India during the reign of?", "o": ["Ashoka", "Harsha", "Chandragupta II", "Akbar"], "a": 1, "d": 1, "topic": "Travellers"}
+{"cat": "india", "q": "What is Hiuen Tsang's travel account called?", "o": ["Indica", "Si-Yu-Ki", "Rihla", "Kitab-ul-Hind"], "a": 1, "d": 2, "topic": "Travellers"}
+{"cat": "india", "q": "At which university did Hiuen Tsang study in India?", "o": ["Taxila", "Vikramashila", "Nalanda", "Vallabhi"], "a": 2, "d": 1, "topic": "Travellers"}
+{"cat": "india", "q": "Hiuen Tsang was a pilgrim from which country?", "o": ["Japan", "Tibet", "Korea", "China"], "a": 3, "d": 1, "topic": "Travellers"}
+{"cat": "india", "q": "Hiuen Tsang is often called the 'Prince of'?", "o": ["Travellers", "Scholars", "Pilgrims", "Monks"], "a": 2, "d": 2, "topic": "Travellers"}
+{"cat": "india", "q": "Fa-Hien sailed home from which Indian port?", "o": ["Tamralipti", "Muziris", "Barygaza", "Sopara"], "a": 0, "d": 3, "topic": "Travellers"}
+{"cat": "india", "q": "Hiuen Tsang visited the court of which Chalukya king?", "o": ["Pulakeshin II", "Pulakeshin I", "Vikramaditya I", "Kirtivarman I"], "a": 0, "d": 2, "topic": "Travellers"}
+{"cat": "india", "q": "Who wrote 'Kitab-ul-Hind', a study of India?", "o": ["Al-Biruni", "Ibn Battuta", "Amir Khusrau", "Abul Fazl"], "a": 0, "d": 1, "topic": "Travellers"}
+{"cat": "india", "q": "Al-Biruni came to India with which ruler?", "o": ["Muhammad Ghori", "Timur", "Babur", "Mahmud of Ghazni"], "a": 3, "d": 1, "topic": "Travellers"}
+{"cat": "india", "q": "Al-Biruni wrote his book on India in which language?", "o": ["Persian", "Turkish", "Urdu", "Arabic"], "a": 3, "d": 2, "topic": "Travellers"}
+{"cat": "india", "q": "Ibn Battuta came from which country?", "o": ["Egypt", "Morocco", "Persia", "Turkey"], "a": 1, "d": 1, "topic": "Travellers"}
+{"cat": "india", "q": "Ibn Battuta was made qazi of Delhi by?", "o": ["Alauddin Khalji", "Muhammad bin Tughlaq", "Firoz Shah Tughlaq", "Balban"], "a": 1, "d": 2, "topic": "Travellers"}
+{"cat": "india", "q": "What is Ibn Battuta's travel book called?", "o": ["Si-Yu-Ki", "Indica", "Akbarnama", "Rihla"], "a": 3, "d": 2, "topic": "Travellers"}
+{"cat": "india", "q": "Ibn Battuta reached India in which century?", "o": ["12th", "16th", "10th", "14th"], "a": 3, "d": 2, "topic": "Travellers"}
+{"cat": "india", "q": "Marco Polo was a traveller from which city?", "o": ["Lisbon", "Paris", "Venice", "Genoa"], "a": 2, "d": 1, "topic": "Travellers"}
+{"cat": "india", "q": "Marco Polo visited India in which century?", "o": ["11th", "13th", "15th", "17th"], "a": 1, "d": 2, "topic": "Travellers"}
+{"cat": "india", "q": "Marco Polo praised which Kakatiya queen?", "o": ["Rani Durgavati", "Chand Bibi", "Ahilyabai", "Rudramadevi"], "a": 3, "d": 2, "topic": "Travellers"}
+{"cat": "india", "q": "Persian envoy Abdur Razzaq visited which empire?", "o": ["Vijayanagara", "Mughal", "Maurya", "Chola"], "a": 0, "d": 2, "topic": "Travellers"}
+{"cat": "india", "q": "Niccolo de Conti visited Vijayanagara under?", "o": ["Krishnadevaraya", "Deva Raya I", "Harihara I", "Rama Raya"], "a": 1, "d": 3, "topic": "Travellers"}
+{"cat": "india", "q": "Domingo Paes described Vijayanagara under which king?", "o": ["Krishnadevaraya", "Deva Raya II", "Bukka I", "Harihara II"], "a": 0, "d": 2, "topic": "Travellers"}
+{"cat": "india", "q": "Russian merchant Afanasy Nikitin visited which kingdom?", "o": ["Vijayanagara", "Mughal", "Bahmani", "Kakatiya"], "a": 2, "d": 2, "topic": "Travellers"}
+{"cat": "india", "q": "Which ambassador of James I reached Jahangir in 1615?", "o": ["William Hawkins", "Thomas Roe", "Robert Clive", "Francis Drake"], "a": 1, "d": 1, "topic": "Travellers"}
+{"cat": "india", "q": "Which English captain reached Jahangir's court in 1609?", "o": ["Thomas Roe", "Josiah Child", "William Hawkins", "John Mildenhall"], "a": 2, "d": 2, "topic": "Travellers"}
+{"cat": "india", "q": "French traveller Bernier was physician to which prince?", "o": ["Shah Shuja", "Dara Shikoh", "Murad Bakhsh", "Prince Salim"], "a": 1, "d": 2, "topic": "Travellers"}
+{"cat": "india", "q": "Which French jeweller described the Peacock Throne?", "o": ["Bernier", "Thevenot", "Tavernier", "Manucci"], "a": 2, "d": 2, "topic": "Travellers"}
+{"cat": "india", "q": "Which Italian wrote 'Storia do Mogor' on Mughal India?", "o": ["Niccolao Manucci", "Marco Polo", "Niccolo de Conti", "Pietro della Valle"], "a": 0, "d": 3, "topic": "Travellers"}
+{"cat": "india", "q": "Which Chinese admiral visited Calicut in the 1400s?", "o": ["Kublai Khan", "Zheng He", "Fa-Hien", "Sun Tzu"], "a": 1, "d": 2, "topic": "Travellers"}
+{"cat": "india", "q": "Vasco da Gama reached Calicut in which year?", "o": ["1492", "1510", "1526", "1498"], "a": 3, "d": 1, "topic": "Travellers"}
+{"cat": "india", "q": "Vasco da Gama came from which country?", "o": ["Portugal", "Spain", "Holland", "France"], "a": 0, "d": 1, "topic": "Travellers"}
+{"cat": "india", "q": "What title did the ruler of Calicut hold?", "o": ["Nizam", "Peshwa", "Zamorin", "Raja Kesari"], "a": 2, "d": 2, "topic": "Travellers"}
+{"cat": "india", "q": "Who captured Goa for Portugal in 1510?", "o": ["Vasco da Gama", "Francisco de Almeida", "Afonso de Albuquerque", "Pedro Cabral"], "a": 2, "d": 2, "topic": "Travellers"}
+{"cat": "india", "q": "Who was the first Portuguese viceroy in India?", "o": ["Afonso de Albuquerque", "Vasco da Gama", "Francisco de Almeida", "Nuno da Cunha"], "a": 2, "d": 2, "topic": "Travellers"}
+{"cat": "india", "q": "Who wrote Harsha's biography, the Harshacharita?", "o": ["Kalidasa", "Ravikirti", "Banabhatta", "Kalhana"], "a": 2, "d": 1, "topic": "Harsha"}
+{"cat": "india", "q": "Which prose romance did Banabhatta also write?", "o": ["Meghaduta", "Panchatantra", "Rajatarangini", "Kadambari"], "a": 3, "d": 2, "topic": "Harsha"}
+{"cat": "india", "q": "Harsha belonged to which dynasty?", "o": ["Maukhari", "Gupta", "Chalukya", "Pushyabhuti"], "a": 3, "d": 2, "topic": "Harsha"}
+{"cat": "india", "q": "Harsha shifted his capital from Thanesar to?", "o": ["Pataliputra", "Ujjain", "Kannauj", "Prayag"], "a": 2, "d": 1, "topic": "Harsha"}
+{"cat": "india", "q": "Harsha was defeated on the Narmada by?", "o": ["Shashanka", "Narasimhavarman I", "Pulakeshin II", "Dharmapala"], "a": 2, "d": 1, "topic": "Harsha"}
+{"cat": "india", "q": "Harsha became king in which year?", "o": ["320 CE", "712 CE", "550 CE", "606 CE"], "a": 3, "d": 2, "topic": "Harsha"}
+{"cat": "india", "q": "Harsha's reign ended in which year?", "o": ["606 CE", "700 CE", "647 CE", "612 CE"], "a": 2, "d": 3, "topic": "Harsha"}
+{"cat": "india", "q": "Who wrote the Sanskrit plays Ratnavali and Nagananda?", "o": ["Banabhatta", "Kalidasa", "Harsha", "Bhasa"], "a": 2, "d": 2, "topic": "Harsha"}
+{"cat": "india", "q": "Who was Harsha's sister, rescued by him?", "o": ["Prabhavati", "Kumaradevi", "Rajyashri", "Sanghamitra"], "a": 2, "d": 2, "topic": "Harsha"}
+{"cat": "india", "q": "Harsha's elder brother was killed by Shashanka. His name?", "o": ["Rajyavardhana", "Prabhakaravardhana", "Grahavarman", "Bhaskaravarman"], "a": 0, "d": 2, "topic": "Harsha"}
+{"cat": "india", "q": "Which king of Gauda was Harsha's great rival?", "o": ["Pulakeshin II", "Gopala", "Dahir", "Shashanka"], "a": 3, "d": 2, "topic": "Harsha"}
+{"cat": "india", "q": "Who was Harsha's father?", "o": ["Prabhakaravardhana", "Rajyavardhana", "Grahavarman", "Adityavardhana"], "a": 0, "d": 2, "topic": "Harsha"}
+{"cat": "india", "q": "Which king of Kamarupa was Harsha's ally?", "o": ["Shashanka", "Grahavarman", "Bhaskaravarman", "Devapala"], "a": 2, "d": 3, "topic": "Harsha"}
+{"cat": "india", "q": "What was the capital of the Chalukyas of Badami?", "o": ["Vatapi", "Kanchi", "Manyakheta", "Kalyani"], "a": 0, "d": 2, "topic": "Chalukyas"}
+{"cat": "india", "q": "Who composed the Aihole inscription of Pulakeshin II?", "o": ["Harisena", "Banabhatta", "Bilhana", "Ravikirti"], "a": 3, "d": 3, "topic": "Chalukyas"}
+{"cat": "india", "q": "Who killed Pulakeshin II and captured Vatapi?", "o": ["Mahendravarman I", "Dantidurga", "Harsha", "Narasimhavarman I"], "a": 3, "d": 2, "topic": "Chalukyas"}
+{"cat": "india", "q": "Narasimhavarman I took which title after taking Vatapi?", "o": ["Gangaikonda", "Vatapikonda", "Vikramaditya", "Mamalla Raja"], "a": 1, "d": 2, "topic": "Pallavas"}
+{"cat": "india", "q": "What was the capital of the Pallavas?", "o": ["Kanchipuram", "Madurai", "Thanjavur", "Vatapi"], "a": 0, "d": 1, "topic": "Pallavas"}
+{"cat": "india", "q": "The monuments of Mamallapuram were built by the?", "o": ["Cholas", "Pandyas", "Chalukyas", "Pallavas"], "a": 3, "d": 1, "topic": "Pallavas"}
+{"cat": "india", "q": "Mamallapuram is also known as?", "o": ["Kumbakonam", "Kaveripattinam", "Mahabalipuram", "Uraiyur"], "a": 2, "d": 1, "topic": "Pallavas"}
+{"cat": "india", "q": "Who built the Shore Temple at Mamallapuram?", "o": ["Mahendravarman I", "Simhavishnu", "Nandivarman II", "Narasimhavarman II"], "a": 3, "d": 3, "topic": "Pallavas"}
+{"cat": "india", "q": "Who built the Kailasanatha temple at Kanchipuram?", "o": ["Rajaraja I", "Krishna I", "Mahendravarman I", "Narasimhavarman II"], "a": 3, "d": 3, "topic": "Pallavas"}
+{"cat": "india", "q": "Mamallapuram is named after which king's title?", "o": ["Mahendravarman I", "Simhavishnu", "Aparajita", "Narasimhavarman I"], "a": 3, "d": 2, "topic": "Pallavas"}
+{"cat": "india", "q": "The famous relief 'Arjuna's Penance' is at?", "o": ["Ellora", "Badami", "Aihole", "Mamallapuram"], "a": 3, "d": 2, "topic": "Pallavas"}
+{"cat": "india", "q": "Mahendravarman I wrote which satirical Sanskrit play?", "o": ["Mattavilasa Prahasana", "Ratnavali", "Mudrarakshasa", "Nagananda"], "a": 0, "d": 3, "topic": "Pallavas"}
+{"cat": "india", "q": "The Pallavas fought long wars with which dynasty?", "o": ["Mughals", "Kushanas", "Chalukyas of Badami", "Satavahanas"], "a": 2, "d": 2, "topic": "Pallavas"}
+{"cat": "india", "q": "Mamallapuram's monuments became World Heritage in?", "o": ["1975", "1984", "2004", "1993"], "a": 1, "d": 3, "topic": "Pallavas"}
+{"cat": "india", "q": "The Pattadakal group of temples was built by the?", "o": ["Pallavas", "Hoysalas", "Cholas", "Chalukyas"], "a": 3, "d": 2, "topic": "Chalukyas"}
+{"cat": "india", "q": "Which queen built the Virupaksha temple at Pattadakal?", "o": ["Rudramadevi", "Kumaradevi", "Prabhavatigupta", "Lokamahadevi"], "a": 3, "d": 3, "topic": "Chalukyas"}
+{"cat": "india", "q": "Aihole is often called the cradle of Indian?", "o": ["Cave painting", "Classical music", "Temple architecture", "Bronze casting"], "a": 2, "d": 2, "topic": "Chalukyas"}
+{"cat": "india", "q": "Who founded the Chalukyas of Kalyani?", "o": ["Pulakeshin II", "Tailapa II", "Dantidurga", "Someshvara I"], "a": 1, "d": 3, "topic": "Chalukyas"}
+{"cat": "india", "q": "Bilhana's Vikramankadevacharita praises which king?", "o": ["Vikramaditya I", "Vikramaditya VI", "Pulakeshin II", "Tailapa II"], "a": 1, "d": 3, "topic": "Chalukyas"}
+{"cat": "india", "q": "Who wrote the legal text Mitakshara?", "o": ["Bilhana", "Vijnaneshwara", "Kalhana", "Hemachandra"], "a": 1, "d": 3, "topic": "Chalukyas"}
+{"cat": "india", "q": "Vengi was the capital of which dynasty?", "o": ["Pallavas", "Kakatiyas", "Eastern Chalukyas", "Pandyas"], "a": 2, "d": 3, "topic": "Chalukyas"}
+{"cat": "india", "q": "Who founded the Rashtrakuta dynasty?", "o": ["Krishna I", "Dantidurga", "Amoghavarsha I", "Govinda III"], "a": 1, "d": 2, "topic": "Rashtrakutas"}
+{"cat": "india", "q": "Who built the Kailasa temple at Ellora?", "o": ["Krishna I", "Dantidurga", "Pulakeshin II", "Rajendra I"], "a": 0, "d": 2, "topic": "Rashtrakutas"}
+{"cat": "india", "q": "The Kailasa temple at Ellora is carved from?", "o": ["A single rock", "Marble blocks", "Bricks", "Wood"], "a": 0, "d": 1, "topic": "Rashtrakutas"}
+{"cat": "india", "q": "Which Rashtrakuta king made Manyakheta his capital?", "o": ["Dantidurga", "Amoghavarsha I", "Krishna III", "Indra III"], "a": 1, "d": 2, "topic": "Rashtrakutas"}
+{"cat": "india", "q": "The Kannada work Kavirajamarga is linked to?", "o": ["Krishna I", "Pulakeshin II", "Rajaraja I", "Amoghavarsha I"], "a": 3, "d": 3, "topic": "Rashtrakutas"}
+{"cat": "india", "q": "Which Arab merchant ranked a Rashtrakuta king among the world's 4 great kings?", "o": ["Al-Biruni", "Ibn Battuta", "Al-Idrisi", "Sulaiman"], "a": 3, "d": 3, "topic": "Rashtrakutas"}
+{"cat": "india", "q": "The Rashtrakutas replaced which dynasty in the Deccan?", "o": ["Satavahanas", "Chalukyas of Badami", "Kadambas", "Vakatakas"], "a": 1, "d": 2, "topic": "Rashtrakutas"}
+{"cat": "india", "q": "The 'tripartite struggle' was fought to control?", "o": ["Pataliputra", "Kannauj", "Ujjain", "Thanesar"], "a": 1, "d": 1, "topic": "Tripartite"}
+{"cat": "india", "q": "Palas, Rashtrakutas and which dynasty fought over Kannauj?", "o": ["Cholas", "Gurjara-Pratiharas", "Pallavas", "Kushanas"], "a": 1, "d": 2, "topic": "Tripartite"}
+{"cat": "india", "q": "Who founded the Pala dynasty?", "o": ["Gopala", "Dharmapala", "Devapala", "Mahipala"], "a": 0, "d": 2, "topic": "Palas"}
+{"cat": "india", "q": "Who founded the Vikramashila university?", "o": ["Gopala", "Dharmapala", "Harsha", "Kumaragupta I"], "a": 1, "d": 2, "topic": "Palas"}
+{"cat": "india", "q": "How did Gopala, the first Pala king, come to power?", "o": ["Won a war", "Inherited it", "Elected by chiefs", "By marriage"], "a": 2, "d": 2, "topic": "Palas"}
+{"cat": "india", "q": "The period of anarchy before the Palas is called?", "o": ["Kaliyuga", "Matsyanyaya", "Interregnum", "Dark Age"], "a": 1, "d": 2, "topic": "Palas"}
+{"cat": "india", "q": "Which great Pratihara king was also called Adivaraha?", "o": ["Nagabhata I", "Mihira Bhoja", "Vatsaraja", "Mahipala"], "a": 1, "d": 2, "topic": "Pratiharas"}
+{"cat": "india", "q": "Who led the Arab conquest of Sindh in 712 CE?", "o": ["Muhammad bin Qasim", "Mahmud of Ghazni", "Muhammad Ghori", "Qutbuddin Aibak"], "a": 0, "d": 1, "topic": "Arabs"}
+{"cat": "india", "q": "Muhammad bin Qasim defeated which king of Sindh?", "o": ["Dahir", "Jayapala", "Anandapala", "Prithviraj"], "a": 0, "d": 2, "topic": "Arabs"}
+{"cat": "india", "q": "In which year did the Arabs conquer Sindh?", "o": ["1001 CE", "1192 CE", "712 CE", "606 CE"], "a": 2, "d": 2, "topic": "Arabs"}
+{"cat": "india", "q": "How many times did Mahmud of Ghazni raid India?", "o": ["17", "7", "12", "21"], "a": 0, "d": 1, "topic": "Ghaznavids"}
+{"cat": "india", "q": "Mahmud of Ghazni's court poet Firdausi wrote?", "o": ["Shahnama", "Rihla", "Tuzuk-i-Babri", "Gulistan"], "a": 0, "d": 2, "topic": "Ghaznavids"}
+{"cat": "india", "q": "Who was Mahmud of Ghazni's father?", "o": ["Sabuktigin", "Alptigin", "Muhammad Ghori", "Mas'ud"], "a": 0, "d": 2, "topic": "Ghaznavids"}
+{"cat": "india", "q": "Mahmud of Ghazni defeated which Hindu Shahi king in 1001?", "o": ["Anandapala", "Jayapala", "Dahir", "Prithviraj III"], "a": 1, "d": 2, "topic": "Ghaznavids"}
+{"cat": "india", "q": "Ghazni, Mahmud's capital, is in present-day?", "o": ["Afghanistan", "Iran", "Pakistan", "Uzbekistan"], "a": 0, "d": 1, "topic": "Ghaznavids"}
+{"cat": "india", "q": "In which year did Mahmud of Ghazni die?", "o": ["1030", "1001", "1192", "1025"], "a": 0, "d": 3, "topic": "Ghaznavids"}
+{"cat": "india", "q": "Who wrote the Rajatarangini, a history of Kashmir?", "o": ["Kalhana", "Bilhana", "Banabhatta", "Jonaraja"], "a": 0, "d": 2, "topic": "Kashmir"}
+{"cat": "india", "q": "Kalhana wrote the Rajatarangini in which century?", "o": ["8th", "12th", "15th", "10th"], "a": 1, "d": 2, "topic": "Kashmir"}
+{"cat": "india", "q": "Which Karkota king built the Martand Sun Temple?", "o": ["Avantivarman", "Harsha of Kashmir", "Lalitaditya", "Jayapida"], "a": 2, "d": 2, "topic": "Kashmir"}
+{"cat": "india", "q": "In which century did Harsha rule?", "o": ["5th", "9th", "11th", "7th"], "a": 3, "d": 2, "topic": "Harsha"}
+{"cat": "india", "q": "The Shore Temple at Mamallapuram faces the?", "o": ["Arabian Sea", "Indian Ocean", "Bay of Bengal", "Gulf of Mannar"], "a": 2, "d": 1, "topic": "Pallavas"}
+{"cat": "india", "q": "Fa-Hien visited India in which century CE?", "o": ["3rd", "7th", "9th", "5th"], "a": 3, "d": 2, "topic": "Travellers"}
+{"cat": "india", "q": "Pallava temples are early examples of which style?", "o": ["Dravidian", "Nagara", "Indo-Islamic", "Vesara"], "a": 0, "d": 2, "topic": "Pallavas"}
+{"cat": "india", "q": "In which part of India did the Palas rule?", "o": ["Western", "Eastern", "Southern", "North-western"], "a": 1, "d": 1, "topic": "Palas"}
+{"cat": "india", "q": "The early Gurjara-Pratiharas are known for checking the?", "o": ["Mughals", "Portuguese", "Arabs", "Mongols"], "a": 2, "d": 2, "topic": "Pratiharas"}
+{"cat": "india", "q": "Vasco da Gama's route to India went round which cape?", "o": ["Cape Horn", "Cape Comorin", "Cape Verde", "Cape of Good Hope"], "a": 3, "d": 1, "topic": "Travellers"}

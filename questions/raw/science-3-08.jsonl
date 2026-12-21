@@ -1,0 +1,100 @@
+{"cat": "science", "q": "Mammals feed their young with?", "o": ["Milk", "Nectar", "Seeds", "Insects"], "a": 0, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "Which reptile is famous for changing colour?", "o": ["Crocodile", "Chameleon", "Tortoise", "Python"], "a": 1, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "What is a baby kangaroo called?", "o": ["Cub", "Calf", "Joey", "Kid"], "a": 2, "d": 2, "topic": "animals"}
+{"cat": "science", "q": "A young horse is called a?", "o": ["Calf", "Kid", "Pup", "Foal"], "a": 3, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "How many chambers does a cow's stomach have?", "o": ["2", "4", "3", "1"], "a": 1, "d": 2, "topic": "animals"}
+{"cat": "science", "q": "Cows and goats that chew the cud are called?", "o": ["Rodents", "Primates", "Ruminants", "Marsupials"], "a": 2, "d": 2, "topic": "animals"}
+{"cat": "science", "q": "Rats, mice and squirrels belong to which order?", "o": ["Rodents", "Primates", "Ruminants", "Carnivores"], "a": 0, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "Humans, apes and monkeys belong to which order?", "o": ["Rodents", "Carnivores", "Marsupials", "Primates"], "a": 3, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "An elephant's tusks are long?", "o": ["Canines", "Incisors", "Molars", "Premolars"], "a": 1, "d": 3, "topic": "animals"}
+{"cat": "science", "q": "An elephant's trunk is its nose joined with its?", "o": ["Tongue", "Lower jaw", "Cheek", "Upper lip"], "a": 3, "d": 2, "topic": "animals"}
+{"cat": "science", "q": "What colour is a polar bear's skin under its fur?", "o": ["Black", "White", "Pink", "Yellow"], "a": 0, "d": 2, "topic": "animals"}
+{"cat": "science", "q": "Giant pandas mainly eat?", "o": ["Fish", "Grass", "Bamboo", "Fruit"], "a": 2, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "Koalas mainly eat the leaves of which tree?", "o": ["Bamboo", "Mulberry", "Eucalyptus", "Neem"], "a": 2, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "Which marine mammal is called the sea cow?", "o": ["Dugong", "Seal", "Walrus", "Dolphin"], "a": 0, "d": 2, "topic": "animals"}
+{"cat": "science", "q": "Which is the largest member of the cat family?", "o": ["Lion", "Tiger", "Jaguar", "Leopard"], "a": 1, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "An animal that hunts other animals for food is a?", "o": ["Prey", "Parasite", "Scavenger", "Predator"], "a": 3, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "An organism that lives on a host and harms it is a?", "o": ["Predator", "Parasite", "Producer", "Decomposer"], "a": 1, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "Vultures and hyenas that eat dead animals are called?", "o": ["Scavengers", "Predators", "Herbivores", "Parasites"], "a": 0, "d": 2, "topic": "animals"}
+{"cat": "science", "q": "The seasonal long-distance travel of birds is called?", "o": ["Hibernation", "Navigation", "Migration", "Aestivation"], "a": 2, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "Which bird makes the longest yearly migration?", "o": ["Bar-headed goose", "Siberian crane", "Swallow", "Arctic tern"], "a": 3, "d": 2, "topic": "animals"}
+{"cat": "science", "q": "Bats find their way in the dark using?", "o": ["Echolocation", "Infrared vision", "Magnetism", "Smell"], "a": 0, "d": 2, "topic": "animals"}
+{"cat": "science", "q": "Which fish can give a strong electric shock?", "o": ["Catfish", "Rohu", "Salmon", "Electric eel"], "a": 3, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "Which animal sprays a foul smell to defend itself?", "o": ["Squirrel", "Rabbit", "Skunk", "Mongoose"], "a": 2, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "Which lizard-like reptile of New Zealand is a living fossil?", "o": ["Komodo dragon", "Tuatara", "Gecko", "Iguana"], "a": 1, "d": 3, "topic": "animals"}
+{"cat": "science", "q": "Which fish, thought extinct, was found alive in 1938?", "o": ["Lungfish", "Arowana", "Coelacanth", "Sturgeon"], "a": 2, "d": 3, "topic": "animals"}
+{"cat": "science", "q": "Which flightless bird is a symbol of New Zealand?", "o": ["Emu", "Kiwi", "Ostrich", "Rhea"], "a": 1, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "The emu is native to which country?", "o": ["Australia", "Brazil", "South Africa", "Argentina"], "a": 0, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "Which extinct flightless bird lived on Mauritius?", "o": ["Moa", "Great auk", "Passenger pigeon", "Dodo"], "a": 3, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "Flying reptiles that lived alongside dinosaurs were?", "o": ["Plesiosaurs", "Ichthyosaurs", "Pterosaurs", "Mosasaurs"], "a": 2, "d": 3, "topic": "animals"}
+{"cat": "science", "q": "Non-bird dinosaurs died out about how many years ago?", "o": ["6 million", "66 million", "660 million", "6,600 years"], "a": 1, "d": 2, "topic": "animals"}
+{"cat": "science", "q": "Birds are believed to have evolved from?", "o": ["Dinosaurs", "Mammals", "Fish", "Amphibians"], "a": 0, "d": 2, "topic": "animals"}
+{"cat": "science", "q": "Archaeopteryx is a link between birds and?", "o": ["Fish", "Mammals", "Amphibians", "Reptiles"], "a": 3, "d": 2, "topic": "animals"}
+{"cat": "science", "q": "Which were the first vertebrates to live on land?", "o": ["Reptiles", "Amphibians", "Mammals", "Birds"], "a": 1, "d": 2, "topic": "animals"}
+{"cat": "science", "q": "Which organ helps a bony fish float at the right depth?", "o": ["Gills", "Fins", "Swim bladder", "Scales"], "a": 2, "d": 2, "topic": "animals"}
+{"cat": "science", "q": "Besides lungs, frogs can breathe through their?", "o": ["Skin", "Ears", "Eyes", "Tongue"], "a": 0, "d": 2, "topic": "animals"}
+{"cat": "science", "q": "Legless, worm-like amphibians are called?", "o": ["Salamanders", "Newts", "Toads", "Caecilians"], "a": 3, "d": 3, "topic": "animals"}
+{"cat": "science", "q": "The Gila monster is a venomous?", "o": ["Snake", "Lizard", "Spider", "Frog"], "a": 1, "d": 3, "topic": "animals"}
+{"cat": "science", "q": "Organisms that can interbreed and have fertile young form a?", "o": ["Genus", "Family", "Species", "Class"], "a": 2, "d": 2, "topic": "animals"}
+{"cat": "science", "q": "A mule is born from a horse and a?", "o": ["Donkey", "Zebra", "Camel", "Yak"], "a": 0, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "Animals with a notochord at some stage belong to?", "o": ["Arthropoda", "Mollusca", "Annelida", "Chordata"], "a": 3, "d": 3, "topic": "animals"}
+{"cat": "science", "q": "How many compound eyes does an insect have?", "o": ["2", "4", "6", "8"], "a": 0, "d": 2, "topic": "animals"}
+{"cat": "science", "q": "Butterflies taste with sense organs on their?", "o": ["Wings", "Feet", "Eyes", "Antennae"], "a": 1, "d": 3, "topic": "animals"}
+{"cat": "science", "q": "The tube a butterfly uses to sip nectar is the?", "o": ["Antenna", "Stinger", "Mandible", "Proboscis"], "a": 3, "d": 2, "topic": "animals"}
+{"cat": "science", "q": "Ants communicate mainly using chemicals called?", "o": ["Hormones", "Enzymes", "Pheromones", "Toxins"], "a": 2, "d": 2, "topic": "animals"}
+{"cat": "science", "q": "Which insect glows at night?", "o": ["Moth", "Firefly", "Cricket", "Grasshopper"], "a": 1, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "Light produced by living things is called?", "o": ["Fluorescence", "Phosphorescence", "Incandescence", "Bioluminescence"], "a": 3, "d": 2, "topic": "animals"}
+{"cat": "science", "q": "Locusts travel in huge groups called?", "o": ["Herds", "Prides", "Swarms", "Pods"], "a": 2, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "Which bird is famous for copying human speech?", "o": ["Parrot", "Crow", "Pigeon", "Owl"], "a": 0, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "An owl can turn its head up to about?", "o": ["90°", "180°", "360°", "270°"], "a": 3, "d": 2, "topic": "animals"}
+{"cat": "science", "q": "Bird eggshells are mainly made of?", "o": ["Keratin", "Chitin", "Calcium carbonate", "Silica"], "a": 2, "d": 2, "topic": "animals"}
+{"cat": "science", "q": "Which Indian bird weaves a hanging nest of grass?", "o": ["House crow", "Baya weaver", "Sparrow", "Kingfisher"], "a": 1, "d": 2, "topic": "animals"}
+{"cat": "science", "q": "Which bird hunts at night with silent flight?", "o": ["Owl", "Crow", "Pigeon", "Parrot"], "a": 0, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "Which tiny animal, the water bear, survived in space?", "o": ["Ant", "Cockroach", "Tardigrade", "Earthworm"], "a": 2, "d": 3, "topic": "animals"}
+{"cat": "science", "q": "How many humps does a dromedary camel have?", "o": ["2", "1", "3", "0"], "a": 1, "d": 2, "topic": "animals"}
+{"cat": "science", "q": "A camel's hump mainly stores?", "o": ["Water", "Blood", "Milk", "Fat"], "a": 3, "d": 2, "topic": "animals"}
+{"cat": "science", "q": "Which animal is famous for building dams in rivers?", "o": ["Beaver", "Otter", "Muskrat", "Mole"], "a": 0, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "Which animal sheds and regrows its antlers every year?", "o": ["Cow", "Goat", "Deer", "Rhinoceros"], "a": 2, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "A rhinoceros horn is made of?", "o": ["Bone", "Ivory", "Enamel", "Keratin"], "a": 3, "d": 3, "topic": "animals"}
+{"cat": "science", "q": "Which mammal is famous for being extremely slow?", "o": ["Sloth", "Koala", "Panda", "Hedgehog"], "a": 0, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "Which sea animal has no brain, heart or bones?", "o": ["Octopus", "Jellyfish", "Crab", "Squid"], "a": 1, "d": 2, "topic": "animals"}
+{"cat": "science", "q": "Fish gills take in which gas from water?", "o": ["Nitrogen", "Oxygen", "Hydrogen", "Helium"], "a": 1, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "Which order of mammals has the most species?", "o": ["Bats", "Primates", "Rodents", "Whales"], "a": 2, "d": 3, "topic": "animals"}
+{"cat": "science", "q": "Which is the largest toothed whale?", "o": ["Killer whale", "Beluga", "Narwhal", "Sperm whale"], "a": 3, "d": 3, "topic": "animals"}
+{"cat": "science", "q": "Orcas are also known as?", "o": ["Killer whales", "Sea cows", "Sea lions", "Narwhals"], "a": 0, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "The narwhal's long tusk is actually a?", "o": ["Horn", "Tooth", "Bone", "Nose"], "a": 1, "d": 3, "topic": "animals"}
+{"cat": "science", "q": "How many toes does an ostrich have on each foot?", "o": ["3", "4", "2", "5"], "a": 2, "d": 3, "topic": "animals"}
+{"cat": "science", "q": "Which bird lays the largest egg for its body size?", "o": ["Ostrich", "Emu", "Hummingbird", "Kiwi"], "a": 3, "d": 3, "topic": "animals"}
+{"cat": "science", "q": "Which animal is known as the king of the jungle?", "o": ["Tiger", "Lion", "Elephant", "Gorilla"], "a": 1, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "Young fish are called?", "o": ["Cubs", "Kits", "Fry", "Calves"], "a": 2, "d": 2, "topic": "animals"}
+{"cat": "science", "q": "Which part of a fish helps it sense water movement?", "o": ["Swim bladder", "Gill cover", "Dorsal fin", "Lateral line"], "a": 3, "d": 2, "topic": "animals"}
+{"cat": "science", "q": "Which animal is known for its black-and-white stripes?", "o": ["Panda", "Skunk", "Zebra", "Badger"], "a": 2, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "What do caterpillars mainly eat?", "o": ["Leaves", "Insects", "Seeds", "Nectar"], "a": 0, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "Which animal uses a pouch-like throat to scoop fish?", "o": ["Flamingo", "Pelican", "Stork", "Heron"], "a": 1, "d": 2, "topic": "animals"}
+{"cat": "science", "q": "Flamingos get their pink colour from?", "o": ["Their blood", "Sunlight", "Their eggs", "Their food"], "a": 3, "d": 2, "topic": "animals"}
+{"cat": "science", "q": "Which bird cannot walk well and spends most life flying?", "o": ["Ostrich", "Swift", "Hen", "Peacock"], "a": 1, "d": 2, "topic": "animals"}
+{"cat": "science", "q": "A spider's web is made of?", "o": ["Silk", "Hair", "Wax", "Saliva"], "a": 0, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "Which animal makes a home called a hive?", "o": ["Ant", "Termite", "Spider", "Honeybee"], "a": 3, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "Which animal carries its home, a shell, on its back?", "o": ["Snail", "Slug", "Earthworm", "Leech"], "a": 0, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "Which arachnid has a venomous stinger on its tail?", "o": ["Spider", "Tick", "Scorpion", "Mite"], "a": 2, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "Which is the largest of the great apes?", "o": ["Gorilla", "Chimpanzee", "Orangutan", "Bonobo"], "a": 0, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "Which apes are our closest living relatives?", "o": ["Chimpanzees", "Gorillas", "Orangutans", "Gibbons"], "a": 0, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "Which ape lives in the wild only in Borneo and Sumatra?", "o": ["Gorilla", "Orangutan", "Chimpanzee", "Bonobo"], "a": 1, "d": 2, "topic": "animals"}
+{"cat": "science", "q": "How many horns does the Indian rhinoceros have?", "o": ["2", "3", "1", "0"], "a": 2, "d": 2, "topic": "animals"}
+{"cat": "science", "q": "Which is the heaviest snake in the world?", "o": ["Reticulated python", "King cobra", "Rock python", "Green anaconda"], "a": 3, "d": 2, "topic": "animals"}
+{"cat": "science", "q": "Which is the longest snake in the world?", "o": ["Reticulated python", "Green anaconda", "King cobra", "Rat snake"], "a": 0, "d": 3, "topic": "animals"}
+{"cat": "science", "q": "Pythons usually kill their prey by?", "o": ["Venom", "Constriction", "Electric shock", "Stinging"], "a": 1, "d": 2, "topic": "animals"}
+{"cat": "science", "q": "Which fish-eating crocodilian has a long, thin snout?", "o": ["Mugger", "Saltwater crocodile", "Gharial", "Alligator"], "a": 2, "d": 2, "topic": "animals"}
+{"cat": "science", "q": "Unlike most turtles, tortoises live mainly?", "o": ["In the sea", "In rivers", "Underground", "On land"], "a": 3, "d": 2, "topic": "animals"}
+{"cat": "science", "q": "Octopus blood is blue because of which pigment?", "o": ["Haemocyanin", "Haemoglobin", "Chlorophyll", "Melanin"], "a": 0, "d": 3, "topic": "animals"}
+{"cat": "science", "q": "Male peacocks show off their tail feathers mainly to?", "o": ["Fly faster", "Attract mates", "Keep warm", "Find food"], "a": 1, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "Which animal is among the elephant's closest living relatives?", "o": ["Rhinoceros", "Hippopotamus", "Hyrax", "Horse"], "a": 2, "d": 3, "topic": "animals"}
+{"cat": "science", "q": "The hippopotamus's closest living relatives are?", "o": ["Pigs", "Horses", "Rhinos", "Whales"], "a": 3, "d": 3, "topic": "animals"}
+{"cat": "science", "q": "Which forest animal is the giraffe's only living relative?", "o": ["Okapi", "Zebra", "Tapir", "Antelope"], "a": 0, "d": 3, "topic": "animals"}
+{"cat": "science", "q": "Which snake spreads a hood when alarmed?", "o": ["Python", "Cobra", "Rat snake", "Krait"], "a": 1, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "Which small mammal is famous for fighting cobras?", "o": ["Squirrel", "Rabbit", "Mongoose", "Otter"], "a": 2, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "Which animal breathes through a blowhole?", "o": ["Shark", "Seal", "Penguin", "Whale"], "a": 3, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "The olive ridley is a type of?", "o": ["Sea turtle", "Snake", "Crocodile", "Fish"], "a": 0, "d": 2, "topic": "animals"}
+{"cat": "science", "q": "Which is the world's largest rodent?", "o": ["Beaver", "Capybara", "Porcupine", "Rat"], "a": 1, "d": 2, "topic": "animals"}
+{"cat": "science", "q": "Porcupines defend themselves using sharp?", "o": ["Claws", "Teeth", "Quills", "Horns"], "a": 2, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "Which fish is born in rivers, lives at sea and returns to spawn?", "o": ["Rohu", "Catla", "Tuna", "Salmon"], "a": 3, "d": 2, "topic": "animals"}

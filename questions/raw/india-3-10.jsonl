@@ -1,0 +1,100 @@
+{"cat": "india", "q": "In which year was the India-China war fought?", "o": ["1965", "1971", "1959", "1962"], "a": 3, "d": 1, "topic": "Wars"}
+{"cat": "india", "q": "Who was India's Prime Minister during the 1962 war?", "o": ["Lal Bahadur Shastri", "Indira Gandhi", "Gulzarilal Nanda", "Jawaharlal Nehru"], "a": 3, "d": 1, "topic": "Wars"}
+{"cat": "india", "q": "Which Defence Minister resigned after the 1962 war?", "o": ["Baldev Singh", "Y.B. Chavan", "V.K. Krishna Menon", "Swaran Singh"], "a": 2, "d": 2, "topic": "Wars"}
+{"cat": "india", "q": "Who was India's Prime Minister during the 1965 war?", "o": ["Jawaharlal Nehru", "Indira Gandhi", "Morarji Desai", "Lal Bahadur Shastri"], "a": 3, "d": 1, "topic": "Wars"}
+{"cat": "india", "q": "The Tashkent Declaration ended which war?", "o": ["1962 war", "1971 war", "1965 war", "1947 war"], "a": 2, "d": 2, "topic": "Wars"}
+{"cat": "india", "q": "In which year was the Tashkent Declaration signed?", "o": ["1965", "1966", "1971", "1972"], "a": 1, "d": 2, "topic": "Wars"}
+{"cat": "india", "q": "Which country brokered the Tashkent talks?", "o": ["Soviet Union", "USA", "United Kingdom", "China"], "a": 0, "d": 2, "topic": "Wars"}
+{"cat": "india", "q": "In which city did Lal Bahadur Shastri die?", "o": ["New Delhi", "Moscow", "Tashkent", "Kabul"], "a": 2, "d": 1, "topic": "Wars"}
+{"cat": "india", "q": "Which soldier destroyed Patton tanks at Asal Uttar in 1965?", "o": ["Arun Khetarpal", "Somnath Sharma", "Abdul Hamid", "Shaitan Singh"], "a": 2, "d": 2, "topic": "Wars"}
+{"cat": "india", "q": "Who led the Indian Air Force in the 1965 war?", "o": ["Arjan Singh", "Subroto Mukerjee", "P.C. Lal", "Aspy Engineer"], "a": 0, "d": 2, "topic": "Wars"}
+{"cat": "india", "q": "Who was India's Prime Minister during the 1971 war?", "o": ["Morarji Desai", "Indira Gandhi", "Lal Bahadur Shastri", "Charan Singh"], "a": 1, "d": 1, "topic": "Wars"}
+{"cat": "india", "q": "The 1971 war led to the birth of which country?", "o": ["Pakistan", "Sri Lanka", "Myanmar", "Bangladesh"], "a": 3, "d": 1, "topic": "Wars"}
+{"cat": "india", "q": "On which date did Pakistan's army surrender in Dhaka in 1971?", "o": ["16 December 1971", "3 December 1971", "26 March 1971", "15 August 1971"], "a": 0, "d": 2, "topic": "Wars"}
+{"cat": "india", "q": "Which Pakistani general surrendered in Dhaka in 1971?", "o": ["Yahya Khan", "A.A.K. Niazi", "Tikka Khan", "Ayub Khan"], "a": 1, "d": 2, "topic": "Wars"}
+{"cat": "india", "q": "Which Indian general accepted Pakistan's surrender in 1971?", "o": ["Jagjit Singh Aurora", "Sam Manekshaw", "J.F.R. Jacob", "K.P. Candeth"], "a": 0, "d": 2, "topic": "Wars"}
+{"cat": "india", "q": "Who was India's Army Chief in the 1971 war?", "o": ["K.M. Cariappa", "Sam Manekshaw", "K.S. Thimayya", "J.N. Chaudhuri"], "a": 1, "d": 1, "topic": "Wars"}
+{"cat": "india", "q": "Who became India's first Field Marshal?", "o": ["K.M. Cariappa", "Sam Manekshaw", "K.S. Thimayya", "Arjan Singh"], "a": 1, "d": 1, "topic": "Wars"}
+{"cat": "india", "q": "Who was the second Indian Army officer made Field Marshal?", "o": ["K.S. Thimayya", "K.M. Cariappa", "J.N. Chaudhuri", "T.N. Raina"], "a": 1, "d": 2, "topic": "Wars"}
+{"cat": "india", "q": "Who became Bangladesh's founding leader in 1971?", "o": ["Sheikh Mujibur Rahman", "Ziaur Rahman", "Yahya Khan", "Zulfikar Ali Bhutto"], "a": 0, "d": 1, "topic": "Wars"}
+{"cat": "india", "q": "In which year did India sign the Indo-Soviet Treaty of Friendship?", "o": ["1962", "1966", "1971", "1980"], "a": 2, "d": 2, "topic": "Wars"}
+{"cat": "india", "q": "Operation Trident in 1971 struck which port?", "o": ["Chittagong", "Gwadar", "Dhaka", "Karachi"], "a": 3, "d": 2, "topic": "Wars"}
+{"cat": "india", "q": "Which Indian frigate was sunk in the 1971 war?", "o": ["INS Vikrant", "INS Delhi", "INS Rajput", "INS Khukri"], "a": 3, "d": 2, "topic": "Wars"}
+{"cat": "india", "q": "Which young tank officer won the Param Vir Chakra in 1971?", "o": ["Abdul Hamid", "Somnath Sharma", "Arun Khetarpal", "Vikram Batra"], "a": 2, "d": 2, "topic": "Wars"}
+{"cat": "india", "q": "In which year was the Simla Agreement signed?", "o": ["1971", "1966", "1975", "1972"], "a": 3, "d": 2, "topic": "Wars"}
+{"cat": "india", "q": "Who signed the Simla Agreement with Indira Gandhi?", "o": ["Yahya Khan", "Ayub Khan", "Zulfikar Ali Bhutto", "Zia-ul-Haq"], "a": 2, "d": 2, "topic": "Wars"}
+{"cat": "india", "q": "In which year was India's first aircraft carrier INS Vikrant commissioned?", "o": ["1961", "1947", "1971", "1987"], "a": 0, "d": 3, "topic": "Navy"}
+{"cat": "india", "q": "India's first INS Vikrant was bought from which country?", "o": ["United Kingdom", "USA", "Soviet Union", "France"], "a": 0, "d": 2, "topic": "Navy"}
+{"cat": "india", "q": "In which city was the Non-Aligned Movement founded in 1961?", "o": ["Bandung", "Cairo", "New Delhi", "Belgrade"], "a": 3, "d": 2, "topic": "NAM"}
+{"cat": "india", "q": "Which Indian leader co-founded the Non-Aligned Movement?", "o": ["Indira Gandhi", "Jawaharlal Nehru", "V.K. Krishna Menon", "Rajendra Prasad"], "a": 1, "d": 1, "topic": "NAM"}
+{"cat": "india", "q": "Which Egyptian leader co-founded the Non-Aligned Movement?", "o": ["Anwar Sadat", "Hosni Mubarak", "King Farouk", "Gamal Abdel Nasser"], "a": 3, "d": 2, "topic": "NAM"}
+{"cat": "india", "q": "Which Yugoslav leader co-founded the Non-Aligned Movement?", "o": ["Slobodan Milosevic", "Josip Broz Tito", "Alija Izetbegovic", "Milan Kucan"], "a": 1, "d": 2, "topic": "NAM"}
+{"cat": "india", "q": "In which year was the Bandung Afro-Asian Conference held?", "o": ["1947", "1961", "1955", "1965"], "a": 2, "d": 2, "topic": "NAM"}
+{"cat": "india", "q": "India hosted the 1983 NAM summit in?", "o": ["Mumbai", "New Delhi", "Kolkata", "Bengaluru"], "a": 1, "d": 2, "topic": "NAM"}
+{"cat": "india", "q": "In which city was the 1947 Asian Relations Conference held?", "o": ["Bandung", "Colombo", "New Delhi", "Rangoon"], "a": 2, "d": 3, "topic": "Foreign"}
+{"cat": "india", "q": "In which year was SAARC founded?", "o": ["1980", "1985", "1990", "1975"], "a": 1, "d": 2, "topic": "SAARC"}
+{"cat": "india", "q": "In which city was SAARC founded?", "o": ["Kathmandu", "New Delhi", "Colombo", "Dhaka"], "a": 3, "d": 2, "topic": "SAARC"}
+{"cat": "india", "q": "In which year did India and Nepal sign their Treaty of Peace and Friendship?", "o": ["1947", "1950", "1962", "1971"], "a": 1, "d": 3, "topic": "Foreign"}
+{"cat": "india", "q": "In which year did India send the IPKF to Sri Lanka?", "o": ["1983", "1990", "1975", "1987"], "a": 3, "d": 2, "topic": "Foreign"}
+{"cat": "india", "q": "Operation Cactus in 1988 helped which country?", "o": ["Maldives", "Sri Lanka", "Seychelles", "Mauritius"], "a": 0, "d": 2, "topic": "Foreign"}
+{"cat": "india", "q": "In which year was the National Emergency declared?", "o": ["1975", "1971", "1977", "1984"], "a": 0, "d": 1, "topic": "Emergency"}
+{"cat": "india", "q": "In which year was the 1975 Emergency lifted?", "o": ["1976", "1977", "1979", "1980"], "a": 1, "d": 2, "topic": "Emergency"}
+{"cat": "india", "q": "Which President proclaimed the 1975 Emergency?", "o": ["V.V. Giri", "Zakir Hussain", "Neelam Sanjiva Reddy", "Fakhruddin Ali Ahmed"], "a": 3, "d": 2, "topic": "Emergency"}
+{"cat": "india", "q": "Who called for 'Total Revolution' in 1974?", "o": ["Jayaprakash Narayan", "Ram Manohar Lohia", "Vinoba Bhave", "Morarji Desai"], "a": 0, "d": 1, "topic": "JP"}
+{"cat": "india", "q": "Jayaprakash Narayan was popularly known as?", "o": ["Lokmanya", "Deshbandhu", "Loknayak", "Netaji"], "a": 2, "d": 2, "topic": "JP"}
+{"cat": "india", "q": "Who was India's first woman Prime Minister?", "o": ["Sarojini Naidu", "Sucheta Kripalani", "Indira Gandhi", "Vijaya Lakshmi Pandit"], "a": 2, "d": 1, "topic": "PMs"}
+{"cat": "india", "q": "In which year did Indira Gandhi first become Prime Minister?", "o": ["1964", "1966", "1971", "1977"], "a": 1, "d": 2, "topic": "PMs"}
+{"cat": "india", "q": "In which year did Jawaharlal Nehru die?", "o": ["1962", "1966", "1964", "1960"], "a": 2, "d": 2, "topic": "PMs"}
+{"cat": "india", "q": "Who was acting Prime Minister after Nehru's death?", "o": ["Gulzarilal Nanda", "Morarji Desai", "Lal Bahadur Shastri", "Y.B. Chavan"], "a": 0, "d": 2, "topic": "PMs"}
+{"cat": "india", "q": "Who was India's second President?", "o": ["Zakir Hussain", "V.V. Giri", "Rajendra Prasad", "S. Radhakrishnan"], "a": 3, "d": 2, "topic": "Presidents"}
+{"cat": "india", "q": "Who was India's third President?", "o": ["V.V. Giri", "Zakir Hussain", "S. Radhakrishnan", "Fakhruddin Ali Ahmed"], "a": 1, "d": 2, "topic": "Presidents"}
+{"cat": "india", "q": "Who was elected President of India in 1969?", "o": ["Zakir Hussain", "N. Sanjiva Reddy", "V.V. Giri", "Fakhruddin Ali Ahmed"], "a": 2, "d": 2, "topic": "Presidents"}
+{"cat": "india", "q": "In which year was the Integrated Guided Missile Development Programme begun?", "o": ["1983", "1974", "1990", "1969"], "a": 0, "d": 3, "topic": "Missiles"}
+{"cat": "india", "q": "Which missile was the first tested under IGMDP, in 1988?", "o": ["Prithvi", "Agni", "Akash", "Nag"], "a": 0, "d": 2, "topic": "Missiles"}
+{"cat": "india", "q": "In which year was the Agni missile first tested?", "o": ["1989", "1983", "1995", "1980"], "a": 0, "d": 3, "topic": "Missiles"}
+{"cat": "india", "q": "Who founded Hindustan Aircraft in Bangalore in 1940?", "o": ["J.R.D. Tata", "Walchand Hirachand", "G.D. Birla", "Jamnalal Bajaj"], "a": 1, "d": 3, "topic": "Defence"}
+{"cat": "india", "q": "In which year was the Dowry Prohibition Act passed?", "o": ["1961", "1950", "1975", "1986"], "a": 0, "d": 3, "topic": "Laws"}
+{"cat": "india", "q": "In which year was the Consumer Protection Act passed?", "o": ["1972", "1961", "1986", "1990"], "a": 2, "d": 3, "topic": "Laws"}
+{"cat": "india", "q": "Which 1973 case laid down the 'basic structure' doctrine?", "o": ["Golaknath", "Minerva Mills", "Maneka Gandhi", "Kesavananda Bharati"], "a": 3, "d": 2, "topic": "Laws"}
+{"cat": "india", "q": "Who was the Indian Army chief during the 1962 war?", "o": ["K.S. Thimayya", "J.N. Chaudhuri", "P.N. Thapar", "K.M. Cariappa"], "a": 2, "d": 3, "topic": "Wars"}
+{"cat": "india", "q": "Who was the Indian Army chief during the 1965 war?", "o": ["P.N. Thapar", "Sam Manekshaw", "K.S. Thimayya", "J.N. Chaudhuri"], "a": 3, "d": 3, "topic": "Wars"}
+{"cat": "india", "q": "Who was the Indian Air Force chief during the 1971 war?", "o": ["P.C. Lal", "Arjan Singh", "Subroto Mukerjee", "O.P. Mehra"], "a": 0, "d": 3, "topic": "Wars"}
+{"cat": "india", "q": "Who was the Indian Navy chief during the 1971 war?", "o": ["R.D. Katari", "S.M. Nanda", "A.K. Chatterji", "S.N. Kohli"], "a": 1, "d": 3, "topic": "Wars"}
+{"cat": "india", "q": "On which date did the 1971 India-Pakistan war formally begin?", "o": ["16 December 1971", "26 March 1971", "3 December 1971", "9 August 1971"], "a": 2, "d": 3, "topic": "Wars"}
+{"cat": "india", "q": "Indian Navy Day, marking the 1971 Karachi strike, falls on?", "o": ["15 January", "8 October", "16 December", "4 December"], "a": 3, "d": 2, "topic": "Wars"}
+{"cat": "india", "q": "Indian Army Day is observed on?", "o": ["15 January", "26 January", "8 October", "4 December"], "a": 0, "d": 2, "topic": "Army"}
+{"cat": "india", "q": "The Battle of Longewala was fought during which war?", "o": ["1962 war", "1971 war", "1965 war", "1947 war"], "a": 1, "d": 2, "topic": "Wars"}
+{"cat": "india", "q": "Who led the Indian company at the Battle of Longewala?", "o": ["Arun Khetarpal", "Abdul Hamid", "Kuldip Singh Chandpuri", "Hoshiar Singh"], "a": 2, "d": 3, "topic": "Wars"}
+{"cat": "india", "q": "Which IAF pilot won the Param Vir Chakra in 1971?", "o": ["Arjan Singh", "P.C. Lal", "Rakesh Sharma", "Nirmal Jit Singh Sekhon"], "a": 3, "d": 3, "topic": "Wars"}
+{"cat": "india", "q": "Which country sent its Seventh Fleet to the Bay of Bengal in 1971?", "o": ["USA", "Soviet Union", "United Kingdom", "China"], "a": 0, "d": 1, "topic": "Wars"}
+{"cat": "india", "q": "Bangladesh's 1971 liberation fighters were called?", "o": ["Azad Hind Fauj", "Mukti Bahini", "Razakars", "Khudai Khidmatgar"], "a": 1, "d": 1, "topic": "Wars"}
+{"cat": "india", "q": "Which Pakistani submarine sank off Visakhapatnam in 1971?", "o": ["PNS Hangor", "PNS Khaibar", "PNS Ghazi", "PNS Badr"], "a": 2, "d": 2, "topic": "Wars"}
+{"cat": "india", "q": "Who was Pakistan's President during the 1971 war?", "o": ["Ayub Khan", "Zia-ul-Haq", "Zulfikar Ali Bhutto", "Yahya Khan"], "a": 3, "d": 2, "topic": "Wars"}
+{"cat": "india", "q": "Who was Pakistan's President during the 1965 war?", "o": ["Ayub Khan", "Yahya Khan", "Zia-ul-Haq", "Iskander Mirza"], "a": 0, "d": 2, "topic": "Wars"}
+{"cat": "india", "q": "Which Soviet premier hosted the 1966 Tashkent talks?", "o": ["Nikita Khrushchev", "Alexei Kosygin", "Leonid Brezhnev", "Mikhail Gorbachev"], "a": 1, "d": 2, "topic": "Wars"}
+{"cat": "india", "q": "Who was the US President during the 1971 war?", "o": ["Lyndon Johnson", "Gerald Ford", "Richard Nixon", "Jimmy Carter"], "a": 2, "d": 2, "topic": "Wars"}
+{"cat": "india", "q": "What was India's first indigenous jet fighter?", "o": ["Gnat", "MiG-21", "Tejas", "HF-24 Marut"], "a": 3, "d": 3, "topic": "Defence"}
+{"cat": "india", "q": "Which German engineer designed the HF-24 Marut?", "o": ["Kurt Tank", "Willy Messerschmitt", "Wernher von Braun", "Hugo Junkers"], "a": 0, "d": 3, "topic": "Defence"}
+{"cat": "india", "q": "Which Soviet fighter did HAL begin building in the 1960s?", "o": ["Su-30", "MiG-21", "MiG-29", "Sukhoi-7"], "a": 1, "d": 2, "topic": "Defence"}
+{"cat": "india", "q": "What was India's first indigenously built main battle tank?", "o": ["Arjun", "Ajeya", "Vijayanta", "Bhishma"], "a": 2, "d": 3, "topic": "Defence"}
+{"cat": "india", "q": "Which nuclear submarine did India lease from the USSR in 1988?", "o": ["INS Arihant", "INS Kalvari", "INS Sindhughosh", "INS Chakra"], "a": 3, "d": 3, "topic": "Defence"}
+{"cat": "india", "q": "What was the name of India's first submarine, commissioned in 1967?", "o": ["INS Kalvari", "INS Chakra", "INS Khukri", "INS Vikrant"], "a": 0, "d": 3, "topic": "Defence"}
+{"cat": "india", "q": "In which year was the Border Security Force raised?", "o": ["1962", "1965", "1971", "1947"], "a": 1, "d": 3, "topic": "Defence"}
+{"cat": "india", "q": "In which year was the ITBP raised?", "o": ["1965", "1971", "1962", "1950"], "a": 2, "d": 3, "topic": "Defence"}
+{"cat": "india", "q": "India's external intelligence agency set up in 1968 is?", "o": ["IB", "CBI", "NIA", "R&AW"], "a": 3, "d": 2, "topic": "Defence"}
+{"cat": "india", "q": "In which year was the CBI set up?", "o": ["1963", "1947", "1971", "1985"], "a": 0, "d": 3, "topic": "Defence"}
+{"cat": "india", "q": "In which year did Nehru first visit the USA as PM?", "o": ["1947", "1949", "1955", "1961"], "a": 1, "d": 3, "topic": "Foreign"}
+{"cat": "india", "q": "Which PM visited China in 1988, the first such visit since 1954?", "o": ["Indira Gandhi", "Morarji Desai", "Rajiv Gandhi", "V.P. Singh"], "a": 2, "d": 3, "topic": "Foreign"}
+{"cat": "india", "q": "Which commission probed excesses of the 1975 Emergency?", "o": ["Sarkaria Commission", "Mandal Commission", "Kothari Commission", "Shah Commission"], "a": 3, "d": 2, "topic": "Emergency"}
+{"cat": "india", "q": "Who became Prime Minister in March 1977?", "o": ["Morarji Desai", "Charan Singh", "Jagjivan Ram", "Indira Gandhi"], "a": 0, "d": 2, "topic": "PMs"}
+{"cat": "india", "q": "Which Prime Minister never faced Parliament while in office?", "o": ["Morarji Desai", "Charan Singh", "Gulzarilal Nanda", "V.P. Singh"], "a": 1, "d": 2, "topic": "PMs"}
+{"cat": "india", "q": "In which year did Indira Gandhi return as Prime Minister?", "o": ["1977", "1979", "1980", "1984"], "a": 2, "d": 2, "topic": "PMs"}
+{"cat": "india", "q": "Who became Prime Minister in 1984 after Indira Gandhi?", "o": ["Narasimha Rao", "V.P. Singh", "Zail Singh", "Rajiv Gandhi"], "a": 3, "d": 1, "topic": "PMs"}
+{"cat": "india", "q": "Who became Prime Minister in December 1989?", "o": ["V.P. Singh", "Chandra Shekhar", "Rajiv Gandhi", "Charan Singh"], "a": 0, "d": 2, "topic": "PMs"}
+{"cat": "india", "q": "In which year did Neelam Sanjiva Reddy become President?", "o": ["1969", "1977", "1974", "1982"], "a": 1, "d": 3, "topic": "Presidents"}
+{"cat": "india", "q": "Who was President of India from 1982 to 1987?", "o": ["R. Venkataraman", "N. Sanjiva Reddy", "Zail Singh", "V.V. Giri"], "a": 2, "d": 2, "topic": "Presidents"}
+{"cat": "india", "q": "Who became President of India in 1987?", "o": ["Zail Singh", "Shankar Dayal Sharma", "K.R. Narayanan", "R. Venkataraman"], "a": 3, "d": 2, "topic": "Presidents"}
+{"cat": "india", "q": "Who became India's first woman IPS officer in 1972?", "o": ["Kiran Bedi", "Anna Rajam Malhotra", "Fathima Beevi", "Bachendri Pal"], "a": 0, "d": 1, "topic": "Firsts"}
+{"cat": "india", "q": "Who was the first Indian woman to climb Mount Everest, in 1984?", "o": ["Santosh Yadav", "Bachendri Pal", "Arunima Sinha", "Kiran Bedi"], "a": 1, "d": 1, "topic": "Firsts"}
+{"cat": "india", "q": "Who was India's first woman IAS officer?", "o": ["Kiran Bedi", "C.B. Muthamma", "Anna Rajam Malhotra", "Fathima Beevi"], "a": 2, "d": 3, "topic": "Firsts"}
+{"cat": "india", "q": "Who became the first woman judge of the Supreme Court in 1989?", "o": ["Leila Seth", "Anna Chandy", "Sujata Manohar", "Fathima Beevi"], "a": 3, "d": 2, "topic": "Firsts"}

@@ -1,0 +1,100 @@
+{"cat": "india", "q": "In which year was the Battle of Plassey fought?", "o": ["1764", "1757", "1761", "1857"], "a": 1, "d": 1, "topic": "Plassey"}
+{"cat": "india", "q": "Who led the British forces at the Battle of Plassey?", "o": ["Warren Hastings", "Robert Clive", "Lord Cornwallis", "Hector Munro"], "a": 1, "d": 1, "topic": "Plassey"}
+{"cat": "india", "q": "Which Nawab of Bengal lost the Battle of Plassey?", "o": ["Mir Qasim", "Alivardi Khan", "Shuja-ud-Daula", "Siraj-ud-Daulah"], "a": 3, "d": 1, "topic": "Plassey"}
+{"cat": "india", "q": "Which commander betrayed Siraj-ud-Daulah at Plassey?", "o": ["Mir Jafar", "Mir Qasim", "Shuja-ud-Daula", "Murshid Quli Khan"], "a": 0, "d": 2, "topic": "Plassey"}
+{"cat": "india", "q": "In which year did the 'Black Hole of Calcutta' incident occur?", "o": ["1757", "1764", "1756", "1748"], "a": 2, "d": 3, "topic": "Plassey"}
+{"cat": "india", "q": "In which year was the Battle of Buxar fought?", "o": ["1757", "1764", "1761", "1773"], "a": 1, "d": 2, "topic": "Buxar"}
+{"cat": "india", "q": "Who led the British army at the Battle of Buxar?", "o": ["Robert Clive", "Hector Munro", "Eyre Coote", "Arthur Wellesley"], "a": 1, "d": 2, "topic": "Buxar"}
+{"cat": "india", "q": "Which Mughal emperor fought the British at Buxar?", "o": ["Aurangzeb", "Shah Alam II", "Bahadur Shah Zafar", "Akbar II"], "a": 1, "d": 2, "topic": "Buxar"}
+{"cat": "india", "q": "Which Nawab of Awadh fought the British at Buxar?", "o": ["Asaf-ud-Daula", "Wajid Ali Shah", "Shuja-ud-Daula", "Saadat Ali Khan"], "a": 2, "d": 2, "topic": "Buxar"}
+{"cat": "india", "q": "In which year was the Treaty of Allahabad signed?", "o": ["1757", "1765", "1764", "1772"], "a": 1, "d": 2, "topic": "Allahabad"}
+{"cat": "india", "q": "Who introduced the 'dual government' in Bengal?", "o": ["Warren Hastings", "Lord Wellesley", "Robert Clive", "Lord Cornwallis"], "a": 2, "d": 2, "topic": "Bengal"}
+{"cat": "india", "q": "The great Bengal famine under Company rule struck in?", "o": ["1770", "1757", "1793", "1801"], "a": 0, "d": 3, "topic": "Bengal"}
+{"cat": "india", "q": "In which year was the Third Battle of Panipat fought?", "o": ["1757", "1761", "1764", "1739"], "a": 1, "d": 2, "topic": "Panipat"}
+{"cat": "india", "q": "Who defeated the Marathas at Panipat in 1761?", "o": ["Nadir Shah", "Ahmad Shah Abdali", "Robert Clive", "Hyder Ali"], "a": 1, "d": 2, "topic": "Panipat"}
+{"cat": "india", "q": "Who led the Maratha army at Panipat in 1761?", "o": ["Sadashivrao Bhau", "Baji Rao I", "Mahadji Scindia", "Nana Fadnavis"], "a": 0, "d": 2, "topic": "Panipat"}
+{"cat": "india", "q": "Who was the father of Tipu Sultan?", "o": ["Chanda Sahib", "Hyder Ali", "Mir Jafar", "Nana Fadnavis"], "a": 1, "d": 1, "topic": "Mysore"}
+{"cat": "india", "q": "Which ruler was called the 'Tiger of Mysore'?", "o": ["Hyder Ali", "Chanda Sahib", "Tipu Sultan", "Krishnaraja Wodeyar"], "a": 2, "d": 1, "topic": "Mysore"}
+{"cat": "india", "q": "In which year was Tipu Sultan killed in battle?", "o": ["1799", "1792", "1784", "1803"], "a": 0, "d": 2, "topic": "Mysore"}
+{"cat": "india", "q": "What was the capital of Tipu Sultan?", "o": ["Srirangapatna", "Bidar", "Vellore", "Golconda"], "a": 0, "d": 2, "topic": "Mysore"}
+{"cat": "india", "q": "Which treaty ended the Third Anglo-Mysore War?", "o": ["Treaty of Mangalore", "Treaty of Madras", "Treaty of Salbai", "Treaty of Seringapatam"], "a": 3, "d": 3, "topic": "Mysore"}
+{"cat": "india", "q": "Which treaty ended the Second Anglo-Mysore War in 1784?", "o": ["Treaty of Madras", "Treaty of Salbai", "Treaty of Bassein", "Treaty of Mangalore"], "a": 3, "d": 3, "topic": "Mysore"}
+{"cat": "india", "q": "Which 1769 treaty ended the First Anglo-Mysore War?", "o": ["Treaty of Mangalore", "Treaty of Allahabad", "Treaty of Madras", "Treaty of Surat"], "a": 2, "d": 3, "topic": "Mysore"}
+{"cat": "india", "q": "Hyder Ali died during which war?", "o": ["First Anglo-Mysore War", "Third Anglo-Mysore War", "First Carnatic War", "Second Anglo-Mysore War"], "a": 3, "d": 2, "topic": "Mysore"}
+{"cat": "india", "q": "Which Governor-General defeated Tipu Sultan in 1799?", "o": ["Lord Cornwallis", "Warren Hastings", "Lord Wellesley", "Lord Minto"], "a": 2, "d": 2, "topic": "Mysore"}
+{"cat": "india", "q": "Which Governor-General led the Third Anglo-Mysore War?", "o": ["Lord Wellesley", "Warren Hastings", "Lord Cornwallis", "John Shore"], "a": 2, "d": 3, "topic": "Mysore"}
+{"cat": "india", "q": "After Tipu's death, Mysore was handed back to which dynasty?", "o": ["Wodeyars", "Nizams", "Holkars", "Scindias"], "a": 0, "d": 2, "topic": "Mysore"}
+{"cat": "india", "q": "Who introduced the Subsidiary Alliance system?", "o": ["Lord Dalhousie", "Lord Cornwallis", "Lord Wellesley", "Warren Hastings"], "a": 2, "d": 2, "topic": "Wellesley"}
+{"cat": "india", "q": "Under the Subsidiary Alliance, Indian rulers had to station?", "o": ["British troops", "French officers", "Mughal envoys", "Portuguese ships"], "a": 0, "d": 2, "topic": "Wellesley"}
+{"cat": "india", "q": "Which state was the first to accept the Subsidiary Alliance?", "o": ["Hyderabad", "Awadh", "Travancore", "Baroda"], "a": 0, "d": 2, "topic": "Wellesley"}
+{"cat": "india", "q": "Which treaty ended the First Anglo-Maratha War?", "o": ["Treaty of Bassein", "Treaty of Surat", "Treaty of Salbai", "Treaty of Purandar"], "a": 2, "d": 2, "topic": "Marathas"}
+{"cat": "india", "q": "By which 1802 treaty did Peshwa Baji Rao II accept British protection?", "o": ["Treaty of Salbai", "Treaty of Bassein", "Treaty of Surat", "Treaty of Deogaon"], "a": 1, "d": 2, "topic": "Marathas"}
+{"cat": "india", "q": "Who was the last Peshwa of the Marathas?", "o": ["Madhav Rao I", "Baji Rao II", "Balaji Vishwanath", "Narayan Rao"], "a": 1, "d": 2, "topic": "Marathas"}
+{"cat": "india", "q": "In which year did the Third Anglo-Maratha War end?", "o": ["1805", "1799", "1818", "1857"], "a": 2, "d": 3, "topic": "Marathas"}
+{"cat": "india", "q": "Which Maratha minister was called the 'Maratha Machiavelli'?", "o": ["Mahadji Scindia", "Malhar Rao Holkar", "Baji Rao I", "Nana Fadnavis"], "a": 3, "d": 2, "topic": "Marathas"}
+{"cat": "india", "q": "The Battle of Assaye in 1803 was fought against the?", "o": ["Marathas", "Sikhs", "Rohillas", "French"], "a": 0, "d": 2, "topic": "Marathas"}
+{"cat": "india", "q": "Who was the first Governor-General of Bengal?", "o": ["Robert Clive", "Lord Cornwallis", "Warren Hastings", "Lord Wellesley"], "a": 2, "d": 1, "topic": "Hastings"}
+{"cat": "india", "q": "Which Governor-General faced impeachment in Britain?", "o": ["Lord Cornwallis", "Lord Wellesley", "Warren Hastings", "Lord Dalhousie"], "a": 2, "d": 2, "topic": "Hastings"}
+{"cat": "india", "q": "Who led the impeachment of Warren Hastings in Britain?", "o": ["Lord North", "Robert Clive", "Lord Macartney", "Edmund Burke"], "a": 3, "d": 3, "topic": "Hastings"}
+{"cat": "india", "q": "In which year was the Regulating Act passed?", "o": ["1784", "1773", "1793", "1813"], "a": 1, "d": 2, "topic": "Acts"}
+{"cat": "india", "q": "Under the Regulating Act, the Governor-General's council had how many members?", "o": ["3", "4", "5", "6"], "a": 1, "d": 3, "topic": "Acts"}
+{"cat": "india", "q": "In which year was the Supreme Court at Calcutta set up?", "o": ["1774", "1773", "1784", "1793"], "a": 0, "d": 3, "topic": "Acts"}
+{"cat": "india", "q": "Who was the first Chief Justice of the Supreme Court at Calcutta?", "o": ["William Jones", "Robert Chambers", "John Hyde", "Elijah Impey"], "a": 3, "d": 2, "topic": "Acts"}
+{"cat": "india", "q": "In which year was Pitt's India Act passed?", "o": ["1773", "1793", "1784", "1813"], "a": 2, "d": 2, "topic": "Acts"}
+{"cat": "india", "q": "Which Act set up the Board of Control for Indian affairs?", "o": ["Pitt's India Act", "Regulating Act", "Charter Act 1813", "Charter Act 1853"], "a": 0, "d": 2, "topic": "Acts"}
+{"cat": "india", "q": "Pitt's India Act was named after which British Prime Minister?", "o": ["William Pitt the Elder", "Lord North", "Robert Walpole", "William Pitt the Younger"], "a": 3, "d": 3, "topic": "Acts"}
+{"cat": "india", "q": "Which Act ended the Company's trade monopoly in India?", "o": ["Charter Act 1833", "Charter Act 1813", "Regulating Act", "Pitt's India Act"], "a": 1, "d": 2, "topic": "Acts"}
+{"cat": "india", "q": "How much did the Charter Act of 1813 set aside yearly for education?", "o": ["10 lakh rupees", "50,000 rupees", "5 lakh rupees", "1 lakh rupees"], "a": 3, "d": 3, "topic": "Acts"}
+{"cat": "india", "q": "Which Act created the post of Governor-General of India?", "o": ["Charter Act 1813", "Regulating Act", "Charter Act 1853", "Charter Act 1833"], "a": 3, "d": 2, "topic": "Acts"}
+{"cat": "india", "q": "Which Act brought open competition for civil service jobs?", "o": ["Charter Act 1853", "Charter Act 1833", "Pitt's India Act", "Regulating Act"], "a": 0, "d": 3, "topic": "Acts"}
+{"cat": "india", "q": "Who was the first Governor-General of India?", "o": ["Warren Hastings", "Lord Canning", "Lord William Bentinck", "Lord Dalhousie"], "a": 2, "d": 1, "topic": "Bentinck"}
+{"cat": "india", "q": "Who introduced the Permanent Settlement?", "o": ["Warren Hastings", "Lord Cornwallis", "Lord Wellesley", "Lord Dalhousie"], "a": 1, "d": 2, "topic": "Cornwallis"}
+{"cat": "india", "q": "In which year was the Permanent Settlement introduced?", "o": ["1773", "1765", "1793", "1813"], "a": 2, "d": 2, "topic": "Cornwallis"}
+{"cat": "india", "q": "Who is called the father of the civil services in India?", "o": ["Warren Hastings", "Lord Ripon", "Lord Cornwallis", "Lord Curzon"], "a": 2, "d": 2, "topic": "Cornwallis"}
+{"cat": "india", "q": "The Permanent Settlement recognised whom as owners of land?", "o": ["Ryots", "Village councils", "The Company", "Zamindars"], "a": 3, "d": 2, "topic": "Land"}
+{"cat": "india", "q": "The Ryotwari system is linked with which officer?", "o": ["Thomas Munro", "Holt Mackenzie", "John Shore", "Charles Metcalfe"], "a": 0, "d": 2, "topic": "Land"}
+{"cat": "india", "q": "The Mahalwari system was devised by?", "o": ["Holt Mackenzie", "Thomas Munro", "John Shore", "Mountstuart Elphinstone"], "a": 0, "d": 3, "topic": "Land"}
+{"cat": "india", "q": "Which Governor-General died at Ghazipur in 1805?", "o": ["Lord Cornwallis", "Lord Wellesley", "Warren Hastings", "Lord Minto"], "a": 0, "d": 3, "topic": "Cornwallis"}
+{"cat": "india", "q": "Which Governor-General abolished Sati?", "o": ["Lord Dalhousie", "Lord Canning", "Warren Hastings", "Lord William Bentinck"], "a": 3, "d": 1, "topic": "Bentinck"}
+{"cat": "india", "q": "In which year was Sati abolished?", "o": ["1856", "1835", "1813", "1829"], "a": 3, "d": 2, "topic": "Bentinck"}
+{"cat": "india", "q": "Which reformer campaigned to abolish Sati?", "o": ["Raja Ram Mohan Roy", "Jyotirao Phule", "Keshab Chandra Sen", "Gopal Hari Deshmukh"], "a": 0, "d": 1, "topic": "Reform"}
+{"cat": "india", "q": "Which officer led the drive to suppress Thuggee?", "o": ["Thomas Munro", "Charles Napier", "James Outram", "William Sleeman"], "a": 3, "d": 3, "topic": "Bentinck"}
+{"cat": "india", "q": "In which year was Macaulay's Minute on education issued?", "o": ["1835", "1813", "1854", "1857"], "a": 0, "d": 2, "topic": "Education"}
+{"cat": "india", "q": "Which 1854 despatch is called the Magna Carta of English education in India?", "o": ["Macaulay's Minute", "Hunter Report", "Sadler Report", "Wood's Despatch"], "a": 3, "d": 2, "topic": "Education"}
+{"cat": "india", "q": "Who is called the 'liberator of the Indian press'?", "o": ["Lord Lytton", "Lord Ripon", "Lord Wellesley", "Charles Metcalfe"], "a": 3, "d": 2, "topic": "Press"}
+{"cat": "india", "q": "The Doctrine of Lapse is linked with which Governor-General?", "o": ["Lord Wellesley", "Lord Canning", "Lord Cornwallis", "Lord Dalhousie"], "a": 3, "d": 1, "topic": "Dalhousie"}
+{"cat": "india", "q": "Which state was the first to be annexed under the Doctrine of Lapse?", "o": ["Jhansi", "Nagpur", "Satara", "Sambalpur"], "a": 2, "d": 2, "topic": "Dalhousie"}
+{"cat": "india", "q": "Which kingdom was annexed under the Doctrine of Lapse in 1853?", "o": ["Nagpur", "Awadh", "Sindh", "Mysore"], "a": 0, "d": 3, "topic": "Dalhousie"}
+{"cat": "india", "q": "On what ground did Dalhousie annex Awadh?", "o": ["Doctrine of Lapse", "Misgovernance", "Unpaid tribute", "Defeat in war"], "a": 1, "d": 2, "topic": "Dalhousie"}
+{"cat": "india", "q": "In which year was Awadh annexed by the British?", "o": ["1849", "1856", "1857", "1843"], "a": 1, "d": 2, "topic": "Dalhousie"}
+{"cat": "india", "q": "Lower Burma was annexed by the British in?", "o": ["1826", "1852", "1885", "1843"], "a": 1, "d": 3, "topic": "Dalhousie"}
+{"cat": "india", "q": "India's first passenger train ran from Bombay to?", "o": ["Pune", "Surat", "Thane", "Kalyan"], "a": 2, "d": 1, "topic": "Railways"}
+{"cat": "india", "q": "In which year did India's first passenger train run?", "o": ["1857", "1835", "1869", "1853"], "a": 3, "d": 1, "topic": "Railways"}
+{"cat": "india", "q": "Under which Governor-General did India's first train run?", "o": ["Lord Canning", "Lord Dalhousie", "Lord Bentinck", "Lord Hardinge"], "a": 1, "d": 2, "topic": "Railways"}
+{"cat": "india", "q": "India's first experimental telegraph line ran from Calcutta to?", "o": ["Agra", "Diamond Harbour", "Bombay", "Peshawar"], "a": 1, "d": 3, "topic": "Telegraph"}
+{"cat": "india", "q": "India Post began as a department in which year?", "o": ["1854", "1837", "1873", "1898"], "a": 0, "d": 3, "topic": "Post"}
+{"cat": "india", "q": "The universities of Calcutta, Bombay and Madras were set up in?", "o": ["1835", "1854", "1882", "1857"], "a": 3, "d": 2, "topic": "Universities"}
+{"cat": "india", "q": "Who founded the Asiatic Society of Bengal in 1784?", "o": ["William Jones", "Warren Hastings", "James Prinsep", "Max Muller"], "a": 0, "d": 2, "topic": "Society"}
+{"cat": "india", "q": "Who founded Fort William College in Calcutta?", "o": ["Lord Cornwallis", "Lord Wellesley", "Warren Hastings", "Lord Minto"], "a": 1, "d": 2, "topic": "Wellesley"}
+{"cat": "india", "q": "Which ruler was known as 'Sher-e-Punjab'?", "o": ["Duleep Singh", "Hari Singh Nalwa", "Ranjit Singh", "Kharak Singh"], "a": 2, "d": 1, "topic": "Punjab"}
+{"cat": "india", "q": "In which year did Ranjit Singh sign the Treaty of Amritsar?", "o": ["1799", "1818", "1809", "1846"], "a": 2, "d": 3, "topic": "Punjab"}
+{"cat": "india", "q": "What was the capital of Maharaja Ranjit Singh's kingdom?", "o": ["Amritsar", "Lahore", "Multan", "Peshawar"], "a": 1, "d": 2, "topic": "Punjab"}
+{"cat": "india", "q": "Who was the last Maharaja of Ranjit Singh's kingdom?", "o": ["Kharak Singh", "Sher Singh", "Duleep Singh", "Nau Nihal Singh"], "a": 2, "d": 2, "topic": "Punjab"}
+{"cat": "india", "q": "Which treaty ended the First Anglo-Sikh War in 1846?", "o": ["Treaty of Lahore", "Treaty of Amritsar", "Treaty of Yandabo", "Treaty of Sugauli"], "a": 0, "d": 3, "topic": "Punjab"}
+{"cat": "india", "q": "In which year did the British annex Punjab?", "o": ["1846", "1849", "1856", "1839"], "a": 1, "d": 2, "topic": "Punjab"}
+{"cat": "india", "q": "After 1849, the Koh-i-Noor diamond was presented to?", "o": ["Lord Dalhousie", "King George III", "Napoleon III", "Queen Victoria"], "a": 3, "d": 1, "topic": "Punjab"}
+{"cat": "india", "q": "In which year did the British annex Sindh?", "o": ["1849", "1856", "1839", "1843"], "a": 3, "d": 3, "topic": "Sindh"}
+{"cat": "india", "q": "Which British general conquered Sindh in 1843?", "o": ["Charles Napier", "Hugh Gough", "Colin Campbell", "Henry Lawrence"], "a": 0, "d": 2, "topic": "Sindh"}
+{"cat": "india", "q": "Which Governor-General began the First Anglo-Afghan War?", "o": ["Lord Ellenborough", "Lord Amherst", "Lord Hastings", "Lord Auckland"], "a": 3, "d": 3, "topic": "Afghan"}
+{"cat": "india", "q": "Which treaty ended the First Anglo-Burmese War?", "o": ["Treaty of Yandabo", "Treaty of Sugauli", "Treaty of Lahore", "Treaty of Bassein"], "a": 0, "d": 3, "topic": "Burma"}
+{"cat": "india", "q": "Which Governor-General fought the First Anglo-Burmese War?", "o": ["Lord Auckland", "Lord Minto", "Lord Hardinge", "Lord Amherst"], "a": 3, "d": 3, "topic": "Burma"}
+{"cat": "india", "q": "Which treaty ended the Anglo-Nepal War of 1814-16?", "o": ["Treaty of Yandabo", "Treaty of Salbai", "Treaty of Sugauli", "Treaty of Amritsar"], "a": 2, "d": 3, "topic": "Nepal"}
+{"cat": "india", "q": "Which Governor-General crushed the Pindaris?", "o": ["Lord Amherst", "Lord Minto", "Lord Hastings", "Lord Auckland"], "a": 2, "d": 3, "topic": "Pindaris"}
+{"cat": "india", "q": "The Carnatic Wars were fought between the British and the?", "o": ["French", "Dutch", "Portuguese", "Danes"], "a": 0, "d": 1, "topic": "Carnatic"}
+{"cat": "india", "q": "Which British general won the Battle of Wandiwash in 1760?", "o": ["Eyre Coote", "Robert Clive", "Hector Munro", "Stringer Lawrence"], "a": 0, "d": 2, "topic": "Carnatic"}
+{"cat": "india", "q": "Who was the French governor of Pondicherry from 1742 to 1754?", "o": ["Lally", "Dupleix", "Bussy", "La Bourdonnais"], "a": 1, "d": 2, "topic": "Carnatic"}
+{"cat": "india", "q": "What was India's first newspaper, started in 1780?", "o": ["Bombay Samachar", "Samachar Darpan", "Hicky's Bengal Gazette", "Sambad Kaumudi"], "a": 2, "d": 2, "topic": "Press"}
+{"cat": "india", "q": "In which year did the Vellore Mutiny take place?", "o": ["1857", "1824", "1799", "1806"], "a": 3, "d": 2, "topic": "Mutiny"}
+{"cat": "india", "q": "Who became Nawab of Bengal after Mir Jafar in 1760?", "o": ["Siraj-ud-Daulah", "Najm-ud-Daula", "Mir Qasim", "Alivardi Khan"], "a": 2, "d": 2, "topic": "Bengal"}
+{"cat": "india", "q": "Mir Qasim shifted his capital from Murshidabad to?", "o": ["Patna", "Dhaka", "Calcutta", "Munger"], "a": 3, "d": 3, "topic": "Bengal"}
+{"cat": "india", "q": "Who was the grandfather and predecessor of Siraj-ud-Daulah?", "o": ["Murshid Quli Khan", "Alivardi Khan", "Shuja-ud-Din", "Sarfaraz Khan"], "a": 1, "d": 3, "topic": "Bengal"}

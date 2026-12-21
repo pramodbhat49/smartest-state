@@ -1,0 +1,100 @@
+{"cat": "science", "q": "Who is called the father of taxonomy?", "o": ["Charles Darwin", "Aristotle", "Ernst Haeckel", "Carl Linnaeus"], "a": 3, "d": 2, "topic": "classification"}
+{"cat": "science", "q": "Naming species with a genus and species name is called?", "o": ["Trinomial naming", "Binomial nomenclature", "Cladistics", "Karyotyping"], "a": 1, "d": 2, "topic": "classification"}
+{"cat": "science", "q": "Who proposed the five-kingdom classification in 1969?", "o": ["Carl Linnaeus", "Ernst Haeckel", "R. H. Whittaker", "Carl Woese"], "a": 2, "d": 3, "topic": "classification"}
+{"cat": "science", "q": "Who proposed the three-domain system of life?", "o": ["Carl Woese", "R. H. Whittaker", "Carl Linnaeus", "Ernst Mayr"], "a": 0, "d": 3, "topic": "classification"}
+{"cat": "science", "q": "Which is the most specific rank in classification?", "o": ["Genus", "Family", "Order", "Species"], "a": 3, "d": 2, "topic": "classification"}
+{"cat": "science", "q": "Which rank comes just above species?", "o": ["Genus", "Family", "Order", "Class"], "a": 0, "d": 2, "topic": "classification"}
+{"cat": "science", "q": "In the five-kingdom system, bacteria belong to?", "o": ["Protista", "Monera", "Fungi", "Plantae"], "a": 1, "d": 2, "topic": "classification"}
+{"cat": "science", "q": "Amoeba and Paramecium belong to which kingdom?", "o": ["Monera", "Fungi", "Protista", "Animalia"], "a": 2, "d": 2, "topic": "classification"}
+{"cat": "science", "q": "What is the scientific name of modern humans?", "o": ["Homo sapiens", "Homo erectus", "Homo habilis", "Pan troglodytes"], "a": 0, "d": 1, "topic": "classification"}
+{"cat": "science", "q": "What is the scientific name of the tiger?", "o": ["Panthera leo", "Panthera tigris", "Panthera pardus", "Felis catus"], "a": 1, "d": 2, "topic": "classification"}
+{"cat": "science", "q": "Panthera leo is the scientific name of the?", "o": ["Tiger", "Leopard", "Lion", "Jaguar"], "a": 2, "d": 2, "topic": "classification"}
+{"cat": "science", "q": "Mangifera indica is the scientific name of the?", "o": ["Neem", "Banyan", "Tulsi", "Mango"], "a": 3, "d": 2, "topic": "classification"}
+{"cat": "science", "q": "What is the scientific name of the Indian peafowl?", "o": ["Passer domesticus", "Corvus splendens", "Columba livia", "Pavo cristatus"], "a": 3, "d": 3, "topic": "classification"}
+{"cat": "science", "q": "Animals with a backbone are called?", "o": ["Vertebrates", "Invertebrates", "Arthropods", "Molluscs"], "a": 0, "d": 1, "topic": "classification"}
+{"cat": "science", "q": "Which of these animals is an invertebrate?", "o": ["Frog", "Earthworm", "Snake", "Sparrow"], "a": 1, "d": 1, "topic": "classification"}
+{"cat": "science", "q": "Which phylum has the most known animal species?", "o": ["Chordata", "Mollusca", "Arthropoda", "Annelida"], "a": 2, "d": 2, "topic": "classification"}
+{"cat": "science", "q": "Insects, spiders and crabs belong to which phylum?", "o": ["Mollusca", "Annelida", "Echinodermata", "Arthropoda"], "a": 3, "d": 2, "topic": "classification"}
+{"cat": "science", "q": "Earthworms and leeches belong to which phylum?", "o": ["Arthropoda", "Annelida", "Nematoda", "Mollusca"], "a": 1, "d": 2, "topic": "classification"}
+{"cat": "science", "q": "Snails, octopuses and oysters belong to which phylum?", "o": ["Mollusca", "Arthropoda", "Echinodermata", "Cnidaria"], "a": 0, "d": 2, "topic": "classification"}
+{"cat": "science", "q": "Starfish and sea urchins belong to which phylum?", "o": ["Mollusca", "Cnidaria", "Echinodermata", "Porifera"], "a": 2, "d": 3, "topic": "classification"}
+{"cat": "science", "q": "Sponges belong to which phylum?", "o": ["Porifera", "Cnidaria", "Annelida", "Mollusca"], "a": 0, "d": 3, "topic": "classification"}
+{"cat": "science", "q": "Jellyfish and corals belong to which phylum?", "o": ["Porifera", "Mollusca", "Echinodermata", "Cnidaria"], "a": 3, "d": 3, "topic": "classification"}
+{"cat": "science", "q": "Tapeworms and liver flukes are which kind of worms?", "o": ["Roundworms", "Segmented worms", "Flatworms", "Ribbon worms"], "a": 2, "d": 3, "topic": "classification"}
+{"cat": "science", "q": "Roundworms like Ascaris belong to which phylum?", "o": ["Annelida", "Nematoda", "Platyhelminthes", "Porifera"], "a": 1, "d": 3, "topic": "classification"}
+{"cat": "science", "q": "How many legs does an insect have?", "o": ["8", "6", "10", "4"], "a": 1, "d": 1, "topic": "classification"}
+{"cat": "science", "q": "How many legs does a spider have?", "o": ["6", "10", "12", "8"], "a": 3, "d": 1, "topic": "classification"}
+{"cat": "science", "q": "Spiders and scorpions belong to which class?", "o": ["Insecta", "Crustacea", "Arachnida", "Myriapoda"], "a": 2, "d": 2, "topic": "classification"}
+{"cat": "science", "q": "Crabs, prawns and lobsters belong to which group?", "o": ["Crustaceans", "Insects", "Arachnids", "Molluscs"], "a": 0, "d": 2, "topic": "classification"}
+{"cat": "science", "q": "Centipedes and millipedes belong to which group?", "o": ["Myriapods", "Insects", "Arachnids", "Annelids"], "a": 0, "d": 3, "topic": "classification"}
+{"cat": "science", "q": "An insect's body is divided into how many main parts?", "o": ["2", "3", "4", "5"], "a": 1, "d": 2, "topic": "classification"}
+{"cat": "science", "q": "The exoskeleton of insects is mainly made of?", "o": ["Keratin", "Calcium", "Cellulose", "Chitin"], "a": 3, "d": 2, "topic": "classification"}
+{"cat": "science", "q": "In a butterfly's life, which stage comes between larva and adult?", "o": ["Egg", "Nymph", "Pupa", "Caterpillar"], "a": 2, "d": 2, "topic": "insects"}
+{"cat": "science", "q": "The larva of a butterfly is called a?", "o": ["Maggot", "Grub", "Caterpillar", "Tadpole"], "a": 2, "d": 1, "topic": "insects"}
+{"cat": "science", "q": "The larva of a housefly is called a?", "o": ["Caterpillar", "Nymph", "Tadpole", "Maggot"], "a": 3, "d": 2, "topic": "insects"}
+{"cat": "science", "q": "The change from larva to adult in insects is called?", "o": ["Moulting", "Metamorphosis", "Mutation", "Regeneration"], "a": 1, "d": 2, "topic": "insects"}
+{"cat": "science", "q": "The silkworm feeds on the leaves of which tree?", "o": ["Mulberry", "Mango", "Neem", "Banyan"], "a": 0, "d": 1, "topic": "insects"}
+{"cat": "science", "q": "Which stage of the silkworm spins the silk cocoon?", "o": ["Pupa", "Larva", "Adult moth", "Egg"], "a": 1, "d": 3, "topic": "insects"}
+{"cat": "science", "q": "The rearing of silkworms is called?", "o": ["Sericulture", "Apiculture", "Pisciculture", "Horticulture"], "a": 0, "d": 2, "topic": "insects"}
+{"cat": "science", "q": "The rearing of honeybees is called?", "o": ["Sericulture", "Aquaculture", "Apiculture", "Viticulture"], "a": 2, "d": 2, "topic": "insects"}
+{"cat": "science", "q": "In a honeybee colony, which bee lays the eggs?", "o": ["Worker", "Drone", "Soldier", "Queen"], "a": 3, "d": 1, "topic": "insects"}
+{"cat": "science", "q": "Male honeybees are called?", "o": ["Workers", "Queens", "Drones", "Soldiers"], "a": 2, "d": 2, "topic": "insects"}
+{"cat": "science", "q": "Which insect uses a waggle dance to share food locations?", "o": ["Honeybee", "Ant", "Butterfly", "Termite"], "a": 0, "d": 2, "topic": "insects"}
+{"cat": "science", "q": "How many wings does a housefly have?", "o": ["4", "6", "0", "2"], "a": 3, "d": 3, "topic": "insects"}
+{"cat": "science", "q": "Which insects build large mounds of mud and live in colonies?", "o": ["Bees", "Termites", "Wasps", "Locusts"], "a": 1, "d": 2, "topic": "insects"}
+{"cat": "science", "q": "Mosquito larvae grow in?", "o": ["Soil", "Tree bark", "Water", "Sand"], "a": 2, "d": 1, "topic": "insects"}
+{"cat": "science", "q": "Which animal is called the farmer's friend?", "o": ["Earthworm", "Snake", "Crow", "Rat"], "a": 0, "d": 1, "topic": "classification"}
+{"cat": "science", "q": "How does an earthworm breathe?", "o": ["Through lungs", "Through gills", "Through spiracles", "Through its skin"], "a": 3, "d": 2, "topic": "classification"}
+{"cat": "science", "q": "Insects breathe through small openings called?", "o": ["Stomata", "Spiracles", "Gills", "Pores"], "a": 1, "d": 2, "topic": "insects"}
+{"cat": "science", "q": "Which sea creature is famous for making pearls?", "o": ["Snail", "Oyster", "Squid", "Octopus"], "a": 1, "d": 1, "topic": "classification"}
+{"cat": "science", "q": "How many arms does an octopus have?", "o": ["8", "6", "10", "12"], "a": 0, "d": 1, "topic": "classification"}
+{"cat": "science", "q": "How many hearts does an octopus have?", "o": ["1", "2", "4", "3"], "a": 3, "d": 2, "topic": "classification"}
+{"cat": "science", "q": "What do squids and octopuses squirt to escape predators?", "o": ["Venom", "Oil", "Ink", "Slime"], "a": 2, "d": 1, "topic": "classification"}
+{"cat": "science", "q": "Which sea animal can regrow its lost arms?", "o": ["Jellyfish", "Oyster", "Sea horse", "Starfish"], "a": 3, "d": 2, "topic": "classification"}
+{"cat": "science", "q": "Starfish move using many tiny?", "o": ["Fins", "Tube feet", "Flagella", "Legs"], "a": 1, "d": 3, "topic": "classification"}
+{"cat": "science", "q": "Coral reefs are built by tiny animals called?", "o": ["Polyps", "Sponges", "Plankton", "Krill"], "a": 0, "d": 3, "topic": "classification"}
+{"cat": "science", "q": "Hydra commonly reproduces by?", "o": ["Binary fission", "Spores", "Budding", "Pollination"], "a": 2, "d": 2, "topic": "classification"}
+{"cat": "science", "q": "Planaria regrowing from small pieces is called?", "o": ["Budding", "Metamorphosis", "Moulting", "Regeneration"], "a": 3, "d": 2, "topic": "classification"}
+{"cat": "science", "q": "Leeches feed on?", "o": ["Blood", "Leaves", "Wood", "Nectar"], "a": 0, "d": 1, "topic": "classification"}
+{"cat": "science", "q": "How many chambers does a fish's heart have?", "o": ["3", "2", "4", "1"], "a": 1, "d": 2, "topic": "classification"}
+{"cat": "science", "q": "How many chambers does a frog's heart have?", "o": ["2", "4", "3", "1"], "a": 2, "d": 2, "topic": "classification"}
+{"cat": "science", "q": "Which reptile has a four-chambered heart?", "o": ["Snake", "Lizard", "Turtle", "Crocodile"], "a": 3, "d": 2, "topic": "classification"}
+{"cat": "science", "q": "Fish breathe using?", "o": ["Gills", "Lungs", "Skin", "Spiracles"], "a": 0, "d": 1, "topic": "classification"}
+{"cat": "science", "q": "Frogs and toads belong to which class?", "o": ["Reptiles", "Fish", "Amphibians", "Mammals"], "a": 2, "d": 1, "topic": "classification"}
+{"cat": "science", "q": "The young one of a frog is called a?", "o": ["Nymph", "Tadpole", "Fry", "Cub"], "a": 1, "d": 1, "topic": "classification"}
+{"cat": "science", "q": "Snakes and lizards belong to which class?", "o": ["Amphibians", "Reptiles", "Mammals", "Fish"], "a": 1, "d": 1, "topic": "classification"}
+{"cat": "science", "q": "Bats belong to which class of animals?", "o": ["Birds", "Reptiles", "Mammals", "Amphibians"], "a": 2, "d": 1, "topic": "classification"}
+{"cat": "science", "q": "Which is the only mammal capable of true flight?", "o": ["Flying squirrel", "Flying lemur", "Sugar glider", "Bat"], "a": 3, "d": 1, "topic": "classification"}
+{"cat": "science", "q": "Whales and dolphins belong to which class?", "o": ["Mammals", "Fish", "Amphibians", "Reptiles"], "a": 0, "d": 1, "topic": "classification"}
+{"cat": "science", "q": "Which mammal lays eggs?", "o": ["Kangaroo", "Platypus", "Bat", "Whale"], "a": 1, "d": 2, "topic": "classification"}
+{"cat": "science", "q": "Mammals like kangaroos that carry young in a pouch are?", "o": ["Monotremes", "Rodents", "Marsupials", "Primates"], "a": 2, "d": 2, "topic": "classification"}
+{"cat": "science", "q": "Which is the largest living animal?", "o": ["Blue whale", "African elephant", "Whale shark", "Sperm whale"], "a": 0, "d": 1, "topic": "classification"}
+{"cat": "science", "q": "Which is the largest land animal?", "o": ["Giraffe", "Hippopotamus", "White rhinoceros", "African elephant"], "a": 3, "d": 1, "topic": "classification"}
+{"cat": "science", "q": "Which is the tallest living animal?", "o": ["Elephant", "Giraffe", "Ostrich", "Camel"], "a": 1, "d": 1, "topic": "classification"}
+{"cat": "science", "q": "Which is the fastest land animal?", "o": ["Lion", "Horse", "Leopard", "Cheetah"], "a": 3, "d": 1, "topic": "classification"}
+{"cat": "science", "q": "Which is the largest fish?", "o": ["Whale shark", "Blue whale", "Great white shark", "Manta ray"], "a": 0, "d": 2, "topic": "classification"}
+{"cat": "science", "q": "Which is the largest living bird?", "o": ["Emu", "Albatross", "Ostrich", "Eagle"], "a": 2, "d": 1, "topic": "classification"}
+{"cat": "science", "q": "Which is the smallest bird in the world?", "o": ["Sparrow", "Sunbird", "Wren", "Bee hummingbird"], "a": 3, "d": 2, "topic": "classification"}
+{"cat": "science", "q": "Which bird has the largest wingspan?", "o": ["Wandering albatross", "Andean condor", "Golden eagle", "Ostrich"], "a": 0, "d": 3, "topic": "classification"}
+{"cat": "science", "q": "Which is the fastest bird in a dive?", "o": ["Golden eagle", "Peregrine falcon", "Swift", "Albatross"], "a": 1, "d": 2, "topic": "classification"}
+{"cat": "science", "q": "Which bird can fly backwards?", "o": ["Sparrow", "Crow", "Hummingbird", "Eagle"], "a": 2, "d": 2, "topic": "classification"}
+{"cat": "science", "q": "Penguins are a type of?", "o": ["Mammal", "Fish", "Reptile", "Bird"], "a": 3, "d": 1, "topic": "classification"}
+{"cat": "science", "q": "A shark's skeleton is made of?", "o": ["Bone", "Chitin", "Cartilage", "Keratin"], "a": 2, "d": 2, "topic": "classification"}
+{"cat": "science", "q": "A seahorse is a type of?", "o": ["Fish", "Mammal", "Reptile", "Mollusc"], "a": 0, "d": 2, "topic": "classification"}
+{"cat": "science", "q": "A silverfish is actually a type of?", "o": ["Fish", "Insect", "Worm", "Crustacean"], "a": 1, "d": 3, "topic": "classification"}
+{"cat": "science", "q": "Salamanders belong to which class?", "o": ["Reptiles", "Fish", "Mammals", "Amphibians"], "a": 3, "d": 2, "topic": "classification"}
+{"cat": "science", "q": "Which vertebrates are warm-blooded?", "o": ["Fish and reptiles", "Birds and mammals", "Reptiles and amphibians", "Fish and amphibians"], "a": 1, "d": 2, "topic": "classification"}
+{"cat": "science", "q": "Animals that eat both plants and meat are called?", "o": ["Omnivores", "Herbivores", "Carnivores", "Decomposers"], "a": 0, "d": 1, "topic": "classification"}
+{"cat": "science", "q": "Organisms that break down dead matter are called?", "o": ["Producers", "Herbivores", "Decomposers", "Predators"], "a": 2, "d": 1, "topic": "classification"}
+{"cat": "science", "q": "Animals that are active at night are called?", "o": ["Diurnal", "Arboreal", "Nocturnal", "Aquatic"], "a": 2, "d": 1, "topic": "classification"}
+{"cat": "science", "q": "Animals that live mainly in trees are called?", "o": ["Aquatic", "Arboreal", "Nocturnal", "Terrestrial"], "a": 1, "d": 3, "topic": "classification"}
+{"cat": "science", "q": "The deep winter sleep of some animals is called?", "o": ["Hibernation", "Aestivation", "Migration", "Moulting"], "a": 0, "d": 1, "topic": "classification"}
+{"cat": "science", "q": "A snake shedding its old skin is called?", "o": ["Hibernation", "Metamorphosis", "Regeneration", "Moulting"], "a": 3, "d": 2, "topic": "classification"}
+{"cat": "science", "q": "Snakes flick their tongues mainly to?", "o": ["Hear", "Drink", "Cool down", "Smell"], "a": 3, "d": 2, "topic": "classification"}
+{"cat": "science", "q": "Which animal is called the ship of the desert?", "o": ["Camel", "Horse", "Donkey", "Yak"], "a": 0, "d": 1, "topic": "classification"}
+{"cat": "science", "q": "Which land mammal has the longest pregnancy?", "o": ["Giraffe", "Elephant", "Rhinoceros", "Horse"], "a": 1, "d": 2, "topic": "classification"}
+{"cat": "science", "q": "Which big cat cannot fully pull back its claws?", "o": ["Lion", "Tiger", "Cheetah", "Leopard"], "a": 2, "d": 3, "topic": "classification"}
+{"cat": "science", "q": "The koel lays its eggs in the nests of which bird?", "o": ["Crow", "Sparrow", "Pigeon", "Parrot"], "a": 0, "d": 2, "topic": "classification"}
+{"cat": "science", "q": "Which is the largest living reptile?", "o": ["Komodo dragon", "Saltwater crocodile", "Anaconda", "Gharial"], "a": 1, "d": 2, "topic": "classification"}
+{"cat": "science", "q": "Which is the largest living lizard?", "o": ["Gecko", "Iguana", "Komodo dragon", "Chameleon"], "a": 2, "d": 2, "topic": "classification"}
+{"cat": "science", "q": "Which is the longest venomous snake in the world?", "o": ["Black mamba", "Russell's viper", "Common krait", "King cobra"], "a": 3, "d": 2, "topic": "classification"}

@@ -1,0 +1,47 @@
+# Cloudflare config. Replace the two ids after you create the D1 database and KV namespace
+# (README, "Deploy to Cloudflare").
+name = "smartest-state"
+main = "src/worker.ts"
+compatibility_date = "2025-11-01"
+# Your own domain. Uncomment once smarteststate.in shows "Active" in the Cloudflare dashboard
+# (README, "Your domain"), then run npx wrangler deploy.
+ routes = [
+   { pattern = "smarteststate.in", custom_domain = true },
+   { pattern = "www.smarteststate.in", custom_domain = true },
+ ]
+[assets]
+directory = "./public"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+run_worker_first = ["/api/*"]
+
+
+[[d1_databases]]
+binding = "DB"
+database_name = "smartest-state"
+database_id = "e42d52a3-970f-4ca8-a901-7719b6f929fa"
+migrations_dir = "migrations"
+
+[[kv_namespaces]]
+binding = "KV"
+id = "33d034d1e21d47d9a33af1d1d99f54c8"
+
+[triggers]
+crons = ["* * * * *"]
+
+[vars]
+SITE_NAME = "Smartest State"
+# The address used in share links, the X post and the share image
+SITE_URL = "https://smarteststate.in"
+# Tip link shown in the footer and once after a player's 10th game. Any https page works,
+# for example https://buymeacoffee.com/yourname or https://topmate.io/yourname. Empty hides it.
+TIP_URL = ""
+TIP_LABEL = "Buy me a coffee"
+# "1" shows "N playing now" above the ranking (see README). Off at launch.
+SHOW_PLAYING_NOW = "0"
+# Cloudflare's always-pass test key for local dev. Put your real site key here before launch.
+TURNSTILE_SITE_KEY = "" # empty = no bot check; paste your Turnstile site key here (README step 6)
+# Secrets (set with `npx wrangler secret put NAME`, never in this file):
+#   SECRET            long random string used to hash device ids and sign sessions
+#   TURNSTILE_SECRET  Turnstile secret key (leave unset locally to skip the check)
+#   ADMIN_TOKEN       long random string for /api/admin/*

@@ -1,0 +1,100 @@
+{"cat": "geography", "q": "What is the latitude of the Equator?", "o": ["90°", "0°", "23.5°", "180°"], "a": 1, "d": 1, "topic": "latitude"}
+{"cat": "geography", "q": "What is the latitude of the North Pole?", "o": ["90° N", "66.5° N", "45° N", "0°"], "a": 0, "d": 1, "topic": "poles"}
+{"cat": "geography", "q": "The Tropic of Cancer lies at about which latitude?", "o": ["23.5° N", "66.5° N", "45° N", "23.5° S"], "a": 0, "d": 2, "topic": "tropics"}
+{"cat": "geography", "q": "The Tropic of Capricorn lies at about which latitude?", "o": ["45° S", "23.5° S", "66.5° S", "23.5° N"], "a": 1, "d": 2, "topic": "tropics"}
+{"cat": "geography", "q": "The Arctic Circle lies at about which latitude?", "o": ["23.5° N", "55° N", "80° N", "66.5° N"], "a": 3, "d": 2, "topic": "polar circles"}
+{"cat": "geography", "q": "Lines of longitude are also called what?", "o": ["Contours", "Parallels", "Meridians", "Isobars"], "a": 2, "d": 1, "topic": "map terms"}
+{"cat": "geography", "q": "Lines of latitude are also called what?", "o": ["Isohyets", "Parallels", "Meridians", "Isotherms"], "a": 1, "d": 1, "topic": "map terms"}
+{"cat": "geography", "q": "The Prime Meridian passes through which part of London?", "o": ["Westminster", "Chelsea", "Camden", "Greenwich"], "a": 3, "d": 1, "topic": "prime meridian"}
+{"cat": "geography", "q": "What is the longitude of the Prime Meridian?", "o": ["180°", "0°", "45°", "90°"], "a": 1, "d": 1, "topic": "prime meridian"}
+{"cat": "geography", "q": "The International Date Line roughly follows which meridian?", "o": ["90° E", "90° W", "0°", "180°"], "a": 3, "d": 2, "topic": "date line"}
+{"cat": "geography", "q": "Earth turns through how many degrees of longitude per hour?", "o": ["30°", "15°", "20°", "10°"], "a": 1, "d": 2, "topic": "time zones"}
+{"cat": "geography", "q": "1° of longitude equals how many minutes of time?", "o": ["15 minutes", "4 minutes", "1 minute", "10 minutes"], "a": 1, "d": 2, "topic": "time zones"}
+{"cat": "geography", "q": "Indian Standard Time is based on which longitude?", "o": ["68.5° E", "82.5° E", "77.5° E", "88.5° E"], "a": 1, "d": 2, "topic": "IST"}
+{"cat": "geography", "q": "IST is how far ahead of GMT?", "o": ["5 hours 30 min", "4 hours 30 min", "6 hours", "5 hours"], "a": 0, "d": 1, "topic": "IST"}
+{"cat": "geography", "q": "India's standard meridian passes near which city?", "o": ["Jhansi", "Mirzapur", "Bhopal", "Nagpur"], "a": 1, "d": 3, "topic": "IST"}
+{"cat": "geography", "q": "Which is the only line of latitude that is a great circle?", "o": ["Tropic of Cancer", "Tropic of Capricorn", "Arctic Circle", "Equator"], "a": 3, "d": 2, "topic": "great circle"}
+{"cat": "geography", "q": "How many degrees of longitude are there around Earth?", "o": ["90", "240", "180", "360"], "a": 3, "d": 2, "topic": "longitude"}
+{"cat": "geography", "q": "1° of latitude is roughly how long on the ground?", "o": ["111 km", "50 km", "250 km", "1,000 km"], "a": 0, "d": 3, "topic": "latitude"}
+{"cat": "geography", "q": "Crossing the Date Line westward, the date does what?", "o": ["Goes forward an hour", "Goes back a day", "Goes forward a day", "Stays the same"], "a": 2, "d": 2, "topic": "date line"}
+{"cat": "geography", "q": "As you travel east, local clock time does what?", "o": ["Stays the same", "Gets later", "Resets to GMT", "Gets earlier"], "a": 1, "d": 2, "topic": "time zones"}
+{"cat": "geography", "q": "The Equator divides Earth into which two halves?", "o": ["Land and sea", "East and West", "North and South", "Day and night"], "a": 2, "d": 1, "topic": "hemispheres"}
+{"cat": "geography", "q": "The Prime Meridian splits Earth into which two halves?", "o": ["East and West", "Day and night", "North and South", "Land and sea"], "a": 0, "d": 1, "topic": "hemispheres"}
+{"cat": "geography", "q": "GMT stands for what?", "o": ["Greenwich Main Time", "Global Mean Time", "General Meridian Time", "Greenwich Mean Time"], "a": 3, "d": 2, "topic": "GMT"}
+{"cat": "geography", "q": "The Antarctic Circle lies at about which latitude?", "o": ["80° S", "23.5° S", "66.5° S", "55° S"], "a": 2, "d": 3, "topic": "polar circles"}
+{"cat": "geography", "q": "Latitude is measured north or south of which line?", "o": ["Date Line", "Equator", "Prime Meridian", "Tropic of Cancer"], "a": 1, "d": 2, "topic": "latitude"}
+{"cat": "geography", "q": "Which South American country is named after the Equator?", "o": ["Peru", "Colombia", "Bolivia", "Ecuador"], "a": 3, "d": 1, "topic": "equator"}
+{"cat": "geography", "q": "The Equator passes through which African country?", "o": ["Kenya", "Egypt", "Nigeria", "Ethiopia"], "a": 0, "d": 2, "topic": "equator"}
+{"cat": "geography", "q": "The Tropic of Cancer passes through which country?", "o": ["Sudan", "Kenya", "Egypt", "Nigeria"], "a": 2, "d": 2, "topic": "tropic of cancer"}
+{"cat": "geography", "q": "The Tropic of Capricorn crosses which country?", "o": ["Indonesia", "Papua New Guinea", "Australia", "New Zealand"], "a": 2, "d": 2, "topic": "tropic of capricorn"}
+{"cat": "geography", "q": "Which Asian country does the Equator cross?", "o": ["Thailand", "Philippines", "Indonesia", "Malaysia"], "a": 2, "d": 3, "topic": "equator"}
+{"cat": "geography", "q": "The Tropic of Capricorn passes through which African country?", "o": ["Botswana", "Angola", "Kenya", "Zambia"], "a": 0, "d": 3, "topic": "tropic of capricorn"}
+{"cat": "geography", "q": "The Equator passes through which large lake?", "o": ["Lake Chad", "Lake Malawi", "Lake Tanganyika", "Lake Victoria"], "a": 3, "d": 3, "topic": "equator"}
+{"cat": "geography", "q": "The Equator crosses which African island nation?", "o": ["Cape Verde", "Mauritius", "São Tomé and Príncipe", "Madagascar"], "a": 2, "d": 3, "topic": "equator"}
+{"cat": "geography", "q": "The Tropic of Capricorn crosses which South American country?", "o": ["Peru", "Colombia", "Ecuador", "Chile"], "a": 3, "d": 2, "topic": "tropic of capricorn"}
+{"cat": "geography", "q": "The Tropic of Cancer crosses which island?", "o": ["Philippines", "Sri Lanka", "Hainan", "Taiwan"], "a": 3, "d": 3, "topic": "tropic of cancer"}
+{"cat": "geography", "q": "London stands on which river?", "o": ["Trent", "Thames", "Mersey", "Severn"], "a": 1, "d": 1, "topic": "river cities"}
+{"cat": "geography", "q": "Paris stands on which river?", "o": ["Loire", "Garonne", "Seine", "Rhône"], "a": 2, "d": 1, "topic": "river cities"}
+{"cat": "geography", "q": "Rome stands on which river?", "o": ["Arno", "Po", "Adige", "Tiber"], "a": 3, "d": 2, "topic": "river cities"}
+{"cat": "geography", "q": "Budapest stands on which river?", "o": ["Rhine", "Elbe", "Vistula", "Danube"], "a": 3, "d": 2, "topic": "river cities"}
+{"cat": "geography", "q": "Prague stands on which river?", "o": ["Oder", "Vltava", "Danube", "Rhine"], "a": 1, "d": 2, "topic": "river cities"}
+{"cat": "geography", "q": "Warsaw stands on which river?", "o": ["Vistula", "Dnieper", "Danube", "Oder"], "a": 0, "d": 2, "topic": "river cities"}
+{"cat": "geography", "q": "Berlin stands on which river?", "o": ["Spree", "Oder", "Elbe", "Main"], "a": 0, "d": 2, "topic": "river cities"}
+{"cat": "geography", "q": "Cairo stands on which river?", "o": ["Niger", "Zambezi", "Congo", "Nile"], "a": 3, "d": 1, "topic": "river cities"}
+{"cat": "geography", "q": "Varanasi stands on which river?", "o": ["Yamuna", "Ganga", "Gomti", "Ghaghara"], "a": 1, "d": 1, "topic": "river cities"}
+{"cat": "geography", "q": "Agra stands on which river?", "o": ["Gomti", "Ganga", "Yamuna", "Chambal"], "a": 2, "d": 1, "topic": "river cities"}
+{"cat": "geography", "q": "Lucknow stands on which river?", "o": ["Ghaghara", "Ganga", "Yamuna", "Gomti"], "a": 3, "d": 2, "topic": "river cities"}
+{"cat": "geography", "q": "Jabalpur stands on which river?", "o": ["Tapi", "Narmada", "Betwa", "Son"], "a": 1, "d": 2, "topic": "river cities"}
+{"cat": "geography", "q": "Surat stands on which river?", "o": ["Sabarmati", "Mahi", "Tapi", "Narmada"], "a": 2, "d": 2, "topic": "river cities"}
+{"cat": "geography", "q": "Ahmedabad stands on which river?", "o": ["Mahi", "Sabarmati", "Tapi", "Narmada"], "a": 1, "d": 2, "topic": "river cities"}
+{"cat": "geography", "q": "Cuttack stands on which river?", "o": ["Godavari", "Subarnarekha", "Mahanadi", "Brahmani"], "a": 2, "d": 2, "topic": "river cities"}
+{"cat": "geography", "q": "Guwahati stands on which river?", "o": ["Ganga", "Brahmaputra", "Barak", "Teesta"], "a": 1, "d": 1, "topic": "river cities"}
+{"cat": "geography", "q": "Vijayawada stands on which river?", "o": ["Krishna", "Kaveri", "Penna", "Godavari"], "a": 0, "d": 3, "topic": "river cities"}
+{"cat": "geography", "q": "Baghdad stands on which river?", "o": ["Euphrates", "Jordan", "Tigris", "Nile"], "a": 2, "d": 2, "topic": "river cities"}
+{"cat": "geography", "q": "Bangkok stands on which river?", "o": ["Chao Phraya", "Irrawaddy", "Mekong", "Salween"], "a": 0, "d": 2, "topic": "river cities"}
+{"cat": "geography", "q": "Phnom Penh stands on which river?", "o": ["Mekong", "Irrawaddy", "Chao Phraya", "Red River"], "a": 0, "d": 3, "topic": "river cities"}
+{"cat": "geography", "q": "Vienna stands on which river?", "o": ["Rhine", "Elbe", "Oder", "Danube"], "a": 3, "d": 2, "topic": "river cities"}
+{"cat": "geography", "q": "Lisbon stands at the mouth of which river?", "o": ["Ebro", "Guadiana", "Tagus", "Douro"], "a": 2, "d": 2, "topic": "river cities"}
+{"cat": "geography", "q": "Kolkata stands on which river?", "o": ["Hooghly", "Mahanadi", "Teesta", "Damodar"], "a": 0, "d": 2, "topic": "river cities"}
+{"cat": "geography", "q": "Khartoum stands where two branches of which river meet?", "o": ["Nile", "Niger", "Congo", "Zambezi"], "a": 0, "d": 3, "topic": "river cities"}
+{"cat": "geography", "q": "New York City stands at the mouth of which river?", "o": ["Hudson", "Potomac", "Mississippi", "Ohio"], "a": 0, "d": 2, "topic": "river cities"}
+{"cat": "geography", "q": "The Eiffel Tower stands in which city?", "o": ["Geneva", "Lyon", "Paris", "Brussels"], "a": 2, "d": 1, "topic": "landmarks"}
+{"cat": "geography", "q": "The Colosseum stands in which city?", "o": ["Milan", "Naples", "Rome", "Athens"], "a": 2, "d": 1, "topic": "landmarks"}
+{"cat": "geography", "q": "The Statue of Liberty stands in which city's harbour?", "o": ["Chicago", "Boston", "Philadelphia", "New York"], "a": 3, "d": 1, "topic": "landmarks"}
+{"cat": "geography", "q": "The Taj Mahal stands in which city?", "o": ["Jaipur", "Agra", "Lucknow", "Delhi"], "a": 1, "d": 1, "topic": "landmarks"}
+{"cat": "geography", "q": "The Leaning Tower stands in which Italian city?", "o": ["Florence", "Verona", "Venice", "Pisa"], "a": 3, "d": 2, "topic": "landmarks"}
+{"cat": "geography", "q": "The Sagrada Família stands in which city?", "o": ["Madrid", "Barcelona", "Seville", "Valencia"], "a": 1, "d": 2, "topic": "landmarks"}
+{"cat": "geography", "q": "The Brandenburg Gate stands in which city?", "o": ["Berlin", "Hamburg", "Vienna", "Munich"], "a": 0, "d": 2, "topic": "landmarks"}
+{"cat": "geography", "q": "The Parthenon stands in which city?", "o": ["Athens", "Rome", "Alexandria", "Istanbul"], "a": 0, "d": 2, "topic": "landmarks"}
+{"cat": "geography", "q": "The Christ the Redeemer statue overlooks which city?", "o": ["Buenos Aires", "Lima", "Rio de Janeiro", "São Paulo"], "a": 2, "d": 2, "topic": "landmarks"}
+{"cat": "geography", "q": "The Burj Khalifa stands in which city?", "o": ["Dubai", "Abu Dhabi", "Riyadh", "Doha"], "a": 0, "d": 1, "topic": "landmarks"}
+{"cat": "geography", "q": "The Petronas Towers stand in which city?", "o": ["Singapore", "Kuala Lumpur", "Bangkok", "Jakarta"], "a": 1, "d": 2, "topic": "landmarks"}
+{"cat": "geography", "q": "The Golden Gate Bridge is in which city?", "o": ["San Francisco", "Los Angeles", "San Diego", "Seattle"], "a": 0, "d": 1, "topic": "landmarks"}
+{"cat": "geography", "q": "The CN Tower stands in which city?", "o": ["Toronto", "Vancouver", "Ottawa", "Montreal"], "a": 0, "d": 2, "topic": "landmarks"}
+{"cat": "geography", "q": "The Forbidden City is in which city?", "o": ["Shanghai", "Nanjing", "Beijing", "Xi'an"], "a": 2, "d": 2, "topic": "landmarks"}
+{"cat": "geography", "q": "The Hagia Sophia stands in which city?", "o": ["Ankara", "Cairo", "Istanbul", "Athens"], "a": 2, "d": 2, "topic": "landmarks"}
+{"cat": "geography", "q": "The Charminar stands in which city?", "o": ["Lucknow", "Hyderabad", "Mysuru", "Bhopal"], "a": 1, "d": 1, "topic": "landmarks"}
+{"cat": "geography", "q": "The Gateway of India stands in which city?", "o": ["Chennai", "Mumbai", "Kolkata", "Kochi"], "a": 1, "d": 1, "topic": "landmarks"}
+{"cat": "geography", "q": "The Victoria Memorial stands in which city?", "o": ["Kolkata", "Chennai", "Lucknow", "Mumbai"], "a": 0, "d": 2, "topic": "landmarks"}
+{"cat": "geography", "q": "India Gate stands in which city?", "o": ["Lucknow", "New Delhi", "Mumbai", "Kolkata"], "a": 1, "d": 1, "topic": "landmarks"}
+{"cat": "geography", "q": "The Hawa Mahal stands in which city?", "o": ["Bikaner", "Udaipur", "Jaipur", "Jodhpur"], "a": 2, "d": 2, "topic": "landmarks"}
+{"cat": "geography", "q": "The Gol Gumbaz stands in which city?", "o": ["Mysuru", "Hampi", "Vijayapura (Bijapur)", "Belagavi"], "a": 2, "d": 3, "topic": "landmarks"}
+{"cat": "geography", "q": "The Big Ben clock tower stands in which city?", "o": ["Edinburgh", "Manchester", "Dublin", "London"], "a": 3, "d": 1, "topic": "landmarks"}
+{"cat": "geography", "q": "The Kremlin stands in which city?", "o": ["Minsk", "Kyiv", "Moscow", "St Petersburg"], "a": 2, "d": 2, "topic": "landmarks"}
+{"cat": "geography", "q": "The Alhambra palace stands in which city?", "o": ["Seville", "Toledo", "Granada", "Córdoba"], "a": 2, "d": 3, "topic": "landmarks"}
+{"cat": "geography", "q": "The Little Mermaid statue is in which city?", "o": ["Stockholm", "Helsinki", "Copenhagen", "Oslo"], "a": 2, "d": 2, "topic": "landmarks"}
+{"cat": "geography", "q": "The Suez Canal is in which country?", "o": ["Jordan", "Saudi Arabia", "Sudan", "Egypt"], "a": 3, "d": 1, "topic": "canals"}
+{"cat": "geography", "q": "The Suez Canal links the Mediterranean with which sea?", "o": ["Caspian Sea", "Black Sea", "Red Sea", "Arabian Sea"], "a": 2, "d": 2, "topic": "canals"}
+{"cat": "geography", "q": "The Panama Canal links the Atlantic with which ocean?", "o": ["Indian", "Southern", "Arctic", "Pacific"], "a": 3, "d": 1, "topic": "canals"}
+{"cat": "geography", "q": "In which year did the Suez Canal open?", "o": ["1825", "1869", "1895", "1914"], "a": 1, "d": 3, "topic": "canals"}
+{"cat": "geography", "q": "In which year did the Panama Canal open?", "o": ["1925", "1904", "1869", "1914"], "a": 3, "d": 3, "topic": "canals"}
+{"cat": "geography", "q": "The Kiel Canal is in which country?", "o": ["Germany", "Denmark", "Poland", "Netherlands"], "a": 0, "d": 2, "topic": "canals"}
+{"cat": "geography", "q": "Which engineer-diplomat led the building of the Suez Canal?", "o": ["Gustave Eiffel", "John Smeaton", "Isambard Brunel", "Ferdinand de Lesseps"], "a": 3, "d": 3, "topic": "canals"}
+{"cat": "geography", "q": "The Strait of Gibraltar separates Spain from which country?", "o": ["Morocco", "Portugal", "Tunisia", "Algeria"], "a": 0, "d": 2, "topic": "straits"}
+{"cat": "geography", "q": "The Palk Strait separates India from which country?", "o": ["Myanmar", "Sri Lanka", "Bangladesh", "Maldives"], "a": 1, "d": 1, "topic": "straits"}
+{"cat": "geography", "q": "The Bering Strait separates Asia from which continent?", "o": ["South America", "North America", "Australia", "Europe"], "a": 1, "d": 2, "topic": "straits"}
+{"cat": "geography", "q": "Istanbul stands on both sides of which strait?", "o": ["Gibraltar", "Dardanelles", "Hormuz", "Bosporus"], "a": 3, "d": 2, "topic": "straits"}
+{"cat": "geography", "q": "Which port stands at the Suez Canal's Mediterranean end?", "o": ["Port Said", "Ismailia", "Alexandria", "Suez"], "a": 0, "d": 2, "topic": "ports"}
+{"cat": "geography", "q": "Piraeus is the main port of which city?", "o": ["Athens", "Naples", "Rome", "Istanbul"], "a": 0, "d": 2, "topic": "ports"}
+{"cat": "geography", "q": "Which is India's only major riverine port?", "o": ["Kochi", "Chennai", "Paradip", "Kolkata"], "a": 3, "d": 3, "topic": "ports"}
+{"cat": "geography", "q": "The Corinth Canal is in which country?", "o": ["Turkey", "Italy", "Egypt", "Greece"], "a": 3, "d": 3, "topic": "canals"}

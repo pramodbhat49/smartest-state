@@ -1,0 +1,100 @@
+{"cat": "sports", "q": "Who was the first Black world heavyweight boxing champion?", "o": ["Jack Johnson", "Joe Louis", "Jersey Joe Walcott", "Floyd Patterson"], "a": 0, "d": 3, "topic": "Boxing legends"}
+{"cat": "sports", "q": "In which year did Mike Tyson first become world heavyweight champion?", "o": ["1984", "1988", "1986", "1990"], "a": 2, "d": 3, "topic": "Boxing legends"}
+{"cat": "sports", "q": "Lennox Lewis won 1988 Olympic gold for which country?", "o": ["Britain", "United States", "Canada", "Jamaica"], "a": 2, "d": 3, "topic": "Boxing legends"}
+{"cat": "sports", "q": "Boxer Manny Pacquiao is from which country?", "o": ["Mexico", "Thailand", "Philippines", "Indonesia"], "a": 2, "d": 1, "topic": "Boxing legends"}
+{"cat": "sports", "q": "Which 1992 Olympic boxing champion was nicknamed \"Golden Boy\"?", "o": ["Sugar Ray Leonard", "Floyd Mayweather", "Roy Jones Jr", "Oscar De La Hoya"], "a": 3, "d": 2, "topic": "Boxing legends"}
+{"cat": "sports", "q": "Boxing brothers Vitali and Wladimir Klitschko are from which country?", "o": ["Ukraine", "Russia", "Poland", "Belarus"], "a": 0, "d": 2, "topic": "Boxing legends"}
+{"cat": "sports", "q": "Anthony Joshua won Olympic gold at which Games?", "o": ["2008 Beijing", "2016 Rio", "2012 London", "2004 Athens"], "a": 2, "d": 2, "topic": "Boxing legends"}
+{"cat": "sports", "q": "Teofilo Stevenson won three Olympic heavyweight golds for which country?", "o": ["Cuba", "United States", "Soviet Union", "Hungary"], "a": 0, "d": 3, "topic": "Boxing legends"}
+{"cat": "sports", "q": "Who became the first women's Olympic boxing champion in 2012?", "o": ["Claressa Shields", "Katie Taylor", "Nicola Adams", "Mary Kom"], "a": 2, "d": 3, "topic": "Boxing legends"}
+{"cat": "sports", "q": "Katie Taylor won 2012 Olympic boxing gold for which country?", "o": ["Britain", "Ireland", "Canada", "United States"], "a": 1, "d": 3, "topic": "Boxing legends"}
+{"cat": "sports", "q": "From whom did Cassius Clay win the world heavyweight title in 1964?", "o": ["Floyd Patterson", "Joe Frazier", "Ernie Terrell", "Sonny Liston"], "a": 3, "d": 3, "topic": "Boxing legends"}
+{"cat": "sports", "q": "In which year did Mary Kom win her first world title?", "o": ["2006", "2002", "2008", "1998"], "a": 1, "d": 3, "topic": "Indian boxing"}
+{"cat": "sports", "q": "Who was the first Indian woman boxer to win Asian Games gold?", "o": ["Sarita Devi", "Mary Kom", "Nikhat Zareen", "Pooja Rani"], "a": 1, "d": 3, "topic": "Indian boxing"}
+{"cat": "sports", "q": "Vijender Singh's 2008 Olympic bronze came in which weight class?", "o": ["Welterweight", "Middleweight", "Heavyweight", "Lightweight"], "a": 1, "d": 3, "topic": "Indian boxing"}
+{"cat": "sports", "q": "Dingko Singh won Asian Games boxing gold in which year?", "o": ["1994", "2002", "1990", "1998"], "a": 3, "d": 2, "topic": "Indian boxing"}
+{"cat": "sports", "q": "In which city did Nikhat Zareen win her first world title in 2022?", "o": ["Istanbul", "New Delhi", "Ulan-Ude", "Belgrade"], "a": 0, "d": 3, "topic": "Indian boxing"}
+{"cat": "sports", "q": "Lovlina Borgohain's Tokyo 2020 bronze came in which weight class?", "o": ["Middleweight", "Flyweight", "Lightweight", "Welterweight"], "a": 3, "d": 3, "topic": "Indian boxing"}
+{"cat": "sports", "q": "The famous boxing arena Madison Square Garden is in which city?", "o": ["Las Vegas", "Chicago", "Philadelphia", "New York"], "a": 3, "d": 2, "topic": "Boxing venues"}
+{"cat": "sports", "q": "What does a referee say to separate clinching boxers?", "o": ["Stop", "Break", "Fight", "Box"], "a": 1, "d": 2, "topic": "Boxing rules"}
+{"cat": "sports", "q": "Where does a boxer sit between rounds?", "o": ["Their corner", "Ring centre", "Judges' table", "Ringside seat"], "a": 0, "d": 1, "topic": "Boxing rules"}
+{"cat": "sports", "q": "What is the floor of a boxing ring called?", "o": ["Mat", "Canvas", "Deck", "Board"], "a": 1, "d": 1, "topic": "Boxing rules"}
+{"cat": "sports", "q": "What signals the start and end of each boxing round?", "o": ["A whistle", "A horn", "A flag", "A bell"], "a": 3, "d": 1, "topic": "Boxing rules"}
+{"cat": "sports", "q": "Before a bout, boxers check their weight at what event?", "o": ["Face-off", "Weigh-in", "Roll call", "Toss"], "a": 1, "d": 1, "topic": "Boxing rules"}
+{"cat": "sports", "q": "A scoring punch must land with which part of the glove?", "o": ["Thumb", "Palm", "Knuckle part", "Wrist"], "a": 2, "d": 2, "topic": "Boxing rules"}
+{"cat": "sports", "q": "Freestyle and which other style are Olympic wrestling styles?", "o": ["Sumo", "Greco-Roman", "Kushti", "Catch"], "a": 1, "d": 1, "topic": "Wrestling styles"}
+{"cat": "sports", "q": "In which wrestling style are holds below the waist banned?", "o": ["Freestyle", "Sumo", "Folkstyle", "Greco-Roman"], "a": 3, "d": 2, "topic": "Wrestling styles"}
+{"cat": "sports", "q": "Women's wrestling made its Olympic debut at which Games?", "o": ["2000 Sydney", "2008 Beijing", "1996 Atlanta", "2004 Athens"], "a": 3, "d": 2, "topic": "Wrestling history"}
+{"cat": "sports", "q": "Women's Olympic wrestling is held in which style?", "o": ["Greco-Roman", "Sumo", "Folkstyle", "Freestyle"], "a": 3, "d": 2, "topic": "Wrestling styles"}
+{"cat": "sports", "q": "What shape is the wrestling area on an Olympic mat?", "o": ["Square", "Circle", "Hexagon", "Octagon"], "a": 1, "d": 1, "topic": "Wrestling rules"}
+{"cat": "sports", "q": "What is the diameter of the main circle on a wrestling mat?", "o": ["6 m", "9 m", "12 m", "7 m"], "a": 1, "d": 3, "topic": "Wrestling rules"}
+{"cat": "sports", "q": "Pinning both shoulders of an opponent to the mat is called a?", "o": ["Fall", "Takedown", "Reversal", "Escape"], "a": 0, "d": 1, "topic": "Wrestling rules"}
+{"cat": "sports", "q": "Bringing a standing opponent down to the mat is called a?", "o": ["Fall", "Takedown", "Bridge", "Hold-down"], "a": 1, "d": 2, "topic": "Wrestling rules"}
+{"cat": "sports", "q": "How long is each period in a senior Olympic wrestling bout?", "o": ["2 minutes", "3 minutes", "5 minutes", "4 minutes"], "a": 1, "d": 2, "topic": "Wrestling rules"}
+{"cat": "sports", "q": "What is a wrestler's one-piece uniform called?", "o": ["Gi", "Leotard", "Singlet", "Jersey"], "a": 2, "d": 1, "topic": "Wrestling gear"}
+{"cat": "sports", "q": "A wrestler who avoids action is penalised for what?", "o": ["Stalling", "Fleeing", "Holding", "Passivity"], "a": 3, "d": 2, "topic": "Wrestling rules"}
+{"cat": "sports", "q": "Arching the back to keep the shoulders off the mat is called?", "o": ["Arch lock", "Bridge", "Roll", "Sprawl"], "a": 1, "d": 2, "topic": "Wrestling terms"}
+{"cat": "sports", "q": "Repeated blows can give wrestlers which ear condition?", "o": ["Cauliflower ear", "Swimmer's ear", "Glue ear", "Tinnitus"], "a": 0, "d": 2, "topic": "Wrestling terms"}
+{"cat": "sports", "q": "What is wrestling's world governing body called?", "o": ["World Athletics", "World Aquatics", "World Archery", "United World Wrestling"], "a": 3, "d": 2, "topic": "Wrestling bodies"}
+{"cat": "sports", "q": "In 2013, the IOC nearly dropped which sport from the Olympics?", "o": ["Wrestling", "Boxing", "Weightlifting", "Shooting"], "a": 0, "d": 3, "topic": "Wrestling history"}
+{"cat": "sports", "q": "Which wrestling style was held at the 1896 Olympics?", "o": ["Freestyle", "Sumo", "Greco-Roman", "Catch wrestling"], "a": 2, "d": 3, "topic": "Wrestling history"}
+{"cat": "sports", "q": "Freestyle wrestling made its Olympic debut at which Games?", "o": ["1896 Athens", "1904 St Louis", "1908 London", "1920 Antwerp"], "a": 1, "d": 3, "topic": "Wrestling history"}
+{"cat": "sports", "q": "Who beat Aleksandr Karelin in the 2000 Olympic final?", "o": ["Mijain Lopez", "Hamza Yerlikaya", "Jordan Burroughs", "Rulon Gardner"], "a": 3, "d": 3, "topic": "Wrestling history"}
+{"cat": "sports", "q": "Mijain Lopez won five straight Olympic golds in which sport?", "o": ["Judo", "Boxing", "Weightlifting", "Wrestling"], "a": 3, "d": 2, "topic": "Wrestling history"}
+{"cat": "sports", "q": "Kaori Icho won four Olympic wrestling golds for which country?", "o": ["China", "Japan", "South Korea", "Mongolia"], "a": 1, "d": 3, "topic": "Wrestling history"}
+{"cat": "sports", "q": "Milo of Croton was a famous ancient champion in which sport?", "o": ["Chariot racing", "Wrestling", "Javelin", "Running"], "a": 1, "d": 3, "topic": "Wrestling history"}
+{"cat": "sports", "q": "Sumo wrestling comes from which country?", "o": ["Japan", "China", "Mongolia", "Korea"], "a": 0, "d": 1, "topic": "Sumo"}
+{"cat": "sports", "q": "What is the sumo wrestling ring called?", "o": ["Dojo", "Tatami", "Dohyo", "Torii"], "a": 2, "d": 3, "topic": "Sumo"}
+{"cat": "sports", "q": "What is the highest rank in sumo wrestling?", "o": ["Ozeki", "Sekiwake", "Komusubi", "Yokozuna"], "a": 3, "d": 2, "topic": "Sumo"}
+{"cat": "sports", "q": "What do sumo wrestlers throw into the ring before a bout?", "o": ["Salt", "Rice", "Sand", "Petals"], "a": 0, "d": 2, "topic": "Sumo"}
+{"cat": "sports", "q": "What is traditional Indian wrestling called?", "o": ["Kalari", "Gatka", "Silambam", "Kushti"], "a": 3, "d": 1, "topic": "Indian wrestling"}
+{"cat": "sports", "q": "What is a traditional Indian wrestling arena called?", "o": ["Dohyo", "Stadium", "Akhara", "Maidan"], "a": 2, "d": 1, "topic": "Indian wrestling"}
+{"cat": "sports", "q": "A kushti wrestler is traditionally called what?", "o": ["Ustad", "Khalifa", "Pehlwan", "Senapati"], "a": 2, "d": 2, "topic": "Indian wrestling"}
+{"cat": "sports", "q": "A traditional Indian wrestling contest is called what?", "o": ["Mela", "Jatra", "Dangal", "Utsav"], "a": 2, "d": 2, "topic": "Indian wrestling"}
+{"cat": "sports", "q": "Which Indian pole sport was developed to train wrestlers?", "o": ["Kabaddi", "Mallakhamb", "Kho kho", "Gatka"], "a": 1, "d": 2, "topic": "Indian wrestling"}
+{"cat": "sports", "q": "\"The Great Gama\" was famous in which sport?", "o": ["Boxing", "Weightlifting", "Hockey", "Wrestling"], "a": 3, "d": 1, "topic": "Indian wrestling"}
+{"cat": "sports", "q": "KD Jadhav won his 1952 Olympic bronze in which weight class?", "o": ["Flyweight", "Featherweight", "Bantamweight", "Lightweight"], "a": 2, "d": 3, "topic": "Indian wrestling"}
+{"cat": "sports", "q": "Which Indian wrestler was nicknamed the \"Pocket Dynamo\"?", "o": ["Sushil Kumar", "Yogeshwar Dutt", "KD Jadhav", "Udey Chand"], "a": 2, "d": 3, "topic": "Indian wrestling"}
+{"cat": "sports", "q": "Ravi Kumar Dahiya's Tokyo 2020 silver came in which category?", "o": ["65 kg", "57 kg", "74 kg", "86 kg"], "a": 1, "d": 3, "topic": "Indian wrestling"}
+{"cat": "sports", "q": "Who became the first Indian woman wrestler to win Asian Games gold?", "o": ["Sakshi Malik", "Geeta Phogat", "Vinesh Phogat", "Divya Kakran"], "a": 2, "d": 3, "topic": "Indian wrestling"}
+{"cat": "sports", "q": "Geeta Phogat won Commonwealth Games gold in which year?", "o": ["2014", "2010", "2006", "2018"], "a": 1, "d": 3, "topic": "Indian wrestling"}
+{"cat": "sports", "q": "Who won India's first World Wrestling Championships medal in 1961?", "o": ["KD Jadhav", "Bishamber Singh", "Udey Chand", "Mehar Singh"], "a": 2, "d": 3, "topic": "Indian wrestling"}
+{"cat": "sports", "q": "How many officials judge an Olympic wrestling bout?", "o": ["3", "2", "4", "5"], "a": 0, "d": 3, "topic": "Wrestling rules"}
+{"cat": "sports", "q": "What lets wrestlers beaten by finalists fight for bronze?", "o": ["Repechage", "Wild card", "Playoff", "Lucky loser"], "a": 0, "d": 2, "topic": "Wrestling rules"}
+{"cat": "sports", "q": "How many bronze medals are given in each Olympic wrestling event?", "o": ["1", "3", "2", "4"], "a": 2, "d": 2, "topic": "Wrestling rules"}
+{"cat": "sports", "q": "Masked \"lucha libre\" wrestling comes from which country?", "o": ["Mexico", "Spain", "Brazil", "Argentina"], "a": 0, "d": 2, "topic": "Wrestling styles"}
+{"cat": "sports", "q": "The combat sport sambo comes from which country?", "o": ["Japan", "Russia", "Brazil", "Turkey"], "a": 1, "d": 2, "topic": "Wrestling styles"}
+{"cat": "sports", "q": "Oil wrestling is a traditional sport of which country?", "o": ["Greece", "Iran", "Egypt", "Turkey"], "a": 3, "d": 2, "topic": "Wrestling styles"}
+{"cat": "sports", "q": "Weightlifting's two Olympic lifts are the snatch and the?", "o": ["Deadlift", "Bench press", "Clean and jerk", "Squat"], "a": 2, "d": 1, "topic": "Weightlifting"}
+{"cat": "sports", "q": "In which lift is the bar raised overhead in one motion?", "o": ["Clean and jerk", "Press", "Snatch", "Deadlift"], "a": 2, "d": 2, "topic": "Weightlifting"}
+{"cat": "sports", "q": "Which lift was dropped from Olympic weightlifting after 1972?", "o": ["Press", "Snatch", "Jerk", "Squat"], "a": 0, "d": 3, "topic": "Weightlifting"}
+{"cat": "sports", "q": "How many attempts does a weightlifter get at each lift?", "o": ["3", "2", "4", "5"], "a": 0, "d": 2, "topic": "Weightlifting"}
+{"cat": "sports", "q": "How is a weightlifter's final total worked out?", "o": ["Best of each lift added", "Average of all lifts", "Heaviest single lift", "All six lifts added"], "a": 0, "d": 2, "topic": "Weightlifting"}
+{"cat": "sports", "q": "What does the men's Olympic weightlifting bar weigh?", "o": ["15 kg", "25 kg", "10 kg", "20 kg"], "a": 3, "d": 2, "topic": "Weightlifting"}
+{"cat": "sports", "q": "What does the women's Olympic weightlifting bar weigh?", "o": ["20 kg", "10 kg", "12.5 kg", "15 kg"], "a": 3, "d": 2, "topic": "Weightlifting"}
+{"cat": "sports", "q": "What colour is a 25 kg competition weightlifting plate?", "o": ["Red", "Blue", "Yellow", "Green"], "a": 0, "d": 3, "topic": "Weightlifting"}
+{"cat": "sports", "q": "In weightlifting, what does a white light from a referee mean?", "o": ["Good lift", "No lift", "Time warning", "Weight change"], "a": 0, "d": 2, "topic": "Weightlifting"}
+{"cat": "sports", "q": "What powder do weightlifters rub on hands for grip?", "o": ["Talcum powder", "Magnesium carbonate", "Baking soda", "Corn flour"], "a": 1, "d": 2, "topic": "Weightlifting"}
+{"cat": "sports", "q": "How long does a lifter have to start an attempt once called?", "o": ["30 seconds", "2 minutes", "3 minutes", "1 minute"], "a": 3, "d": 3, "topic": "Weightlifting"}
+{"cat": "sports", "q": "What is the grip with the thumb trapped under the fingers called?", "o": ["Claw grip", "Hook grip", "False grip", "Lock grip"], "a": 1, "d": 3, "topic": "Weightlifting"}
+{"cat": "sports", "q": "Women's weightlifting made its Olympic debut at which Games?", "o": ["2000 Sydney", "1996 Atlanta", "2004 Athens", "1992 Barcelona"], "a": 0, "d": 2, "topic": "Weightlifting"}
+{"cat": "sports", "q": "Which weightlifter was nicknamed \"Pocket Hercules\"?", "o": ["Pyrros Dimas", "Halil Mutlu", "Lasha Talakhadze", "Naim Suleymanoglu"], "a": 3, "d": 2, "topic": "Weightlifting"}
+{"cat": "sports", "q": "In which year did Mirabai Chanu become world champion?", "o": ["2017", "2014", "2019", "2021"], "a": 0, "d": 2, "topic": "Weightlifting"}
+{"cat": "sports", "q": "Mirabai Chanu's Tokyo 2020 silver came in which category?", "o": ["55 kg", "45 kg", "49 kg", "59 kg"], "a": 2, "d": 2, "topic": "Weightlifting"}
+{"cat": "sports", "q": "Where did Mirabai Chanu finish at the Paris 2024 Olympics?", "o": ["Third", "Second", "Fourth", "Sixth"], "a": 2, "d": 3, "topic": "Weightlifting"}
+{"cat": "sports", "q": "Karnam Malleswari's Olympic bronze came in which category?", "o": ["58 kg", "63 kg", "69 kg", "75 kg"], "a": 2, "d": 3, "topic": "Weightlifting"}
+{"cat": "sports", "q": "Jeremy Lalrinnunga won India's first Youth Olympic gold in which sport?", "o": ["Boxing", "Wrestling", "Shooting", "Weightlifting"], "a": 3, "d": 2, "topic": "Weightlifting"}
+{"cat": "sports", "q": "Which sport has the squat, bench press and deadlift?", "o": ["Weightlifting", "Bodybuilding", "CrossFit", "Powerlifting"], "a": 3, "d": 1, "topic": "Weightlifting"}
+{"cat": "sports", "q": "What is weightlifting's world governing body called?", "o": ["IWF", "FIG", "UWW", "FIH"], "a": 0, "d": 1, "topic": "Weightlifting"}
+{"cat": "sports", "q": "In the clean and jerk, the \"clean\" lifts the bar to where?", "o": ["Shoulders", "Knees", "Waist", "Overhead"], "a": 0, "d": 2, "topic": "Weightlifting"}
+{"cat": "sports", "q": "Which Olympic lift usually allows the heavier weight?", "o": ["Snatch", "Clean and jerk", "Overhead squat", "Press"], "a": 1, "d": 2, "topic": "Weightlifting"}
+{"cat": "sports", "q": "Weightlifters compete in categories based on what?", "o": ["Bodyweight", "Age", "Height", "Experience"], "a": 0, "d": 1, "topic": "Weightlifting"}
+{"cat": "sports", "q": "At the Olympics, weightlifting medals are awarded for what?", "o": ["Each lift", "Snatch only", "Total only", "Best lift"], "a": 2, "d": 3, "topic": "Weightlifting"}
+{"cat": "sports", "q": "At which Games was weightlifting first held at the Olympics?", "o": ["1900 Paris", "1896 Athens", "1908 London", "1920 Antwerp"], "a": 1, "d": 3, "topic": "Weightlifting"}
+{"cat": "sports", "q": "What protective gear covers an amateur boxer's head?", "o": ["Headguard", "Visor", "Helmet liner", "Face shield"], "a": 0, "d": 1, "topic": "Boxing gear"}
+{"cat": "sports", "q": "Who controls a boxing bout inside the ring?", "o": ["Referee", "Umpire", "Judge", "Timekeeper"], "a": 0, "d": 1, "topic": "Boxing rules"}
+{"cat": "sports", "q": "Kushti bouts are traditionally fought on what surface?", "o": ["Sand", "Grass", "Wood", "Mud"], "a": 3, "d": 1, "topic": "Indian wrestling"}
+{"cat": "sports", "q": "What is the long steel bar loaded with plates called?", "o": ["Dumbbell", "Barbell", "Kettlebell", "Medicine ball"], "a": 1, "d": 1, "topic": "Weightlifting"}
+{"cat": "sports", "q": "What are the clips that hold plates on a bar called?", "o": ["Sleeves", "Bushings", "Collars", "Knurls"], "a": 2, "d": 2, "topic": "Weightlifting"}
+{"cat": "sports", "q": "Which punch is a curved blow thrown from the side?", "o": ["Jab", "Uppercut", "Cross", "Hook"], "a": 3, "d": 2, "topic": "Boxing terms"}
+{"cat": "sports", "q": "Which movement takes the bar from the shoulders to overhead?", "o": ["Clean", "Snatch", "Jerk", "Squat"], "a": 2, "d": 2, "topic": "Weightlifting"}

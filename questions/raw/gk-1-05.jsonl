@@ -1,0 +1,100 @@
+{"cat":"gk","q":"The first powered flight in 1903 took place near which US town?","o":["Dayton","Kitty Hawk","Detroit","Chicago"],"a":1,"d":2,"topic":"inventions"}
+{"cat":"gk","q":"Braille is a reading system for people who are what?","o":["Deaf","Dyslexic","Colour-blind","Blind"],"a":3,"d":1,"topic":"inventions"}
+{"cat":"gk","q":"Morse code is made up of dots and what?","o":["Stars","Circles","Dashes","Crosses"],"a":2,"d":1,"topic":"inventions"}
+{"cat":"gk","q":"What does a barometer measure?","o":["Humidity","Wind speed","Air pressure","Rainfall"],"a":2,"d":1,"topic":"inventions"}
+{"cat":"gk","q":"What does a seismograph record?","o":["Rainfall","Wind speed","Tides","Earthquakes"],"a":3,"d":1,"topic":"inventions"}
+{"cat":"gk","q":"What does an anemometer measure?","o":["Air pressure","Humidity","Rainfall","Wind speed"],"a":3,"d":2,"topic":"inventions"}
+{"cat":"gk","q":"Silk was first produced in which country?","o":["India","Persia","China","Japan"],"a":2,"d":1,"topic":"inventions"}
+{"cat":"gk","q":"What did Mary Anderson invent in 1903?","o":["Dishwasher","Windscreen wiper","Traffic light","Car heater"],"a":1,"d":3,"topic":"inventions"}
+{"cat":"gk","q":"Who invented FM radio in the 1930s?","o":["Edwin Armstrong","Lee de Forest","Guglielmo Marconi","Reginald Fessenden"],"a":0,"d":3,"topic":"inventions"}
+{"cat":"gk","q":"Who invented the compression-ignition engine in the 1890s?","o":["Rudolf Diesel","Nikolaus Otto","Karl Benz","Gottlieb Daimler"],"a":0,"d":2,"topic":"inventions"}
+{"cat":"gk","q":"Which locomotive won the Rainhill Trials in 1829?","o":["Rocket","Puffing Billy","Locomotion No. 1","Flying Scotsman"],"a":0,"d":3,"topic":"inventions"}
+{"cat":"gk","q":"Who developed the first practical pneumatic tyre in 1888?","o":["Charles Goodyear","André Michelin","Harvey Firestone","John Boyd Dunlop"],"a":3,"d":2,"topic":"inventions"}
+{"cat":"gk","q":"Instant noodles were invented in which country?","o":["China","Japan","South Korea","Thailand"],"a":1,"d":2,"topic":"inventions"}
+{"cat":"gk","q":"Which instrument did Galileo improve to study the Moon?","o":["Microscope","Barometer","Thermometer","Telescope"],"a":3,"d":1,"topic":"inventions"}
+{"cat":"gk","q":"An abacus is a tool used for what?","o":["Writing","Weighing","Navigation","Counting"],"a":3,"d":1,"topic":"inventions"}
+{"cat":"gk","q":"Thomas Edison held roughly how many US patents?","o":["About 100","About 300","About 50","Over 1,000"],"a":3,"d":2,"topic":"inventions"}
+{"cat":"gk","q":"In the word 'RADAR', what does the first 'R' stand for?","o":["Range","Rapid","Relay","Radio"],"a":3,"d":2,"topic":"inventions"}
+{"cat":"gk","q":"Who wrote 'David Copperfield'?","o":["Thomas Hardy","Charles Dickens","Henry Fielding","W. M. Thackeray"],"a":1,"d":1,"topic":"books"}
+{"cat":"gk","q":"Which Shakespeare play features three witches?","o":["Macbeth","Hamlet","King Lear","The Tempest"],"a":0,"d":1,"topic":"books"}
+{"cat":"gk","q":"In Shakespeare's 'Othello', who is Othello's wife?","o":["Ophelia","Cordelia","Portia","Desdemona"],"a":3,"d":2,"topic":"books"}
+{"cat":"gk","q":"Who is the magician in Shakespeare's 'The Tempest'?","o":["Oberon","Malvolio","Prospero","Iago"],"a":2,"d":2,"topic":"books"}
+{"cat":"gk","q":"Who wrote 'Les Misérables'?","o":["Alexandre Dumas","Émile Zola","Honoré de Balzac","Victor Hugo"],"a":3,"d":1,"topic":"books"}
+{"cat":"gk","q":"In 'Nineteen Eighty-Four', who is always watching?","o":["The Inspector","Mr Hyde","Big Brother","The Grand Master"],"a":2,"d":1,"topic":"books"}
+{"cat":"gk","q":"In 'Animal Farm', what kind of animal is Napoleon?","o":["Horse","Dog","Sheep","Pig"],"a":3,"d":1,"topic":"books"}
+{"cat":"gk","q":"What is the name of the one-legged pirate in 'Treasure Island'?","o":["Long John Silver","Captain Hook","Blackbeard","Billy Budd"],"a":0,"d":1,"topic":"books"}
+{"cat":"gk","q":"Who is Robinson Crusoe's companion on the island?","o":["Sancho","Friday","Passepartout","Queequeg"],"a":1,"d":2,"topic":"books"}
+{"cat":"gk","q":"Who is the hero of 'Around the World in Eighty Days'?","o":["Captain Nemo","Phileas Fogg","Allan Quatermain","Lemuel Gulliver"],"a":1,"d":2,"topic":"books"}
+{"cat":"gk","q":"Which tiger is Mowgli's enemy in 'The Jungle Book'?","o":["Bagheera","Baloo","Shere Khan","Akela"],"a":2,"d":1,"topic":"books"}
+{"cat":"gk","q":"What is the name of Don Quixote's squire?","o":["Dulcinea","Rocinante","Sancho Panza","Figaro"],"a":2,"d":2,"topic":"books"}
+{"cat":"gk","q":"In 'Pride and Prejudice', whom does Elizabeth Bennet marry?","o":["Mr Bingley","Mr Darcy","Mr Wickham","Mr Collins"],"a":1,"d":1,"topic":"books"}
+{"cat":"gk","q":"Who wrote 'Tess of the d'Urbervilles'?","o":["Thomas Hardy","George Eliot","Charles Dickens","D. H. Lawrence"],"a":0,"d":2,"topic":"books"}
+{"cat":"gk","q":"Who wrote 'Middlemarch'?","o":["Elizabeth Gaskell","Jane Austen","Anne Brontë","George Eliot"],"a":3,"d":2,"topic":"books"}
+{"cat":"gk","q":"Who wrote 'Vanity Fair' (1848)?","o":["Charles Dickens","Anthony Trollope","Wilkie Collins","W. M. Thackeray"],"a":3,"d":3,"topic":"books"}
+{"cat":"gk","q":"Who wrote 'Ivanhoe'?","o":["Robert Burns","Robert Louis Stevenson","Walter Scott","James Hogg"],"a":2,"d":2,"topic":"books"}
+{"cat":"gk","q":"Who wrote 'The Last of the Mohicans'?","o":["Washington Irving","Nathaniel Hawthorne","James Fenimore Cooper","Herman Melville"],"a":2,"d":2,"topic":"books"}
+{"cat":"gk","q":"Who wrote 'The Scarlet Letter'?","o":["Herman Melville","Nathaniel Hawthorne","Henry James","Edgar Allan Poe"],"a":1,"d":2,"topic":"books"}
+{"cat":"gk","q":"Who wrote 'Uncle Tom's Cabin'?","o":["Harriet Beecher Stowe","Louisa May Alcott","Harper Lee","Toni Morrison"],"a":0,"d":2,"topic":"books"}
+{"cat":"gk","q":"Who wrote the poem 'The Raven'?","o":["Walt Whitman","Edgar Allan Poe","Robert Frost","Emily Dickinson"],"a":1,"d":1,"topic":"books"}
+{"cat":"gk","q":"Who wrote the poem 'The Road Not Taken'?","o":["Robert Frost","Walt Whitman","T. S. Eliot","Carl Sandburg"],"a":0,"d":1,"topic":"books"}
+{"cat":"gk","q":"Who wrote 'Leaves of Grass'?","o":["Robert Frost","Walt Whitman","Emily Dickinson","Henry Longfellow"],"a":1,"d":2,"topic":"books"}
+{"cat":"gk","q":"Who wrote 'The Call of the Wild'?","o":["Mark Twain","Jack London","Jack Kerouac","James Fenimore Cooper"],"a":1,"d":2,"topic":"books"}
+{"cat":"gk","q":"Who wrote 'The Discovery of India'?","o":["Mahatma Gandhi","B. R. Ambedkar","S. Radhakrishnan","Jawaharlal Nehru"],"a":3,"d":1,"topic":"books"}
+{"cat":"gk","q":"Who wrote the novel 'The Guide' (1958)?","o":["Raja Rao","R. K. Narayan","Mulk Raj Anand","Ruskin Bond"],"a":1,"d":2,"topic":"books"}
+{"cat":"gk","q":"Who is the narrator of 'Moby-Dick'?","o":["Ahab","Ishmael","Queequeg","Starbuck"],"a":1,"d":2,"topic":"books"}
+{"cat":"gk","q":"Who wrote 'The Art of War'?","o":["Confucius","Sun Tzu","Lao Tzu","Mencius"],"a":1,"d":1,"topic":"books"}
+{"cat":"gk","q":"Which artist cut off part of his own ear in 1888?","o":["Paul Gauguin","Vincent van Gogh","Claude Monet","Edvard Munch"],"a":1,"d":1,"topic":"art"}
+{"cat":"gk","q":"What was the name of Vincent van Gogh's art-dealer brother?","o":["Anton","Willem","Theo","Pieter"],"a":2,"d":2,"topic":"art"}
+{"cat":"gk","q":"Leonardo da Vinci died in which country?","o":["Italy","Spain","Switzerland","France"],"a":3,"d":3,"topic":"art"}
+{"cat":"gk","q":"Which painter made many pictures of Mont Sainte-Victoire?","o":["Claude Monet","Paul Gauguin","Paul Cézanne","Georges Seurat"],"a":2,"d":3,"topic":"art"}
+{"cat":"gk","q":"Mixing red and yellow paint makes which colour?","o":["Green","Purple","Orange","Brown"],"a":2,"d":1,"topic":"art"}
+{"cat":"gk","q":"What are the three traditional primary colours in painting?","o":["Red, yellow, blue","Red, green, blue","Orange, green, purple","Black, white, grey"],"a":0,"d":1,"topic":"art"}
+{"cat":"gk","q":"A painting done directly on a wall is called what?","o":["Mural","Miniature","Collage","Still life"],"a":0,"d":1,"topic":"art"}
+{"cat":"gk","q":"Who painted 'The Lady of Shalott' (1888)?","o":["John William Waterhouse","Dante Gabriel Rossetti","John Everett Millais","Edward Burne-Jones"],"a":0,"d":3,"topic":"art"}
+{"cat":"gk","q":"Which Spanish Surrealist had a famous upturned moustache?","o":["Pablo Picasso","Joan Miró","Francisco Goya","Salvador Dalí"],"a":3,"d":1,"topic":"art"}
+{"cat":"gk","q":"Which Dutch artist made 'impossible' prints like 'Relativity'?","o":["Piet Mondrian","M. C. Escher","Rembrandt","Vincent van Gogh"],"a":1,"d":2,"topic":"art"}
+{"cat":"gk","q":"Pointillism is a style of painting with tiny what?","o":["Dots","Lines","Squares","Triangles"],"a":0,"d":2,"topic":"art"}
+{"cat":"gk","q":"Which ancient wonder was a giant statue of the sun god Helios?","o":["Statue of Zeus","Lighthouse of Alexandria","Great Sphinx","Colossus of Rhodes"],"a":3,"d":2,"topic":"art"}
+{"cat":"gk","q":"Which ancient Greek sculptor made the 'Discobolus' (Discus Thrower)?","o":["Phidias","Praxiteles","Myron","Polykleitos"],"a":2,"d":3,"topic":"art"}
+{"cat":"gk","q":"Who created the 'Cloud Gate' sculpture in Chicago?","o":["Anish Kapoor","Antony Gormley","Jeff Koons","Richard Serra"],"a":0,"d":2,"topic":"art"}
+{"cat":"gk","q":"The 'Charging Bull' sculpture is a symbol of which New York street?","o":["Broadway","Fifth Avenue","Madison Avenue","Wall Street"],"a":3,"d":2,"topic":"art"}
+{"cat":"gk","q":"The 'Little Mermaid' statue is in which city?","o":["Oslo","Stockholm","Copenhagen","Helsinki"],"a":2,"d":2,"topic":"art"}
+{"cat":"gk","q":"Which artist illustrated the original Constitution of India?","o":["Raja Ravi Varma","Abanindranath Tagore","Nandalal Bose","Jamini Roy"],"a":2,"d":2,"topic":"art"}
+{"cat":"gk","q":"The Hermitage Museum is in which city?","o":["Moscow","St Petersburg","Kyiv","Minsk"],"a":1,"d":2,"topic":"art"}
+{"cat":"gk","q":"The Rijksmuseum is in which city?","o":["Rotterdam","The Hague","Brussels","Amsterdam"],"a":3,"d":2,"topic":"art"}
+{"cat":"gk","q":"In which city is the Uffizi Gallery?","o":["Rome","Venice","Florence","Milan"],"a":2,"d":2,"topic":"art"}
+{"cat":"gk","q":"Who painted 'Venus of Urbino' (1538)?","o":["Raphael","Sandro Botticelli","Titian","Caravaggio"],"a":2,"d":3,"topic":"art"}
+{"cat":"gk","q":"An artist mixes paints on a board called a what?","o":["Palette","Easel","Canvas","Frame"],"a":0,"d":1,"topic":"art"}
+{"cat":"gk","q":"Who painted 'Dance' (1910), with five red dancers in a ring?","o":["Henri Matisse","Edgar Degas","Pablo Picasso","Marc Chagall"],"a":0,"d":2,"topic":"art"}
+{"cat":"gk","q":"Andy Warhol was a leading figure of which art movement?","o":["Pop Art","Cubism","Surrealism","Impressionism"],"a":0,"d":1,"topic":"art"}
+{"cat":"gk","q":"In which country did the Dada art movement begin in 1916?","o":["France","Germany","Switzerland","Italy"],"a":2,"d":3,"topic":"art"}
+{"cat":"gk","q":"The Bauhaus art school was founded in 1919 in which country?","o":["Austria","Netherlands","Germany","Switzerland"],"a":2,"d":2,"topic":"art"}
+{"cat":"gk","q":"Which Czech artist is famous for Art Nouveau posters?","o":["Alphonse Mucha","Gustav Klimt","Egon Schiele","Toulouse-Lautrec"],"a":0,"d":3,"topic":"art"}
+{"cat":"gk","q":"Who composed the piano piece 'Für Elise'?","o":["W. A. Mozart","Ludwig van Beethoven","Frédéric Chopin","Franz Schubert"],"a":1,"d":1,"topic":"music"}
+{"cat":"gk","q":"Which composer was a child prodigy who died aged 35 in 1791?","o":["Franz Schubert","Wolfgang Amadeus Mozart","Frédéric Chopin","Felix Mendelssohn"],"a":1,"d":2,"topic":"music"}
+{"cat":"gk","q":"Frédéric Chopin wrote mostly for which instrument?","o":["Violin","Cello","Piano","Organ"],"a":2,"d":1,"topic":"music"}
+{"cat":"gk","q":"Who composed the ballet 'Romeo and Juliet' (1935)?","o":["Aram Khachaturian","Sergei Prokofiev","Igor Stravinsky","Dmitri Shostakovich"],"a":1,"d":3,"topic":"music"}
+{"cat":"gk","q":"Who composed the suite 'Scheherazade' (1888)?","o":["Alexander Borodin","Nikolai Rimsky-Korsakov","Pyotr Tchaikovsky","Modest Mussorgsky"],"a":1,"d":3,"topic":"music"}
+{"cat":"gk","q":"Who composed the opera 'Tristan and Isolde'?","o":["Richard Wagner","Giuseppe Verdi","Richard Strauss","Carl Maria von Weber"],"a":0,"d":3,"topic":"music"}
+{"cat":"gk","q":"Who composed 'Orpheus in the Underworld', with its famous can-can?","o":["Jacques Offenbach","Johann Strauss II","Georges Bizet","Franz Lehár"],"a":0,"d":3,"topic":"music"}
+{"cat":"gk","q":"Who composed the 'Trout Quintet'?","o":["Joseph Haydn","Franz Schubert","Felix Mendelssohn","Robert Schumann"],"a":1,"d":3,"topic":"music"}
+{"cat":"gk","q":"Who composed the 'Goldberg Variations'?","o":["J. S. Bach","George Frideric Handel","Domenico Scarlatti","Georg Telemann"],"a":0,"d":3,"topic":"music"}
+{"cat":"gk","q":"Who composed the opera 'Dido and Aeneas'?","o":["George Frideric Handel","Henry Purcell","John Dowland","Thomas Tallis"],"a":1,"d":3,"topic":"music"}
+{"cat":"gk","q":"Tansen was a court musician of which Mughal emperor?","o":["Babur","Shah Jahan","Aurangzeb","Akbar"],"a":3,"d":2,"topic":"music"}
+{"cat":"gk","q":"How many basic notes (swaras) are there in Indian classical music?","o":["5","8","12","7"],"a":3,"d":1,"topic":"music"}
+{"cat":"gk","q":"What is the 'do, re, mi, fa, so, la, ti' system called?","o":["Raga","Tablature","Solfège","Twelve-tone"],"a":2,"d":2,"topic":"music"}
+{"cat":"gk","q":"Which instrument is played with a bow and held under the chin?","o":["Cello","Double bass","Sitar","Violin"],"a":3,"d":1,"topic":"music"}
+{"cat":"gk","q":"Which instrument family does the French horn belong to?","o":["Woodwind","String","Brass","Percussion"],"a":2,"d":1,"topic":"music"}
+{"cat":"gk","q":"Which percussion instrument is a pair of metal plates struck together?","o":["Cymbals","Triangle","Gong","Tambourine"],"a":0,"d":1,"topic":"music"}
+{"cat":"gk","q":"A standard tabla set has how many drums?","o":["1","3","4","2"],"a":3,"d":2,"topic":"music"}
+{"cat":"gk","q":"The sitar belongs to which group of instruments?","o":["Wind","Percussion","String","Brass"],"a":2,"d":1,"topic":"music"}
+{"cat":"gk","q":"The shehnai is what type of instrument?","o":["String","Percussion","Keyboard","Wind"],"a":3,"d":1,"topic":"music"}
+{"cat":"gk","q":"Which instrument did Yehudi Menuhin famously play?","o":["Violin","Piano","Cello","Flute"],"a":0,"d":2,"topic":"music"}
+{"cat":"gk","q":"What is the melody pipe of the bagpipes called?","o":["Drone","Chanter","Reed","Bag"],"a":1,"d":3,"topic":"music"}
+{"cat":"gk","q":"Which keyboard instrument sounds by plucking its strings?","o":["Piano","Organ","Celesta","Harpsichord"],"a":3,"d":2,"topic":"music"}
+{"cat":"gk","q":"A symphony is written to be played by a full what?","o":["Choir","Brass band","Orchestra","String quartet"],"a":2,"d":1,"topic":"music"}
+{"cat":"gk","q":"What is a solo song in an opera called?","o":["Aria","Chorus","Overture","Finale"],"a":0,"d":2,"topic":"music"}
+{"cat":"gk","q":"The instrumental opening of an opera is called what?","o":["Overture","Aria","Coda","Encore"],"a":0,"d":2,"topic":"music"}
+{"cat":"gk","q":"Who composed 'L'Orfeo' (1607), one of the earliest operas?","o":["Henry Purcell","Antonio Vivaldi","Claudio Monteverdi","Jean-Baptiste Lully"],"a":2,"d":3,"topic":"music"}
+{"cat":"gk","q":"Who composed the 'Enigma Variations'?","o":["Gustav Holst","Edward Elgar","Benjamin Britten","Hubert Parry"],"a":1,"d":3,"topic":"music"}
+{"cat":"gk","q":"Who composed 'Danse macabre' (1874)?","o":["Camille Saint-Saëns","Charles Gounod","Hector Berlioz","Modest Mussorgsky"],"a":0,"d":3,"topic":"music"}

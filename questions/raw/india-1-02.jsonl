@@ -1,0 +1,100 @@
+{"cat": "india", "q": "Who administers the oath to newly elected Lok Sabha members?", "o": ["Prime Minister", "Chief Justice", "Vice-President", "Pro-tem Speaker"], "a": 3, "d": 2, "topic": "Parliament"}
+{"cat": "india", "q": "Who appoints the Governor of a state?", "o": ["Chief Justice", "Chief Minister", "Prime Minister", "President"], "a": 3, "d": 1, "topic": "President"}
+{"cat": "india", "q": "The 73rd Amendment reserves at least what share of panchayat seats for women?", "o": ["One-fourth", "One-third", "One-half", "One-fifth"], "a": 1, "d": 2, "topic": "Local Government"}
+{"cat": "india", "q": "Who is called the first citizen of India?", "o": ["Speaker", "President", "Chief Justice", "Prime Minister"], "a": 1, "d": 1, "topic": "President"}
+{"cat": "india", "q": "How long does the full National Anthem take to sing?", "o": ["About 52 seconds", "About 60 seconds", "About 45 seconds", "About 70 seconds"], "a": 0, "d": 1, "topic": "National Anthem"}
+{"cat": "india", "q": "What is India's national fruit?", "o": ["Mango", "Banana", "Jackfruit", "Guava"], "a": 0, "d": 1, "topic": "National symbols"}
+{"cat": "india", "q": "Which amendment added Fundamental Duties?", "o": ["42nd", "44th", "52nd", "86th"], "a": 0, "d": 2, "topic": "Fundamental Duties"}
+{"cat": "india", "q": "Who appoints the pro-tem Speaker of the Lok Sabha?", "o": ["Outgoing Speaker", "President", "Prime Minister", "Chief Justice"], "a": 1, "d": 2, "topic": "Parliament"}
+{"cat": "india", "q": "In which year were India's first High Courts set up?", "o": ["1857", "1862", "1872", "1915"], "a": 1, "d": 2, "topic": "High Court"}
+{"cat": "india", "q": "State MLAs vote in the election of the?", "o": ["President", "Vice-President", "Speaker", "Prime Minister"], "a": 0, "d": 2, "topic": "President"}
+{"cat": "india", "q": "The Ganges river dolphin is locally known as?", "o": ["Gharial", "Susu", "Mahseer", "Hilsa"], "a": 1, "d": 3, "topic": "National symbols"}
+{"cat": "india", "q": "Who can dissolve a state Legislative Assembly?", "o": ["Governor", "Chief Minister", "Speaker", "High Court"], "a": 0, "d": 2, "topic": "State Legislature"}
+{"cat": "india", "q": "Which House alone can start the creation of a new All India Service?", "o": ["Joint sitting", "Rajya Sabha", "Either House", "Lok Sabha"], "a": 1, "d": 3, "topic": "Parliament"}
+{"cat": "india", "q": "What is the ratio of the National Flag's length to its width?", "o": ["3:2", "2:1", "4:3", "5:3"], "a": 0, "d": 1, "topic": "National Flag"}
+{"cat": "india", "q": "In which year was the elephant declared national heritage animal?", "o": ["2008", "2009", "2010", "2012"], "a": 2, "d": 3, "topic": "National symbols"}
+{"cat": "india", "q": "Under which article can Parliament make laws to carry out treaties?", "o": ["Article 51", "Article 252", "Article 249", "Article 253"], "a": 3, "d": 3, "topic": "Centre-State"}
+{"cat": "india", "q": "Project Elephant was launched in which year?", "o": ["1973", "1985", "1992", "2002"], "a": 2, "d": 3, "topic": "National symbols"}
+{"cat": "india", "q": "A Supreme Court judge can be removed for proved misbehaviour or?", "o": ["Incapacity", "Absence", "Old age", "Bias"], "a": 0, "d": 2, "topic": "Supreme Court"}
+{"cat": "india", "q": "How old must a Vice-Presidential candidate be?", "o": ["25 years", "30 years", "35 years", "40 years"], "a": 2, "d": 2, "topic": "Vice-President"}
+{"cat": "india", "q": "Who was India's first Chief Election Commissioner?", "o": ["K.V.K. Sundaram", "S.P. Sen Verma", "T.N. Seshan", "Sukumar Sen"], "a": 3, "d": 2, "topic": "Election Commission"}
+{"cat": "india", "q": "What is the official language of the Union?", "o": ["Sanskrit", "Hindi in Devanagari", "English", "Hindustani"], "a": 1, "d": 1, "topic": "Official language"}
+{"cat": "india", "q": "At most, how long can President's Rule last?", "o": ["5 years", "1 year", "6 months", "3 years"], "a": 3, "d": 3, "topic": "Emergency"}
+{"cat": "india", "q": "The right to education covers children of which age group?", "o": ["5 to 15 years", "6 to 14 years", "6 to 18 years", "3 to 12 years"], "a": 1, "d": 2, "topic": "Fundamental Rights"}
+{"cat": "india", "q": "How many parts did the original Constitution have?", "o": ["18", "20", "22", "25"], "a": 2, "d": 3, "topic": "Original Constitution"}
+{"cat": "india", "q": "Protection against double jeopardy is in which article?", "o": ["Article 14", "Article 22", "Article 21", "Article 20"], "a": 3, "d": 3, "topic": "Fundamental Rights"}
+{"cat": "india", "q": "Which office is often described as 'first among equals'?", "o": ["Prime Minister", "Speaker", "President", "Chief Justice"], "a": 0, "d": 2, "topic": "Prime Minister"}
+{"cat": "india", "q": "Rajya Sabha members are elected by which voting method?", "o": ["First past the post", "Open ballot", "Show of hands", "Single transferable vote"], "a": 3, "d": 3, "topic": "Rajya Sabha"}
+{"cat": "india", "q": "Who summons a joint sitting of the two Houses?", "o": ["Prime Minister", "Speaker", "Vice-President", "President"], "a": 3, "d": 2, "topic": "Parliament"}
+{"cat": "india", "q": "Which article lets the President suspend enforcement of rights?", "o": ["Article 360", "Article 358", "Article 352", "Article 359"], "a": 3, "d": 3, "topic": "Fundamental Rights"}
+{"cat": "india", "q": "Lok Adalats got statutory status under an Act of which year?", "o": ["1950", "1976", "1987", "1993"], "a": 2, "d": 3, "topic": "Judiciary"}
+{"cat": "india", "q": "Which Act was repealed by the Constitution with the 1935 Act?", "o": ["Pitt's India Act", "Charter Act 1853", "Rowlatt Act", "Indian Independence Act"], "a": 3, "d": 3, "topic": "Repeal"}
+{"cat": "india", "q": "Zero Hour in Parliament usually begins at?", "o": ["11 am", "12 noon", "10 am", "2 pm"], "a": 1, "d": 2, "topic": "Parliament"}
+{"cat": "india", "q": "Rajya Sabha seats are allotted to states mainly by?", "o": ["Equal shares", "Revenue", "Area", "Population"], "a": 3, "d": 2, "topic": "Rajya Sabha"}
+{"cat": "india", "q": "Local government is a subject in which list?", "o": ["State List", "Union List", "Residuary", "Concurrent List"], "a": 0, "d": 2, "topic": "Seventh Schedule"}
+{"cat": "india", "q": "Which river is named in the National Anthem?", "o": ["Krishna", "Narmada", "Godavari", "Yamuna"], "a": 3, "d": 2, "topic": "National Anthem"}
+{"cat": "india", "q": "Which amendment gave municipalities constitutional status?", "o": ["42nd", "73rd", "74th", "86th"], "a": 2, "d": 2, "topic": "Amendments"}
+{"cat": "india", "q": "Which amendment replaced 'internal disturbance' with 'armed rebellion'?", "o": ["38th", "42nd", "44th", "59th"], "a": 2, "d": 3, "topic": "Amendments"}
+{"cat": "india", "q": "The Rajya Sabha is also called the?", "o": ["Council of Ministers", "Council of States", "House of the People", "State Assembly"], "a": 1, "d": 1, "topic": "Parliament"}
+{"cat": "india", "q": "Who chaired the States Reorganisation Commission of 1953?", "o": ["H.N. Kunzru", "K.M. Panikkar", "S.K. Dhar", "Fazl Ali"], "a": 3, "d": 2, "topic": "States"}
+{"cat": "india", "q": "A Fundamental Duty is to value and preserve our rich?", "o": ["Industry", "Heritage", "Gold reserves", "Wealth"], "a": 1, "d": 1, "topic": "Fundamental Duties"}
+{"cat": "india", "q": "Which House of Parliament is presided over by the Speaker?", "o": ["Rajya Sabha", "Both Houses", "Lok Sabha", "Vidhan Parishad"], "a": 2, "d": 1, "topic": "Speaker"}
+{"cat": "india", "q": "Which amendment gave an authoritative Hindi text of the Constitution?", "o": ["42nd", "58th", "61st", "71st"], "a": 1, "d": 3, "topic": "Official language"}
+{"cat": "india", "q": "What was Rashtrapati Bhavan originally called?", "o": ["Writers' Building", "Viceroy's House", "Council House", "Metcalfe House"], "a": 1, "d": 2, "topic": "President"}
+{"cat": "india", "q": "The Lok Sabha is also called the?", "o": ["Council of States", "House of the People", "People's Council", "House of Lords"], "a": 1, "d": 1, "topic": "Parliament"}
+{"cat": "india", "q": "An MLA's vote value in the presidential poll depends on the state's?", "o": ["Revenue", "Population", "Literacy rate", "Area"], "a": 1, "d": 3, "topic": "President"}
+{"cat": "india", "q": "What is the maximum strength of a state Legislative Assembly?", "o": ["400", "450", "500", "600"], "a": 2, "d": 3, "topic": "State Legislature"}
+{"cat": "india", "q": "UPSC members hold office for 6 years or until what age?", "o": ["60 years", "62 years", "65 years", "70 years"], "a": 2, "d": 2, "topic": "UPSC"}
+{"cat": "india", "q": "The CAG audits the accounts of?", "o": ["Private companies", "Union and states", "Only the states", "Only the Union"], "a": 1, "d": 2, "topic": "CAG"}
+{"cat": "india", "q": "Which ruler set up the Lion Capital used in the emblem?", "o": ["Kanishka", "Ashoka", "Samudragupta", "Chandragupta Maurya"], "a": 1, "d": 1, "topic": "National Emblem"}
+{"cat": "india", "q": "The Rajya Sabha Deputy Chairman's resignation is addressed to the?", "o": ["Prime Minister", "President", "Speaker", "Chairman"], "a": 3, "d": 3, "topic": "Rajya Sabha"}
+{"cat": "india", "q": "Which article makes it the PM's duty to inform the President?", "o": ["Article 74", "Article 75", "Article 78", "Article 79"], "a": 2, "d": 3, "topic": "Prime Minister"}
+{"cat": "india", "q": "Which article creates the Consolidated Fund of India?", "o": ["Article 266", "Article 112", "Article 267", "Article 280"], "a": 0, "d": 3, "topic": "Union Budget"}
+{"cat": "india", "q": "Centre-state disputes fall under which jurisdiction of the Supreme Court?", "o": ["Writ", "Original", "Advisory", "Appellate"], "a": 1, "d": 2, "topic": "Supreme Court"}
+{"cat": "india", "q": "Who chairs the Business Advisory Committee of the Lok Sabha?", "o": ["Speaker", "Prime Minister", "Leader of Opposition", "Deputy Speaker"], "a": 0, "d": 3, "topic": "Committees"}
+{"cat": "india", "q": "Who appoints members of a State Public Service Commission?", "o": ["Chief Minister", "UPSC Chairman", "President", "Governor"], "a": 3, "d": 2, "topic": "UPSC"}
+{"cat": "india", "q": "Part XII of the Constitution deals with?", "o": ["Public services", "Elections", "Finance and property", "Official language"], "a": 2, "d": 3, "topic": "Parts"}
+{"cat": "india", "q": "After Partition, the Constituent Assembly's strength fell to?", "o": ["200", "250", "299", "389"], "a": 2, "d": 3, "topic": "Constituent Assembly"}
+{"cat": "india", "q": "What is the minimum age to contest panchayat elections?", "o": ["18 years", "21 years", "25 years", "30 years"], "a": 1, "d": 3, "topic": "Local Government"}
+{"cat": "india", "q": "Part I of the Constitution deals with?", "o": ["Union and its territory", "Fundamental Rights", "Citizenship", "The States"], "a": 0, "d": 3, "topic": "Parts"}
+{"cat": "india", "q": "Who elects the Vice-President of India?", "o": ["Rajya Sabha only", "The people directly", "MPs and MLAs", "Members of Parliament"], "a": 3, "d": 2, "topic": "Vice-President"}
+{"cat": "india", "q": "The Council of Ministers is collectively responsible to the?", "o": ["Lok Sabha", "Supreme Court", "Rajya Sabha", "President"], "a": 0, "d": 2, "topic": "Council of Ministers"}
+{"cat": "india", "q": "How many languages did the Eighth Schedule originally list?", "o": ["14", "15", "18", "22"], "a": 0, "d": 3, "topic": "Schedules"}
+{"cat": "india", "q": "Replacing a punishment with a lighter form is called?", "o": ["Reprieve", "Respite", "Remission", "Commutation"], "a": 3, "d": 3, "topic": "President"}
+{"cat": "india", "q": "Which courts can issue writs under the Constitution?", "o": ["District courts", "Only Supreme Court", "SC and High Courts", "Lok Adalats"], "a": 2, "d": 2, "topic": "Writs"}
+{"cat": "india", "q": "Adulteration of foodstuffs is a subject in which list?", "o": ["Residuary", "Concurrent List", "Union List", "State List"], "a": 1, "d": 3, "topic": "Seventh Schedule"}
+{"cat": "india", "q": "Which writ means 'we command'?", "o": ["Mandamus", "Prohibition", "Habeas corpus", "Certiorari"], "a": 0, "d": 2, "topic": "Writs"}
+{"cat": "india", "q": "In Parliament, Zero Hour comes right after?", "o": ["Calling attention", "Question Hour", "Private members' time", "Lunch break"], "a": 1, "d": 2, "topic": "Parliament"}
+{"cat": "india", "q": "A National Emergency can be declared for war, external aggression or?", "o": ["Price rise", "Natural disaster", "Armed rebellion", "Financial crisis"], "a": 2, "d": 2, "topic": "Emergency"}
+{"cat": "india", "q": "Which article defines a money bill?", "o": ["Article 117", "Article 109", "Article 110", "Article 112"], "a": 2, "d": 2, "topic": "Parliament"}
+{"cat": "india", "q": "In which year was the Right to Education Act passed?", "o": ["2002", "2005", "2009", "2012"], "a": 2, "d": 2, "topic": "Fundamental Rights"}
+{"cat": "india", "q": "Where does the PM hoist the flag on Independence Day?", "o": ["India Gate", "Parliament House", "Red Fort", "Rashtrapati Bhavan"], "a": 2, "d": 1, "topic": "National Flag"}
+{"cat": "india", "q": "In which year was 'Vande Mataram' first sung at a Congress session?", "o": ["1885", "1896", "1905", "1911"], "a": 1, "d": 3, "topic": "National Song"}
+{"cat": "india", "q": "Tax on non-agricultural income is levied by the?", "o": ["Union", "Municipalities", "Panchayats", "States"], "a": 0, "d": 2, "topic": "Finance"}
+{"cat": "india", "q": "Which Act first set up a bicameral legislature at the Centre?", "o": ["Govt of India Act 1935", "Charter Act 1853", "Govt of India Act 1919", "Indian Councils Act 1909"], "a": 2, "d": 3, "topic": "Sources"}
+{"cat": "india", "q": "What is the highest court in a state?", "o": ["Sessions Court", "District Court", "High Court", "Supreme Court"], "a": 2, "d": 1, "topic": "High Court"}
+{"cat": "india", "q": "A dispute between two states is heard first by the?", "o": ["Supreme Court", "High Court", "Inter-State Council", "President"], "a": 0, "d": 2, "topic": "Supreme Court"}
+{"cat": "india", "q": "In an emergency, the Lok Sabha's term can be extended by?", "o": ["6 months at a time", "2 years at a time", "3 years at a time", "1 year at a time"], "a": 3, "d": 3, "topic": "Lok Sabha"}
+{"cat": "india", "q": "Which amendment added Part IXB on co-operative societies?", "o": ["73rd", "91st", "97th", "101st"], "a": 2, "d": 3, "topic": "Amendments"}
+{"cat": "india", "q": "Who was the permanent President of the Constituent Assembly?", "o": ["Jawaharlal Nehru", "Sardar Patel", "B.R. Ambedkar", "Rajendra Prasad"], "a": 3, "d": 1, "topic": "Constituent Assembly"}
+{"cat": "india", "q": "Who appoints the Advocate General of a state?", "o": ["President", "Chief Justice", "Governor", "Chief Minister"], "a": 2, "d": 2, "topic": "Governor"}
+{"cat": "india", "q": "Anandamath first appeared in which journal edited by its author?", "o": ["Young India", "Kesari", "Amrita Bazar Patrika", "Bangadarshan"], "a": 3, "d": 3, "topic": "National Song"}
+{"cat": "india", "q": "What is the minimum age to be a Lok Sabha member?", "o": ["18 years", "21 years", "25 years", "30 years"], "a": 2, "d": 1, "topic": "Lok Sabha"}
+{"cat": "india", "q": "Which amendment raised High Court judges' retirement age to 62?", "o": ["7th", "15th", "42nd", "44th"], "a": 1, "d": 3, "topic": "Amendments"}
+{"cat": "india", "q": "A Fundamental Duty is to develop scientific temper and?", "o": ["Humanism", "Patriotism", "Discipline", "Wealth"], "a": 0, "d": 2, "topic": "Fundamental Duties"}
+{"cat": "india", "q": "While acting as President, the Vice-President stops presiding over?", "o": ["Rajya Sabha", "Union Cabinet", "Supreme Court", "Lok Sabha"], "a": 0, "d": 2, "topic": "Vice-President"}
+{"cat": "india", "q": "Article 24 protects children below what age?", "o": ["12 years", "14 years", "16 years", "18 years"], "a": 1, "d": 2, "topic": "Fundamental Rights"}
+{"cat": "india", "q": "Separation of powers divides power among legislature, executive and?", "o": ["Judiciary", "Bureaucracy", "Media", "Army"], "a": 0, "d": 1, "topic": "Constitution features"}
+{"cat": "india", "q": "The Prime Minister's term of office is?", "o": ["Fixed at 6 years", "Fixed at 5 years", "Fixed at 4 years", "Not fixed"], "a": 3, "d": 2, "topic": "Prime Minister"}
+{"cat": "india", "q": "Which river was declared India's national river in 2008?", "o": ["Ganga", "Brahmaputra", "Yamuna", "Godavari"], "a": 0, "d": 1, "topic": "National symbols"}
+{"cat": "india", "q": "The Constitution of India is the world's longest?", "o": ["Unwritten constitution", "Legal code", "Peace treaty", "Written constitution"], "a": 3, "d": 1, "topic": "Constitution features"}
+{"cat": "india", "q": "Impeachment of the President was borrowed from?", "o": ["Ireland", "UK", "USA", "France"], "a": 2, "d": 2, "topic": "Sources"}
+{"cat": "india", "q": "If a no-confidence motion passes, the Council of Ministers must?", "o": ["Dissolve Rajya Sabha", "Seek a court order", "Call a referendum", "Resign"], "a": 3, "d": 2, "topic": "Parliament"}
+{"cat": "india", "q": "A Fundamental Duty is to uphold India's sovereignty, unity and?", "o": ["Integrity", "Prosperity", "Language", "Population"], "a": 0, "d": 2, "topic": "Fundamental Duties"}
+{"cat": "india", "q": "Who was India's first woman Cabinet minister?", "o": ["Sucheta Kripalani", "Sarojini Naidu", "Vijaya Lakshmi Pandit", "Rajkumari Amrit Kaur"], "a": 3, "d": 2, "topic": "Council of Ministers"}
+{"cat": "india", "q": "Which Lok Sabha committee checks rules framed by the government under laws?", "o": ["Subordinate Legislation", "Public Accounts", "Petitions", "Estimates"], "a": 0, "d": 3, "topic": "Committees"}
+{"cat": "india", "q": "Under Article 343, English was to continue for how many years?", "o": ["5 years", "10 years", "15 years", "25 years"], "a": 2, "d": 2, "topic": "Official language"}
+{"cat": "india", "q": "Which committee recommended three-tier Panchayati Raj in 1957?", "o": ["Balwant Rai Mehta", "G.V.K. Rao", "Ashok Mehta", "L.M. Singhvi"], "a": 0, "d": 2, "topic": "Local Government"}
+{"cat": "india", "q": "Which article says the Governor acts on the council of ministers' advice?", "o": ["Article 74", "Article 164", "Article 167", "Article 163"], "a": 3, "d": 3, "topic": "Governor"}
+{"cat": "india", "q": "Who was the first Speaker of the Lok Sabha?", "o": ["G.V. Mavalankar", "N. Sanjiva Reddy", "M.A. Ayyangar", "Hukam Singh"], "a": 0, "d": 1, "topic": "Speaker"}
+{"cat": "india", "q": "Which writ means 'to have the body'?", "o": ["Certiorari", "Habeas corpus", "Mandamus", "Quo warranto"], "a": 1, "d": 2, "topic": "Writs"}

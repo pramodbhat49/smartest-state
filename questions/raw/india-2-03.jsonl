@@ -1,0 +1,100 @@
+{"cat": "india", "q": "Sangam literature is written in which language?", "o": ["Sanskrit", "Tamil", "Pali", "Prakrit"], "a": 1, "d": 1, "topic": "Sangam"}
+{"cat": "india", "q": "How many Sangams does Tamil tradition speak of?", "o": ["2", "3", "4", "5"], "a": 1, "d": 2, "topic": "Sangam"}
+{"cat": "india", "q": "Cholas, Cheras and which dynasty ruled in the Sangam age?", "o": ["Pallavas", "Kadambas", "Chalukyas", "Pandyas"], "a": 3, "d": 1, "topic": "Sangam"}
+{"cat": "india", "q": "Which city was the capital of the Pandyas?", "o": ["Madurai", "Uraiyur", "Vanji", "Kanchipuram"], "a": 0, "d": 1, "topic": "Sangam"}
+{"cat": "india", "q": "Uraiyur was an early capital of which dynasty?", "o": ["Pandyas", "Cholas", "Cheras", "Pallavas"], "a": 1, "d": 3, "topic": "Sangam"}
+{"cat": "india", "q": "Vanji was the capital of which Sangam dynasty?", "o": ["Cholas", "Pandyas", "Satavahanas", "Cheras"], "a": 3, "d": 3, "topic": "Sangam"}
+{"cat": "india", "q": "Puhar (Kaveripattinam) was a port of which dynasty?", "o": ["Cheras", "Pandyas", "Cholas", "Kadambas"], "a": 2, "d": 2, "topic": "Sangam"}
+{"cat": "india", "q": "The Tolkappiyam is a famous work on?", "o": ["Medicine", "Astronomy", "Statecraft", "Tamil grammar"], "a": 3, "d": 2, "topic": "Sangam"}
+{"cat": "india", "q": "Who wrote the Tirukkural?", "o": ["Ilango Adigal", "Thiruvalluvar", "Kambar", "Sattanar"], "a": 1, "d": 1, "topic": "Sangam"}
+{"cat": "india", "q": "Who wrote the Tamil epic Silappadikaram?", "o": ["Thiruvalluvar", "Ilango Adigal", "Sattanar", "Kambar"], "a": 1, "d": 2, "topic": "Sangam"}
+{"cat": "india", "q": "Who wrote the Tamil epic Manimekalai?", "o": ["Ilango Adigal", "Thiruvalluvar", "Avvaiyar", "Sattanar"], "a": 3, "d": 3, "topic": "Sangam"}
+{"cat": "india", "q": "Who is the heroine of Silappadikaram?", "o": ["Madhavi", "Manimekalai", "Kannagi", "Avvaiyar"], "a": 2, "d": 2, "topic": "Sangam"}
+{"cat": "india", "q": "Karikala was a famous early king of which dynasty?", "o": ["Chola", "Pandya", "Chera", "Pallava"], "a": 0, "d": 1, "topic": "Sangam"}
+{"cat": "india", "q": "Karikala's Grand Anicut was built across which river?", "o": ["Vaigai", "Godavari", "Kaveri", "Krishna"], "a": 2, "d": 2, "topic": "Sangam"}
+{"cat": "india", "q": "Arikamedu is known for ancient trade with the?", "o": ["Chinese", "Romans", "Mongols", "Portuguese"], "a": 1, "d": 2, "topic": "Sangam"}
+{"cat": "india", "q": "The ancient port of Muziris belonged to the?", "o": ["Pandyas", "Cheras", "Cholas", "Pallavas"], "a": 1, "d": 2, "topic": "Sangam"}
+{"cat": "india", "q": "What was the royal emblem of the Pandyas?", "o": ["Tiger", "Bow", "Fish", "Boar"], "a": 2, "d": 2, "topic": "Sangam"}
+{"cat": "india", "q": "What was the royal emblem of the Cholas?", "o": ["Fish", "Bow", "Tiger", "Elephant"], "a": 2, "d": 1, "topic": "Sangam"}
+{"cat": "india", "q": "Sangam poems are grouped as Akam and?", "o": ["Puram", "Kalam", "Padam", "Nadu"], "a": 0, "d": 2, "topic": "Sangam"}
+{"cat": "india", "q": "The Sangam assemblies were held under which dynasty?", "o": ["Cholas", "Cheras", "Pandyas", "Pallavas"], "a": 2, "d": 2, "topic": "Sangam"}
+{"cat": "india", "q": "The ancient Tamil country was called?", "o": ["Dakshinapatha", "Aryavarta", "Tamilakam", "Uttarapatha"], "a": 2, "d": 2, "topic": "Sangam"}
+{"cat": "india", "q": "Who started the Gupta era?", "o": ["Chandragupta I", "Samudragupta", "Sri Gupta", "Skandagupta"], "a": 0, "d": 2, "topic": "Guptas"}
+{"cat": "india", "q": "The Gupta era began around?", "o": ["78 CE", "606 CE", "57 BCE", "320 CE"], "a": 3, "d": 2, "topic": "Guptas"}
+{"cat": "india", "q": "Chandragupta I married a princess of which clan?", "o": ["Kushana", "Shaka", "Lichchhavi", "Vakataka"], "a": 2, "d": 2, "topic": "Guptas"}
+{"cat": "india", "q": "Who was Chandragupta I's Lichchhavi queen?", "o": ["Prabhavati", "Dhruvadevi", "Kumaradevi", "Rajyashri"], "a": 2, "d": 2, "topic": "Guptas"}
+{"cat": "india", "q": "Which Gupta king is called the 'Napoleon of India'?", "o": ["Chandragupta II", "Samudragupta", "Skandagupta", "Kumaragupta"], "a": 1, "d": 1, "topic": "Guptas"}
+{"cat": "india", "q": "Which historian called Samudragupta 'Napoleon of India'?", "o": ["R.C. Majumdar", "James Mill", "V.A. Smith", "R.S. Sharma"], "a": 2, "d": 2, "topic": "Guptas"}
+{"cat": "india", "q": "Who composed the Allahabad Pillar inscription?", "o": ["Kalidasa", "Banabhatta", "Ravikirti", "Harisena"], "a": 3, "d": 2, "topic": "Guptas"}
+{"cat": "india", "q": "Samudragupta's coins show him playing the?", "o": ["Veena", "Flute", "Drum", "Sitar"], "a": 0, "d": 2, "topic": "Guptas"}
+{"cat": "india", "q": "Which Sri Lankan king sent an embassy to Samudragupta?", "o": ["Meghavarman", "Devanampiya Tissa", "Parakramabahu", "Dutugamunu"], "a": 0, "d": 3, "topic": "Guptas"}
+{"cat": "india", "q": "Samudragupta defeated how many kings of the south?", "o": ["7", "9", "16", "12"], "a": 3, "d": 3, "topic": "Guptas"}
+{"cat": "india", "q": "Samudragupta earned which title for his poetry?", "o": ["Vikramaditya", "Kaviraja", "Mahendraditya", "Baladitya"], "a": 1, "d": 2, "topic": "Guptas"}
+{"cat": "india", "q": "Chandragupta II took which famous title?", "o": ["Kaviraja", "Shakari", "Mahendraditya", "Vikramaditya"], "a": 3, "d": 1, "topic": "Guptas"}
+{"cat": "india", "q": "Chandragupta II defeated which rulers of western India?", "o": ["Kushanas", "Huns", "Indo-Greeks", "Shakas"], "a": 3, "d": 2, "topic": "Guptas"}
+{"cat": "india", "q": "Chandragupta II's daughter married into which dynasty?", "o": ["Satavahana", "Pallava", "Vakataka", "Kadamba"], "a": 2, "d": 2, "topic": "Guptas"}
+{"cat": "india", "q": "Which city is said to be Chandragupta II's second capital?", "o": ["Kannauj", "Ujjain", "Taxila", "Thanesar"], "a": 1, "d": 2, "topic": "Guptas"}
+{"cat": "india", "q": "Delhi's Iron Pillar dates from which dynasty?", "o": ["Maurya", "Gupta", "Tomar", "Mughal"], "a": 1, "d": 2, "topic": "Guptas"}
+{"cat": "india", "q": "The Iron Pillar in Delhi is famous for?", "o": ["Not rusting", "Being hollow", "Its height", "Being golden"], "a": 0, "d": 1, "topic": "Guptas"}
+{"cat": "india", "q": "Who succeeded Chandragupta II?", "o": ["Skandagupta", "Samudragupta", "Budhagupta", "Kumaragupta I"], "a": 3, "d": 2, "topic": "Guptas"}
+{"cat": "india", "q": "Nalanda Mahavihara was founded under which Gupta king?", "o": ["Samudragupta", "Skandagupta", "Kumaragupta I", "Sri Gupta"], "a": 2, "d": 2, "topic": "Guptas"}
+{"cat": "india", "q": "Which Gupta ruler is famed for repelling the Huns?", "o": ["Samudragupta", "Chandragupta I", "Kumaragupta I", "Skandagupta"], "a": 3, "d": 2, "topic": "Guptas"}
+{"cat": "india", "q": "Which Gupta king repaired the Sudarshana lake?", "o": ["Samudragupta", "Skandagupta", "Chandragupta I", "Budhagupta"], "a": 1, "d": 2, "topic": "Guptas"}
+{"cat": "india", "q": "The Hun ruler Mihirakula was the son of?", "o": ["Toramana", "Attila", "Yashodharman", "Kidara"], "a": 0, "d": 3, "topic": "Guptas"}
+{"cat": "india", "q": "Gupta gold coins were called?", "o": ["Tanka", "Jital", "Mohur", "Dinara"], "a": 3, "d": 2, "topic": "Guptas"}
+{"cat": "india", "q": "Which period is called the 'Golden Age' of ancient India?", "o": ["Maurya", "Mughal", "Kushana", "Gupta"], "a": 3, "d": 1, "topic": "Guptas"}
+{"cat": "india", "q": "Gupta kings used which grand title?", "o": ["Maharajadhiraja", "Sultan", "Chhatrapati", "Badshah"], "a": 0, "d": 1, "topic": "Guptas"}
+{"cat": "india", "q": "Gupta provinces were called?", "o": ["Subahs", "Iqtas", "Bhuktis", "Mandalams"], "a": 2, "d": 3, "topic": "Guptas"}
+{"cat": "india", "q": "Most Gupta inscriptions are in which language?", "o": ["Prakrit", "Pali", "Sanskrit", "Persian"], "a": 2, "d": 1, "topic": "Guptas"}
+{"cat": "india", "q": "The Dashavatara temple at Deogarh is from which period?", "o": ["Chola", "Gupta", "Mughal", "Maurya"], "a": 1, "d": 2, "topic": "Guptas"}
+{"cat": "india", "q": "Who wrote Abhijnanashakuntalam?", "o": ["Kalidasa", "Bhasa", "Shudraka", "Banabhatta"], "a": 0, "d": 1, "topic": "Literature"}
+{"cat": "india", "q": "In which Kalidasa poem does a cloud carry a message?", "o": ["Raghuvamsha", "Kumarasambhava", "Ritusamhara", "Meghaduta"], "a": 3, "d": 1, "topic": "Literature"}
+{"cat": "india", "q": "Kalidasa's epic poem on the Raghu dynasty is?", "o": ["Meghaduta", "Ritusamhara", "Harshacharita", "Raghuvamsha"], "a": 3, "d": 2, "topic": "Literature"}
+{"cat": "india", "q": "Kalidasa's play on Pururavas and Urvashi is?", "o": ["Vikramorvashiyam", "Malavikagnimitram", "Mudrarakshasa", "Ratnavali"], "a": 0, "d": 2, "topic": "Literature"}
+{"cat": "india", "q": "Who wrote Mrichchhakatika (The Little Clay Cart)?", "o": ["Shudraka", "Kalidasa", "Bhasa", "Harsha"], "a": 0, "d": 2, "topic": "Literature"}
+{"cat": "india", "q": "What is Aryabhata's famous astronomy work called?", "o": ["Aryabhatiya", "Lilavati", "Brihat Samhita", "Surya Siddhanta"], "a": 0, "d": 1, "topic": "Science"}
+{"cat": "india", "q": "Aryabhata said the Earth does what?", "o": ["Stands still", "Rotates on its axis", "Is flat", "Is a cube"], "a": 1, "d": 1, "topic": "Science"}
+{"cat": "india", "q": "In which year was Aryabhata born, per his own text?", "o": ["476 CE", "320 CE", "628 CE", "78 CE"], "a": 0, "d": 3, "topic": "Science"}
+{"cat": "india", "q": "Who wrote the Brihat Samhita?", "o": ["Aryabhata", "Brahmagupta", "Varahamihira", "Bhaskara"], "a": 2, "d": 2, "topic": "Science"}
+{"cat": "india", "q": "Who wrote Brahmasphutasiddhanta in 628 CE?", "o": ["Brahmagupta", "Aryabhata", "Varahamihira", "Bhaskara II"], "a": 0, "d": 2, "topic": "Science"}
+{"cat": "india", "q": "Who wrote the Sanskrit grammar Ashtadhyayi?", "o": ["Patanjali", "Kalidasa", "Panini", "Amarasimha"], "a": 2, "d": 1, "topic": "Literature"}
+{"cat": "india", "q": "Who wrote the Mahabhashya on Panini's grammar?", "o": ["Katyayana", "Patanjali", "Amarasimha", "Dandin"], "a": 1, "d": 2, "topic": "Literature"}
+{"cat": "india", "q": "Who wrote the Sanskrit thesaurus Amarakosha?", "o": ["Panini", "Amarasimha", "Harisena", "Hemachandra"], "a": 1, "d": 2, "topic": "Literature"}
+{"cat": "india", "q": "Who wrote the Panchatantra?", "o": ["Vishnu Sharma", "Kalidasa", "Valmiki", "Banabhatta"], "a": 0, "d": 1, "topic": "Literature"}
+{"cat": "india", "q": "Which ancient physician is called the 'father of surgery'?", "o": ["Charaka", "Dhanvantari", "Vagbhata", "Sushruta"], "a": 3, "d": 1, "topic": "Science"}
+{"cat": "india", "q": "Charaka is famous for a treatise on?", "o": ["Astronomy", "Grammar", "Medicine", "Architecture"], "a": 2, "d": 1, "topic": "Science"}
+{"cat": "india", "q": "Who wrote the Natyashastra?", "o": ["Kalidasa", "Panini", "Patanjali", "Bharata Muni"], "a": 3, "d": 2, "topic": "Literature"}
+{"cat": "india", "q": "Who wrote Dashakumaracharita?", "o": ["Bharavi", "Dandin", "Magha", "Bhasa"], "a": 1, "d": 3, "topic": "Literature"}
+{"cat": "india", "q": "Who wrote the epic poem Kiratarjuniya?", "o": ["Bharavi", "Magha", "Kalidasa", "Dandin"], "a": 0, "d": 3, "topic": "Literature"}
+{"cat": "india", "q": "The Ajanta caves are most famous for their?", "o": ["Iron pillars", "Bronze idols", "Stepwells", "Wall paintings"], "a": 3, "d": 1, "topic": "Art"}
+{"cat": "india", "q": "Ajanta caves overlook which river?", "o": ["Godavari", "Waghora", "Tapti", "Narmada"], "a": 1, "d": 3, "topic": "Art"}
+{"cat": "india", "q": "A British officer rediscovered Ajanta in 1819 while?", "o": ["Hunting a tiger", "Building a road", "Mapping a river", "Chasing bandits"], "a": 0, "d": 2, "topic": "Art"}
+{"cat": "india", "q": "Ajanta and which caves are World Heritage sites near Aurangabad?", "o": ["Elephanta", "Ellora", "Karla", "Badami"], "a": 1, "d": 1, "topic": "Art"}
+{"cat": "india", "q": "Huns who invaded Gupta India came from?", "o": ["Arabia", "Persia", "China", "Central Asia"], "a": 3, "d": 1, "topic": "Guptas"}
+{"cat": "india", "q": "Samudragupta was the son of?", "o": ["Chandragupta I", "Chandragupta II", "Sri Gupta", "Kumaragupta I"], "a": 0, "d": 2, "topic": "Guptas"}
+{"cat": "india", "q": "Gupta districts were called?", "o": ["Bhuktis", "Parganas", "Vishayas", "Sarkars"], "a": 2, "d": 3, "topic": "Guptas"}
+{"cat": "india", "q": "Kalidasa lived during which dynasty's rule?", "o": ["Maurya", "Mughal", "Gupta", "Chola"], "a": 2, "d": 1, "topic": "Guptas"}
+{"cat": "india", "q": "Who wrote the Sanskrit play Swapnavasavadatta?", "o": ["Bhasa", "Kalidasa", "Shudraka", "Bhavabhuti"], "a": 0, "d": 2, "topic": "Literature"}
+{"cat": "india", "q": "The ancient Bakhshali manuscript deals with?", "o": ["Medicine", "Mathematics", "Music", "Law"], "a": 1, "d": 2, "topic": "Science"}
+{"cat": "india", "q": "Nalanda's ruins became a World Heritage Site in?", "o": ["2004", "1987", "2016", "2021"], "a": 2, "d": 3, "topic": "Guptas"}
+{"cat": "india", "q": "In Gupta times, 'Vishti' meant?", "o": ["Land tax", "Royal grant", "Trade guild", "Forced labour"], "a": 3, "d": 3, "topic": "Guptas"}
+{"cat": "india", "q": "Ancient Indian craft and merchant guilds were called?", "o": ["Shrenis", "Iqtas", "Jagirs", "Sabhas"], "a": 0, "d": 2, "topic": "Guptas"}
+{"cat": "india", "q": "Who wrote the maths classic Lilavati?", "o": ["Aryabhata", "Bhaskara II", "Brahmagupta", "Varahamihira"], "a": 1, "d": 2, "topic": "Science"}
+{"cat": "india", "q": "Who gave the value of pi as about 3.1416?", "o": ["Bhaskara II", "Brahmagupta", "Aryabhata", "Baudhayana"], "a": 2, "d": 2, "topic": "Science"}
+{"cat": "india", "q": "Who wrote the medical classic Ashtanga Hridaya?", "o": ["Charaka", "Sushruta", "Madhava", "Vagbhata"], "a": 3, "d": 3, "topic": "Science"}
+{"cat": "india", "q": "The Bhitari pillar inscription belongs to which king?", "o": ["Skandagupta", "Samudragupta", "Kumaragupta I", "Chandragupta I"], "a": 0, "d": 3, "topic": "Guptas"}
+{"cat": "india", "q": "Avvaiyar was a famous Sangam-age?", "o": ["Queen", "Poet", "General", "Merchant"], "a": 1, "d": 1, "topic": "Sangam"}
+{"cat": "india", "q": "Pattupattu and Ettuthokai are Sangam?", "o": ["Inscriptions", "Temples", "Anthologies", "Coins"], "a": 2, "d": 3, "topic": "Sangam"}
+{"cat": "india", "q": "The Pandya port of Korkai was famous for?", "o": ["Spices", "Horses", "Silk", "Pearls"], "a": 3, "d": 2, "topic": "Sangam"}
+{"cat": "india", "q": "What was the royal emblem of the Cheras?", "o": ["Bow", "Fish", "Tiger", "Lion"], "a": 0, "d": 2, "topic": "Sangam"}
+{"cat": "india", "q": "Who won the Battle of Venni?", "o": ["Nedunjeliyan", "Karikala", "Senguttuvan", "Rajaraja I"], "a": 1, "d": 2, "topic": "Sangam"}
+{"cat": "india", "q": "India's first satellite (1975) was named after?", "o": ["Bhaskara", "Charaka", "Aryabhata", "Panini"], "a": 2, "d": 1, "topic": "Science"}
+{"cat": "india", "q": "Ancient Nalanda was a famous?", "o": ["Port", "Fort", "Market", "University"], "a": 3, "d": 1, "topic": "Guptas"}
+{"cat": "india", "q": "Who first gave rules for arithmetic with zero?", "o": ["Brahmagupta", "Aryabhata", "Panini", "Charaka"], "a": 0, "d": 2, "topic": "Science"}
+{"cat": "india", "q": "Kalidasa wrote mainly in which language?", "o": ["Pali", "Sanskrit", "Tamil", "Persian"], "a": 1, "d": 1, "topic": "Literature"}
+{"cat": "india", "q": "Who first translated Shakuntala into English (1789)?", "o": ["Max Muller", "James Prinsep", "William Jones", "Charles Wilkins"], "a": 2, "d": 2, "topic": "Literature"}
+{"cat": "india", "q": "Madurai stands on the banks of which river?", "o": ["Kaveri", "Tamirabarani", "Palar", "Vaigai"], "a": 3, "d": 2, "topic": "Sangam"}
+{"cat": "india", "q": "The Gupta Empire was centred on the?", "o": ["Ganga valley", "Deccan", "Indus valley", "Kaveri delta"], "a": 0, "d": 1, "topic": "Guptas"}
+{"cat": "india", "q": "India's numerals gave rise to which numeral system?", "o": ["Roman", "Hindu-Arabic", "Greek", "Chinese"], "a": 1, "d": 1, "topic": "Science"}
+{"cat": "india", "q": "Sushruta Samhita is famous for describing which surgery?", "o": ["Heart bypass", "Kidney transplant", "Rhinoplasty", "Brain surgery"], "a": 2, "d": 2, "topic": "Science"}
+{"cat": "india", "q": "Which Gupta ruler first took the title Maharajadhiraja?", "o": ["Sri Gupta", "Ghatotkacha", "Samudragupta", "Chandragupta I"], "a": 3, "d": 2, "topic": "Guptas"}

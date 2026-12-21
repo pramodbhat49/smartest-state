@@ -1,0 +1,57 @@
+{"cat": "geography", "q": "Which part of India is most prone to earthquakes?", "o": ["Himalayas", "Coastal plains", "Deccan plateau", "Thar Desert"], "a": 0, "d": 2, "topic": "himalayas"}
+{"cat": "geography", "q": "The Bansagar Dam is on which river?", "o": ["Ken", "Narmada", "Betwa", "Son"], "a": 3, "d": 3, "topic": "dams"}
+{"cat": "geography", "q": "Which is the largest bay in the world?", "o": ["Hudson Bay", "Bay of Bengal", "Bay of Biscay", "Bay of Fundy"], "a": 1, "d": 1, "topic": "seas"}
+{"cat": "geography", "q": "The Lakshadweep islands are mainly made of?", "o": ["Granite", "Coral", "Sandstone", "Volcanic rock"], "a": 1, "d": 2, "topic": "islands"}
+{"cat": "geography", "q": "The Matatila Dam is on which river?", "o": ["Son", "Ken", "Betwa", "Chambal"], "a": 2, "d": 3, "topic": "dams"}
+{"cat": "geography", "q": "Thimphu lies on the banks of which river?", "o": ["Punatsang Chhu", "Paro Chhu", "Wang Chhu", "Manas"], "a": 2, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "The Son is a tributary of which river?", "o": ["Narmada", "Ganga", "Yamuna", "Mahanadi"], "a": 1, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "Which sea lies to the west of India?", "o": ["South China Sea", "Arabian Sea", "Andaman Sea", "Red Sea"], "a": 1, "d": 1, "topic": "seas"}
+{"cat": "geography", "q": "The Chambal is a tributary of which river?", "o": ["Son", "Yamuna", "Narmada", "Ganga"], "a": 1, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "Sri Lanka was earlier known as?", "o": ["Siam", "Formosa", "Burma", "Ceylon"], "a": 3, "d": 1, "topic": "neighbours"}
+{"cat": "geography", "q": "The Dhansiri is a tributary of which river?", "o": ["Ganga", "Brahmaputra", "Barak", "Teesta"], "a": 1, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "Hundru Falls are on which river?", "o": ["Barakar", "Brahmani", "Damodar", "Subarnarekha"], "a": 3, "d": 3, "topic": "waterfalls"}
+{"cat": "geography", "q": "The Shyok is a tributary of which river?", "o": ["Jhelum", "Sutlej", "Indus", "Chenab"], "a": 2, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "Which is the oldest fold mountain range in India?", "o": ["Himalaya", "Aravalli", "Satpura", "Shiwalik"], "a": 1, "d": 2, "topic": "ranges"}
+{"cat": "geography", "q": "Bharuch lies near the mouth of which river?", "o": ["Tapi", "Sabarmati", "Mahi", "Narmada"], "a": 3, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "The Kabul river is a tributary of which river?", "o": ["Amu Darya", "Jhelum", "Indus", "Helmand"], "a": 2, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "Which body maintains Indian Standard Time?", "o": ["CSIR-NPL", "Survey of India", "ISRO", "IMD"], "a": 0, "d": 3, "topic": "ist"}
+{"cat": "geography", "q": "Surat lies on the banks of which river?", "o": ["Sabarmati", "Narmada", "Tapi", "Mahi"], "a": 2, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "The Thar Desert extends into which country?", "o": ["Bangladesh", "Nepal", "Pakistan", "Afghanistan"], "a": 2, "d": 1, "topic": "desert"}
+{"cat": "geography", "q": "Western disturbances originate over which sea?", "o": ["Mediterranean Sea", "Caspian Sea", "Arabian Sea", "Red Sea"], "a": 0, "d": 3, "topic": "climate"}
+{"cat": "geography", "q": "Ooty lies in which hills?", "o": ["Garo", "Nilgiri", "Shevaroy", "Palani"], "a": 1, "d": 1, "topic": "hills"}
+{"cat": "geography", "q": "Newer alluvium of the floodplains is called?", "o": ["Regur", "Khadar", "Bhangar", "Bhabar"], "a": 1, "d": 2, "topic": "plains"}
+{"cat": "geography", "q": "The Gomti is a tributary of which river?", "o": ["Ghaghara", "Ganga", "Son", "Yamuna"], "a": 1, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "Mount Everest is named after which surveyor?", "o": ["George Everest", "William Lambton", "James Rennell", "Andrew Waugh"], "a": 0, "d": 2, "topic": "peaks"}
+{"cat": "geography", "q": "The Dhuandhar Falls are on which river?", "o": ["Son", "Chambal", "Narmada", "Tapi"], "a": 2, "d": 2, "topic": "waterfalls"}
+{"cat": "geography", "q": "The Alaknanda rises from which glacier?", "o": ["Pindari", "Gangotri", "Satopanth", "Zemu"], "a": 2, "d": 3, "topic": "glaciers"}
+{"cat": "geography", "q": "The Coriolis force is zero at the?", "o": ["Equator", "Arctic Circle", "Tropic of Cancer", "Poles"], "a": 0, "d": 2, "topic": "climate"}
+{"cat": "geography", "q": "Kota lies on the banks of which river?", "o": ["Chambal", "Banas", "Betwa", "Mahi"], "a": 0, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "How many main parallel ranges make up the Himalayas?", "o": ["3", "5", "2", "7"], "a": 0, "d": 2, "topic": "himalayas"}
+{"cat": "geography", "q": "The Shiwaliks are made mainly of?", "o": ["Granite", "Basalt", "Marble", "Loose sediments"], "a": 3, "d": 3, "topic": "himalayas"}
+{"cat": "geography", "q": "Kolkata lies on the banks of which river?", "o": ["Hooghly", "Mahanadi", "Damodar", "Teesta"], "a": 0, "d": 1, "topic": "rivers"}
+{"cat": "geography", "q": "The Mettur Dam is on which river?", "o": ["Kaveri", "Krishna", "Vaigai", "Penna"], "a": 0, "d": 2, "topic": "dams"}
+{"cat": "geography", "q": "Cuttack lies on the banks of which river?", "o": ["Brahmani", "Subarnarekha", "Godavari", "Mahanadi"], "a": 3, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "Free India's first multipurpose river project (1948) was on?", "o": ["Kosi", "Sutlej", "Damodar", "Mahanadi"], "a": 2, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "The Sabarmati rises in which hills?", "o": ["Sahyadri", "Satpura", "Vindhya", "Aravalli"], "a": 3, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "Pindari glacier feeds which river?", "o": ["Mandakini", "Bhagirathi", "Yamuna", "Pindar"], "a": 3, "d": 3, "topic": "glaciers"}
+{"cat": "geography", "q": "The Deccan plateau is bounded on the west by the?", "o": ["Western Ghats", "Himalayas", "Eastern Ghats", "Aravallis"], "a": 0, "d": 1, "topic": "plateaus"}
+{"cat": "geography", "q": "India's highest dam, Tehri, is on which river?", "o": ["Sutlej", "Yamuna", "Alaknanda", "Bhagirathi"], "a": 3, "d": 2, "topic": "dams"}
+{"cat": "geography", "q": "Tiruchirappalli lies on the banks of which river?", "o": ["Kaveri", "Penna", "Krishna", "Vaigai"], "a": 0, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "The pebble belt at the foot of the Shiwaliks is called?", "o": ["Bhangar", "Terai", "Khadar", "Bhabar"], "a": 3, "d": 3, "topic": "plains"}
+{"cat": "geography", "q": "Arid soils are found mainly in which region?", "o": ["Thar Desert", "Ganga plain", "Western Ghats", "Brahmaputra valley"], "a": 0, "d": 1, "topic": "soils"}
+{"cat": "geography", "q": "Gokak Falls are on which river?", "o": ["Bhima", "Tungabhadra", "Ghataprabha", "Malaprabha"], "a": 2, "d": 3, "topic": "waterfalls"}
+{"cat": "geography", "q": "The Ganga flows into which sea?", "o": ["Andaman Sea", "Bay of Bengal", "Laccadive Sea", "Arabian Sea"], "a": 1, "d": 1, "topic": "rivers"}
+{"cat": "geography", "q": "The Brahmani is formed by the South Koel and?", "o": ["Sankh", "Damodar", "Barakar", "Ib"], "a": 0, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "The Gulf of Khambhat is also called the Gulf of?", "o": ["Oman", "Suez", "Aden", "Cambay"], "a": 3, "d": 2, "topic": "seas"}
+{"cat": "geography", "q": "Which range is broken into hills by rivers like the Godavari?", "o": ["Western Ghats", "Satpura", "Aravalli", "Eastern Ghats"], "a": 3, "d": 2, "topic": "ranges"}
+{"cat": "geography", "q": "The Brahmaputra valley is prone to frequent?", "o": ["Volcanoes", "Floods", "Sandstorms", "Droughts"], "a": 1, "d": 1, "topic": "rivers"}
+{"cat": "geography", "q": "The Barak river flows from India into?", "o": ["Bangladesh", "Myanmar", "Bhutan", "Nepal"], "a": 0, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "The Western Ghats are also called?", "o": ["Sahyadri", "Satpura", "Vindhya", "Aravalli"], "a": 0, "d": 1, "topic": "ranges"}
+{"cat": "geography", "q": "Currency of Myanmar?", "o": ["Taka", "Ngultrum", "Kyat", "Baht"], "a": 2, "d": 3, "topic": "neighbours"}
+{"cat": "geography", "q": "The Shivasamudram Falls are on which river?", "o": ["Tungabhadra", "Kaveri", "Krishna", "Sharavathi"], "a": 1, "d": 2, "topic": "waterfalls"}
+{"cat": "geography", "q": "Kanyakumari was earlier known as?", "o": ["False Point", "Cape Agulhas", "Cape Comorin", "Point Calimere"], "a": 2, "d": 2, "topic": "extremes"}
+{"cat": "geography", "q": "The pressure see-saw across the tropical Pacific is called the?", "o": ["Walker Line", "Southern Oscillation", "Trade inversion", "Coriolis effect"], "a": 1, "d": 3, "topic": "monsoon"}
+{"cat": "geography", "q": "Which region of India has the largest day-night temperature gap?", "o": ["Malabar coast", "Konkan coast", "Thar Desert", "Sundarbans"], "a": 2, "d": 2, "topic": "climate"}
+{"cat": "geography", "q": "India's southernmost point, Indira Point, is on?", "o": ["Minicoy", "Great Nicobar", "Car Nicobar", "Little Andaman"], "a": 1, "d": 2, "topic": "extremes"}
+{"cat": "geography", "q": "Myanmar was earlier known as?", "o": ["Ceylon", "Formosa", "Siam", "Burma"], "a": 3, "d": 1, "topic": "neighbours"}
+{"cat": "geography", "q": "Peninsular India is bounded by sea on how many sides?", "o": ["1", "2", "3", "4"], "a": 2, "d": 1, "topic": "location"}

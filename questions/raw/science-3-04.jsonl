@@ -1,0 +1,100 @@
+{"cat": "science", "q": "Which is the largest organ of the human body?", "o": ["Skin", "Liver", "Brain", "Lungs"], "a": 0, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "Which is the largest internal organ of the human body?", "o": ["Heart", "Brain", "Liver", "Kidney"], "a": 2, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "How many bones does an adult human have?", "o": ["212", "206", "300", "180"], "a": 1, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "Which is the longest bone in the human body?", "o": ["Tibia", "Humerus", "Radius", "Femur"], "a": 3, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "Which is the smallest bone in the human body?", "o": ["Stapes", "Malleus", "Incus", "Hyoid"], "a": 0, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Which organ pumps blood around the body?", "o": ["Liver", "Lungs", "Heart", "Kidney"], "a": 2, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "How many chambers does the human heart have?", "o": ["2", "3", "5", "4"], "a": 3, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "Which is the largest artery in the human body?", "o": ["Vena cava", "Aorta", "Pulmonary artery", "Carotid artery"], "a": 1, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Which blood vessels carry blood away from the heart?", "o": ["Veins", "Arteries", "Capillaries", "Venules"], "a": 1, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "The smallest blood vessels in the body are called?", "o": ["Arteries", "Veins", "Capillaries", "Arterioles"], "a": 2, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "Which artery carries deoxygenated blood?", "o": ["Aorta", "Carotid artery", "Coronary artery", "Pulmonary artery"], "a": 3, "d": 3, "topic": "human body"}
+{"cat": "science", "q": "Which arteries supply blood to the heart muscle itself?", "o": ["Coronary arteries", "Carotid arteries", "Renal arteries", "Pulmonary arteries"], "a": 0, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "A typical adult resting heart rate is about how many beats a minute?", "o": ["40", "72", "120", "150"], "a": 1, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Normal human body temperature is about?", "o": ["35 °C", "39 °C", "37 °C", "41 °C"], "a": 2, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "Normal adult blood pressure is usually given as?", "o": ["140/90 mmHg", "160/100 mmHg", "180/120 mmHg", "120/80 mmHg"], "a": 3, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "In which organs does gas exchange happen in humans?", "o": ["Lungs", "Heart", "Liver", "Kidneys"], "a": 0, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "Tiny air sacs in the lungs are called?", "o": ["Bronchi", "Alveoli", "Villi", "Nephrons"], "a": 1, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Which dome-shaped muscle below the lungs helps us breathe?", "o": ["Biceps", "Triceps", "Deltoid", "Diaphragm"], "a": 3, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "The windpipe is also called the?", "o": ["Trachea", "Oesophagus", "Larynx", "Pharynx"], "a": 0, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "The food pipe is also called the?", "o": ["Trachea", "Larynx", "Oesophagus", "Bronchus"], "a": 2, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "The voice box is also called the?", "o": ["Larynx", "Pharynx", "Trachea", "Epiglottis"], "a": 0, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Which flap stops food from entering the windpipe?", "o": ["Uvula", "Larynx", "Tonsil", "Epiglottis"], "a": 3, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Which organs filter blood to make urine?", "o": ["Liver", "Kidneys", "Lungs", "Bladder"], "a": 1, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "What is the functional unit of the kidney called?", "o": ["Neuron", "Alveolus", "Nephron", "Villus"], "a": 2, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Urine is stored in which organ before it leaves the body?", "o": ["Kidney", "Urinary bladder", "Ureter", "Gall bladder"], "a": 1, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "Which tubes carry urine from the kidneys to the bladder?", "o": ["Urethra", "Nephrons", "Renal veins", "Ureters"], "a": 3, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Which organ is the control centre of the nervous system?", "o": ["Brain", "Heart", "Liver", "Lungs"], "a": 0, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "What is the basic unit of the nervous system?", "o": ["Nephron", "Alveolus", "Neuron", "Platelet"], "a": 2, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Which part of the brain controls balance?", "o": ["Cerebrum", "Medulla", "Hypothalamus", "Cerebellum"], "a": 3, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Which is the largest part of the human brain?", "o": ["Cerebellum", "Cerebrum", "Medulla", "Pons"], "a": 1, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Which part of the brain controls heartbeat and breathing?", "o": ["Cerebrum", "Cerebellum", "Medulla oblongata", "Thalamus"], "a": 2, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Which part of the brain controls body temperature and hunger?", "o": ["Hypothalamus", "Cerebellum", "Medulla", "Pons"], "a": 0, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Pulling your hand away from a flame at once is a?", "o": ["Voluntary action", "Hormone", "Habit", "Reflex action"], "a": 3, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "How many pairs of cranial nerves do humans have?", "o": ["10", "31", "12", "8"], "a": 2, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "How many pairs of spinal nerves do humans have?", "o": ["12", "31", "33", "24"], "a": 1, "d": 3, "topic": "human body"}
+{"cat": "science", "q": "The spinal cord is protected by the?", "o": ["Vertebral column", "Rib cage", "Skull", "Pelvis"], "a": 0, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "How many pairs of ribs do humans normally have?", "o": ["12", "10", "11", "14"], "a": 0, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "The bones that enclose the brain form the?", "o": ["Pelvis", "Cranium", "Sternum", "Scapula"], "a": 1, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "The breastbone is also called the?", "o": ["Scapula", "Clavicle", "Sternum", "Patella"], "a": 2, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "The collarbone is also called the?", "o": ["Scapula", "Sternum", "Femur", "Clavicle"], "a": 3, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "The shoulder blade is also called the?", "o": ["Clavicle", "Scapula", "Patella", "Sternum"], "a": 1, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "The kneecap is also called the?", "o": ["Scapula", "Tibia", "Patella", "Fibula"], "a": 2, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "The shin bone is also called the?", "o": ["Fibula", "Femur", "Ulna", "Tibia"], "a": 3, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "The bone of the upper arm is the?", "o": ["Humerus", "Radius", "Ulna", "Femur"], "a": 0, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Which forearm bone is on the thumb side?", "o": ["Ulna", "Humerus", "Fibula", "Radius"], "a": 3, "d": 3, "topic": "human body"}
+{"cat": "science", "q": "Which is the only movable bone of the skull?", "o": ["Mandible", "Maxilla", "Nasal bone", "Frontal bone"], "a": 0, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Bones are mainly made of calcium and which element?", "o": ["Iron", "Sodium", "Phosphorus", "Potassium"], "a": 2, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "The shoulder and hip are which type of joint?", "o": ["Hinge", "Ball and socket", "Pivot", "Gliding"], "a": 1, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "The knee and elbow are which type of joint?", "o": ["Ball and socket", "Pivot joint", "Hinge joint", "Gliding joint"], "a": 2, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "The joint that lets us turn the head side to side is a?", "o": ["Hinge joint", "Ball and socket", "Saddle joint", "Pivot joint"], "a": 3, "d": 3, "topic": "human body"}
+{"cat": "science", "q": "Which type of joint is at the base of the thumb?", "o": ["Hinge joint", "Saddle joint", "Pivot joint", "Ball and socket"], "a": 1, "d": 3, "topic": "human body"}
+{"cat": "science", "q": "Which tissue connects bone to bone at a joint?", "o": ["Ligament", "Tendon", "Nerve", "Muscle"], "a": 0, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Muscles are attached to bones by?", "o": ["Ligaments", "Nerves", "Veins", "Tendons"], "a": 3, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Which is the strongest tendon in the human body?", "o": ["Achilles tendon", "Patellar tendon", "Biceps tendon", "Hamstring tendon"], "a": 0, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "The flexible tissue in the ear and nose tip is?", "o": ["Bone", "Ligament", "Cartilage", "Tendon"], "a": 2, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Which is the largest muscle in the human body?", "o": ["Biceps", "Gluteus maximus", "Deltoid", "Triceps"], "a": 1, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Which is the smallest muscle in the human body?", "o": ["Masseter", "Platysma", "Deltoid", "Stapedius"], "a": 3, "d": 3, "topic": "human body"}
+{"cat": "science", "q": "How many types of muscle tissue does the body have?", "o": ["3", "2", "4", "5"], "a": 0, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Heart muscle is called?", "o": ["Skeletal muscle", "Cardiac muscle", "Smooth muscle", "Striped muscle"], "a": 1, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "The muscle at the front of the upper arm is the?", "o": ["Triceps", "Deltoid", "Biceps", "Pectoral"], "a": 2, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "The coloured part of the eye is called the?", "o": ["Iris", "Pupil", "Retina", "Cornea"], "a": 0, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "The opening in the centre of the iris is the?", "o": ["Lens", "Pupil", "Cornea", "Retina"], "a": 1, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Which part of the eye has light-sensitive cells?", "o": ["Cornea", "Iris", "Lens", "Retina"], "a": 3, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Which cells of the retina let us see colours?", "o": ["Rods", "Neurons", "Cones", "Ganglia"], "a": 2, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "The clear front layer of the eye is the?", "o": ["Retina", "Sclera", "Cornea", "Choroid"], "a": 2, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "The point where the optic nerve leaves the eye is the?", "o": ["Blind spot", "Yellow spot", "Fovea", "Pupil"], "a": 0, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Short-sightedness is also called?", "o": ["Hypermetropia", "Presbyopia", "Cataract", "Myopia"], "a": 3, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Which lens corrects short-sightedness?", "o": ["Convex lens", "Concave lens", "Bifocal lens", "Cylindrical lens"], "a": 1, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Clouding of the eye's lens is called?", "o": ["Glaucoma", "Cataract", "Myopia", "Astigmatism"], "a": 1, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "Which eye defect is corrected by a cylindrical lens?", "o": ["Myopia", "Cataract", "Astigmatism", "Glaucoma"], "a": 2, "d": 3, "topic": "human body"}
+{"cat": "science", "q": "Which part of the inner ear helps with balance?", "o": ["Semicircular canals", "Eardrum", "Cochlea", "Ear lobe"], "a": 0, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "The snail-shaped hearing organ in the inner ear is the?", "o": ["Eardrum", "Pinna", "Stapes", "Cochlea"], "a": 3, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "The eardrum is also called the?", "o": ["Cochlea", "Pinna", "Tympanic membrane", "Eustachian tube"], "a": 2, "d": 3, "topic": "human body"}
+{"cat": "science", "q": "Which tube connects the middle ear to the throat?", "o": ["Eustachian tube", "Fallopian tube", "Cochlea", "Trachea"], "a": 0, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Taste buds are found mainly on the?", "o": ["Lips", "Teeth", "Gums", "Tongue"], "a": 3, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "Which is the hardest substance in the human body?", "o": ["Bone", "Tooth enamel", "Nail", "Hair"], "a": 1, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "How many teeth does an adult human normally have?", "o": ["28", "30", "32", "36"], "a": 2, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "How many milk teeth does a child have?", "o": ["24", "28", "32", "20"], "a": 3, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Which pointed teeth are used for tearing food?", "o": ["Canines", "Incisors", "Molars", "Premolars"], "a": 0, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Wisdom teeth are which type of teeth?", "o": ["Canines", "Molars", "Incisors", "Premolars"], "a": 1, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Hair and nails are mainly made of which protein?", "o": ["Collagen", "Melanin", "Keratin", "Insulin"], "a": 2, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Which pigment gives colour to human skin?", "o": ["Melanin", "Keratin", "Chlorophyll", "Bilirubin"], "a": 0, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "Which protein is the most abundant in the human body?", "o": ["Keratin", "Collagen", "Haemoglobin", "Insulin"], "a": 1, "d": 3, "topic": "human body"}
+{"cat": "science", "q": "The heart is enclosed in a protective sac called the?", "o": ["Pleura", "Meninges", "Peritoneum", "Pericardium"], "a": 3, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "The membranes covering the brain are called?", "o": ["Meninges", "Pleura", "Pericardium", "Peritoneum"], "a": 0, "d": 3, "topic": "human body"}
+{"cat": "science", "q": "What is the heart's natural pacemaker called?", "o": ["AV node", "SA node", "Aorta", "Septum"], "a": 1, "d": 3, "topic": "human body"}
+{"cat": "science", "q": "The wall dividing the left and right sides of the heart is the?", "o": ["Valve", "Atrium", "Septum", "Ventricle"], "a": 2, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Which heart chamber pumps blood to the whole body?", "o": ["Right ventricle", "Left atrium", "Right atrium", "Left ventricle"], "a": 3, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Which heart chamber receives blood returning from the body?", "o": ["Left atrium", "Left ventricle", "Right atrium", "Right ventricle"], "a": 2, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Which instrument measures blood pressure?", "o": ["Sphygmomanometer", "Stethoscope", "Thermometer", "Barometer"], "a": 0, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "A doctor listens to heart sounds using a?", "o": ["Microscope", "Thermometer", "Periscope", "Stethoscope"], "a": 3, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "Which test records the electrical activity of the heart?", "o": ["EEG", "ECG", "MRI", "EMG"], "a": 1, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "Which organ in the body produces bile?", "o": ["Pancreas", "Liver", "Stomach", "Spleen"], "a": 1, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "Which organ stores bile?", "o": ["Liver", "Pancreas", "Spleen", "Gall bladder"], "a": 3, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Which acid is produced in the human stomach?", "o": ["Sulphuric acid", "Nitric acid", "Hydrochloric acid", "Citric acid"], "a": 2, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "Most digestion and absorption of food happens in the?", "o": ["Small intestine", "Stomach", "Large intestine", "Oesophagus"], "a": 0, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Finger-like projections that absorb food in the intestine are?", "o": ["Alveoli", "Nephrons", "Cilia", "Villi"], "a": 3, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Which enzyme in saliva starts the digestion of starch?", "o": ["Pepsin", "Lipase", "Amylase", "Trypsin"], "a": 2, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Which stomach enzyme starts the digestion of proteins?", "o": ["Pepsin", "Amylase", "Lipase", "Lactase"], "a": 0, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "The appendix is attached to which organ?", "o": ["Stomach", "Large intestine", "Liver", "Small intestine"], "a": 1, "d": 2, "topic": "human body"}

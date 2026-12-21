@@ -1,0 +1,320 @@
+15457	DROP	old 1987 semi-final detail
+15458	DROP	obscure 1952 performance
+15465	DROP	old 1956 record
+15470	DROP	old tournament award
+15471	KEEP	India cricket milestone
+15474	DROP	old runner-up
+15488	DROP	obscure 1998 CWG result
+15490	DROP	obscure venue
+15495	DROP	old match award
+15498	DROP	old tournament stat
+15510	DROP	obscure U19 result
+15517	DROP	old team nickname
+15525	DROP	obscure early women's WC
+15530	DROP	minor 1962 incident
+15531	KEEP	well-known WI WC double
+15537	DROP	old tournament stat
+15542	DROP	obscure early U19 WC
+15546	DROP	old score
+15548	DROP	old final venue
+15549	DROP	old innings detail
+15558	DROP	old match detail
+15564	DROP	old year trivia
+15569	DROP	old runner-up
+15572	DROP	obscure early Asia Cup
+15578	DROP	old final venue
+15588	DROP	minor captain trivia
+15593	DROP	old record
+15601	DROP	old record
+15603	DROP	old venue
+15613	KEEP	notable India-Pak WC fact
+15614	DROP	minor captain trivia
+15618	KEEP	famous 1996 WC final
+15621	DROP	minor person
+15624	DROP	old first ODI detail
+15627	DROP	old slogan trivia
+15630	DROP	old 1889 Test
+15632	DROP	old format trivia
+15634	DROP	old record detail
+15648	DROP	old venue
+15655	DROP	old moment, minor detail
+15659	DROP	old venue year
+15669	DROP	old tournament award
+15673	DROP	old venue
+15675	DROP	old award trivia
+15679	DROP	old 1877 result
+15682	DROP	old incident
+15689	DROP	old format trivia
+15691	DROP	obscure women's WC result
+15693	DROP	old match detail
+15696	DROP	old record
+15705	DROP	old opponent trivia
+15711	DROP	old debut trivia
+15714	DROP	old venue
+15716	DROP	old venue
+15723	DROP	old rule year
+15725	DROP	old rule year
+15730	DROP	old record
+15731	DROP	old moment, minor
+15732	DROP	old score
+15738	DROP	obscure boycott
+15744	DROP	old margin stat
+15748	DROP	old series stat
+15753	DROP	minor detail
+15768	DROP	old year trivia
+15769	KEEP	known WC co-host fact
+15778	DROP	obscure 1985 event
+15781	DROP	old debut opponent
+15783	KEEP	famous Bodyline term
+15796	DROP	old year trivia
+15800	KEEP	famous Kumble perfect 10
+15804	DROP	old series year
+15806	DROP	old upset
+15817	DROP	obscure 1912 event
+15818	DROP	old upset
+15821	DROP	old venue
+15831	KEEP	well-known WC winner
+15834	KEEP	first WC year, landmark
+15835	DROP	old tournament award
+15838	DROP	old innings detail
+15839	DROP	old bowling figures
+15856	DROP	old record
+15874	DROP	old match detail
+15875	DROP	old venue trivia
+15881	DROP	obscure women's WC host
+15883	DROP	old upset
+15886	DROP	old sponsor name
+15889	DROP	old series result
+15891	KEEP	known WC-winning captain
+15893	DROP	old figures
+15908	DROP	old year trivia
+15909	DROP	old series detail
+15911	DROP	old tournament stat
+15928	KEEP	recent co-host fact
+15933	KEEP	India 1983 WC landmark
+15946	DROP	old captain trivia
+15952	DROP	old 1880 record
+15956	DROP	old founding year
+15957	DROP	old opponent trivia
+15959	DROP	old year trivia
+15966	DROP	obscure dismissal record
+15971	DROP	old debut opponent
+15972	DROP	minor person
+15974	DROP	old incident
+15977	DROP	old venue
+15979	DROP	old margin
+15983	DROP	old opponent trivia
+15987	DROP	minor person
+15993	DROP	old year trivia
+15994	KEEP	India's first Test captain, GK
+16005	DROP	obscure year stat
+16053	DROP	old founding year
+16085	DROP	old year trivia
+16086	DROP	old award winner
+16087	DROP	old award winner
+16093	DROP	old rule year
+16094	DROP	old rule trivia
+16096	DROP	old rule year
+16097	DROP	old founding year
+16106	DROP	old Euro detail
+16107	DROP	old Euro detail
+16116	KEEP	first World Cup host, landmark
+16117	KEEP	first world champion, landmark
+16118	DROP	old runner-up
+16119	DROP	old score
+16120	DROP	early WC team count
+16121	DROP	obscure old scorer
+16122	DROP	old top scorer
+16123	DROP	old final venue
+16125	DROP	old stage trivia
+16126	DROP	old host
+16127	DROP	old winner
+16128	DROP	old runner-up
+16129	DROP	old trivia
+16130	DROP	old format trivia
+16131	DROP	old host
+16132	DROP	old winner
+16133	DROP	old runner-up
+16134	DROP	minor person
+16135	DROP	obscure old fact
+16136	DROP	old top scorer
+16137	DROP	old host
+16138	DROP	old winner
+16139	DROP	old nickname
+16140	DROP	old upset
+16141	KEEP	India WC lore
+16142	DROP	old top scorer
+16143	DROP	old scorer
+16144	DROP	old venue
+16145	DROP	old host
+16146	DROP	old winner
+16147	DROP	old nickname
+16148	DROP	old runner-up
+16149	DROP	old top scorer
+16150	DROP	old score
+16151	DROP	old scorer
+16152	DROP	old host
+16153	DROP	old winner
+16154	DROP	old runner-up
+16155	DROP	old score
+16156	DROP	old stat
+16157	DROP	old record
+16158	DROP	old trivia
+16159	DROP	old host
+16160	DROP	old winner
+16161	DROP	old runner-up
+16162	DROP	old player trivia
+16163	DROP	old nickname
+16164	DROP	old host
+16165	KEEP	England's only WC win
+16166	DROP	old runner-up
+16167	DROP	old scorer
+16168	DROP	old captain
+16169	DROP	old manager
+16170	DROP	old venue
+16171	DROP	old score
+16172	DROP	old top scorer
+16173	DROP	old upset
+16174	DROP	old trivia
+16175	DROP	old mascot trivia
+16176	DROP	old third place
+16177	DROP	old host
+16178	DROP	old winner
+16179	DROP	old runner-up
+16180	DROP	old score
+16181	DROP	old trophy trivia
+16182	DROP	old top scorer
+16183	DROP	old venue
+16184	DROP	old nickname
+16185	DROP	old record
+16186	DROP	old coach
+16187	DROP	old captain
+16188	DROP	old host
+16189	DROP	old winner
+16190	DROP	old runner-up
+16191	DROP	old top scorer
+16192	DROP	old captain
+16193	DROP	old trophy year
+16194	DROP	old scorer
+16195	DROP	old third place
+16196	DROP	old host
+16197	DROP	old winner
+16198	DROP	old runner-up
+16199	DROP	old top scorer
+16200	DROP	old captain
+16201	DROP	old coach
+16202	DROP	old third place
+16203	DROP	old host
+16204	DROP	old winner
+16205	DROP	old runner-up
+16206	DROP	old score
+16207	DROP	old top scorer
+16208	DROP	old team count
+16209	DROP	old captain
+16210	DROP	old coach
+16211	DROP	old shootout trivia
+16212	DROP	old match detail
+16213	DROP	old third place
+16214	DROP	old upset
+16215	DROP	old score
+16216	DROP	old host
+16217	KEEP	Maradona's famous 1986 win
+16218	DROP	old runner-up
+16219	DROP	old score
+16220	KEEP	famous Hand of God
+16222	DROP	old scorer
+16223	DROP	old top scorer
+16224	DROP	old coach
+16225	DROP	old award
+16226	DROP	old host
+16227	DROP	old winner
+16228	DROP	old runner-up
+16229	DROP	old scorer
+16230	DROP	old top scorer
+16231	DROP	old captain
+16232	DROP	old coach
+16233	DROP	old stat
+16234	DROP	old player trivia
+16235	DROP	old host
+16236	DROP	old winner
+16237	DROP	old runner-up
+16238	DROP	old final detail
+16239	DROP	old final detail
+16240	DROP	old venue
+16241	DROP	old award
+16242	DROP	old record
+16243	DROP	old third place
+16244	DROP	old coach
+16245	DROP	old host
+16246	KEEP	well-known France 1998 win
+16247	DROP	old runner-up
+16248	DROP	old score
+16249	DROP	old final detail
+16250	DROP	old venue
+16251	DROP	old top scorer
+16252	DROP	old captain
+16253	DROP	old third place
+16255	DROP	old award
+16398	DROP	old club trivia
+16399	DROP	old club trivia
+16400	DROP	old club trivia
+16401	DROP	old club trivia
+16403	DROP	old club trivia
+16404	DROP	old club trivia
+16408	DROP	old event
+16488	DROP	old award
+16490	DROP	old award
+16492	DROP	old award
+16495	DROP	old award
+16499	DROP	old coach
+16502	DROP	old year trivia
+16503	DROP	old venue
+16504	DROP	old Olympics stat
+16505	DROP	minor old person
+16506	DROP	minor old person
+16509	DROP	old year trivia
+16511	KEEP	famous Maradona goal
+16528	DROP	old surface trivia
+16532	DROP	old venue year
+16533	DROP	old venue
+16535	DROP	old year trivia
+16536	DROP	old winner
+16538	DROP	minor year trivia
+16547	DROP	old year trivia
+16549	DROP	old record
+16550	DROP	old record
+16551	DROP	old record
+16552	DROP	old year
+16553	KEEP	famous Golden Slam
+16583	DROP	old year trivia
+16586	DROP	old event
+16587	DROP	old founding year
+16588	DROP	old founding trivia
+16589	DROP	old ranking trivia
+16590	DROP	old ranking trivia
+16591	DROP	old year trivia
+16592	DROP	old year
+16593	DROP	old year
+16594	DROP	old title trivia
+16598	DROP	old year
+16599	DROP	old Davis Cup final
+16600	DROP	old Davis Cup final
+16601	DROP	old Davis Cup final
+16602	KEEP	India Olympic medal landmark
+16603	KEEP	India tennis landmark
+16616	DROP	old final
+16617	DROP	old final
+16618	DROP	old winner
+16619	DROP	old winner
+16620	DROP	old winner
+16621	DROP	old winner
+16622	DROP	old winner
+16623	DROP	old winner
+16624	DROP	old winner
+16629	KEEP	recent, well known
+16632	DROP	old winner
+16633	DROP	old winner
+16634	DROP	old career detail
+16642	DROP	old winner
+16643	DROP	old winner
+16644	DROP	old winner

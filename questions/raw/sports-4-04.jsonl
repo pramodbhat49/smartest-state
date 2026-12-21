@@ -1,0 +1,100 @@
+{"cat": "sports", "q": "Who invented basketball?", "o": ["James Naismith", "William Morgan", "Walter Camp", "Abner Doubleday"], "a": 0, "d": 1, "topic": "basketball"}
+{"cat": "sports", "q": "In which year was basketball invented?", "o": ["1875", "1905", "1920", "1891"], "a": 3, "d": 2, "topic": "basketball"}
+{"cat": "sports", "q": "In which US city was basketball invented?", "o": ["Boston", "Chicago", "Springfield", "New York"], "a": 2, "d": 2, "topic": "basketball"}
+{"cat": "sports", "q": "What were used as the first basketball hoops?", "o": ["Fishing nets", "Peach baskets", "Iron rings", "Flower pots"], "a": 1, "d": 2, "topic": "basketball"}
+{"cat": "sports", "q": "How high is a basketball hoop above the floor?", "o": ["3.05 m", "2.75 m", "3.5 m", "2.9 m"], "a": 0, "d": 2, "topic": "basketball"}
+{"cat": "sports", "q": "What is the inner diameter of a basketball rim?", "o": ["16 inches", "20 inches", "24 inches", "18 inches"], "a": 3, "d": 3, "topic": "basketball"}
+{"cat": "sports", "q": "How long is the shot clock in professional basketball?", "o": ["30 seconds", "20 seconds", "24 seconds", "35 seconds"], "a": 2, "d": 2, "topic": "basketball"}
+{"cat": "sports", "q": "How long is each quarter in a FIBA basketball game?", "o": ["12 minutes", "10 minutes", "15 minutes", "8 minutes"], "a": 1, "d": 2, "topic": "basketball"}
+{"cat": "sports", "q": "How long is each quarter in an NBA game?", "o": ["12 minutes", "10 minutes", "15 minutes", "20 minutes"], "a": 0, "d": 2, "topic": "basketball"}
+{"cat": "sports", "q": "Under FIBA rules, a player fouls out after how many fouls?", "o": ["4", "6", "3", "5"], "a": 3, "d": 2, "topic": "basketball"}
+{"cat": "sports", "q": "In the NBA, a player fouls out after how many personal fouls?", "o": ["5", "4", "6", "7"], "a": 2, "d": 2, "topic": "basketball"}
+{"cat": "sports", "q": "How many points is a successful free throw worth?", "o": ["2", "1", "3", "0.5"], "a": 1, "d": 1, "topic": "basketball"}
+{"cat": "sports", "q": "How many points is a basket from beyond the arc worth?", "o": ["3", "2", "4", "1"], "a": 0, "d": 1, "topic": "basketball"}
+{"cat": "sports", "q": "How far is the FIBA three-point line from the basket?", "o": ["6.25 m", "7.24 m", "5.8 m", "6.75 m"], "a": 3, "d": 3, "topic": "basketball"}
+{"cat": "sports", "q": "Moving with the ball without dribbling is called what?", "o": ["Double dribble", "Carrying", "Travelling", "Goaltending"], "a": 2, "d": 1, "topic": "basketball"}
+{"cat": "sports", "q": "Dribbling, stopping, then dribbling again is called what?", "o": ["Travelling", "Double dribble", "Carrying", "Backcourt"], "a": 1, "d": 1, "topic": "basketball"}
+{"cat": "sports", "q": "Blocking a shot on its downward path to the hoop is called what?", "o": ["Goaltending", "Travelling", "Charging", "Screening"], "a": 0, "d": 2, "topic": "basketball"}
+{"cat": "sports", "q": "An attacker may stay in the restricted area for at most how long?", "o": ["5 seconds", "8 seconds", "10 seconds", "3 seconds"], "a": 3, "d": 2, "topic": "basketball"}
+{"cat": "sports", "q": "A team must move the ball past half court within how many seconds?", "o": ["5", "10", "8", "24"], "a": 2, "d": 2, "topic": "basketball"}
+{"cat": "sports", "q": "How long does a player have to throw the ball in from out of bounds?", "o": ["3 seconds", "5 seconds", "8 seconds", "10 seconds"], "a": 1, "d": 2, "topic": "basketball"}
+{"cat": "sports", "q": "Forcing the ball down through the hoop from above is called a what?", "o": ["Slam dunk", "Layup", "Hook shot", "Jump shot"], "a": 0, "d": 1, "topic": "basketball"}
+{"cat": "sports", "q": "Catching a lob in mid-air and scoring before landing is an?", "o": ["Fadeaway", "Layup", "Hook shot", "Alley-oop"], "a": 3, "d": 2, "topic": "basketball"}
+{"cat": "sports", "q": "Double figures in three stat categories in a game is called?", "o": ["Hat-trick", "Double-double", "Triple-double", "Grand slam"], "a": 2, "d": 2, "topic": "basketball"}
+{"cat": "sports", "q": "A basketball shot missing both rim and backboard is called an?", "o": ["Brick", "Airball", "Swish", "Bank shot"], "a": 1, "d": 2, "topic": "basketball"}
+{"cat": "sports", "q": "A shot that scores just as time runs out is called a what?", "o": ["Buzzer beater", "Walk-off", "Golden goal", "Hail Mary"], "a": 0, "d": 1, "topic": "basketball"}
+{"cat": "sports", "q": "Collecting the ball after a missed shot is called a what?", "o": ["Assist", "Steal", "Block", "Rebound"], "a": 3, "d": 1, "topic": "basketball"}
+{"cat": "sports", "q": "In basketball, a pass leading directly to a basket is called a?", "o": ["Rebound", "Steal", "Assist", "Turnover"], "a": 2, "d": 1, "topic": "basketball"}
+{"cat": "sports", "q": "Which position usually brings the ball up and runs the offence?", "o": ["Centre", "Point guard", "Power forward", "Small forward"], "a": 1, "d": 2, "topic": "basketball"}
+{"cat": "sports", "q": "The tallest player near the basket usually plays which position?", "o": ["Centre", "Point guard", "Shooting guard", "Small forward"], "a": 0, "d": 2, "topic": "basketball"}
+{"cat": "sports", "q": "How does a basketball game begin under FIBA rules?", "o": ["Free throw", "Inbound pass", "Coin toss", "Jump ball"], "a": 3, "d": 2, "topic": "basketball"}
+{"cat": "sports", "q": "A screen for the ball handler, then a cut to the hoop, is a?", "o": ["Give and go", "Fast break", "Pick and roll", "Back door"], "a": 2, "d": 2, "topic": "basketball"}
+{"cat": "sports", "q": "The NBA was founded in 1946 under which name?", "o": ["ABA", "BAA", "NBL", "AAU"], "a": 1, "d": 3, "topic": "basketball"}
+{"cat": "sports", "q": "In which year was FIBA founded?", "o": ["1932", "1891", "1946", "1960"], "a": 0, "d": 3, "topic": "basketball"}
+{"cat": "sports", "q": "Men's basketball made its Olympic debut at which Games?", "o": ["1904 St Louis", "1948 London", "1924 Paris", "1936 Berlin"], "a": 3, "d": 2, "topic": "basketball"}
+{"cat": "sports", "q": "Women's basketball joined the Olympics at which Games?", "o": ["1964 Tokyo", "1984 Los Angeles", "1976 Montreal", "1992 Barcelona"], "a": 2, "d": 3, "topic": "basketball"}
+{"cat": "sports", "q": "3x3 basketball made its Olympic debut at which Games?", "o": ["Rio 2016", "Tokyo 2020", "Paris 2024", "London 2012"], "a": 1, "d": 1, "topic": "basketball"}
+{"cat": "sports", "q": "The 1992 US \"Dream Team\" played at which Olympics?", "o": ["Barcelona", "Seoul", "Atlanta", "Los Angeles"], "a": 0, "d": 2, "topic": "basketball"}
+{"cat": "sports", "q": "Who scored 100 points in a single NBA game in 1962?", "o": ["Bill Russell", "Elgin Baylor", "Jerry West", "Wilt Chamberlain"], "a": 3, "d": 2, "topic": "basketball"}
+{"cat": "sports", "q": "Who beat the USA in the 1972 Olympic basketball final?", "o": ["Yugoslavia", "Brazil", "Soviet Union", "Cuba"], "a": 2, "d": 2, "topic": "basketball"}
+{"cat": "sports", "q": "What is the size of a FIBA basketball court?", "o": ["30 m x 18 m", "28 m x 15 m", "24 m x 14 m", "26 m x 16 m"], "a": 1, "d": 3, "topic": "basketball"}
+{"cat": "sports", "q": "The painted lane under the basket is often called the what?", "o": ["Paint", "Arc", "Pocket", "Slot"], "a": 0, "d": 2, "topic": "basketball"}
+{"cat": "sports", "q": "The NBA's award for the best substitute is named what?", "o": ["Super Sub", "Bench Star", "Reserve Ace", "Sixth Man"], "a": 3, "d": 2, "topic": "basketball"}
+{"cat": "sports", "q": "Men's basketball is played with which size of ball?", "o": ["Size 5", "Size 6", "Size 7", "Size 4"], "a": 2, "d": 2, "topic": "basketball"}
+{"cat": "sports", "q": "A close-range shot taken while moving to the basket is a what?", "o": ["Slam dunk", "Layup", "Free throw", "Three-pointer"], "a": 1, "d": 1, "topic": "basketball"}
+{"cat": "sports", "q": "A foul for unsporting conduct, not contact, is called a what?", "o": ["Technical foul", "Personal foul", "Team foul", "Double foul"], "a": 0, "d": 1, "topic": "basketball"}
+{"cat": "sports", "q": "Michael Jordan won six NBA titles with which team?", "o": ["LA Lakers", "Boston Celtics", "Detroit Pistons", "Chicago Bulls"], "a": 3, "d": 1, "topic": "basketball"}
+{"cat": "sports", "q": "Kareem Abdul-Jabbar's signature shot was known as what?", "o": ["Fadeaway", "Finger roll", "Skyhook", "Floater"], "a": 2, "d": 2, "topic": "basketball"}
+{"cat": "sports", "q": "In 2015, who became the first Indian-born player drafted into the NBA?", "o": ["Amjyot Singh", "Satnam Singh", "Palpreet Singh", "Amritpal Singh"], "a": 1, "d": 2, "topic": "basketball"}
+{"cat": "sports", "q": "A shot that drops in without touching the rim is called a what?", "o": ["Swish", "Brick", "Airball", "Bank shot"], "a": 0, "d": 2, "topic": "basketball"}
+{"cat": "sports", "q": "Pushing the ball up quickly before the defence sets is a what?", "o": ["Pick and roll", "Press", "Give and go", "Fast break"], "a": 3, "d": 1, "topic": "basketball"}
+{"cat": "sports", "q": "A defence in which each player guards an area is called what?", "o": ["Man-to-man", "Full-court press", "Zone defence", "Box out"], "a": 2, "d": 1, "topic": "basketball"}
+{"cat": "sports", "q": "Taking the ball away from an opponent is called a what?", "o": ["Block", "Steal", "Rebound", "Assist"], "a": 1, "d": 1, "topic": "basketball"}
+{"cat": "sports", "q": "A basket made while being fouled, plus a free throw, is called?", "o": ["And-one", "Bonus", "Double-double", "Goaltend"], "a": 0, "d": 2, "topic": "basketball"}
+{"cat": "sports", "q": "In the NBA, an excessive-contact foul is called what?", "o": ["Technical foul", "Personal foul", "Offensive foul", "Flagrant foul"], "a": 3, "d": 2, "topic": "basketball"}
+{"cat": "sports", "q": "Who invented volleyball?", "o": ["James Naismith", "Walter Camp", "William Morgan", "Abner Doubleday"], "a": 2, "d": 2, "topic": "volleyball"}
+{"cat": "sports", "q": "In which year was volleyball invented?", "o": ["1891", "1895", "1910", "1880"], "a": 1, "d": 2, "topic": "volleyball"}
+{"cat": "sports", "q": "What was volleyball's original name?", "o": ["Mintonette", "Netball", "Batoon", "Paddleball"], "a": 0, "d": 3, "topic": "volleyball"}
+{"cat": "sports", "q": "In which US city was volleyball invented?", "o": ["Springfield", "Boston", "Chicago", "Holyoke"], "a": 3, "d": 3, "topic": "volleyball"}
+{"cat": "sports", "q": "At most how many touches may a volleyball team make per side?", "o": ["2", "4", "3", "5"], "a": 2, "d": 1, "topic": "volleyball"}
+{"cat": "sports", "q": "Which volleyball player wears a different coloured jersey?", "o": ["Setter", "Libero", "Opposite", "Captain"], "a": 1, "d": 2, "topic": "volleyball"}
+{"cat": "sports", "q": "How high is the net in men's indoor volleyball?", "o": ["2.43 m", "2.24 m", "2.55 m", "2.35 m"], "a": 0, "d": 2, "topic": "volleyball"}
+{"cat": "sports", "q": "How high is the net in women's indoor volleyball?", "o": ["2.43 m", "2.10 m", "2.35 m", "2.24 m"], "a": 3, "d": 2, "topic": "volleyball"}
+{"cat": "sports", "q": "What is the size of an indoor volleyball court?", "o": ["16 m x 8 m", "20 m x 10 m", "18 m x 9 m", "24 m x 12 m"], "a": 2, "d": 2, "topic": "volleyball"}
+{"cat": "sports", "q": "An indoor volleyball set is played to how many points?", "o": ["21", "25", "15", "30"], "a": 1, "d": 1, "topic": "volleyball"}
+{"cat": "sports", "q": "To how many points is a deciding fifth volleyball set played?", "o": ["15", "21", "25", "11"], "a": 0, "d": 2, "topic": "volleyball"}
+{"cat": "sports", "q": "Indoor volleyball matches are played as best of how many sets?", "o": ["3", "7", "4", "5"], "a": 3, "d": 2, "topic": "volleyball"}
+{"cat": "sports", "q": "By what margin must a volleyball set be won?", "o": ["1 point", "3 points", "2 points", "4 points"], "a": 2, "d": 1, "topic": "volleyball"}
+{"cat": "sports", "q": "Which way do volleyball players rotate when they win the serve?", "o": ["Anticlockwise", "Clockwise", "Front to back", "Side to side"], "a": 1, "d": 2, "topic": "volleyball"}
+{"cat": "sports", "q": "A hard downward attacking hit in volleyball is called a what?", "o": ["Spike", "Dig", "Set", "Bump"], "a": 0, "d": 1, "topic": "volleyball"}
+{"cat": "sports", "q": "Saving a hard-driven ball just above the floor is called a?", "o": ["Spike", "Block", "Set", "Dig"], "a": 3, "d": 2, "topic": "volleyball"}
+{"cat": "sports", "q": "The overhead pass that sets up an attacker is called a what?", "o": ["Dig", "Bump", "Set", "Spike"], "a": 2, "d": 1, "topic": "volleyball"}
+{"cat": "sports", "q": "A serve that wins the point without being touched is an?", "o": ["Kill", "Ace", "Dig", "Let"], "a": 1, "d": 1, "topic": "volleyball"}
+{"cat": "sports", "q": "In indoor volleyball, which contact does not count as a team touch?", "o": ["Block", "Dig", "Set", "Spike"], "a": 0, "d": 2, "topic": "volleyball"}
+{"cat": "sports", "q": "How far from the net is the attack line in indoor volleyball?", "o": ["2 m", "4 m", "5 m", "3 m"], "a": 3, "d": 2, "topic": "volleyball"}
+{"cat": "sports", "q": "What are the rods marking the net's side limits called?", "o": ["Posts", "Poles", "Antennae", "Flags"], "a": 2, "d": 2, "topic": "volleyball"}
+{"cat": "sports", "q": "In which year was the FIVB founded?", "o": ["1895", "1947", "1964", "1928"], "a": 1, "d": 3, "topic": "volleyball"}
+{"cat": "sports", "q": "Indoor volleyball made its Olympic debut at which Games?", "o": ["1964 Tokyo", "1936 Berlin", "1956 Melbourne", "1972 Munich"], "a": 0, "d": 2, "topic": "volleyball"}
+{"cat": "sports", "q": "Beach volleyball became an Olympic sport at which Games?", "o": ["1992 Barcelona", "2000 Sydney", "1988 Seoul", "1996 Atlanta"], "a": 3, "d": 2, "topic": "volleyball"}
+{"cat": "sports", "q": "Sets in beach volleyball are played to how many points?", "o": ["25", "15", "21", "30"], "a": 2, "d": 2, "topic": "volleyball"}
+{"cat": "sports", "q": "What is the size of a beach volleyball court?", "o": ["18 m x 9 m", "16 m x 8 m", "14 m x 7 m", "20 m x 10 m"], "a": 1, "d": 3, "topic": "volleyball"}
+{"cat": "sports", "q": "Which volleyball player usually makes the team's second touch?", "o": ["Setter", "Libero", "Middle blocker", "Opposite"], "a": 0, "d": 2, "topic": "volleyball"}
+{"cat": "sports", "q": "Which volleyball position mainly blocks at the centre of the net?", "o": ["Setter", "Libero", "Outside hitter", "Middle blocker"], "a": 3, "d": 2, "topic": "volleyball"}
+{"cat": "sports", "q": "A save made by sliding a flat hand under the ball is called a?", "o": ["Dig", "Bump", "Pancake", "Tip"], "a": 2, "d": 3, "topic": "volleyball"}
+{"cat": "sports", "q": "Touching the volleyball twice in a row is called what?", "o": ["Carry", "Double contact", "Net foul", "Overlap"], "a": 1, "d": 2, "topic": "volleyball"}
+{"cat": "sports", "q": "A volleyball server must stand behind which line?", "o": ["End line", "Attack line", "Centre line", "Side line"], "a": 0, "d": 2, "topic": "volleyball"}
+{"cat": "sports", "q": "How long does a volleyball server have to serve after the whistle?", "o": ["5 seconds", "10 seconds", "15 seconds", "8 seconds"], "a": 3, "d": 3, "topic": "volleyball"}
+{"cat": "sports", "q": "How many regular substitutions per set does FIVB allow a team?", "o": ["3", "5", "6", "12"], "a": 2, "d": 2, "topic": "volleyball"}
+{"cat": "sports", "q": "An attack that directly wins a point in volleyball is called a?", "o": ["Ace", "Kill", "Dig", "Let"], "a": 1, "d": 2, "topic": "volleyball"}
+{"cat": "sports", "q": "A forearm pass in volleyball is commonly called a what?", "o": ["Bump", "Dig", "Spike", "Tip"], "a": 0, "d": 2, "topic": "volleyball"}
+{"cat": "sports", "q": "In beach volleyball, teams switch ends every how many points in sets 1-2?", "o": ["5", "10", "3", "7"], "a": 3, "d": 3, "topic": "volleyball"}
+{"cat": "sports", "q": "A \"double-double\" means double figures in how many categories?", "o": ["3", "4", "2", "5"], "a": 2, "d": 2, "topic": "basketball"}
+{"cat": "sports", "q": "After the opening tip, FIBA decides held balls by what?", "o": ["Another jump ball", "Coin toss", "Home team's choice", "Alternating possession"], "a": 3, "d": 2, "topic": "basketball"}
+{"cat": "sports", "q": "A basketball shot played in off the backboard is called a what?", "o": ["Bank shot", "Hook shot", "Jump shot", "Set shot"], "a": 0, "d": 2, "topic": "basketball"}
+{"cat": "sports", "q": "Losing possession without taking a shot is called a what?", "o": ["Steal", "Turnover", "Rebound", "Charge"], "a": 1, "d": 1, "topic": "basketball"}
+{"cat": "sports", "q": "Which Boston Celtics great won 11 NBA titles as a player?", "o": ["Larry Bird", "John Havlicek", "Bill Russell", "Bob Cousy"], "a": 2, "d": 2, "topic": "basketball"}
+{"cat": "sports", "q": "After an offensive rebound off the rim, the shot clock resets to?", "o": ["24 seconds", "10 seconds", "20 seconds", "14 seconds"], "a": 3, "d": 3, "topic": "basketball"}
+{"cat": "sports", "q": "A badly missed shot that clanks off the rim is called a what?", "o": ["Brick", "Swish", "Airball", "Floater"], "a": 0, "d": 2, "topic": "basketball"}
+{"cat": "sports", "q": "A soft attacking touch over the block is called a what?", "o": ["Spike", "Tip", "Dig", "Bump"], "a": 1, "d": 2, "topic": "volleyball"}
+{"cat": "sports", "q": "Two opponents pushing the ball above the net at once is a what?", "o": ["Double hit", "Block", "Joust", "Overlap"], "a": 2, "d": 3, "topic": "volleyball"}
+{"cat": "sports", "q": "In volleyball, a ball landing on the boundary line is ruled what?", "o": ["Out", "Replayed", "Let", "In"], "a": 3, "d": 1, "topic": "volleyball"}

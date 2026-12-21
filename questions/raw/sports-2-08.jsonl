@@ -1,0 +1,100 @@
+{"cat": "sports", "q": "Who won Wimbledon in 2004 at the age of 17?", "o": ["Maria Sharapova", "Serena Williams", "Svetlana Kuznetsova", "Kim Clijsters"], "a": 0, "d": 1, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 1994 Wimbledon women's singles title?", "o": ["Conchita Martínez", "Steffi Graf", "Arantxa Sánchez Vicario", "Jana Novotná"], "a": 0, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 1997 Wimbledon women's singles title?", "o": ["Jana Novotná", "Martina Hingis", "Steffi Graf", "Lindsay Davenport"], "a": 1, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 1998 Wimbledon women's singles title?", "o": ["Martina Hingis", "Jana Novotná", "Nathalie Tauziat", "Steffi Graf"], "a": 1, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 1999 Wimbledon women's singles title?", "o": ["Steffi Graf", "Martina Hingis", "Venus Williams", "Lindsay Davenport"], "a": 3, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2000 Wimbledon women's singles title?", "o": ["Serena Williams", "Lindsay Davenport", "Martina Hingis", "Venus Williams"], "a": 3, "d": 2, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2006 Wimbledon women's singles title?", "o": ["Justine Henin", "Maria Sharapova", "Amélie Mauresmo", "Venus Williams"], "a": 2, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2011 Wimbledon women's singles title?", "o": ["Maria Sharapova", "Petra Kvitová", "Serena Williams", "Victoria Azarenka"], "a": 1, "d": 2, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2013 Wimbledon women's singles title?", "o": ["Marion Bartoli", "Sabine Lisicki", "Agnieszka Radwańska", "Serena Williams"], "a": 0, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2017 Wimbledon women's singles title?", "o": ["Venus Williams", "Johanna Konta", "Garbiñe Muguruza", "Simona Halep"], "a": 2, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who beat Serena Williams in the 2018 Wimbledon final?", "o": ["Simona Halep", "Angelique Kerber", "Naomi Osaka", "Garbiñe Muguruza"], "a": 1, "d": 2, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2019 Wimbledon women's singles title?", "o": ["Serena Williams", "Ashleigh Barty", "Karolína Plíšková", "Simona Halep"], "a": 3, "d": 2, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2021 Wimbledon women's singles title?", "o": ["Karolína Plíšková", "Ashleigh Barty", "Angelique Kerber", "Aryna Sabalenka"], "a": 1, "d": 2, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2022 Wimbledon women's singles title?", "o": ["Ons Jabeur", "Simona Halep", "Elena Rybakina", "Iga Świątek"], "a": 2, "d": 2, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won Wimbledon unseeded in 2023?", "o": ["Ons Jabeur", "Elena Rybakina", "Markéta Vondroušová", "Elina Svitolina"], "a": 2, "d": 2, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2024 Wimbledon women's singles title?", "o": ["Jasmine Paolini", "Elena Rybakina", "Iga Świątek", "Barbora Krejčíková"], "a": 3, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2010 French Open women's singles title?", "o": ["Francesca Schiavone", "Samantha Stosur", "Serena Williams", "Justine Henin"], "a": 0, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "At the 2011 French Open, who became the first Asian Grand Slam singles champion?", "o": ["Li Na", "Kimiko Date", "Peng Shuai", "Sania Mirza"], "a": 0, "d": 2, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2017 French Open women's singles title?", "o": ["Simona Halep", "Jelena Ostapenko", "Garbiñe Muguruza", "Karolína Plíšková"], "a": 1, "d": 2, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2020 French Open women's singles title?", "o": ["Sofia Kenin", "Simona Halep", "Petra Kvitová", "Iga Świątek"], "a": 3, "d": 2, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2008 French Open women's singles title?", "o": ["Jelena Janković", "Dinara Safina", "Ana Ivanović", "Maria Sharapova"], "a": 2, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2009 French Open women's singles title?", "o": ["Dinara Safina", "Serena Williams", "Samantha Stosur", "Svetlana Kuznetsova"], "a": 3, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2000 French Open women's singles title?", "o": ["Conchita Martínez", "Martina Hingis", "Mary Pierce", "Monica Seles"], "a": 2, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2004 French Open women's singles title?", "o": ["Anastasia Myskina", "Elena Dementieva", "Justine Henin", "Jennifer Capriati"], "a": 0, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "At which event did Maria Sharapova complete her career Grand Slam in 2012?", "o": ["French Open", "Wimbledon", "US Open", "Australian Open"], "a": 0, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "At which event did Serena Williams win her first Grand Slam, in 1999?", "o": ["Wimbledon", "French Open", "US Open", "Australian Open"], "a": 2, "d": 2, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2011 US Open women's singles title?", "o": ["Serena Williams", "Samantha Stosur", "Caroline Wozniacki", "Victoria Azarenka"], "a": 1, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2015 US Open women's singles title?", "o": ["Roberta Vinci", "Serena Williams", "Simona Halep", "Flavia Pennetta"], "a": 3, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2017 US Open women's singles title?", "o": ["Madison Keys", "Venus Williams", "Sloane Stephens", "CoCo Vandeweghe"], "a": 2, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who beat Serena Williams in the 2018 US Open final?", "o": ["Angelique Kerber", "Sloane Stephens", "Bianca Andreescu", "Naomi Osaka"], "a": 3, "d": 1, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2019 US Open women's singles title?", "o": ["Serena Williams", "Naomi Osaka", "Elina Svitolina", "Bianca Andreescu"], "a": 3, "d": 2, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2021 US Open as a qualifier?", "o": ["Leylah Fernandez", "Emma Raducanu", "Iga Świątek", "Coco Gauff"], "a": 1, "d": 1, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2023 US Open women's singles title?", "o": ["Coco Gauff", "Aryna Sabalenka", "Madison Keys", "Jessica Pegula"], "a": 0, "d": 1, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2024 US Open women's singles title?", "o": ["Jessica Pegula", "Aryna Sabalenka", "Coco Gauff", "Emma Navarro"], "a": 1, "d": 2, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2009 US Open as an unranked wildcard?", "o": ["Justine Henin", "Caroline Wozniacki", "Serena Williams", "Kim Clijsters"], "a": 3, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2007 US Open women's singles title?", "o": ["Svetlana Kuznetsova", "Venus Williams", "Justine Henin", "Jelena Janković"], "a": 2, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2012 Australian Open women's singles title?", "o": ["Maria Sharapova", "Li Na", "Victoria Azarenka", "Petra Kvitová"], "a": 2, "d": 2, "topic": "tennis champions"}
+{"cat": "sports", "q": "Whom did Serena Williams beat in the 2017 Australian Open final?", "o": ["Venus Williams", "Angelique Kerber", "Johanna Konta", "Mirjana Lučić"], "a": 0, "d": 1, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2018 Australian Open women's singles title?", "o": ["Simona Halep", "Angelique Kerber", "Elise Mertens", "Caroline Wozniacki"], "a": 3, "d": 2, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2020 Australian Open women's singles title?", "o": ["Garbiñe Muguruza", "Sofia Kenin", "Ashleigh Barty", "Simona Halep"], "a": 1, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "Where did Aryna Sabalenka win her first Grand Slam, in 2023?", "o": ["US Open", "Australian Open", "Wimbledon", "French Open"], "a": 1, "d": 2, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2025 Australian Open women's singles title?", "o": ["Aryna Sabalenka", "Iga Świątek", "Madison Keys", "Coco Gauff"], "a": 2, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2008 Australian Open women's singles title?", "o": ["Ana Ivanović", "Serena Williams", "Maria Sharapova", "Justine Henin"], "a": 2, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "Steffi Graf won her last Grand Slam title at which 1999 event?", "o": ["Wimbledon", "French Open", "US Open", "Australian Open"], "a": 1, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won Olympic women's singles tennis gold in 1992?", "o": ["Steffi Graf", "Arantxa Sánchez Vicario", "Monica Seles", "Jennifer Capriati"], "a": 3, "d": 3, "topic": "tennis Olympics"}
+{"cat": "sports", "q": "Who won Olympic women's singles tennis gold in 1996?", "o": ["Arantxa Sánchez Vicario", "Lindsay Davenport", "Jana Novotná", "Monica Seles"], "a": 1, "d": 3, "topic": "tennis Olympics"}
+{"cat": "sports", "q": "Who won Olympic women's singles tennis gold in 2000?", "o": ["Serena Williams", "Elena Dementieva", "Monica Seles", "Venus Williams"], "a": 3, "d": 2, "topic": "tennis Olympics"}
+{"cat": "sports", "q": "Who won Olympic women's singles tennis gold in 2004?", "o": ["Amélie Mauresmo", "Alicia Molik", "Anastasia Myskina", "Justine Henin"], "a": 3, "d": 3, "topic": "tennis Olympics"}
+{"cat": "sports", "q": "Who won Olympic women's singles tennis gold in 2008?", "o": ["Dinara Safina", "Vera Zvonareva", "Venus Williams", "Elena Dementieva"], "a": 3, "d": 3, "topic": "tennis Olympics"}
+{"cat": "sports", "q": "Who won Olympic women's singles tennis gold in 2012?", "o": ["Serena Williams", "Maria Sharapova", "Victoria Azarenka", "Venus Williams"], "a": 0, "d": 1, "topic": "tennis Olympics"}
+{"cat": "sports", "q": "Who won Olympic women's singles tennis gold in 2016?", "o": ["Angelique Kerber", "Petra Kvitová", "Monica Puig", "Serena Williams"], "a": 2, "d": 3, "topic": "tennis Olympics"}
+{"cat": "sports", "q": "Who won Olympic women's singles tennis gold in 2020?", "o": ["Belinda Bencic", "Markéta Vondroušová", "Elina Svitolina", "Naomi Osaka"], "a": 0, "d": 3, "topic": "tennis Olympics"}
+{"cat": "sports", "q": "Who won Olympic women's singles tennis gold in 2024?", "o": ["Donna Vekić", "Iga Świątek", "Zheng Qinwen", "Coco Gauff"], "a": 2, "d": 3, "topic": "tennis Olympics"}
+{"cat": "sports", "q": "Steffi Graf represented which country?", "o": ["Germany", "Austria", "Switzerland", "Netherlands"], "a": 0, "d": 1, "topic": "tennis players"}
+{"cat": "sports", "q": "Chris Evert represented which country?", "o": ["Australia", "Canada", "Great Britain", "USA"], "a": 3, "d": 1, "topic": "tennis players"}
+{"cat": "sports", "q": "Billie Jean King represented which country?", "o": ["Australia", "Great Britain", "Canada", "USA"], "a": 3, "d": 1, "topic": "tennis players"}
+{"cat": "sports", "q": "Margaret Court represented which country?", "o": ["Australia", "Great Britain", "New Zealand", "USA"], "a": 0, "d": 2, "topic": "tennis players"}
+{"cat": "sports", "q": "Evonne Goolagong represented which country?", "o": ["Australia", "New Zealand", "Great Britain", "South Africa"], "a": 0, "d": 2, "topic": "tennis players"}
+{"cat": "sports", "q": "Ashleigh Barty represented which country?", "o": ["New Zealand", "Great Britain", "Australia", "Canada"], "a": 2, "d": 1, "topic": "tennis players"}
+{"cat": "sports", "q": "Martina Hingis represented which country?", "o": ["Austria", "Germany", "Belgium", "Switzerland"], "a": 3, "d": 2, "topic": "tennis players"}
+{"cat": "sports", "q": "Justine Henin represented which country?", "o": ["Belgium", "France", "Netherlands", "Switzerland"], "a": 0, "d": 2, "topic": "tennis players"}
+{"cat": "sports", "q": "Kim Clijsters represented which country?", "o": ["Netherlands", "Denmark", "Germany", "Belgium"], "a": 3, "d": 2, "topic": "tennis players"}
+{"cat": "sports", "q": "Maria Sharapova represented which country?", "o": ["Russia", "Belarus", "Ukraine", "Kazakhstan"], "a": 0, "d": 1, "topic": "tennis players"}
+{"cat": "sports", "q": "Li Na represented which country?", "o": ["Japan", "South Korea", "Thailand", "China"], "a": 3, "d": 1, "topic": "tennis players"}
+{"cat": "sports", "q": "Naomi Osaka has represented which country?", "o": ["Thailand", "South Korea", "Japan", "China"], "a": 2, "d": 1, "topic": "tennis players"}
+{"cat": "sports", "q": "Simona Halep represented which country?", "o": ["Bulgaria", "Romania", "Moldova", "Hungary"], "a": 1, "d": 2, "topic": "tennis players"}
+{"cat": "sports", "q": "Caroline Wozniacki has represented which country?", "o": ["Poland", "Sweden", "Denmark", "Norway"], "a": 2, "d": 2, "topic": "tennis players"}
+{"cat": "sports", "q": "Petra Kvitová has represented which country?", "o": ["Slovakia", "Czech Republic", "Poland", "Slovenia"], "a": 1, "d": 2, "topic": "tennis players"}
+{"cat": "sports", "q": "Victoria Azarenka has represented which country?", "o": ["Belarus", "Russia", "Ukraine", "Latvia"], "a": 0, "d": 2, "topic": "tennis players"}
+{"cat": "sports", "q": "Aryna Sabalenka has represented which country?", "o": ["Belarus", "Ukraine", "Latvia", "Lithuania"], "a": 0, "d": 2, "topic": "tennis players"}
+{"cat": "sports", "q": "Iga Świątek has represented which country?", "o": ["Czech Republic", "Slovakia", "Poland", "Croatia"], "a": 2, "d": 1, "topic": "tennis players"}
+{"cat": "sports", "q": "Elena Rybakina has represented which country?", "o": ["Uzbekistan", "Kazakhstan", "Ukraine", "Belarus"], "a": 1, "d": 2, "topic": "tennis players"}
+{"cat": "sports", "q": "Ons Jabeur has represented which country?", "o": ["Morocco", "Egypt", "Algeria", "Tunisia"], "a": 3, "d": 2, "topic": "tennis players"}
+{"cat": "sports", "q": "Garbiñe Muguruza represented which country?", "o": ["Argentina", "Spain", "Mexico", "Portugal"], "a": 1, "d": 2, "topic": "tennis players"}
+{"cat": "sports", "q": "Arantxa Sánchez Vicario represented which country?", "o": ["Spain", "Argentina", "Mexico", "Italy"], "a": 0, "d": 2, "topic": "tennis players"}
+{"cat": "sports", "q": "Gabriela Sabatini represented which country?", "o": ["Spain", "Argentina", "Italy", "Uruguay"], "a": 1, "d": 2, "topic": "tennis players"}
+{"cat": "sports", "q": "Suzanne Lenglen represented which country?", "o": ["Belgium", "France", "Switzerland", "Italy"], "a": 1, "d": 2, "topic": "tennis players"}
+{"cat": "sports", "q": "Amélie Mauresmo represented which country?", "o": ["Belgium", "France", "Switzerland", "Canada"], "a": 1, "d": 2, "topic": "tennis players"}
+{"cat": "sports", "q": "Jelena Ostapenko has represented which country?", "o": ["Latvia", "Lithuania", "Estonia", "Serbia"], "a": 0, "d": 2, "topic": "tennis players"}
+{"cat": "sports", "q": "Bianca Andreescu has represented which country?", "o": ["Canada", "New Zealand", "USA", "Australia"], "a": 0, "d": 2, "topic": "tennis players"}
+{"cat": "sports", "q": "Angelique Kerber represented which country?", "o": ["Netherlands", "Germany", "Austria", "Denmark"], "a": 1, "d": 2, "topic": "tennis players"}
+{"cat": "sports", "q": "Virginia Wade represented which country?", "o": ["Australia", "South Africa", "Ireland", "Great Britain"], "a": 3, "d": 2, "topic": "tennis players"}
+{"cat": "sports", "q": "Francesca Schiavone represented which country?", "o": ["Italy", "Spain", "France", "Switzerland"], "a": 0, "d": 2, "topic": "tennis players"}
+{"cat": "sports", "q": "Ana Ivanović represented which country?", "o": ["Croatia", "Serbia", "Bosnia", "Slovenia"], "a": 1, "d": 2, "topic": "tennis players"}
+{"cat": "sports", "q": "Jelena Janković represented which country?", "o": ["Croatia", "Montenegro", "Serbia", "Slovenia"], "a": 2, "d": 3, "topic": "tennis players"}
+{"cat": "sports", "q": "Kimiko Date represented which country?", "o": ["China", "South Korea", "Japan", "Thailand"], "a": 2, "d": 3, "topic": "tennis players"}
+{"cat": "sports", "q": "Mary Pierce represented which country?", "o": ["France", "Switzerland", "Belgium", "Australia"], "a": 0, "d": 3, "topic": "tennis players"}
+{"cat": "sports", "q": "Martina Navratilova was born in which country?", "o": ["Czechoslovakia", "Poland", "Hungary", "Yugoslavia"], "a": 0, "d": 2, "topic": "tennis players"}
+{"cat": "sports", "q": "How many Wimbledon titles across all events did Billie Jean King win?", "o": ["12", "20", "16", "24"], "a": 1, "d": 3, "topic": "tennis players"}
+{"cat": "sports", "q": "Besides the French Open, which 1999 doubles title did Paes and Bhupathi win?", "o": ["US Open", "Australian Open", "ATP Finals", "Wimbledon"], "a": 3, "d": 3, "topic": "India tennis"}
+{"cat": "sports", "q": "Sania Mirza won the 2015 Wimbledon women's doubles with whom?", "o": ["Serena Williams", "Cara Black", "Martina Hingis", "Elena Vesnina"], "a": 2, "d": 3, "topic": "India tennis"}
+{"cat": "sports", "q": "Sania Mirza's first Grand Slam title, in 2009, was in which event?", "o": ["French Open doubles", "US Open mixed", "Wimbledon doubles", "Australian Open mixed"], "a": 3, "d": 3, "topic": "India tennis"}
+{"cat": "sports", "q": "Bob and Mike Bryan, the doubles twins, represented which country?", "o": ["Australia", "Canada", "USA", "Great Britain"], "a": 2, "d": 2, "topic": "tennis players"}
+{"cat": "sports", "q": "Doubles pair 'The Woodies' represented which country?", "o": ["USA", "Great Britain", "Australia", "Canada"], "a": 2, "d": 3, "topic": "tennis players"}
+{"cat": "sports", "q": "In 2022, who became the first Arab woman in a Grand Slam singles final?", "o": ["Sania Mirza", "Selima Sfar", "Ons Jabeur", "Mayar Sherif"], "a": 2, "d": 3, "topic": "tennis players"}
+{"cat": "sports", "q": "In 2019, who became the first Asian player ranked singles world No.1?", "o": ["Li Na", "Naomi Osaka", "Kei Nishikori", "Kimiko Date"], "a": 1, "d": 3, "topic": "tennis players"}
+{"cat": "sports", "q": "Who beat Serena Williams in the 2016 Australian Open final?", "o": ["Garbiñe Muguruza", "Victoria Azarenka", "Angelique Kerber", "Agnieszka Radwańska"], "a": 2, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2014 Australian Open women's singles title?", "o": ["Li Na", "Dominika Cibulková", "Maria Sharapova", "Serena Williams"], "a": 0, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2019 French Open women's singles title?", "o": ["Markéta Vondroušová", "Simona Halep", "Naomi Osaka", "Ashleigh Barty"], "a": 3, "d": 3, "topic": "tennis champions"}
+{"cat": "sports", "q": "Who won the 2018 French Open women's singles title?", "o": ["Sloane Stephens", "Simona Halep", "Garbiñe Muguruza", "Maria Sharapova"], "a": 1, "d": 3, "topic": "tennis champions"}

@@ -1,0 +1,100 @@
+{"cat":"gk","q":"What is a baby kangaroo called?","o":["Cub","Kit","Calf","Joey"],"a":3,"d":1,"topic":"young ones"}
+{"cat":"gk","q":"What is a young swan called?","o":["Cygnet","Gosling","Eaglet","Owlet"],"a":0,"d":2,"topic":"young ones"}
+{"cat":"gk","q":"What is a young frog called?","o":["Fry","Squab","Tadpole","Foal"],"a":2,"d":1,"topic":"young ones"}
+{"cat":"gk","q":"What is a young goose called?","o":["Cygnet","Gosling","Duckling","Poult"],"a":1,"d":2,"topic":"young ones"}
+{"cat":"gk","q":"A group of lions is called a?","o":["Pride","Pack","Herd","School"],"a":0,"d":1,"topic":"animal groups"}
+{"cat":"gk","q":"A group of crows is called a?","o":["Gaggle","Murder","Pod","Troop"],"a":1,"d":2,"topic":"animal groups"}
+{"cat":"gk","q":"What sound does a donkey make?","o":["Neigh","Bleat","Low","Bray"],"a":3,"d":1,"topic":"animal sounds"}
+{"cat":"gk","q":"What is a squirrel's nest called?","o":["Sett","Holt","Drey","Lodge"],"a":2,"d":2,"topic":"animal homes"}
+{"cat":"gk","q":"What is a badger's home called?","o":["Drey","Eyrie","Warren","Sett"],"a":3,"d":3,"topic":"animal homes"}
+{"cat":"gk","q":"Which is the fastest land animal?","o":["Cheetah","Lion","Horse","Leopard"],"a":0,"d":1,"topic":"animal facts"}
+{"cat":"gk","q":"Which is the largest living animal?","o":["Whale shark","Elephant","Blue whale","Sperm whale"],"a":2,"d":1,"topic":"animal facts"}
+{"cat":"gk","q":"How many legs does an insect have?","o":["8","6","4","10"],"a":1,"d":1,"topic":"insects"}
+{"cat":"gk","q":"Which flower gives us the spice saffron?","o":["Rose","Crocus","Lily","Tulip"],"a":1,"d":2,"topic":"plants"}
+{"cat":"gk","q":"How many hearts does an octopus have?","o":["1","2","4","3"],"a":3,"d":2,"topic":"animal facts"}
+{"cat":"gk","q":"Which is the largest living bird?","o":["Emu","Albatross","Ostrich","Condor"],"a":2,"d":1,"topic":"birds"}
+{"cat":"gk","q":"Which is the smallest bird in the world?","o":["Bee hummingbird","Goldcrest","Sunbird","Wren"],"a":0,"d":3,"topic":"birds"}
+{"cat":"gk","q":"The platypus is a mammal that does what?","o":["Has gills","Can fly","Lays eggs","Has no fur"],"a":2,"d":2,"topic":"animal facts"}
+{"cat":"gk","q":"Which animal is called the 'ship of the desert'?","o":["Horse","Donkey","Ostrich","Camel"],"a":3,"d":1,"topic":"animal facts"}
+{"cat":"gk","q":"Botanically, a tomato is a?","o":["Fruit","Root","Stem","Leaf"],"a":0,"d":2,"topic":"plants"}
+{"cat":"gk","q":"Bamboo is a giant type of?","o":["Tree","Grass","Fern","Cactus"],"a":1,"d":2,"topic":"plants"}
+{"cat":"gk","q":"The giant Rafflesia flower grows wild in which country?","o":["Indonesia","Brazil","Kenya","Peru"],"a":0,"d":3,"topic":"plants"}
+{"cat":"gk","q":"A group of dolphins is called a?","o":["Pride","Pod","Flock","Colony"],"a":1,"d":2,"topic":"animal groups"}
+{"cat":"gk","q":"Which insect larva spins silk used for cloth?","o":["Honeybee","Firefly","Termite","Silkworm"],"a":3,"d":2,"topic":"insects"}
+{"cat":"gk","q":"'Ursine' describes which animal?","o":["Wolf","Horse","Bear","Fox"],"a":2,"d":3,"topic":"animal words"}
+{"cat":"gk","q":"What is a baby deer called?","o":["Foal","Lamb","Piglet","Fawn"],"a":3,"d":2,"topic":"young ones"}
+{"cat":"gk","q":"Sushi comes from which country?","o":["China","Japan","South Korea","Thailand"],"a":1,"d":1,"topic":"world dishes"}
+{"cat":"gk","q":"Paella is a rice dish from which country?","o":["Italy","Mexico","Spain","Greece"],"a":2,"d":1,"topic":"world dishes"}
+{"cat":"gk","q":"Goulash is a stew from which country?","o":["Hungary","Poland","Austria","Russia"],"a":0,"d":2,"topic":"world dishes"}
+{"cat":"gk","q":"Pad Thai is a noodle dish from which country?","o":["Vietnam","China","Malaysia","Thailand"],"a":3,"d":2,"topic":"world dishes"}
+{"cat":"gk","q":"Kimchi is a fermented dish from?","o":["Japan","Korea","China","Mongolia"],"a":1,"d":2,"topic":"world dishes"}
+{"cat":"gk","q":"Tofu is made from which beans?","o":["Soybeans","Chickpeas","Kidney beans","Mung beans"],"a":0,"d":2,"topic":"ingredients"}
+{"cat":"gk","q":"Guacamole is mainly made from?","o":["Cucumber","Peas","Avocado","Spinach"],"a":2,"d":1,"topic":"ingredients"}
+{"cat":"gk","q":"Hummus is mainly made from?","o":["Lentils","Peas","Chickpeas","Soybeans"],"a":2,"d":2,"topic":"ingredients"}
+{"cat":"gk","q":"Tahini is a paste made from?","o":["Peanuts","Sesame seeds","Almonds","Cashews"],"a":1,"d":3,"topic":"ingredients"}
+{"cat":"gk","q":"Tea drinking began in which country?","o":["China","India","Japan","England"],"a":0,"d":1,"topic":"world drinks"}
+{"cat":"gk","q":"The coffee plant is native to which country?","o":["Brazil","Colombia","Vietnam","Ethiopia"],"a":3,"d":2,"topic":"world drinks"}
+{"cat":"gk","q":"Which spice comes from the bark of a tree?","o":["Clove","Cinnamon","Nutmeg","Pepper"],"a":1,"d":2,"topic":"spices"}
+{"cat":"gk","q":"Cloves are dried?","o":["Seeds","Roots","Leaves","Flower buds"],"a":3,"d":2,"topic":"spices"}
+{"cat":"gk","q":"True cinnamon is native to which country?","o":["Indonesia","Brazil","Sri Lanka","Madagascar"],"a":2,"d":3,"topic":"spices"}
+{"cat":"gk","q":"Vanilla comes from which kind of plant?","o":["Orchid","Lily","Palm","Fern"],"a":0,"d":2,"topic":"ingredients"}
+{"cat":"gk","q":"Pizza comes from which country?","o":["France","Greece","Italy","Spain"],"a":2,"d":1,"topic":"world dishes"}
+{"cat":"gk","q":"Tacos come from which country?","o":["Spain","Mexico","Brazil","Cuba"],"a":1,"d":1,"topic":"world dishes"}
+{"cat":"gk","q":"Feijoada is a black bean stew from?","o":["Mexico","Spain","Chile","Brazil"],"a":3,"d":3,"topic":"world dishes"}
+{"cat":"gk","q":"Feta cheese comes from which country?","o":["Greece","Italy","France","Spain"],"a":0,"d":2,"topic":"cheese"}
+{"cat":"gk","q":"Parmesan cheese comes from which country?","o":["France","Italy","Switzerland","Netherlands"],"a":1,"d":1,"topic":"cheese"}
+{"cat":"gk","q":"Roquefort cheese is made from which milk?","o":["Cow's milk","Goat's milk","Buffalo milk","Sheep's milk"],"a":3,"d":3,"topic":"cheese"}
+{"cat":"gk","q":"Potatoes first came from which continent?","o":["Europe","Africa","South America","Asia"],"a":2,"d":2,"topic":"food origins"}
+{"cat":"gk","q":"Kiwi fruit was once called the Chinese what?","o":["Gooseberry","Plum","Apple","Melon"],"a":0,"d":3,"topic":"food origins"}
+{"cat":"gk","q":"Matcha is a powdered form of?","o":["Coffee","Cocoa","Barley","Green tea"],"a":3,"d":2,"topic":"world drinks"}
+{"cat":"gk","q":"Which grain is used to make popcorn?","o":["Wheat","Rice","Maize","Barley"],"a":2,"d":1,"topic":"ingredients"}
+{"cat":"gk","q":"What is the main language of Brazil?","o":["Spanish","Portuguese","English","French"],"a":1,"d":1,"topic":"official languages"}
+{"cat":"gk","q":"'Bonjour' means hello in which language?","o":["French","Spanish","Italian","German"],"a":0,"d":1,"topic":"greetings"}
+{"cat":"gk","q":"'Hola' means hello in which language?","o":["Spanish","Italian","Greek","French"],"a":0,"d":1,"topic":"greetings"}
+{"cat":"gk","q":"'Arigato' means thank you in which language?","o":["Korean","Chinese","Thai","Japanese"],"a":3,"d":1,"topic":"greetings"}
+{"cat":"gk","q":"'Danke' means thank you in which language?","o":["Dutch","German","Swedish","Danish"],"a":1,"d":2,"topic":"greetings"}
+{"cat":"gk","q":"Korean is written in which alphabet?","o":["Kanji","Cyrillic","Hangul","Devanagari"],"a":2,"d":2,"topic":"scripts"}
+{"cat":"gk","q":"Russian is written in which script?","o":["Cyrillic","Latin","Greek","Arabic"],"a":0,"d":2,"topic":"scripts"}
+{"cat":"gk","q":"Arabic is written in which direction?","o":["Left to right","Top to bottom","Bottom to top","Right to left"],"a":3,"d":2,"topic":"scripts"}
+{"cat":"gk","q":"How many letters are in the English alphabet?","o":["24","28","26","30"],"a":2,"d":1,"topic":"alphabets"}
+{"cat":"gk","q":"What is the first letter of the Greek alphabet?","o":["Beta","Alpha","Gamma","Delta"],"a":1,"d":2,"topic":"alphabets"}
+{"cat":"gk","q":"How many letters are in the Greek alphabet?","o":["22","26","28","24"],"a":3,"d":3,"topic":"alphabets"}
+{"cat":"gk","q":"Ancient Egyptians wrote using?","o":["Cuneiform","Hieroglyphs","Runes","Kanji"],"a":1,"d":2,"topic":"scripts"}
+{"cat":"gk","q":"Which ancient writing used wedge-shaped marks?","o":["Hieroglyphs","Runes","Cuneiform","Braille"],"a":2,"d":2,"topic":"scripts"}
+{"cat":"gk","q":"A Braille cell has how many dot positions?","o":["6","4","8","5"],"a":0,"d":2,"topic":"scripts"}
+{"cat":"gk","q":"What is the Morse code for SOS?","o":["--- ... ---",".-.-.-","-.-. -.-.","... --- ..."],"a":3,"d":2,"topic":"codes"}
+{"cat":"gk","q":"What is the official language of Iran?","o":["Arabic","Persian","Turkish","Urdu"],"a":1,"d":2,"topic":"official languages"}
+{"cat":"gk","q":"Swahili is mainly spoken in which region?","o":["East Africa","West Africa","South America","Central Asia"],"a":0,"d":2,"topic":"world languages"}
+{"cat":"gk","q":"What is the official language of Andorra?","o":["Basque","Spanish","Catalan","French"],"a":2,"d":3,"topic":"official languages"}
+{"cat":"gk","q":"'Kindergarten' comes from which language?","o":["Dutch","French","German","Danish"],"a":2,"d":2,"topic":"loanwords"}
+{"cat":"gk","q":"'Tsunami' comes from which language?","o":["Japanese","Chinese","Malay","Hawaiian"],"a":0,"d":2,"topic":"loanwords"}
+{"cat":"gk","q":"The word 'robot' comes from which language?","o":["Russian","Polish","German","Czech"],"a":3,"d":3,"topic":"loanwords"}
+{"cat":"gk","q":"What does 'carpe diem' mean?","o":["Time flies","Seize the day","Know yourself","Love conquers all"],"a":1,"d":2,"topic":"latin phrases"}
+{"cat":"gk","q":"'RSVP' on an invitation asks you to?","o":["Reply","Dress formally","Bring a gift","Arrive early"],"a":0,"d":1,"topic":"abbreviations"}
+{"cat":"gk","q":"Who created the Esperanto language?","o":["Louis Braille","Noah Webster","Samuel Morse","L. L. Zamenhof"],"a":3,"d":2,"topic":"constructed languages"}
+{"cat":"gk","q":"'Uno, dos, tres' is counting in which language?","o":["French","German","Spanish","Greek"],"a":2,"d":2,"topic":"counting"}
+{"cat":"gk","q":"How many cards are in a standard deck without jokers?","o":["54","52","48","56"],"a":1,"d":1,"topic":"playing cards"}
+{"cat":"gk","q":"How many suits are in a standard deck of cards?","o":["3","4","5","6"],"a":1,"d":1,"topic":"playing cards"}
+{"cat":"gk","q":"How many cards are in each suit of a deck?","o":["13","12","14","10"],"a":0,"d":2,"topic":"playing cards"}
+{"cat":"gk","q":"How many face cards are in a standard deck?","o":["16","8","12","4"],"a":2,"d":2,"topic":"playing cards"}
+{"cat":"gk","q":"Mixing blue and yellow paint gives which colour?","o":["Purple","Orange","Brown","Green"],"a":3,"d":1,"topic":"colours"}
+{"cat":"gk","q":"How many colours are in a rainbow?","o":["7","5","6","8"],"a":0,"d":1,"topic":"colours"}
+{"cat":"gk","q":"Which colour is on the outer edge of a rainbow?","o":["Violet","Blue","Green","Red"],"a":3,"d":2,"topic":"colours"}
+{"cat":"gk","q":"Red, green and blue are the primary colours of?","o":["Paint","Ink","Light","Crayons"],"a":2,"d":2,"topic":"colours"}
+{"cat":"gk","q":"How many sides does a hexagon have?","o":["5","6","7","8"],"a":1,"d":1,"topic":"shapes"}
+{"cat":"gk","q":"What shape is a standard stop sign?","o":["Hexagon","Circle","Octagon","Triangle"],"a":2,"d":1,"topic":"shapes"}
+{"cat":"gk","q":"How many faces does a cube have?","o":["4","6","8","12"],"a":1,"d":1,"topic":"shapes"}
+{"cat":"gk","q":"Opposite faces of a standard die add up to?","o":["6","8","12","7"],"a":3,"d":2,"topic":"dice"}
+{"cat":"gk","q":"What is a 9-sided polygon called?","o":["Nonagon","Heptagon","Decagon","Octagon"],"a":0,"d":2,"topic":"shapes"}
+{"cat":"gk","q":"How many grams are in a kilogram?","o":["100","10","10000","1000"],"a":3,"d":1,"topic":"units"}
+{"cat":"gk","q":"How many centimetres make 1 inch?","o":["2.24","2.54","3.14","1.54"],"a":1,"d":2,"topic":"units"}
+{"cat":"gk","q":"How many inches are in 1 foot?","o":["12","10","6","16"],"a":0,"d":1,"topic":"units"}
+{"cat":"gk","q":"A gross is how many items?","o":["100","120","144","12"],"a":2,"d":2,"topic":"units"}
+{"cat":"gk","q":"How many days are in a leap year?","o":["365","364","366","367"],"a":2,"d":1,"topic":"calendar"}
+{"cat":"gk","q":"At what temperature are Celsius and Fahrenheit equal?","o":["0°","-40°","-32°","100°"],"a":1,"d":3,"topic":"units"}
+{"cat":"gk","q":"Pure gold is how many carats?","o":["24","22","18","20"],"a":0,"d":2,"topic":"units"}
+{"cat":"gk","q":"What is the symbol '&' called?","o":["Asterisk","Tilde","Caret","Ampersand"],"a":3,"d":2,"topic":"symbols"}
+{"cat":"gk","q":"What does the symbol '©' stand for?","o":["Registered","Trademark","Copyright","Certified"],"a":2,"d":2,"topic":"symbols"}
+{"cat":"gk","q":"What does waving a white flag usually signal?","o":["Danger","Victory","Mourning","Surrender"],"a":3,"d":1,"topic":"signs"}
+{"cat":"gk","q":"Which sign stands for the euro?","o":["€","£","¥","$"],"a":0,"d":2,"topic":"currency signs"}
+{"cat":"gk","q":"A silver wedding anniversary marks how many years?","o":["10","25","50","40"],"a":1,"d":1,"topic":"anniversaries"}

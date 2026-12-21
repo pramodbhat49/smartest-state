@@ -1,0 +1,320 @@
+8990	DROP	obscure Lodi date
+8992	DROP	minor founder trivia
+8997	KEEP	textbook landmark date
+9010	DROP	minor Deccan founder
+9020	DROP	obscure monument year
+9032	KEEP	textbook landmark date
+9043	DROP	obscure reign date
+9044	DROP	obscure battle date
+9048	DROP	heritage listing year trivia
+9051	KEEP	well-known battle, textbook
+9062	KEEP	landmark battle date
+9064	DROP	obscure date, close options
+9065	DROP	obscure battle date
+9066	DROP	minor person
+9076	DROP	obscure date
+9079	DROP	obscure death year
+9082	DROP	obscure battle date
+9083	DROP	obscure battle date
+9084	DROP	obscure date
+9092	DROP	minor birthplace trivia
+9096	DROP	heritage listing year trivia
+9107	DROP	obscure siege detail
+9115	DROP	minor ruler
+9118	DROP	obscure coronation place
+9121	KEEP	landmark battle date
+9122	DROP	obscure date
+9124	DROP	obscure colonial detail
+9128	DROP	obscure battle site
+9139	DROP	minor person
+9144	DROP	obscure marriage detail
+9146	KEEP	famous battle, textbook
+9150	DROP	obscure date
+9152	DROP	obscure fort detail
+9162	DROP	minor fort trivia
+9164	DROP	obscure death year
+9173	DROP	minor prince rebellion
+9176	DROP	minor general
+9179	DROP	obscure treaty date
+9183	DROP	obscure place trivia
+9187	DROP	heritage listing year trivia
+9191	DROP	obscure completion year
+9193	DROP	heritage listing year trivia
+9195	KEEP	well-known fact
+9198	DROP	obscure death year
+9203	DROP	obscure battle
+9214	DROP	obscure court move
+9218	DROP	obscure death year
+9219	DROP	obscure accession year
+9221	DROP	obscure battle site
+9227	DROP	obscure date, two coronations
+9229	DROP	obscure battle
+9230	DROP	obscure battle
+9233	DROP	obscure annexation date
+9235	KEEP	landmark date, Mughal decline
+9245	DROP	obscure farman
+9249	DROP	obscure battle site
+9255	KEEP	landmark battle date
+9260	DROP	minor person
+9261	DROP	obscure event
+9262	DROP	minor dynasty detail
+9266	KEEP	well-known milestone
+9279	KEEP	famous Shivaji episode
+9280	KEEP	famous Shivaji episode
+9281	DROP	minor treaty detail
+9282	KEEP	famous escape story
+9284	KEEP	famous coronation site
+9293	DROP	obscure death year
+9297	DROP	minor Maratha detail
+9302	DROP	obscure raid date
+9310	KEEP	well-known hero
+9314	KEEP	interesting known fact
+9317	KEEP	well-known, recently popular
+9319	DROP	obscure date
+9325	DROP	heritage listing year trivia
+9327	DROP	heritage listing year trivia
+9328	DROP	heritage listing year trivia
+9331	DROP	heritage listing year trivia
+9333	KEEP	known city founder
+9334	DROP	heritage listing year trivia
+9361	DROP	obscure battle
+9362	DROP	obscure battle
+9363	DROP	obscure battle
+9364	DROP	obscure battle
+9365	DROP	obscure battle
+9366	DROP	obscure battle
+9367	DROP	obscure battle
+9368	DROP	obscure naval battle
+9373	KEEP	well-known city founder
+9383	DROP	obscure founding year
+9401	DROP	minor sultan
+9402	DROP	minor sultan
+9403	DROP	minor sultan
+9406	DROP	minor nawab
+9424	KEEP	landmark battle date
+9428	DROP	obscure date
+9429	KEEP	landmark battle date
+9433	DROP	minor treaty date
+9435	DROP	obscure date
+9436	KEEP	well-known fact
+9437	DROP	minor commander
+9440	KEEP	well-known date, Tipu
+9443	DROP	minor treaty
+9444	DROP	minor treaty
+9446	DROP	minor Governor-General fact
+9453	DROP	minor treaty
+9455	DROP	obscure war end date
+9457	DROP	obscure battle
+9461	DROP	minor act date
+9463	DROP	obscure court date
+9465	DROP	minor act date
+9466	DROP	minor act detail
+9468	DROP	minor act detail
+9469	DROP	obscure figure
+9471	DROP	minor act detail
+9474	DROP	obscure revenue date
+9479	DROP	obscure death place
+9481	KEEP	famous social reform
+9484	DROP	obscure date
+9485	DROP	minor despatch trivia
+9489	DROP	obscure annexation
+9491	DROP	obscure annexation date
+9492	DROP	obscure annexation date
+9494	KEEP	famous first train
+9497	DROP	obscure founding year
+9498	DROP	obscure founding year
+9499	DROP	minor founder
+9502	DROP	minor treaty date
+9505	DROP	minor treaty
+9506	DROP	obscure annexation date
+9507	KEEP	Koh-i-Noor still talked about
+9508	DROP	obscure annexation date
+9509	DROP	minor general
+9513	DROP	minor treaty
+9516	DROP	minor general
+9517	DROP	minor governor
+9518	KEEP	known first newspaper
+9519	DROP	obscure mutiny date
+9520	DROP	minor nawab
+9523	KEEP	landmark 1857 fact
+9524	DROP	exact date too obscure
+9525	KEEP	famous 1857 figure
+9528	KEEP	famous 1857 fact
+9529	DROP	obscure death year
+9530	KEEP	famous 1857 fact
+9531	KEEP	well-known exile
+9533	DROP	obscure month
+9537	DROP	obscure annexation date
+9540	KEEP	famous 1857 leader
+9541	DROP	minor person
+9542	DROP	minor British officer
+9543	DROP	minor British officer
+9544	KEEP	famous 1857 leader
+9547	KEEP	famous 1857 leader
+9549	DROP	obscure execution year
+9550	DROP	minor British officer
+9551	DROP	minor British officer
+9552	DROP	minor place detail
+9553	DROP	minor leader
+9554	DROP	minor leader
+9555	KEEP	textbook fact
+9558	KEEP	well-known fact
+9559	KEEP	textbook Crown rule milestone
+9560	KEEP	well-known proclamation
+9563	DROP	minor commission
+9564	DROP	obscure dissolution year
+9565	DROP	minor act detail
+9566	KEEP	IPC 1860 widely known
+9568	DROP	obscure court date
+9569	DROP	minor act date
+9570	DROP	minor act date
+9573	DROP	obscure census date
+9574	DROP	obscure census date
+9577	DROP	minor act date
+9578	DROP	obscure durbar date
+9581	DROP	minor bill date
+9583	DROP	minor commission
+9584	DROP	minor act date
+9585	DROP	minor person
+9586	DROP	minor viceroy fact
+9587	DROP	minor act detail
+9588	DROP	minor act detail
+9589	DROP	obscure date
+9590	DROP	minor episode
+9592	DROP	obscure revolt date
+9594	KEEP	textbook tribal revolt
+9596	DROP	obscure death year
+9597	KEEP	well-known hero
+9598	DROP	minor revolt
+9599	DROP	minor revolt
+9601	DROP	minor association
+9602	DROP	minor association
+9604	DROP	minor founder
+9605	KEEP	landmark fact
+9607	DROP	minor act date
+9609	DROP	obscure clash
+9612	DROP	obscure durbar detail
+9616	DROP	minor viceroy succession
+9617	DROP	obscure month
+9618	DROP	obscure date
+9619	KEEP	well-known queen
+9620	KEEP	textbook fact
+9621	DROP	minor British officer
+9622	KEEP	landmark date
+9634	KEEP	textbook milestone
+9635	KEEP	textbook milestone
+9636	DROP	minor session president
+9637	DROP	minor session detail
+9638	DROP	minor session president
+9639	DROP	minor session detail
+9646	DROP	obscure death year
+9648	DROP	minor founder
+9655	KEEP	textbook fact
+9657	DROP	minor society
+9658	DROP	obscure death year
+9661	DROP	minor movement
+9662	KEEP	landmark date
+9663	KEEP	textbook milestone
+9665	DROP	exact date too obscure
+9668	DROP	minor founder
+9669	KEEP	well-known swadeshi hero
+9670	KEEP	well-known fact
+9677	KEEP	national anthem milestone
+9678	KEEP	Constitution-era milestone
+9681	KEEP	well-known fact
+9682	DROP	obscure flag detail
+9683	KEEP	landmark date
+9684	KEEP	well-known fact
+9685	DROP	obscure inauguration year
+9688	DROP	obscure opening year
+9689	KEEP	well-known fact
+9690	DROP	minor attack
+9691	DROP	minor attack
+9692	KEEP	textbook reform date
+9693	DROP	minor post detail
+9694	DROP	minor declaration date
+9699	DROP	minor newspaper
+9701	DROP	minor newspaper
+9702	DROP	minor newspaper trivia
+9703	DROP	minor newspaper
+9704	DROP	minor founder
+9706	DROP	minor newspaper
+9707	DROP	minor session president
+9708	DROP	minor session president
+9709	DROP	minor session president
+9713	DROP	obscure founding year
+9714	KEEP	textbook fact
+9715	DROP	minor session year
+9716	KEEP	landmark date
+9718	KEEP	landmark date
+9722	KEEP	well-known date
+9724	KEEP	textbook fact
+9728	DROP	obscure date
+9740	KEEP	landmark satyagraha
+9744	KEEP	textbook satyagraha
+9745	KEEP	textbook satyagraha
+9746	KEEP	landmark act
+9750	KEEP	landmark event
+9751	KEEP	famous revenge
+9755	KEEP	textbook Constitution milestone
+9756	DROP	minor act detail
+9757	DROP	obscure report date
+9758	KEEP	textbook milestone
+9759	KEEP	landmark movement
+9761	KEEP	landmark event
+9764	DROP	minor episode
+9766	KEEP	well-known fact
+9768	DROP	obscure sentence detail
+9769	KEEP	known fact, Belgaum session
+9771	KEEP	landmark event
+9776	KEEP	well-known event
+9777	KEEP	textbook fact
+9778	KEEP	famous satyagraha
+9779	DROP	minor declaration
+9780	KEEP	landmark session
+9781	KEEP	well-known fact
+9782	KEEP	well-known fact
+9783	KEEP	landmark date
+9786	KEEP	Salt March landmark
+9787	KEEP	Salt March landmark
+9789	KEEP	well-known salt march
+9790	KEEP	well-known event
+9793	DROP	minor person
+9794	KEEP	well-known fun fact
+9797	KEEP	textbook milestone
+9799	DROP	obscure ship name
+9800	KEEP	landmark pact
+9801	KEEP	Constitution milestone
+9802	DROP	minor session president
+9803	DROP	obscure withdrawal date
+9804	DROP	minor jail detail
+9812	DROP	obscure date
+9813	DROP	confusing vs arrival year
+9816	KEEP	landmark date
+9818	KEEP	well-known event
+9819	KEEP	well-known event
+9821	KEEP	well-known date
+9822	DROP	minor group
+9824	DROP	minor episode
+9825	DROP	minor author
+9826	KEEP	well-known martyr
+9827	DROP	minor founder
+9830	KEEP	well-known fact
+9832	KEEP	well-known event
+9836	KEEP	well-known event
+9838	KEEP	well-known heroine
+9839	DROP	minor episode
+9840	KEEP	well-known martyr
+9841	KEEP	textbook fact
+9842	DROP	minor person
+9843	KEEP	known revolutionary act
+9849	DROP	obscure death year
+9853	KEEP	well-known event
+9854	DROP	minor person
+9855	DROP	obscure date
+9866	DROP	minor author
+9867	KEEP	famous Nobel win
+9876	KEEP	well-known place fact
+9878	KEEP	well-known fact
+9879	DROP	obscure execution year
+9880	DROP	minor battle site

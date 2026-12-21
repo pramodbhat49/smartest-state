@@ -1,0 +1,100 @@
+{"cat": "sports", "q": "Freestyle events allow swimmers to use what?", "o": ["Only crawl", "Only butterfly", "No kicking", "Any stroke"], "a": 3, "d": 2, "topic": "Swimming rules"}
+{"cat": "sports", "q": "Which float do swimmers hold to practise kicking?", "o": ["Surfboard", "Lifebuoy", "Paddle", "Kickboard"], "a": 3, "d": 1, "topic": "Swimming gear"}
+{"cat": "sports", "q": "Swimming champion Duke Kahanamoku also popularised which sport?", "o": ["Surfing", "Water polo", "Diving", "Rowing"], "a": 0, "d": 2, "topic": "Swimming legends"}
+{"cat": "sports", "q": "Srihari Nataraj specialises in which stroke?", "o": ["Breaststroke", "Butterfly", "Freestyle", "Backstroke"], "a": 3, "d": 2, "topic": "Indian swimming"}
+{"cat": "sports", "q": "Roughly how wide is the English Channel at its narrowest?", "o": ["10 km", "33 km", "60 km", "100 km"], "a": 1, "d": 3, "topic": "Swimming history"}
+{"cat": "sports", "q": "The tight, arms-overhead glide position in swimming is called?", "o": ["Tuck", "Pike", "Streamline", "Flutter"], "a": 2, "d": 2, "topic": "Swimming terms"}
+{"cat": "sports", "q": "Which is the second stroke in a medley relay?", "o": ["Butterfly", "Backstroke", "Breaststroke", "Freestyle"], "a": 2, "d": 2, "topic": "Swimming strokes"}
+{"cat": "sports", "q": "Which chemical is commonly used to disinfect pool water?", "o": ["Chlorine", "Iodine", "Fluorine", "Ammonia"], "a": 0, "d": 1, "topic": "Swimming basics"}
+{"cat": "sports", "q": "At which Olympics did Michael Phelps last compete?", "o": ["Rio 2016", "London 2012", "Tokyo 2020", "Beijing 2008"], "a": 0, "d": 2, "topic": "Swimming legends"}
+{"cat": "sports", "q": "In which stroke do the arms recover under the water?", "o": ["Butterfly", "Front crawl", "Breaststroke", "Backstroke"], "a": 2, "d": 2, "topic": "Swimming strokes"}
+{"cat": "sports", "q": "British swimmer Adam Peaty is known for which stroke?", "o": ["Backstroke", "Breaststroke", "Butterfly", "Freestyle"], "a": 1, "d": 2, "topic": "Swimming legends"}
+{"cat": "sports", "q": "Joseph Schooling won Singapore's first Olympic gold in which sport?", "o": ["Shooting", "Badminton", "Swimming", "Table tennis"], "a": 2, "d": 2, "topic": "Swimming legends"}
+{"cat": "sports", "q": "What command do swimmers hear just before the start signal?", "o": ["Ready steady", "Get set", "Take your marks", "On guard"], "a": 2, "d": 2, "topic": "Swimming rules"}
+{"cat": "sports", "q": "A tie in a shooting final is settled by a what?", "o": ["Coin toss", "Replay", "Penalty shot", "Shoot-off"], "a": 3, "d": 2, "topic": "Shooting basics"}
+{"cat": "sports", "q": "Clay targets replaced which live targets in shooting?", "o": ["Rabbits", "Ducks", "Pigeons", "Crows"], "a": 2, "d": 2, "topic": "Shooting basics"}
+{"cat": "sports", "q": "How many targets are in one round of Olympic trap or skeet?", "o": ["10", "25", "20", "50"], "a": 1, "d": 3, "topic": "Shooting basics"}
+{"cat": "sports", "q": "What lever stops a gun from firing by accident?", "o": ["Trigger guard", "Hammer", "Bolt", "Safety catch"], "a": 3, "d": 1, "topic": "Shooting basics"}
+{"cat": "sports", "q": "Heena Sidhu is known for which shooting discipline?", "o": ["Trap", "Pistol", "Skeet", "Rifle"], "a": 1, "d": 2, "topic": "Indian shooting"}
+{"cat": "sports", "q": "Manu Bhaker finished fourth at Paris 2024 in which event?", "o": ["10 m air pistol", "25 m pistol", "Mixed air pistol", "50 m pistol"], "a": 1, "d": 3, "topic": "Indian shooting"}
+{"cat": "sports", "q": "How many shooting medals did India win at Tokyo 2020?", "o": ["1", "0", "2", "3"], "a": 1, "d": 2, "topic": "Indian shooting"}
+{"cat": "sports", "q": "How many shooting medals did India win at Paris 2024?", "o": ["3", "1", "2", "4"], "a": 0, "d": 2, "topic": "Indian shooting"}
+{"cat": "sports", "q": "How many shots may a trap shooter fire at each target?", "o": ["1", "2", "3", "4"], "a": 1, "d": 3, "topic": "Shooting basics"}
+{"cat": "sports", "q": "Pistol shooter Jin Jong-oh represented which country?", "o": ["China", "Japan", "South Korea", "North Korea"], "a": 2, "d": 3, "topic": "Shooting legends"}
+{"cat": "sports", "q": "Vietnam's first Olympic gold, in 2016, came in which sport?", "o": ["Weightlifting", "Boxing", "Shooting", "Swimming"], "a": 2, "d": 3, "topic": "Olympic history"}
+{"cat": "sports", "q": "Modern Olympic shooting scores are read by what kind of targets?", "o": ["Electronic targets", "Paper targets", "Metal targets", "Glass targets"], "a": 0, "d": 2, "topic": "Shooting basics"}
+{"cat": "sports", "q": "What do shooters wear to protect their hearing?", "o": ["Headbands", "Caps", "Scarves", "Ear defenders"], "a": 3, "d": 1, "topic": "Shooting gear"}
+{"cat": "sports", "q": "Super heavyweight lifter Lasha Talakhadze represents which country?", "o": ["Georgia", "Armenia", "Iran", "Turkey"], "a": 0, "d": 3, "topic": "Weightlifting"}
+{"cat": "sports", "q": "Who beat Mirabai Chanu to 49 kg gold at Tokyo 2020?", "o": ["Hou Zhihui", "Windy Aisah", "Li Wenwen", "Jiang Huihua"], "a": 0, "d": 3, "topic": "Weightlifting"}
+{"cat": "sports", "q": "Which Olympic lift uses a much wider grip on the bar?", "o": ["Snatch", "Clean and jerk", "Bench press", "Deadlift"], "a": 0, "d": 2, "topic": "Weightlifting"}
+{"cat": "sports", "q": "A lifter may lower the bar after which referee signal?", "o": ["Whistle", "Bell", "Green flag", "Down signal"], "a": 3, "d": 2, "topic": "Weightlifting"}
+{"cat": "sports", "q": "Jesse Owens won a 1936 gold in which jumping event?", "o": ["High jump", "Triple jump", "Long jump", "Pole vault"], "a": 2, "d": 2, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Which Jamaican sprinter is nicknamed the \"Pocket Rocket\"?", "o": ["Elaine Thompson", "Shelly-Ann Fraser-Pryce", "Merlene Ottey", "Shericka Jackson"], "a": 1, "d": 2, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Why were Jim Thorpe's 1912 Olympic medals taken away?", "o": ["Doping", "Cheating", "Professionalism", "Wrong age"], "a": 2, "d": 2, "topic": "Athletics legends"}
+{"cat": "sports", "q": "A modern Olympic gold medal must contain at least how much gold?", "o": ["50 g", "100 g", "6 g", "1 g"], "a": 2, "d": 3, "topic": "Olympic medals"}
+{"cat": "sports", "q": "At Tokyo 2020, how did medallists receive their medals?", "o": ["From the IOC president", "Put them on themselves", "By post", "From their coaches"], "a": 1, "d": 2, "topic": "Olympic medals"}
+{"cat": "sports", "q": "How many medals did India win at the 2000 Sydney Olympics?", "o": ["0", "2", "3", "1"], "a": 3, "d": 2, "topic": "India at Olympics"}
+{"cat": "sports", "q": "How many medals did India win at the 1980 Moscow Olympics?", "o": ["1", "0", "2", "3"], "a": 0, "d": 2, "topic": "India at Olympics"}
+{"cat": "sports", "q": "How many medals did India win at the 1992 Barcelona Olympics?", "o": ["1", "0", "2", "3"], "a": 1, "d": 3, "topic": "India at Olympics"}
+{"cat": "sports", "q": "How many bronze medals did India win at Paris 2024?", "o": ["5", "4", "3", "6"], "a": 0, "d": 2, "topic": "India at Olympics"}
+{"cat": "sports", "q": "How many silver medals did India win at Tokyo 2020?", "o": ["1", "2", "3", "4"], "a": 1, "d": 2, "topic": "India at Olympics"}
+{"cat": "sports", "q": "Which host nation won no gold at its own 1976 Summer Olympics?", "o": ["Canada", "Mexico", "Japan", "Australia"], "a": 0, "d": 2, "topic": "Olympic history"}
+{"cat": "sports", "q": "Which country won the most gold medals at Beijing 2008?", "o": ["United States", "Russia", "Britain", "China"], "a": 3, "d": 1, "topic": "Olympic history"}
+{"cat": "sports", "q": "How many golds did the USA and China each win at Paris 2024?", "o": ["40", "38", "46", "36"], "a": 0, "d": 3, "topic": "Olympic history"}
+{"cat": "sports", "q": "In which month is the Mumbai Marathon usually held?", "o": ["April", "January", "August", "October"], "a": 1, "d": 2, "topic": "Marathon"}
+{"cat": "sports", "q": "High jump great Javier Sotomayor represented which country?", "o": ["Spain", "Mexico", "Cuba", "Brazil"], "a": 2, "d": 2, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Jonathan Edwards was a champion in which event?", "o": ["Triple jump", "High jump", "Pole vault", "Long jump"], "a": 0, "d": 2, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Jessica Ennis won 2012 Olympic gold in which event?", "o": ["Heptathlon", "Long jump", "100 m hurdles", "400 m"], "a": 0, "d": 2, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Mary Kom and which hockey captain carried India's flag at Tokyo 2020?", "o": ["Harmanpreet Singh", "PR Sreejesh", "Manpreet Singh", "Rani Rampal"], "a": 2, "d": 3, "topic": "India at Olympics"}
+{"cat": "sports", "q": "Marie-Jose Perec won 1996 200 m and 400 m golds for which country?", "o": ["Belgium", "Canada", "France", "Jamaica"], "a": 2, "d": 3, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Kirani James won Grenada's first Olympic gold in which event?", "o": ["200 m", "800 m", "400 m", "400 m hurdles"], "a": 2, "d": 3, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Jakob Ingebrigtsen won Tokyo 2020 1500 m gold for which country?", "o": ["Sweden", "Norway", "Denmark", "Finland"], "a": 1, "d": 3, "topic": "Athletics legends"}
+{"cat": "sports", "q": "The Tokyo 2020 marathons were moved to which city because of heat?", "o": ["Osaka", "Nagano", "Kyoto", "Sapporo"], "a": 3, "d": 2, "topic": "Marathon"}
+{"cat": "sports", "q": "The Athens 2004 marathon finished in which historic stadium?", "o": ["Olympic Stadium", "Karaiskakis Stadium", "Apostolos Nikolaidis", "Panathenaic Stadium"], "a": 3, "d": 3, "topic": "Marathon"}
+{"cat": "sports", "q": "Paris 2024 athletics events were held at which stadium?", "o": ["Parc des Princes", "Stade de France", "Stade Velodrome", "Roland Garros"], "a": 1, "d": 2, "topic": "Athletics venues"}
+{"cat": "sports", "q": "Fiji won its first Olympic gold in 2016 in which sport?", "o": ["Boxing", "Weightlifting", "Athletics", "Rugby sevens"], "a": 3, "d": 2, "topic": "Olympic history"}
+{"cat": "sports", "q": "Thea LaFond won Dominica's first Olympic gold in 2024 in which event?", "o": ["Long jump", "High jump", "100 m", "Triple jump"], "a": 3, "d": 3, "topic": "Olympic history"}
+{"cat": "sports", "q": "Where did ancient Greek athletes train?", "o": ["Amphitheatre", "Senate", "Gymnasium", "Temple"], "a": 2, "d": 2, "topic": "Ancient Olympics"}
+{"cat": "sports", "q": "How many events made up the ancient pentathlon?", "o": ["3", "5", "7", "10"], "a": 1, "d": 1, "topic": "Ancient Olympics"}
+{"cat": "sports", "q": "The ancient pentathlon included wrestling and which throw?", "o": ["Hammer", "Discus", "Shot put", "Weight throw"], "a": 1, "d": 2, "topic": "Ancient Olympics"}
+{"cat": "sports", "q": "Paula Radcliffe is famous for which race distance?", "o": ["Sprint", "800 m", "Hurdles", "Marathon"], "a": 3, "d": 2, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Valerie Adams of New Zealand won Olympic golds in which event?", "o": ["Shot put", "Discus throw", "Javelin throw", "Hammer throw"], "a": 0, "d": 2, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Ashton Eaton won Olympic golds in which event?", "o": ["Decathlon", "Pole vault", "Long jump", "400 m"], "a": 0, "d": 2, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Karsten Warholm is famous in which event?", "o": ["110 m hurdles", "800 m", "400 m hurdles", "Steeplechase"], "a": 2, "d": 2, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Ryan Crouser won Olympic golds in which event?", "o": ["Shot put", "Discus throw", "Hammer throw", "Javelin throw"], "a": 0, "d": 2, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Yelena Isinbayeva was a champion in which event?", "o": ["High jump", "Pole vault", "Long jump", "Hurdles"], "a": 1, "d": 2, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Colin Jackson was a champion in which event?", "o": ["110 m hurdles", "400 m hurdles", "Long jump", "200 m"], "a": 0, "d": 3, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Seema Punia competes in which event?", "o": ["Shot put", "Javelin throw", "Discus throw", "Hammer throw"], "a": 2, "d": 2, "topic": "Indian athletes"}
+{"cat": "sports", "q": "Kishore Jena competes in which event?", "o": ["Shot put", "Javelin throw", "Discus throw", "Long jump"], "a": 1, "d": 2, "topic": "Indian athletes"}
+{"cat": "sports", "q": "Muhammed Anas Yahiya is known for which event?", "o": ["Marathon", "400 m", "Long jump", "High jump"], "a": 1, "d": 2, "topic": "Indian athletes"}
+{"cat": "sports", "q": "Priyanka Goswami competes in which event?", "o": ["Steeplechase", "Race walking", "Marathon", "Heptathlon"], "a": 1, "d": 2, "topic": "Indian athletes"}
+{"cat": "sports", "q": "Shiny Wilson was known for which event?", "o": ["800 m", "100 m", "Long jump", "Javelin throw"], "a": 0, "d": 3, "topic": "Indian athletes"}
+{"cat": "sports", "q": "Devendra Jhajharia won Paralympic golds in which event?", "o": ["Shot put", "Discus throw", "Long jump", "Javelin throw"], "a": 3, "d": 2, "topic": "Paralympics"}
+{"cat": "sports", "q": "Mariyappan Thangavelu won Paralympic gold in 2016 in which event?", "o": ["Long jump", "Javelin throw", "Shot put", "High jump"], "a": 3, "d": 2, "topic": "Paralympics"}
+{"cat": "sports", "q": "Deepa Malik won Paralympic silver in 2016 in which event?", "o": ["Shot put", "Javelin throw", "Discus throw", "Archery"], "a": 0, "d": 2, "topic": "Paralympics"}
+{"cat": "sports", "q": "How many silver medals did India win at London 2012?", "o": ["2", "1", "3", "4"], "a": 0, "d": 2, "topic": "India at Olympics"}
+{"cat": "sports", "q": "Bing Dwen Dwen, the Beijing 2022 mascot, was which animal?", "o": ["Tiger", "Crane", "Panda", "Dragon"], "a": 2, "d": 2, "topic": "Olympic mascots"}
+{"cat": "sports", "q": "Cobi, the Barcelona 1992 mascot, was what kind of animal?", "o": ["Cat", "Bull", "Dog", "Lion"], "a": 2, "d": 2, "topic": "Olympic mascots"}
+{"cat": "sports", "q": "Amik, the Montreal 1976 mascot, was which animal?", "o": ["Moose", "Bear", "Wolf", "Beaver"], "a": 3, "d": 2, "topic": "Olympic mascots"}
+{"cat": "sports", "q": "The Paris 2024 Olympic flame arrived in France at which port?", "o": ["Nice", "Le Havre", "Bordeaux", "Marseille"], "a": 3, "d": 2, "topic": "Olympic symbols"}
+{"cat": "sports", "q": "The Tokyo 2020 torch relay began in which region?", "o": ["Okinawa", "Hokkaido", "Fukushima", "Hiroshima"], "a": 2, "d": 3, "topic": "Olympic symbols"}
+{"cat": "sports", "q": "The Beijing 2008 torch was carried to the top of which peak?", "o": ["Mount Fuji", "Mount Everest", "K2", "Mont Blanc"], "a": 1, "d": 2, "topic": "Olympic symbols"}
+{"cat": "sports", "q": "A false start is detected by sensors fitted in the what?", "o": ["Track lanes", "Finish line", "Runners' shoes", "Starting blocks"], "a": 3, "d": 2, "topic": "Sprints"}
+{"cat": "sports", "q": "Usain Bolt ran his last race at the 2017 Worlds in which city?", "o": ["Berlin", "London", "Beijing", "Moscow"], "a": 1, "d": 2, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Mo Farah was born in which country?", "o": ["Kenya", "Somalia", "Ethiopia", "Britain"], "a": 1, "d": 2, "topic": "Athletics legends"}
+{"cat": "sports", "q": "Kunjarani Devi is known for which sport?", "o": ["Weightlifting", "Boxing", "Archery", "Hockey"], "a": 0, "d": 2, "topic": "Weightlifting"}
+{"cat": "sports", "q": "Achinta Sheuli is known for which sport?", "o": ["Wrestling", "Shooting", "Athletics", "Weightlifting"], "a": 3, "d": 2, "topic": "Weightlifting"}
+{"cat": "sports", "q": "Sathish Sivalingam is known for which sport?", "o": ["Wrestling", "Swimming", "Weightlifting", "Boxing"], "a": 2, "d": 2, "topic": "Weightlifting"}
+{"cat": "sports", "q": "Sanjita Chanu is known for which sport?", "o": ["Weightlifting", "Archery", "Boxing", "Hockey"], "a": 0, "d": 2, "topic": "Weightlifting"}
+{"cat": "sports", "q": "Saurabh Chaudhary is known for which shooting discipline?", "o": ["Pistol", "Rifle", "Trap", "Skeet"], "a": 0, "d": 2, "topic": "Indian shooting"}
+{"cat": "sports", "q": "Elavenil Valarivan is known for which shooting discipline?", "o": ["Pistol", "Trap", "Skeet", "Rifle"], "a": 3, "d": 2, "topic": "Indian shooting"}
+{"cat": "sports", "q": "Jitu Rai was known for which shooting discipline?", "o": ["Rifle", "Trap", "Skeet", "Pistol"], "a": 3, "d": 2, "topic": "Indian shooting"}
+{"cat": "sports", "q": "Apurvi Chandela is known for which shooting discipline?", "o": ["Pistol", "Trap", "Skeet", "Rifle"], "a": 3, "d": 2, "topic": "Indian shooting"}
+{"cat": "sports", "q": "Mairaj Ahmad Khan competes in which shotgun event?", "o": ["Trap", "Double trap", "Skeet", "Sporting clays"], "a": 2, "d": 3, "topic": "Indian shooting"}
+{"cat": "sports", "q": "Ronjan Sodhi was a world-class shooter in which event?", "o": ["Double trap", "Skeet", "Air pistol", "Air rifle"], "a": 0, "d": 3, "topic": "Indian shooting"}
+{"cat": "sports", "q": "Virdhawal Khade is known for which sport?", "o": ["Shooting", "Rowing", "Swimming", "Boxing"], "a": 2, "d": 2, "topic": "Indian swimming"}
+{"cat": "sports", "q": "Bula Choudhury is known for which sport?", "o": ["Archery", "Shooting", "Athletics", "Swimming"], "a": 3, "d": 2, "topic": "Indian swimming"}
+{"cat": "sports", "q": "Maana Patel is known for which sport?", "o": ["Badminton", "Swimming", "Shooting", "Athletics"], "a": 1, "d": 2, "topic": "Indian swimming"}
+{"cat": "sports", "q": "What do wrestlers wear to protect their ears?", "o": ["Goggles", "Ear guards", "Mouthguards", "Visors"], "a": 1, "d": 1, "topic": "Wrestling gear"}
+{"cat": "sports", "q": "What do boxers wear on their hands in a bout?", "o": ["Mittens", "Gauntlets", "Gloves", "Wristbands"], "a": 2, "d": 1, "topic": "Boxing gear"}
+{"cat": "sports", "q": "What is a race using all four swimming strokes called?", "o": ["Relay", "Sprint", "Marathon", "Medley"], "a": 3, "d": 1, "topic": "Swimming strokes"}

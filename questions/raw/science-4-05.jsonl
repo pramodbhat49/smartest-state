@@ -1,0 +1,100 @@
+{"cat": "science", "q": "How many planets are there in our solar system?", "o": ["9", "8", "7", "10"], "a": 1, "d": 1, "topic": "planets"}
+{"cat": "science", "q": "Which planet is third from the Sun?", "o": ["Earth", "Mars", "Venus", "Jupiter"], "a": 0, "d": 1, "topic": "planets"}
+{"cat": "science", "q": "Which planet is fourth from the Sun?", "o": ["Earth", "Jupiter", "Mars", "Venus"], "a": 2, "d": 1, "topic": "planets"}
+{"cat": "science", "q": "Which planet is named after the Roman god of war?", "o": ["Jupiter", "Saturn", "Mercury", "Mars"], "a": 3, "d": 1, "topic": "planets"}
+{"cat": "science", "q": "Which planet is named after the Roman goddess of love?", "o": ["Mercury", "Neptune", "Saturn", "Venus"], "a": 3, "d": 1, "topic": "planets"}
+{"cat": "science", "q": "Which planet is named after the king of the Roman gods?", "o": ["Jupiter", "Saturn", "Mars", "Neptune"], "a": 0, "d": 1, "topic": "planets"}
+{"cat": "science", "q": "Which planet is named after the Roman god of the sea?", "o": ["Uranus", "Saturn", "Neptune", "Pluto"], "a": 2, "d": 2, "topic": "planets"}
+{"cat": "science", "q": "Which planet is named after the messenger of the Roman gods?", "o": ["Mars", "Venus", "Jupiter", "Mercury"], "a": 3, "d": 2, "topic": "planets"}
+{"cat": "science", "q": "Which is the only planet not named after a Greek or Roman god?", "o": ["Earth", "Mars", "Uranus", "Saturn"], "a": 0, "d": 2, "topic": "planets"}
+{"cat": "science", "q": "Which is the smallest planet in the solar system?", "o": ["Mars", "Venus", "Mercury", "Earth"], "a": 2, "d": 1, "topic": "planets"}
+{"cat": "science", "q": "Which planet is famous for its bright, wide rings?", "o": ["Jupiter", "Mars", "Saturn", "Venus"], "a": 2, "d": 1, "topic": "planets"}
+{"cat": "science", "q": "Mars looks red mainly because of?", "o": ["Iron oxide", "Red algae", "Copper", "Hot lava"], "a": 0, "d": 1, "topic": "planets"}
+{"cat": "science", "q": "Mercury, Venus, Earth and Mars are known as?", "o": ["Gas giants", "Ice giants", "Dwarf planets", "Rocky planets"], "a": 3, "d": 2, "topic": "planets"}
+{"cat": "science", "q": "The main asteroid belt lies between which two planets?", "o": ["Earth and Mars", "Jupiter and Saturn", "Venus and Earth", "Mars and Jupiter"], "a": 3, "d": 1, "topic": "asteroids"}
+{"cat": "science", "q": "Ceres, a dwarf planet, is found in the?", "o": ["Kuiper belt", "Asteroid belt", "Oort cloud", "Rings of Saturn"], "a": 1, "d": 2, "topic": "dwarf planets"}
+{"cat": "science", "q": "A meteor that reaches the ground is called a?", "o": ["Comet", "Asteroid", "Meteorite", "Meteoroid"], "a": 2, "d": 1, "topic": "comets"}
+{"cat": "science", "q": "A 'shooting star' is actually a?", "o": ["Meteor", "Comet", "Satellite", "Planet"], "a": 0, "d": 1, "topic": "comets"}
+{"cat": "science", "q": "A comet's tail always points?", "o": ["Towards the Sun", "Towards Earth", "Away from the Sun", "Behind its path"], "a": 2, "d": 2, "topic": "comets"}
+{"cat": "science", "q": "A solar eclipse happens when which body blocks the Sun?", "o": ["Venus", "Mars", "Mercury", "The Moon"], "a": 3, "d": 1, "topic": "eclipses"}
+{"cat": "science", "q": "A solar eclipse can occur only during which phase?", "o": ["Full moon", "New moon", "Half moon", "Crescent"], "a": 1, "d": 2, "topic": "eclipses"}
+{"cat": "science", "q": "A ring-shaped solar eclipse is called?", "o": ["Total", "Annular", "Partial", "Penumbral"], "a": 1, "d": 2, "topic": "eclipses"}
+{"cat": "science", "q": "Moonlight is actually?", "o": ["Light from lava", "Glowing gases", "Starlight", "Reflected sunlight"], "a": 3, "d": 1, "topic": "moon"}
+{"cat": "science", "q": "Which instrument is used to view distant stars?", "o": ["Microscope", "Telescope", "Periscope", "Stethoscope"], "a": 1, "d": 1, "topic": "telescopes"}
+{"cat": "science", "q": "The Big Bang theory explains the origin of the?", "o": ["Sun", "Moon", "Universe", "Oceans"], "a": 2, "d": 1, "topic": "universe"}
+{"cat": "science", "q": "About how old is the universe?", "o": ["4.6 billion years", "1 billion years", "100 billion years", "13.8 billion years"], "a": 3, "d": 2, "topic": "universe"}
+{"cat": "science", "q": "What is the innermost layer of the Earth?", "o": ["Outer core", "Mantle", "Inner core", "Crust"], "a": 2, "d": 1, "topic": "earth layers"}
+{"cat": "science", "q": "The bowl-shaped opening at a volcano's top is called?", "o": ["Cone", "Dome", "Ridge", "Crater"], "a": 3, "d": 1, "topic": "volcanoes"}
+{"cat": "science", "q": "A large crater formed by a volcano's collapse is a?", "o": ["Lava dome", "Geyser", "Fumarole", "Caldera"], "a": 3, "d": 3, "topic": "volcanoes"}
+{"cat": "science", "q": "Mount Etna, an active volcano, is in which country?", "o": ["Greece", "Italy", "Japan", "Iceland"], "a": 1, "d": 2, "topic": "volcanoes"}
+{"cat": "science", "q": "The huge 1883 Krakatoa eruption took place in?", "o": ["Philippines", "Japan", "Indonesia", "Iceland"], "a": 2, "d": 3, "topic": "volcanoes"}
+{"cat": "science", "q": "Mauna Loa, a giant shield volcano, is in?", "o": ["Hawaii", "Iceland", "Japan", "Italy"], "a": 0, "d": 3, "topic": "volcanoes"}
+{"cat": "science", "q": "Japan's Mount Fuji is what kind of mountain?", "o": ["Volcano", "Fold mountain", "Block mountain", "Plateau"], "a": 0, "d": 2, "topic": "volcanoes"}
+{"cat": "science", "q": "The Himalayas are which type of mountains?", "o": ["Block mountains", "Fold mountains", "Volcanic mountains", "Residual mountains"], "a": 1, "d": 2, "topic": "mountains"}
+{"cat": "science", "q": "Tropical cyclones in the Atlantic are known as?", "o": ["Typhoons", "Hurricanes", "Willy-willies", "Tornadoes"], "a": 1, "d": 1, "topic": "weather"}
+{"cat": "science", "q": "Tropical cyclones in the western Pacific are called?", "o": ["Hurricanes", "Tornadoes", "Typhoons", "Monsoons"], "a": 2, "d": 1, "topic": "weather"}
+{"cat": "science", "q": "Deflection of winds by Earth's rotation is called the?", "o": ["Doppler effect", "Greenhouse effect", "Tyndall effect", "Coriolis effect"], "a": 3, "d": 2, "topic": "weather"}
+{"cat": "science", "q": "The word 'monsoon' comes from an Arabic word meaning?", "o": ["Rain", "Wind", "Season", "Storm"], "a": 2, "d": 2, "topic": "weather"}
+{"cat": "science", "q": "Which clouds are linked with thunderstorms?", "o": ["Cirrus", "Stratus", "Cumulonimbus", "Altostratus"], "a": 2, "d": 1, "topic": "weather"}
+{"cat": "science", "q": "Thin, wispy clouds high in the sky are called?", "o": ["Cumulus", "Stratus", "Nimbus", "Cirrus"], "a": 3, "d": 2, "topic": "weather"}
+{"cat": "science", "q": "Puffy, cotton-like fair-weather clouds are called?", "o": ["Cirrus", "Cumulus", "Stratus", "Nimbostratus"], "a": 1, "d": 2, "topic": "weather"}
+{"cat": "science", "q": "The temperature at which air becomes saturated is the?", "o": ["Boiling point", "Freezing point", "Melting point", "Dew point"], "a": 3, "d": 2, "topic": "weather"}
+{"cat": "science", "q": "The change of water vapour into liquid water is called?", "o": ["Evaporation", "Sublimation", "Transpiration", "Condensation"], "a": 3, "d": 1, "topic": "water cycle"}
+{"cat": "science", "q": "Plants giving off water vapour through leaves is called?", "o": ["Respiration", "Condensation", "Precipitation", "Transpiration"], "a": 3, "d": 1, "topic": "water cycle"}
+{"cat": "science", "q": "Ice turning directly into vapour is called?", "o": ["Evaporation", "Condensation", "Melting", "Sublimation"], "a": 3, "d": 2, "topic": "water cycle"}
+{"cat": "science", "q": "We see lightning before we hear thunder because?", "o": ["Sound travels faster", "Lightning is hotter", "Light travels faster", "Clouds block sound"], "a": 2, "d": 1, "topic": "weather"}
+{"cat": "science", "q": "El Niño is the unusual warming of which ocean's waters?", "o": ["Atlantic", "Indian", "Pacific", "Arctic"], "a": 2, "d": 2, "topic": "weather"}
+{"cat": "science", "q": "A sea breeze blows from sea to land during the?", "o": ["Night", "Day", "Winter only", "Monsoon only"], "a": 1, "d": 2, "topic": "weather"}
+{"cat": "science", "q": "Trade winds blow towards which region?", "o": ["Equator", "Poles", "Tropic of Cancer", "Arctic Circle"], "a": 0, "d": 2, "topic": "weather"}
+{"cat": "science", "q": "The average weather of a place over many years is its?", "o": ["Climate", "Season", "Forecast", "Humidity"], "a": 0, "d": 1, "topic": "weather"}
+{"cat": "science", "q": "Which instrument measures rainfall?", "o": ["Rain gauge", "Barometer", "Hygrometer", "Thermometer"], "a": 0, "d": 1, "topic": "weather"}
+{"cat": "science", "q": "Which of these is an output device?", "o": ["Mouse", "Printer", "Scanner", "Keyboard"], "a": 1, "d": 1, "topic": "devices"}
+{"cat": "science", "q": "Which of these keeps data when the power is off?", "o": ["RAM", "Cache", "Hard disk", "Register"], "a": 2, "d": 2, "topic": "devices"}
+{"cat": "science", "q": "A program used to view web pages is a?", "o": ["Web browser", "Compiler", "Firewall", "Spreadsheet"], "a": 0, "d": 1, "topic": "terms"}
+{"cat": "science", "q": "Which program translates all high-level code to machine code at once?", "o": ["Interpreter", "Debugger", "Editor", "Compiler"], "a": 3, "d": 2, "topic": "terms"}
+{"cat": "science", "q": "Unwanted bulk email is commonly called?", "o": ["Cookie", "Patch", "Spam", "Cache"], "a": 2, "d": 1, "topic": "terms"}
+{"cat": "science", "q": "Small files a website stores in your browser are called?", "o": ["Pixels", "Cookies", "Macros", "Drivers"], "a": 1, "d": 2, "topic": "terms"}
+{"cat": "science", "q": "Starting up a computer is called?", "o": ["Formatting", "Booting", "Compiling", "Debugging"], "a": 1, "d": 2, "topic": "terms"}
+{"cat": "science", "q": "The shortcut Ctrl+C is commonly used to?", "o": ["Paste", "Cut", "Copy", "Undo"], "a": 2, "d": 1, "topic": "terms"}
+{"cat": "science", "q": "What does 'Wi-Fi' let devices do?", "o": ["Charge faster", "Connect without wires", "Print in colour", "Store more data"], "a": 1, "d": 1, "topic": "terms"}
+{"cat": "science", "q": "What does 'AI' stand for?", "o": ["Automated Internet", "Advanced Interface", "Applied Information", "Artificial Intelligence"], "a": 3, "d": 1, "topic": "terms"}
+{"cat": "science", "q": "Who coined the term 'artificial intelligence'?", "o": ["Alan Turing", "John McCarthy", "Marvin Minsky", "Herbert Simon"], "a": 1, "d": 3, "topic": "history"}
+{"cat": "science", "q": "Who wrote the Three Laws of Robotics?", "o": ["Karel Čapek", "Isaac Asimov", "Arthur C. Clarke", "H.G. Wells"], "a": 1, "d": 2, "topic": "history"}
+{"cat": "science", "q": "The word 'robot' was first used in a play by?", "o": ["Isaac Asimov", "Jules Verne", "H.G. Wells", "Karel Čapek"], "a": 3, "d": 3, "topic": "history"}
+{"cat": "science", "q": "Who received the first US patent for the telephone in 1876?", "o": ["Thomas Edison", "Guglielmo Marconi", "Nikola Tesla", "Alexander Graham Bell"], "a": 3, "d": 2, "topic": "history"}
+{"cat": "science", "q": "In which year was the first SMS text message sent?", "o": ["1992", "1985", "1999", "2003"], "a": 0, "d": 3, "topic": "history"}
+{"cat": "science", "q": "India's public internet service was launched in which year?", "o": ["1995", "1990", "1999", "2001"], "a": 0, "d": 3, "topic": "history"}
+{"cat": "science", "q": "In which year was UPI launched in India?", "o": ["2016", "2012", "2019", "2010"], "a": 0, "d": 2, "topic": "history"}
+{"cat": "science", "q": "Martin Cooper made the first handheld mobile phone call in?", "o": ["1983", "1963", "1973", "1991"], "a": 2, "d": 3, "topic": "history"}
+{"cat": "science", "q": "What does 'email' stand for?", "o": ["Electronic mail", "Express mail", "Easy mail", "External mail"], "a": 0, "d": 1, "topic": "internet"}
+{"cat": "science", "q": "The '.in' web domain belongs to which country?", "o": ["Indonesia", "India", "Iran", "Ireland"], "a": 1, "d": 1, "topic": "internet"}
+{"cat": "science", "q": "CPU speed is commonly measured in?", "o": ["Gigahertz", "Gigabytes", "Megapixels", "Decibels"], "a": 0, "d": 2, "topic": "units"}
+{"cat": "science", "q": "Internet speed is commonly measured in?", "o": ["Mbps", "MB", "GHz", "dpi"], "a": 0, "d": 2, "topic": "units"}
+{"cat": "science", "q": "Printer resolution is commonly measured in?", "o": ["rpm", "bps", "Hz", "dpi"], "a": 3, "d": 3, "topic": "units"}
+{"cat": "science", "q": "Which device turns printed pages into digital images?", "o": ["Scanner", "Printer", "Monitor", "Speaker"], "a": 0, "d": 1, "topic": "devices"}
+{"cat": "science", "q": "What does USB stand for?", "o": ["Unified System Bus", "Universal Storage Box", "Universal Serial Bus", "United Serial Board"], "a": 2, "d": 2, "topic": "terms"}
+{"cat": "science", "q": "Which insects are the most important pollinators?", "o": ["Ants", "Bees", "Termites", "Mosquitoes"], "a": 1, "d": 1, "topic": "ecology"}
+{"cat": "science", "q": "Which desert plant has spines instead of leaves to save water?", "o": ["Banyan", "Lotus", "Cactus", "Mango"], "a": 2, "d": 1, "topic": "adaptation"}
+{"cat": "science", "q": "Which of these is a decomposer?", "o": ["Grass", "Fungi", "Deer", "Eagle"], "a": 1, "d": 1, "topic": "ecology"}
+{"cat": "science", "q": "Animals that eat only other animals are called?", "o": ["Herbivores", "Omnivores", "Producers", "Carnivores"], "a": 3, "d": 1, "topic": "food chains"}
+{"cat": "science", "q": "Burning plastic mainly causes which type of pollution?", "o": ["Noise pollution", "Air pollution", "Light pollution", "Thermal pollution"], "a": 1, "d": 1, "topic": "pollution"}
+{"cat": "science", "q": "Warming of Earth by heat-trapping gases is called the?", "o": ["Doppler effect", "Greenhouse effect", "Tyndall effect", "Coriolis effect"], "a": 1, "d": 1, "topic": "greenhouse"}
+{"cat": "science", "q": "Glaciers melting due to global warming leads to?", "o": ["More ozone", "Sea level rise", "Colder oceans", "Fewer storms"], "a": 1, "d": 1, "topic": "greenhouse"}
+{"cat": "science", "q": "Compost is made mainly from?", "o": ["Organic waste", "Plastic waste", "Glass waste", "Metal scrap"], "a": 0, "d": 1, "topic": "waste"}
+{"cat": "science", "q": "Which of these is a fossil fuel?", "o": ["Coal", "Wood", "Biogas", "Hydrogen"], "a": 0, "d": 1, "topic": "energy"}
+{"cat": "science", "q": "Cutting down forests on a large scale is called?", "o": ["Deforestation", "Afforestation", "Reforestation", "Desertification"], "a": 0, "d": 1, "topic": "conservation"}
+{"cat": "science", "q": "Planting trees on land that had no forest before is called?", "o": ["Afforestation", "Deforestation", "Reforestation", "Agroforestry"], "a": 0, "d": 2, "topic": "conservation"}
+{"cat": "science", "q": "Ploughing along the contours of a slope helps prevent?", "o": ["Flooding", "Drought", "Soil erosion", "Pest attacks"], "a": 2, "d": 2, "topic": "conservation"}
+{"cat": "science", "q": "The Sundarbans is the world's largest?", "o": ["Coral reef", "Rainforest", "Mangrove forest", "Grassland"], "a": 2, "d": 2, "topic": "conservation"}
+{"cat": "science", "q": "Gir forest is the only wild home of the?", "o": ["Bengal tiger", "Asiatic lion", "Snow leopard", "One-horned rhino"], "a": 1, "d": 2, "topic": "conservation"}
+{"cat": "science", "q": "What is India's national aquatic animal?", "o": ["Ganges river dolphin", "Olive ridley turtle", "Dugong", "Mahseer"], "a": 0, "d": 2, "topic": "conservation"}
+{"cat": "science", "q": "Which was India's first national park?", "o": ["Kaziranga", "Gir", "Periyar", "Jim Corbett"], "a": 3, "d": 2, "topic": "conservation"}
+{"cat": "science", "q": "CFCs were once widely used as coolants in?", "o": ["Solar panels", "Batteries", "Light bulbs", "Refrigerators"], "a": 3, "d": 2, "topic": "ozone"}
+{"cat": "science", "q": "World Wildlife Day is observed on which date?", "o": ["5 June", "22 May", "16 September", "3 March"], "a": 3, "d": 3, "topic": "days"}
+{"cat": "science", "q": "International Day for Biological Diversity falls on?", "o": ["5 June", "22 May", "3 March", "22 April"], "a": 1, "d": 3, "topic": "days"}
+{"cat": "science", "q": "Fertiliser run-off mainly adds which nutrients to water?", "o": ["Iron and copper", "Salt and sugar", "Nitrates and phosphates", "Calcium and zinc"], "a": 2, "d": 2, "topic": "pollution"}
+{"cat": "science", "q": "Which heavy metal was once added to petrol, harming health?", "o": ["Mercury", "Lead", "Cadmium", "Arsenic"], "a": 1, "d": 2, "topic": "pollution"}
+{"cat": "science", "q": "Which type of pollution is caused by loud sounds?", "o": ["Air pollution", "Soil pollution", "Noise pollution", "Water pollution"], "a": 2, "d": 1, "topic": "pollution"}
+{"cat": "science", "q": "The total mass of living things in an area is its?", "o": ["Biomass", "Biome", "Biosphere", "Habitat"], "a": 0, "d": 2, "topic": "ecology"}
+{"cat": "science", "q": "The part of Earth where life exists is called the?", "o": ["Biosphere", "Atmosphere", "Lithosphere", "Stratosphere"], "a": 0, "d": 1, "topic": "ecology"}
+{"cat": "science", "q": "A large region with a typical climate, plants and animals is a?", "o": ["Habitat", "Niche", "Biome", "Population"], "a": 2, "d": 2, "topic": "ecology"}

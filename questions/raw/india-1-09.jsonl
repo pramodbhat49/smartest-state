@@ -1,0 +1,100 @@
+{"cat": "india", "q": "Which article suspends Article 19 during a war emergency?", "o": ["Article 359", "Article 358", "Article 360", "Article 352"], "a": 1, "d": 3, "topic": "Emergency"}
+{"cat": "india", "q": "Which article makes it the Union's duty to protect states from aggression?", "o": ["Article 355", "Article 365", "Article 352", "Article 356"], "a": 0, "d": 3, "topic": "Emergency"}
+{"cat": "india", "q": "On Republic Day, the National Flag is unfurled by the?", "o": ["Prime Minister", "Chief Justice", "Vice-President", "President"], "a": 3, "d": 1, "topic": "National Flag"}
+{"cat": "india", "q": "Who is known as the father of local self-government in India?", "o": ["Lord Curzon", "Lord Dalhousie", "Lord Mayo", "Lord Ripon"], "a": 3, "d": 2, "topic": "Local Government"}
+{"cat": "india", "q": "What is the normal term of a panchayat?", "o": ["3 years", "4 years", "5 years", "6 years"], "a": 2, "d": 1, "topic": "Local Government"}
+{"cat": "india", "q": "Which article calls for workers' participation in management?", "o": ["Article 48A", "Article 43", "Article 43A", "Article 39A"], "a": 2, "d": 3, "topic": "DPSP"}
+{"cat": "india", "q": "Who administers the oath of office to the Chief Justice of India?", "o": ["Law Minister", "Vice-President", "Prime Minister", "President"], "a": 3, "d": 2, "topic": "Supreme Court"}
+{"cat": "india", "q": "How many members must back a no-confidence motion?", "o": ["10", "25", "50", "100"], "a": 2, "d": 3, "topic": "Parliament"}
+{"cat": "india", "q": "Ambedkar preferred 'Union' because states have no right to?", "o": ["Tax", "Secede", "Legislate", "Vote"], "a": 1, "d": 2, "topic": "Article 1"}
+{"cat": "india", "q": "Who was elected President unopposed in 1977?", "o": ["R. Venkataraman", "N. Sanjiva Reddy", "Zail Singh", "V.V. Giri"], "a": 1, "d": 3, "topic": "President"}
+{"cat": "india", "q": "Before 1989, what was the minimum voting age in India?", "o": ["19", "20", "21", "25"], "a": 2, "d": 2, "topic": "Amendments"}
+{"cat": "india", "q": "Who is called the 'Father of the Lok Sabha'?", "o": ["Hukam Singh", "Jawaharlal Nehru", "M.A. Ayyangar", "G.V. Mavalankar"], "a": 3, "d": 3, "topic": "Speaker"}
+{"cat": "india", "q": "Who designed Rashtrapati Bhavan?", "o": ["Edwin Lutyens", "Herbert Baker", "Le Corbusier", "Charles Correa"], "a": 0, "d": 2, "topic": "President"}
+{"cat": "india", "q": "At most, how long can the Vice-President act as President?", "o": ["6 months", "1 year", "5 years", "3 months"], "a": 0, "d": 2, "topic": "Vice-President"}
+{"cat": "india", "q": "Who was the temporary President of the Constituent Assembly?", "o": ["Rajendra Prasad", "J.B. Kripalani", "G.V. Mavalankar", "Sachchidananda Sinha"], "a": 3, "d": 2, "topic": "Constituent Assembly"}
+{"cat": "india", "q": "A money bill can be introduced only in the?", "o": ["Joint sitting", "Either House", "Lok Sabha", "Rajya Sabha"], "a": 2, "d": 1, "topic": "Parliament"}
+{"cat": "india", "q": "State Public Service Commission members serve until what age?", "o": ["58 years", "60 years", "62 years", "65 years"], "a": 2, "d": 3, "topic": "UPSC"}
+{"cat": "india", "q": "Who chaired the Provincial Constitution Committee?", "o": ["Sardar Patel", "J.B. Kripalani", "Rajendra Prasad", "Jawaharlal Nehru"], "a": 0, "d": 3, "topic": "CA committees"}
+{"cat": "india", "q": "The green band of the flag stands for?", "o": ["Fertility and growth", "Strength and courage", "Wealth and trade", "Peace and truth"], "a": 0, "d": 2, "topic": "National Flag"}
+{"cat": "india", "q": "A Constitution Amendment Bill can be introduced in?", "o": ["Either House", "State assemblies", "Lok Sabha only", "Rajya Sabha only"], "a": 0, "d": 2, "topic": "Parliament"}
+{"cat": "india", "q": "The Public Accounts Committee examines reports of the?", "o": ["Election Commission", "CAG", "UPSC", "Finance Commission"], "a": 1, "d": 2, "topic": "Committees"}
+{"cat": "india", "q": "At a joint sitting, a bill is passed by?", "o": ["Three-fourths majority", "Two-thirds majority", "Unanimous vote", "Simple majority"], "a": 3, "d": 3, "topic": "Parliament"}
+{"cat": "india", "q": "India's national calendar is based on which era?", "o": ["Saka", "Vikram Samvat", "Kali", "Gupta"], "a": 0, "d": 2, "topic": "National Calendar"}
+{"cat": "india", "q": "How many ways to acquire citizenship did the 1955 Act give?", "o": ["3", "4", "5", "6"], "a": 2, "d": 3, "topic": "Citizenship"}
+{"cat": "india", "q": "Where is the original Lion Capital kept?", "o": ["Sarnath Museum", "National Museum", "Indian Museum", "Salar Jung Museum"], "a": 0, "d": 2, "topic": "National Emblem"}
+{"cat": "india", "q": "The President's emoluments are decided by?", "o": ["Parliament", "Prime Minister", "Supreme Court", "Finance Commission"], "a": 0, "d": 3, "topic": "President"}
+{"cat": "india", "q": "Which article makes Hindi the official language of the Union?", "o": ["Article 351", "Article 348", "Article 345", "Article 343"], "a": 3, "d": 2, "topic": "Official language"}
+{"cat": "india", "q": "Which article settles conflicts between Union and state laws?", "o": ["Article 246", "Article 254", "Article 249", "Article 248"], "a": 1, "d": 3, "topic": "Centre-State"}
+{"cat": "india", "q": "A Fundamental Duty is to respect the National Flag and?", "o": ["National Bird", "National Emblem", "National Anthem", "National Song"], "a": 2, "d": 1, "topic": "Fundamental Duties"}
+{"cat": "india", "q": "Who chaired India's first Finance Commission?", "o": ["K.C. Neogy", "A.K. Chanda", "P.V. Rajamannar", "K. Santhanam"], "a": 0, "d": 3, "topic": "Finance Commission"}
+{"cat": "india", "q": "With which words does the Preamble begin?", "o": ["We, the people of India", "We, the nation", "We, the citizens", "India, that is Bharat"], "a": 0, "d": 1, "topic": "Preamble"}
+{"cat": "india", "q": "The National Song has equal status with the?", "o": ["National Pledge", "National Emblem", "National Calendar", "National Anthem"], "a": 3, "d": 2, "topic": "National Song"}
+{"cat": "india", "q": "Elections to the Constituent Assembly were held in?", "o": ["1944", "1945", "1946", "1947"], "a": 2, "d": 2, "topic": "Constituent Assembly"}
+{"cat": "india", "q": "Which article says Parliament has the President and two Houses?", "o": ["Article 52", "Article 80", "Article 81", "Article 79"], "a": 3, "d": 3, "topic": "Parliament"}
+{"cat": "india", "q": "Which writ quashes an order already passed by a lower court?", "o": ["Quo warranto", "Certiorari", "Mandamus", "Prohibition"], "a": 1, "d": 3, "topic": "Writs"}
+{"cat": "india", "q": "Since 1978, an emergency needs written advice from the?", "o": ["Parliament", "Prime Minister alone", "Supreme Court", "Union Cabinet"], "a": 3, "d": 3, "topic": "Emergency"}
+{"cat": "india", "q": "Who wrote India's National Pledge?", "o": ["Muhammad Iqbal", "P.V. Subba Rao", "Bankim Chandra", "Rabindranath Tagore"], "a": 1, "d": 3, "topic": "National Pledge"}
+{"cat": "india", "q": "Nelumbo nucifera is the scientific name of which national symbol?", "o": ["Mango", "Peacock", "Lotus", "Banyan"], "a": 2, "d": 3, "topic": "National symbols"}
+{"cat": "india", "q": "Which Schedule lists the powers of panchayats?", "o": ["Ninth", "Eleventh", "Tenth", "Twelfth"], "a": 1, "d": 2, "topic": "Schedules"}
+{"cat": "india", "q": "Who heads the Lok Sabha Secretariat?", "o": ["Cabinet Secretary", "Secretary-General", "Speaker's Adviser", "Chief Whip"], "a": 1, "d": 2, "topic": "Parliament"}
+{"cat": "india", "q": "Who first served as acting PM after Nehru's death in 1964?", "o": ["Lal Bahadur Shastri", "Y.B. Chavan", "Morarji Desai", "Gulzarilal Nanda"], "a": 3, "d": 2, "topic": "Prime Minister"}
+{"cat": "india", "q": "A Fundamental Duty is to cherish the noble ideals of the?", "o": ["Five-year plans", "Ancient kings", "Freedom struggle", "Royal courts"], "a": 2, "d": 2, "topic": "Fundamental Duties"}
+{"cat": "india", "q": "Justice in the Preamble is social, economic and?", "o": ["Political", "Legal", "Cultural", "Moral"], "a": 0, "d": 2, "topic": "Preamble"}
+{"cat": "india", "q": "Which bill lets the government withdraw money from the Consolidated Fund?", "o": ["Ordinance", "Appropriation Bill", "Finance Bill", "Vote of thanks"], "a": 1, "d": 2, "topic": "Union Budget"}
+{"cat": "india", "q": "The first National Emergency was declared in which year?", "o": ["1962", "1965", "1971", "1975"], "a": 0, "d": 2, "topic": "Emergency"}
+{"cat": "india", "q": "What colour is the Ashoka Chakra on the National Flag?", "o": ["Saffron", "Green", "Black", "Navy blue"], "a": 3, "d": 1, "topic": "National Flag"}
+{"cat": "india", "q": "Which Part of the Constitution deals with official language?", "o": ["Part XV", "Part XVII", "Part XIV", "Part XVIII"], "a": 1, "d": 3, "topic": "Parts"}
+{"cat": "india", "q": "Which article guarantees freedom of speech and expression?", "o": ["Article 14", "Article 19", "Article 22", "Article 21"], "a": 1, "d": 2, "topic": "Fundamental Rights"}
+{"cat": "india", "q": "Who is the constitutional head of a state?", "o": ["Governor", "Chief Justice", "Speaker", "Chief Minister"], "a": 0, "d": 1, "topic": "Governor"}
+{"cat": "india", "q": "Which article provides for the GST Council?", "o": ["Article 279A", "Article 263", "Article 280", "Article 269A"], "a": 0, "d": 3, "topic": "Finance"}
+{"cat": "india", "q": "The Preamble's equality is of status and of?", "o": ["Opportunity", "Property", "Income", "Wealth"], "a": 0, "d": 2, "topic": "Preamble"}
+{"cat": "india", "q": "India's parliamentary system was borrowed from which country?", "o": ["France", "Canada", "USA", "UK"], "a": 3, "d": 2, "topic": "Sources"}
+{"cat": "india", "q": "Which article lets Parliament form new states and alter boundaries?", "o": ["Article 2", "Article 3", "Article 1", "Article 4"], "a": 1, "d": 2, "topic": "Parliament"}
+{"cat": "india", "q": "The CAG holds office for 6 years or until what age?", "o": ["60 years", "62 years", "65 years", "70 years"], "a": 2, "d": 2, "topic": "CAG"}
+{"cat": "india", "q": "Which committee's advice led to a separate Railway Budget?", "o": ["Butler Committee", "Simon Commission", "Acworth Committee", "Hunter Committee"], "a": 2, "d": 3, "topic": "Union Budget"}
+{"cat": "india", "q": "An impeachment charge needs signatures of what share of a House?", "o": ["One-fourth", "Two-thirds", "One-third", "One-half"], "a": 0, "d": 3, "topic": "President"}
+{"cat": "india", "q": "Constitution Day was earlier observed as?", "o": ["Democracy Day", "National Law Day", "Lawyers' Day", "Justice Day"], "a": 1, "d": 2, "topic": "Constitution Day"}
+{"cat": "india", "q": "Who appoints the Attorney General of India?", "o": ["Prime Minister", "Chief Justice", "Parliament", "President"], "a": 3, "d": 2, "topic": "Attorney General"}
+{"cat": "india", "q": "An MP absent without leave for how long can lose the seat?", "o": ["60 days", "30 days", "6 months", "90 days"], "a": 0, "d": 3, "topic": "Parliament"}
+{"cat": "india", "q": "Who appoints a State Election Commissioner?", "o": ["Governor", "Chief Election Commr", "President", "Chief Minister"], "a": 0, "d": 3, "topic": "Governor"}
+{"cat": "india", "q": "Which colour is the bottom band of the National Flag?", "o": ["Saffron", "White", "India green", "Navy blue"], "a": 2, "d": 1, "topic": "National Flag"}
+{"cat": "india", "q": "Which article provides for the Comptroller and Auditor General?", "o": ["Article 148", "Article 76", "Article 280", "Article 324"], "a": 0, "d": 2, "topic": "CAG"}
+{"cat": "india", "q": "Improper use of the State Emblem is banned by an Act of which year?", "o": ["1950", "1971", "2002", "2005"], "a": 3, "d": 3, "topic": "National Emblem"}
+{"cat": "india", "q": "How many schedules did the original Constitution have?", "o": ["6", "8", "10", "12"], "a": 1, "d": 2, "topic": "Original Constitution"}
+{"cat": "india", "q": "Insulting the National Anthem is punishable under a law of which year?", "o": ["1950", "1962", "1971", "2002"], "a": 2, "d": 3, "topic": "National Anthem"}
+{"cat": "india", "q": "In which year were EVMs first used in an Indian election?", "o": ["1977", "1982", "1989", "1999"], "a": 1, "d": 3, "topic": "Elections"}
+{"cat": "india", "q": "Which mountain range is named in the National Anthem?", "o": ["Aravalli", "Satpura", "Nilgiri", "Vindhya"], "a": 3, "d": 2, "topic": "National Anthem"}
+{"cat": "india", "q": "A joint sitting cannot be called for which bill?", "o": ["Private member's bill", "Government bill", "Ordinary bill", "Amendment bill"], "a": 3, "d": 2, "topic": "Parliament"}
+{"cat": "india", "q": "In which year was Project Tiger launched?", "o": ["1965", "1973", "1980", "1991"], "a": 1, "d": 2, "topic": "National symbols"}
+{"cat": "india", "q": "Who presents the Union Budget in Parliament?", "o": ["Finance Minister", "Prime Minister", "RBI Governor", "President"], "a": 0, "d": 1, "topic": "Union Budget"}
+{"cat": "india", "q": "Who unfurled an Indian flag at Stuttgart in 1907?", "o": ["Bhikaji Cama", "Sarojini Naidu", "Annie Besant", "Pingali Venkayya"], "a": 0, "d": 2, "topic": "National Flag"}
+{"cat": "india", "q": "Which article vests the Union's executive power in the President?", "o": ["Article 74", "Article 52", "Article 77", "Article 53"], "a": 3, "d": 3, "topic": "President"}
+{"cat": "india", "q": "Which 1973 amendment raised the Lok Sabha's upper limit to 545?", "o": ["24th", "31st", "36th", "42nd"], "a": 1, "d": 3, "topic": "Amendments"}
+{"cat": "india", "q": "Which case made the Rights-Directives balance a basic feature?", "o": ["Minerva Mills", "Maneka Gandhi", "Kesavananda Bharati", "Golaknath"], "a": 0, "d": 3, "topic": "DPSP"}
+{"cat": "india", "q": "Which fund receives all revenues of the Union government?", "o": ["Reserve Fund", "Public Account", "Contingency Fund", "Consolidated Fund"], "a": 3, "d": 2, "topic": "Union Budget"}
+{"cat": "india", "q": "Which article covers disqualification of MPs?", "o": ["Article 84", "Article 102", "Article 191", "Article 105"], "a": 1, "d": 3, "topic": "Parliament"}
+{"cat": "india", "q": "An impeachment resolution must pass by what majority?", "o": ["Three-fourths", "Simple majority", "Half of present", "Two-thirds of total"], "a": 3, "d": 2, "topic": "President"}
+{"cat": "india", "q": "In 1969, which President won on second-preference votes?", "o": ["Fakhruddin Ali Ahmed", "N. Sanjiva Reddy", "V.V. Giri", "Zakir Husain"], "a": 2, "d": 3, "topic": "President"}
+{"cat": "india", "q": "Directive Principles are in which Part of the Constitution?", "o": ["Part V", "Part IV", "Part III", "Part IVA"], "a": 1, "d": 2, "topic": "Parts"}
+{"cat": "india", "q": "Which body conducts the presidential election?", "o": ["Lok Sabha Secretariat", "Home Ministry", "Election Commission", "Supreme Court"], "a": 2, "d": 2, "topic": "President"}
+{"cat": "india", "q": "The Speaker's resignation is addressed to the?", "o": ["Prime Minister", "President", "Vice-President", "Deputy Speaker"], "a": 3, "d": 2, "topic": "Speaker"}
+{"cat": "india", "q": "A joint sitting can be called if the other House sits on a bill for over?", "o": ["1 month", "6 months", "3 months", "1 year"], "a": 1, "d": 3, "topic": "Parliament"}
+{"cat": "india", "q": "National Panchayati Raj Day is observed on?", "o": ["24 April", "26 January", "2 October", "1 May"], "a": 0, "d": 2, "topic": "Local Government"}
+{"cat": "india", "q": "Which article abolishes titles?", "o": ["Article 18", "Article 20", "Article 16", "Article 17"], "a": 0, "d": 2, "topic": "Fundamental Rights"}
+{"cat": "india", "q": "The CAG's duties are set out in an Act of which year?", "o": ["1950", "1961", "1971", "1985"], "a": 2, "d": 3, "topic": "CAG"}
+{"cat": "india", "q": "The idea of single citizenship was borrowed from?", "o": ["Canada", "USA", "France", "UK"], "a": 3, "d": 2, "topic": "Sources"}
+{"cat": "india", "q": "A grant to meet expenses until the budget is passed is a?", "o": ["Excess grant", "Vote of credit", "Vote on account", "Token grant"], "a": 2, "d": 2, "topic": "Union Budget"}
+{"cat": "india", "q": "Forms of oaths and affirmations are in which Schedule?", "o": ["Second", "Fourth", "Third", "First"], "a": 2, "d": 3, "topic": "Schedules"}
+{"cat": "india", "q": "Who chaired the Steering Committee of the Constituent Assembly?", "o": ["Sardar Patel", "Jawaharlal Nehru", "B.R. Ambedkar", "Rajendra Prasad"], "a": 3, "d": 3, "topic": "CA committees"}
+{"cat": "india", "q": "Who presides over Union Cabinet meetings?", "o": ["Vice-President", "Cabinet Secretary", "Prime Minister", "President"], "a": 2, "d": 1, "topic": "Prime Minister"}
+{"cat": "india", "q": "Who chaired the committee on functions of the Assembly?", "o": ["H.C. Mukherjee", "G.V. Mavalankar", "K.M. Munshi", "B.N. Rau"], "a": 1, "d": 3, "topic": "CA committees"}
+{"cat": "india", "q": "What is the scientific name of India's national animal?", "o": ["Panthera leo", "Panthera tigris", "Panthera pardus", "Elephas maximus"], "a": 1, "d": 2, "topic": "National symbols"}
+{"cat": "india", "q": "Freedom of the press is implied in which article?", "o": ["Article 22", "Article 14", "Article 19", "Article 21"], "a": 2, "d": 2, "topic": "Fundamental Rights"}
+{"cat": "india", "q": "Which Act governs Indian citizenship?", "o": ["Foreigners Act 1946", "Citizenship Act 1950", "Citizenship Act 1955", "Passports Act 1967"], "a": 2, "d": 2, "topic": "Citizenship"}
+{"cat": "india", "q": "Which amendment made education a Fundamental Right?", "o": ["42nd", "44th", "73rd", "86th"], "a": 3, "d": 2, "topic": "Fundamental Rights"}
+{"cat": "india", "q": "What happens to a bill pending in the Lok Sabha when it is dissolved?", "o": ["It is passed", "It lapses", "It goes to the President", "It goes to the RS"], "a": 1, "d": 2, "topic": "Parliament"}
+{"cat": "india", "q": "What is India's national flower?", "o": ["Rose", "Lotus", "Jasmine", "Marigold"], "a": 1, "d": 1, "topic": "National symbols"}
+{"cat": "india", "q": "Who elected the provinces' members of the Constituent Assembly?", "o": ["Direct public vote", "The Viceroy", "Provincial assemblies", "British Parliament"], "a": 2, "d": 2, "topic": "Constituent Assembly"}
+{"cat": "india", "q": "Konkani, Manipuri and Nepali were added by which amendment?", "o": ["21st", "61st", "71st", "92nd"], "a": 2, "d": 3, "topic": "Schedules"}
+{"cat": "india", "q": "The UPSC submits its annual report to the?", "o": ["Home Minister", "Prime Minister", "Parliament", "President"], "a": 3, "d": 2, "topic": "UPSC"}

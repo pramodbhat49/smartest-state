@@ -1,0 +1,100 @@
+{"cat": "sports", "q": "How many players per side are on a kabaddi court?", "o": ["6", "9", "11", "7"], "a": 3, "d": 1, "topic": "kabaddi"}
+{"cat": "sports", "q": "In kabaddi, the player who enters the opponent's half is called?", "o": ["Chaser", "Striker", "Raider", "Spiker"], "a": 2, "d": 1, "topic": "kabaddi"}
+{"cat": "sports", "q": "What is the continuous chant of a kabaddi raider called?", "o": ["Kho", "Cant", "Lobby", "Baulk"], "a": 1, "d": 2, "topic": "kabaddi"}
+{"cat": "sports", "q": "Pro Kabaddi rules allow a raid of up to how long?", "o": ["30 seconds", "20 seconds", "45 seconds", "60 seconds"], "a": 0, "d": 2, "topic": "kabaddi"}
+{"cat": "sports", "q": "Which line must a kabaddi raider cross for a valid raid?", "o": ["Bonus line", "End line", "Lobby line", "Baulk line"], "a": 3, "d": 2, "topic": "kabaddi"}
+{"cat": "sports", "q": "Crossing which kabaddi line can earn a raider an extra point?", "o": ["Baulk line", "Mid line", "Bonus line", "End line"], "a": 2, "d": 2, "topic": "kabaddi"}
+{"cat": "sports", "q": "What are the side strips of a kabaddi court called?", "o": ["Lane", "Lobby", "Alley", "Wing"], "a": 1, "d": 2, "topic": "kabaddi"}
+{"cat": "sports", "q": "Stopping a raider when your side has 3 or fewer players is a what?", "o": ["Super tackle", "Super raid", "All out", "Do-or-die"], "a": 0, "d": 2, "topic": "kabaddi"}
+{"cat": "sports", "q": "How many points does a super tackle earn in kabaddi?", "o": ["1", "3", "4", "2"], "a": 3, "d": 2, "topic": "kabaddi"}
+{"cat": "sports", "q": "Getting the whole opposing kabaddi team out is called what?", "o": ["Super tackle", "Super raid", "All out", "Do-or-die"], "a": 2, "d": 1, "topic": "kabaddi"}
+{"cat": "sports", "q": "How many bonus points does an all out earn in kabaddi?", "o": ["1", "2", "3", "5"], "a": 1, "d": 2, "topic": "kabaddi"}
+{"cat": "sports", "q": "A kabaddi raid that earns 3 or more points is called what?", "o": ["Super raid", "Super tackle", "All out", "Bonus raid"], "a": 0, "d": 1, "topic": "kabaddi"}
+{"cat": "sports", "q": "After two empty raids, a team's next raid is called what?", "o": ["Super raid", "Bonus raid", "Final raid", "Do-or-die raid"], "a": 3, "d": 1, "topic": "kabaddi"}
+{"cat": "sports", "q": "A raider scoring 10 raid points in one match achieves a what?", "o": ["High 5", "Perfect 10", "Super 10", "Top 10"], "a": 2, "d": 1, "topic": "kabaddi"}
+{"cat": "sports", "q": "A defender making 5 tackle points in a match achieves a what?", "o": ["Super 5", "High 5", "Super 10", "Perfect 5"], "a": 1, "d": 2, "topic": "kabaddi"}
+{"cat": "sports", "q": "An out kabaddi player returning to court is called what?", "o": ["Revival", "Rebound", "Re-entry", "Restart"], "a": 0, "d": 2, "topic": "kabaddi"}
+{"cat": "sports", "q": "What is the size of a standard men's kabaddi court?", "o": ["12 m x 8 m", "15 m x 10 m", "20 m x 10 m", "13 m x 10 m"], "a": 3, "d": 3, "topic": "kabaddi"}
+{"cat": "sports", "q": "Which line divides a kabaddi court into two halves?", "o": ["Baulk line", "Bonus line", "Mid line", "End line"], "a": 2, "d": 1, "topic": "kabaddi"}
+{"cat": "sports", "q": "Kabaddi first featured as a medal sport at which Asian Games?", "o": ["1982 New Delhi", "1990 Beijing", "1994 Hiroshima", "1998 Bangkok"], "a": 1, "d": 2, "topic": "kabaddi"}
+{"cat": "sports", "q": "India won every Asian Games men's kabaddi gold from 1990 until?", "o": ["2014", "2006", "2010", "2018"], "a": 0, "d": 2, "topic": "kabaddi"}
+{"cat": "sports", "q": "In 2018, which country beat India in both Asian Games kabaddi finals?", "o": ["South Korea", "Pakistan", "Bangladesh", "Iran"], "a": 3, "d": 2, "topic": "kabaddi"}
+{"cat": "sports", "q": "In which year did women's kabaddi debut at the Asian Games?", "o": ["2002", "2006", "2010", "2014"], "a": 2, "d": 2, "topic": "kabaddi"}
+{"cat": "sports", "q": "Which country won men's kabaddi gold at the 2022 Asian Games?", "o": ["Iran", "India", "Pakistan", "Chinese Taipei"], "a": 1, "d": 2, "topic": "kabaddi"}
+{"cat": "sports", "q": "Which Indian city hosted the first Kabaddi World Cup in 2004?", "o": ["Mumbai", "Kolkata", "Chennai", "New Delhi"], "a": 0, "d": 3, "topic": "kabaddi"}
+{"cat": "sports", "q": "Whom did India beat in the final of the 2016 Kabaddi World Cup?", "o": ["South Korea", "Pakistan", "Kenya", "Iran"], "a": 3, "d": 2, "topic": "kabaddi"}
+{"cat": "sports", "q": "In which year did the Pro Kabaddi League begin?", "o": ["2010", "2012", "2014", "2016"], "a": 2, "d": 2, "topic": "kabaddi"}
+{"cat": "sports", "q": "In which year was the Amateur Kabaddi Federation of India formed?", "o": ["1950", "1973", "1961", "1985"], "a": 1, "d": 3, "topic": "kabaddi"}
+{"cat": "sports", "q": "Pro Kabaddi matches are played on what surface?", "o": ["Synthetic mat", "Clay", "Grass", "Wooden floor"], "a": 0, "d": 2, "topic": "kabaddi"}
+{"cat": "sports", "q": "A standard men's kabaddi match has two halves of how long?", "o": ["15 minutes", "25 minutes", "30 minutes", "20 minutes"], "a": 3, "d": 2, "topic": "kabaddi"}
+{"cat": "sports", "q": "In kabaddi, what are the defenders at the ends of the line called?", "o": ["Covers", "Wings", "Corners", "Flanks"], "a": 2, "d": 2, "topic": "kabaddi"}
+{"cat": "sports", "q": "Which kabaddi move sees a raider duck under the defenders' chain?", "o": ["Frog jump", "Dubki", "Ankle hold", "Thigh hold"], "a": 1, "d": 2, "topic": "kabaddi"}
+{"cat": "sports", "q": "Defenders linking hands to trap a raider is called what?", "o": ["Chain tackle", "Ankle hold", "Block", "Dash"], "a": 0, "d": 2, "topic": "kabaddi"}
+{"cat": "sports", "q": "What happens to a raider who stops the chant in the opponent's half?", "o": ["Gets a point", "Gets a warning", "Raid restarts", "Declared out"], "a": 3, "d": 2, "topic": "kabaddi"}
+{"cat": "sports", "q": "How many points does a normal successful tackle earn in kabaddi?", "o": ["2", "3", "1", "0"], "a": 2, "d": 2, "topic": "kabaddi"}
+{"cat": "sports", "q": "The bonus line counts only if at least how many defenders are on court?", "o": ["5", "6", "4", "7"], "a": 1, "d": 3, "topic": "kabaddi"}
+{"cat": "sports", "q": "A super tackle is possible when defenders number how many or fewer?", "o": ["3", "4", "2", "5"], "a": 0, "d": 2, "topic": "kabaddi"}
+{"cat": "sports", "q": "Kabaddi is the national game of which country?", "o": ["Nepal", "Sri Lanka", "Pakistan", "Bangladesh"], "a": 3, "d": 2, "topic": "kabaddi"}
+{"cat": "sports", "q": "What does a kho-kho chaser say when touching a seated teammate?", "o": ["Kabaddi", "Kho", "Out", "Go"], "a": 1, "d": 1, "topic": "kho-kho"}
+{"cat": "sports", "q": "In traditional kho-kho, how many chasing players take the field?", "o": ["9", "7", "11", "12"], "a": 0, "d": 2, "topic": "kho-kho"}
+{"cat": "sports", "q": "In traditional kho-kho, how many chasers sit in the central lane?", "o": ["7", "9", "6", "8"], "a": 3, "d": 2, "topic": "kho-kho"}
+{"cat": "sports", "q": "What stands at each end of the kho-kho central lane?", "o": ["Net", "Hoop", "Post", "Flag"], "a": 2, "d": 2, "topic": "kho-kho"}
+{"cat": "sports", "q": "In kho-kho, defenders enter the field in batches of how many?", "o": ["2", "3", "4", "5"], "a": 1, "d": 2, "topic": "kho-kho"}
+{"cat": "sports", "q": "How do the seated kho-kho chasers face?", "o": ["Alternate directions", "All the same way", "Towards the post", "Towards the centre"], "a": 0, "d": 2, "topic": "kho-kho"}
+{"cat": "sports", "q": "In which year was the Kho Kho Federation of India founded?", "o": ["1947", "1962", "1971", "1955"], "a": 3, "d": 3, "topic": "kho-kho"}
+{"cat": "sports", "q": "Which city hosted the first Kho Kho World Cup in 2025?", "o": ["Mumbai", "Kathmandu", "New Delhi", "Pune"], "a": 2, "d": 1, "topic": "kho-kho"}
+{"cat": "sports", "q": "India beat which country in both 2025 Kho Kho World Cup finals?", "o": ["Bangladesh", "Nepal", "Sri Lanka", "South Africa"], "a": 1, "d": 2, "topic": "kho-kho"}
+{"cat": "sports", "q": "An active kho-kho chaser can reverse direction only after reaching what?", "o": ["A post", "The centre line", "A free zone", "A sitting square"], "a": 0, "d": 3, "topic": "kho-kho"}
+{"cat": "sports", "q": "In kho-kho, teams alternate between chasing and what?", "o": ["Raiding", "Batting", "Serving", "Defending"], "a": 3, "d": 1, "topic": "kho-kho"}
+{"cat": "sports", "q": "In kho-kho, the seated chasers sit in what?", "o": ["Circles", "Triangles", "Squares", "Hoops"], "a": 2, "d": 2, "topic": "kho-kho"}
+{"cat": "sports", "q": "In which year did the Ultimate Kho Kho league begin?", "o": ["2018", "2022", "2014", "2024"], "a": 1, "d": 2, "topic": "kho-kho"}
+{"cat": "sports", "q": "What happens to a kho-kho defender touched by the active chaser?", "o": ["Out", "Revived", "Promoted", "Warned"], "a": 0, "d": 1, "topic": "kho-kho"}
+{"cat": "sports", "q": "In kho-kho, how many innings does each team get in a match?", "o": ["1", "3", "4", "2"], "a": 3, "d": 2, "topic": "kho-kho"}
+{"cat": "sports", "q": "How many players does a football team have on the pitch?", "o": ["10", "12", "11", "9"], "a": 2, "d": 1, "topic": "players per side"}
+{"cat": "sports", "q": "How many players per side are on the field in hockey?", "o": ["10", "11", "12", "9"], "a": 1, "d": 1, "topic": "players per side"}
+{"cat": "sports", "q": "How many players per side are on a basketball court?", "o": ["5", "6", "7", "4"], "a": 0, "d": 1, "topic": "players per side"}
+{"cat": "sports", "q": "How many players per side are on an indoor volleyball court?", "o": ["5", "7", "8", "6"], "a": 3, "d": 1, "topic": "players per side"}
+{"cat": "sports", "q": "How many players make up a beach volleyball team?", "o": ["3", "4", "2", "6"], "a": 2, "d": 1, "topic": "players per side"}
+{"cat": "sports", "q": "How many players per team are in the pool in water polo?", "o": ["6", "7", "5", "8"], "a": 1, "d": 2, "topic": "players per side"}
+{"cat": "sports", "q": "How many players per side are on court in team handball?", "o": ["7", "6", "5", "9"], "a": 0, "d": 2, "topic": "players per side"}
+{"cat": "sports", "q": "How many players per side does rugby union have on the field?", "o": ["13", "11", "12", "15"], "a": 3, "d": 2, "topic": "players per side"}
+{"cat": "sports", "q": "How many players per side does rugby league have on the field?", "o": ["15", "11", "13", "12"], "a": 2, "d": 2, "topic": "players per side"}
+{"cat": "sports", "q": "How many players per side are on the field in rugby sevens?", "o": ["5", "7", "6", "9"], "a": 1, "d": 1, "topic": "players per side"}
+{"cat": "sports", "q": "How many fielding players does a baseball team field?", "o": ["9", "11", "10", "8"], "a": 0, "d": 2, "topic": "players per side"}
+{"cat": "sports", "q": "A netball team has how many players on court at once?", "o": ["6", "5", "9", "7"], "a": 3, "d": 2, "topic": "players per side"}
+{"cat": "sports", "q": "How many players make up a polo team on the field?", "o": ["5", "6", "4", "3"], "a": 2, "d": 2, "topic": "players per side"}
+{"cat": "sports", "q": "How many players per side are on the ice in ice hockey?", "o": ["5", "6", "7", "11"], "a": 1, "d": 2, "topic": "players per side"}
+{"cat": "sports", "q": "How many players per side are on the field in men's field lacrosse?", "o": ["10", "12", "11", "9"], "a": 0, "d": 3, "topic": "players per side"}
+{"cat": "sports", "q": "How many players per side are on court in sepak takraw?", "o": ["2", "4", "5", "3"], "a": 3, "d": 3, "topic": "players per side"}
+{"cat": "sports", "q": "How many players per side are on the field in Gaelic football?", "o": ["13", "11", "15", "18"], "a": 2, "d": 3, "topic": "players per side"}
+{"cat": "sports", "q": "How many players per side are on the field in Australian rules football?", "o": ["15", "18", "16", "20"], "a": 1, "d": 3, "topic": "players per side"}
+{"cat": "sports", "q": "How many players per side are on the field in American football?", "o": ["11", "12", "10", "9"], "a": 0, "d": 2, "topic": "players per side"}
+{"cat": "sports", "q": "Futsal is played with how many players a side?", "o": ["6", "7", "4", "5"], "a": 3, "d": 2, "topic": "players per side"}
+{"cat": "sports", "q": "How many players per side are on court in korfball?", "o": ["6", "7", "8", "10"], "a": 2, "d": 3, "topic": "players per side"}
+{"cat": "sports", "q": "How many players per side are on the field in Canadian football?", "o": ["11", "12", "10", "13"], "a": 1, "d": 3, "topic": "players per side"}
+{"cat": "sports", "q": "How many pullers make up a standard tug of war team?", "o": ["8", "6", "10", "12"], "a": 0, "d": 2, "topic": "players per side"}
+{"cat": "sports", "q": "How many players per side are on the field in ultimate frisbee?", "o": ["5", "6", "9", "7"], "a": 3, "d": 3, "topic": "players per side"}
+{"cat": "sports", "q": "How many players per side are on court in 3x3 basketball?", "o": ["2", "4", "3", "5"], "a": 2, "d": 1, "topic": "players per side"}
+{"cat": "sports", "q": "How many players per side are on the field in Hockey5s?", "o": ["4", "5", "6", "7"], "a": 1, "d": 1, "topic": "players per side"}
+{"cat": "sports", "q": "Indoor hockey teams field how many players at a time?", "o": ["6", "5", "7", "8"], "a": 0, "d": 2, "topic": "players per side"}
+{"cat": "sports", "q": "How many rowers, besides the cox, row in an \"eight\" boat?", "o": ["6", "9", "10", "8"], "a": 3, "d": 1, "topic": "players per side"}
+{"cat": "sports", "q": "How many runners make up a 4x100 m relay team?", "o": ["3", "5", "4", "6"], "a": 2, "d": 1, "topic": "players per side"}
+{"cat": "sports", "q": "How many players per side are on the field in hurling?", "o": ["13", "15", "12", "11"], "a": 1, "d": 3, "topic": "players per side"}
+{"cat": "sports", "q": "Bandy, a cousin of ice hockey, is played with how many a side?", "o": ["9", "10", "11", "12"], "a": 2, "d": 3, "topic": "players per side"}
+{"cat": "sports", "q": "At Guangzhou 2010, which country won the first women's kabaddi gold?", "o": ["Thailand", "India", "Iran", "Bangladesh"], "a": 1, "d": 2, "topic": "kabaddi"}
+{"cat": "sports", "q": "A kabaddi raid with no points for either side is called what?", "o": ["Dead raid", "Null raid", "Empty raid", "Void raid"], "a": 2, "d": 2, "topic": "kabaddi"}
+{"cat": "sports", "q": "In kabaddi, which defenders stand next to the corners?", "o": ["Raiders", "Wings", "Pivots", "Covers"], "a": 3, "d": 2, "topic": "kabaddi"}
+{"cat": "sports", "q": "In kabaddi, a player who steps outside the boundary is what?", "o": ["Out", "Safe", "Revived", "Warned"], "a": 0, "d": 1, "topic": "kabaddi"}
+{"cat": "sports", "q": "Which kabaddi player uses an \"ankle hold\"?", "o": ["Raider", "Defender", "Referee", "Coach"], "a": 1, "d": 1, "topic": "kabaddi"}
+{"cat": "sports", "q": "What is the kho-kho player who runs after defenders called?", "o": ["Raider", "Striker", "Active chaser", "Seeker"], "a": 2, "d": 2, "topic": "kho-kho"}
+{"cat": "sports", "q": "Kho-kho belongs to which family of games?", "o": ["Racket games", "Bat-and-ball", "Goal games", "Tag games"], "a": 3, "d": 2, "topic": "kho-kho"}
+{"cat": "sports", "q": "A cricket team consists of how many players on the field?", "o": ["11", "10", "12", "9"], "a": 0, "d": 1, "topic": "players per side"}
+{"cat": "sports", "q": "Sitting volleyball, a Paralympic sport, fields how many a side?", "o": ["5", "6", "7", "4"], "a": 1, "d": 2, "topic": "players per side"}
+{"cat": "sports", "q": "Beach soccer teams have how many players each on the sand?", "o": ["6", "7", "5", "4"], "a": 2, "d": 2, "topic": "players per side"}
+{"cat": "sports", "q": "Rink hockey on roller skates is played how many a side?", "o": ["6", "4", "7", "5"], "a": 3, "d": 3, "topic": "players per side"}
+{"cat": "sports", "q": "Floorball teams have how many players on court each?", "o": ["6", "5", "7", "8"], "a": 0, "d": 3, "topic": "players per side"}
+{"cat": "sports", "q": "Goalball, a Paralympic sport, has how many players per side?", "o": ["4", "3", "5", "2"], "a": 1, "d": 3, "topic": "players per side"}
+{"cat": "sports", "q": "How many players make up a curling team?", "o": ["5", "3", "4", "6"], "a": 2, "d": 2, "topic": "players per side"}
+{"cat": "sports", "q": "Wheelchair rugby is played with how many players per side?", "o": ["5", "6", "7", "4"], "a": 3, "d": 3, "topic": "players per side"}
+{"cat": "sports", "q": "A wheelchair basketball team fields how many players at once?", "o": ["5", "4", "6", "7"], "a": 0, "d": 1, "topic": "players per side"}
+{"cat": "sports", "q": "In hockey, at most how many defenders may defend a penalty corner?", "o": ["4", "5", "6", "3"], "a": 1, "d": 2, "topic": "players per side"}

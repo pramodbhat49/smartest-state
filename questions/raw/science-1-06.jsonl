@@ -1,0 +1,100 @@
+{"cat": "science", "q": "A vehicle's odometer measures?", "o": ["Speed", "Fuel used", "Engine heat", "Distance travelled"], "a": 3, "d": 1, "topic": "motion"}
+{"cat": "science", "q": "The far point of a normal human eye is at?", "o": ["25 cm", "1 metre", "10 metres", "Infinity"], "a": 3, "d": 3, "topic": "light"}
+{"cat": "science", "q": "The metre is defined using the?", "o": ["Planck constant", "A metal bar", "Earth's circumference", "Speed of light"], "a": 3, "d": 3, "topic": "si units"}
+{"cat": "science", "q": "A transformer works only with?", "o": ["AC", "DC", "Both AC and DC", "Batteries"], "a": 0, "d": 2, "topic": "electricity"}
+{"cat": "science", "q": "A convex mirror always forms an image that is?", "o": ["Virtual and diminished", "Virtual and enlarged", "Real and diminished", "Real and enlarged"], "a": 0, "d": 3, "topic": "light"}
+{"cat": "science", "q": "What is the SI unit of volume?", "o": ["Cubic metre", "Litre", "Gallon", "Millilitre"], "a": 0, "d": 2, "topic": "si units"}
+{"cat": "science", "q": "Who gave the three laws of planetary motion?", "o": ["Johannes Kepler", "Copernicus", "Isaac Newton", "Galileo Galilei"], "a": 0, "d": 2, "topic": "physicists"}
+{"cat": "science", "q": "The illusion of water on a hot road is called a?", "o": ["Mirage", "Eclipse", "Halo", "Rainbow"], "a": 0, "d": 1, "topic": "light"}
+{"cat": "science", "q": "Rubbing your hands warms them because friction produces?", "o": ["Electricity", "Light", "Heat", "Sound"], "a": 2, "d": 1, "topic": "motion"}
+{"cat": "science", "q": "Fire tongs are which class of lever?", "o": ["Fourth", "First", "Third", "Second"], "a": 2, "d": 3, "topic": "simple machines"}
+{"cat": "science", "q": "Soldiers break step while crossing a bridge to avoid?", "o": ["Resonance", "Refraction", "Friction", "Echo"], "a": 0, "d": 2, "topic": "sound"}
+{"cat": "science", "q": "Racing cars are built low to lower their?", "o": ["Momentum", "Centre of gravity", "Mass", "Friction"], "a": 1, "d": 2, "topic": "motion"}
+{"cat": "science", "q": "The power of a lens is measured in?", "o": ["Candela", "Dioptres", "Lumens", "Lux"], "a": 1, "d": 2, "topic": "light"}
+{"cat": "science", "q": "A plane breaking the sound barrier produces a?", "o": ["Echo", "Shock current", "Sonic boom", "Thunderclap"], "a": 2, "d": 2, "topic": "sound"}
+{"cat": "science", "q": "Force needed to accelerate 2 kg at 3 m/s²?", "o": ["1.5 N", "5 N", "9 N", "6 N"], "a": 3, "d": 1, "topic": "motion"}
+{"cat": "science", "q": "Who invented the lightning conductor?", "o": ["Thomas Edison", "Benjamin Franklin", "Nikola Tesla", "Michael Faraday"], "a": 1, "d": 2, "topic": "electricity"}
+{"cat": "science", "q": "What is the frequency of the AC mains supply in India?", "o": ["50 Hz", "100 Hz", "25 Hz", "60 Hz"], "a": 0, "d": 1, "topic": "electricity"}
+{"cat": "science", "q": "Gravity and magnetism act without touching. They are called?", "o": ["Contact forces", "Non-contact forces", "Frictional forces", "Muscular forces"], "a": 1, "d": 2, "topic": "motion"}
+{"cat": "science", "q": "A measuring cylinder measures?", "o": ["Volume of liquids", "Temperature", "Density", "Mass"], "a": 0, "d": 1, "topic": "instruments"}
+{"cat": "science", "q": "A wheel of radius 30 cm turns an axle of radius 5 cm. Mechanical advantage?", "o": ["150", "35", "25", "6"], "a": 3, "d": 3, "topic": "simple machines"}
+{"cat": "science", "q": "Which instrument makes tiny objects look larger?", "o": ["Kaleidoscope", "Microscope", "Periscope", "Telescope"], "a": 1, "d": 1, "topic": "light"}
+{"cat": "science", "q": "A mobile phone charger converts AC mains into?", "o": ["Static charge", "High-voltage AC", "Low-voltage DC", "Radio waves"], "a": 2, "d": 2, "topic": "electricity"}
+{"cat": "science", "q": "Isaac Newton was from which country?", "o": ["England", "Italy", "Germany", "France"], "a": 0, "d": 1, "topic": "physicists"}
+{"cat": "science", "q": "A magnetic compass is used to find?", "o": ["Direction", "Height", "Speed", "Temperature"], "a": 0, "d": 1, "topic": "instruments"}
+{"cat": "science", "q": "Total internal reflection needs the incidence angle to exceed the?", "o": ["Right angle", "Zero angle", "Critical angle", "Reflection angle"], "a": 2, "d": 2, "topic": "light"}
+{"cat": "science", "q": "Bernoulli's principle helps explain the?", "o": ["Rusting of iron", "Colours of a rainbow", "Decay of uranium", "Lift on aircraft wings"], "a": 3, "d": 2, "topic": "physicists"}
+{"cat": "science", "q": "Like electric charges?", "o": ["Attract", "Do nothing", "Cancel out", "Repel"], "a": 3, "d": 1, "topic": "electricity"}
+{"cat": "science", "q": "Light reflected from the Moon reaches Earth in about?", "o": ["13 seconds", "1 hour", "8 minutes", "1.3 seconds"], "a": 3, "d": 3, "topic": "light"}
+{"cat": "science", "q": "India's National Science Day is observed on?", "o": ["28 February", "5 June", "14 March", "11 May"], "a": 0, "d": 2, "topic": "physicists"}
+{"cat": "science", "q": "A total solar eclipse lets us see the Sun's outer layer, the?", "o": ["Corona", "Mantle", "Crust", "Core"], "a": 0, "d": 2, "topic": "light"}
+{"cat": "science", "q": "Colour printers use cyan, magenta, yellow and?", "o": ["White", "Green", "Black", "Red"], "a": 2, "d": 2, "topic": "light"}
+{"cat": "science", "q": "Since 2019 the kilogram is defined using the?", "o": ["A platinum cylinder", "Planck constant", "Avogadro constant", "Speed of sound"], "a": 1, "d": 3, "topic": "si units"}
+{"cat": "science", "q": "A moderator in a nuclear reactor slows down?", "o": ["Photons", "Protons", "Electrons", "Neutrons"], "a": 3, "d": 3, "topic": "electricity"}
+{"cat": "science", "q": "The coils at the back of a fridge give out?", "o": ["Light", "Cold air", "Heat", "Ice"], "a": 2, "d": 2, "topic": "heat"}
+{"cat": "science", "q": "Particles in a solid?", "o": ["Flow past each other", "Vibrate in place", "Never move", "Move freely"], "a": 1, "d": 2, "topic": "heat"}
+{"cat": "science", "q": "A pressure cooker's whistle releases excess?", "o": ["Oil", "Smoke", "Steam", "Light"], "a": 2, "d": 1, "topic": "everyday physics"}
+{"cat": "science", "q": "Light entering a denser medium bends?", "o": ["Away from the normal", "Not at all", "Backwards", "Towards the normal"], "a": 3, "d": 2, "topic": "light"}
+{"cat": "science", "q": "A straight sloping line on a distance-time graph shows?", "o": ["Being at rest", "Decreasing speed", "Constant speed", "Increasing speed"], "a": 2, "d": 2, "topic": "motion"}
+{"cat": "science", "q": "Standard atmospheric pressure supports a mercury column of?", "o": ["760 mm", "76 mm", "1,000 mm", "500 mm"], "a": 0, "d": 2, "topic": "si units"}
+{"cat": "science", "q": "One volt is equal to one?", "o": ["Newton per coulomb", "Joule per coulomb", "Ampere per ohm", "Coulomb per joule"], "a": 1, "d": 3, "topic": "si units"}
+{"cat": "science", "q": "You should not touch switches with wet hands because?", "o": ["Switches get rusty", "Water is magnetic", "Water conducts current", "Hands get cold"], "a": 2, "d": 1, "topic": "electricity"}
+{"cat": "science", "q": "What is the SI unit of illuminance?", "o": ["Dioptre", "Lumen", "Candela", "Lux"], "a": 3, "d": 2, "topic": "si units"}
+{"cat": "science", "q": "A sheet of paper can stop which radiation?", "o": ["Alpha", "X-rays", "Beta", "Gamma"], "a": 0, "d": 2, "topic": "nuclear physics"}
+{"cat": "science", "q": "The left-right swap in a mirror image is called?", "o": ["Lateral inversion", "Dispersion", "Diffraction", "Refraction"], "a": 0, "d": 2, "topic": "light"}
+{"cat": "science", "q": "Mixing red and blue light gives?", "o": ["Magenta", "Cyan", "Green", "Yellow"], "a": 0, "d": 3, "topic": "light"}
+{"cat": "science", "q": "Light travels fastest in?", "o": ["Vacuum", "Glass", "Water", "Diamond"], "a": 0, "d": 1, "topic": "light"}
+{"cat": "science", "q": "A convex lens is also called a ___ lens?", "o": ["Diverging", "Converging", "Flat", "Scattering"], "a": 1, "d": 2, "topic": "light"}
+{"cat": "science", "q": "Sonography scans inside the body using?", "o": ["Infrared", "Ultrasound", "Radio waves", "X-rays"], "a": 1, "d": 1, "topic": "sound"}
+{"cat": "science", "q": "A Newton's colour disc spun fast looks?", "o": ["Red", "Black", "Violet", "White"], "a": 3, "d": 2, "topic": "light"}
+{"cat": "science", "q": "What is the mechanical advantage of an ideal single fixed pulley?", "o": ["1", "4", "2", "0"], "a": 0, "d": 2, "topic": "simple machines"}
+{"cat": "science", "q": "Aircraft cabins are pressurised because air at high altitude is?", "o": ["Highly charged", "Very warm", "Very dense", "At low pressure"], "a": 3, "d": 2, "topic": "fluids"}
+{"cat": "science", "q": "The force a surface exerts at right angles on an object is?", "o": ["Friction", "Normal force", "Thrust", "Tension"], "a": 1, "d": 2, "topic": "motion"}
+{"cat": "science", "q": "Passengers lurch forward when a bus brakes suddenly due to?", "o": ["Friction", "Gravity", "Inertia", "Buoyancy"], "a": 2, "d": 1, "topic": "motion"}
+{"cat": "science", "q": "Two north poles of magnets placed close together will?", "o": ["Attract", "Repel", "Cancel out", "Spin"], "a": 1, "d": 1, "topic": "magnetism"}
+{"cat": "science", "q": "A swinging pendulum shows which kind of motion?", "o": ["Rectilinear", "Random", "Oscillatory", "Spinning"], "a": 2, "d": 1, "topic": "motion"}
+{"cat": "science", "q": "A measure of disorder in a system is called?", "o": ["Impulse", "Enthalpy", "Inertia", "Entropy"], "a": 3, "d": 2, "topic": "heat"}
+{"cat": "science", "q": "What is the ideal mechanical advantage of a single movable pulley?", "o": ["4", "1", "3", "2"], "a": 3, "d": 3, "topic": "simple machines"}
+{"cat": "science", "q": "In the word LASER, the 'S' stands for?", "o": ["Spontaneous", "Solar", "Stimulated", "Spectral"], "a": 2, "d": 3, "topic": "light"}
+{"cat": "science", "q": "Who discovered infrared radiation?", "o": ["Wilhelm Röntgen", "James Maxwell", "Isaac Newton", "William Herschel"], "a": 3, "d": 3, "topic": "light"}
+{"cat": "science", "q": "The white plumes from power-station cooling towers are mostly?", "o": ["Carbon dioxide", "Water droplets", "Ash", "Smoke"], "a": 1, "d": 2, "topic": "everyday physics"}
+{"cat": "science", "q": "One pascal is equal to?", "o": ["1 N/m", "1 N m", "1 N/m²", "1 kg/m³"], "a": 2, "d": 2, "topic": "si units"}
+{"cat": "science", "q": "To double a pendulum's period, its length must be made?", "o": ["8 times", "Half", "4 times", "2 times"], "a": 2, "d": 3, "topic": "motion"}
+{"cat": "science", "q": "A Van de Graaff generator produces very high?", "o": ["Pressure", "Temperature", "Current", "Voltage"], "a": 3, "d": 3, "topic": "electricity"}
+{"cat": "science", "q": "One calorie is equal to about?", "o": ["0.42 J", "420 J", "42 J", "4.2 J"], "a": 3, "d": 3, "topic": "heat"}
+{"cat": "science", "q": "Who made the first manned hot-air balloon flight possible in 1783?", "o": ["Wright brothers", "Montgolfier brothers", "Lumière brothers", "Siemens brothers"], "a": 1, "d": 2, "topic": "physicists"}
+{"cat": "science", "q": "The constant speed finally reached by a falling skydiver is?", "o": ["Escape velocity", "Relative velocity", "Terminal velocity", "Orbital velocity"], "a": 2, "d": 2, "topic": "motion"}
+{"cat": "science", "q": "How many poles does a bar magnet have?", "o": ["2", "1", "4", "3"], "a": 0, "d": 1, "topic": "magnetism"}
+{"cat": "science", "q": "A single fixed pulley mainly changes the?", "o": ["Size of the load", "Mass of the load", "Direction of force", "Work needed"], "a": 2, "d": 2, "topic": "simple machines"}
+{"cat": "science", "q": "How many colours are there in VIBGYOR?", "o": ["8", "5", "6", "7"], "a": 3, "d": 1, "topic": "light"}
+{"cat": "science", "q": "On a seesaw, the heavier child must sit?", "o": ["Closer to the pivot", "Farther from the pivot", "At the very end", "Anywhere"], "a": 0, "d": 2, "topic": "simple machines"}
+{"cat": "science", "q": "Notes of 256 Hz and 260 Hz played together make how many beats per second?", "o": ["516", "4", "2", "8"], "a": 1, "d": 3, "topic": "sound"}
+{"cat": "science", "q": "The boundary of a black hole is called the?", "o": ["Corona", "Photosphere", "Ecliptic", "Event horizon"], "a": 3, "d": 2, "topic": "gravity"}
+{"cat": "science", "q": "Our voice is produced by vibrating?", "o": ["Teeth", "Vocal cords", "Lips", "Lungs"], "a": 1, "d": 1, "topic": "sound"}
+{"cat": "science", "q": "One ampere is equal to one?", "o": ["Volt per second", "Coulomb per second", "Ohm per second", "Joule per second"], "a": 1, "d": 2, "topic": "si units"}
+{"cat": "science", "q": "Who said \"If I have seen further, it is by standing on the shoulders of giants\"?", "o": ["Albert Einstein", "Isaac Newton", "Charles Darwin", "Galileo Galilei"], "a": 1, "d": 2, "topic": "physicists"}
+{"cat": "science", "q": "We can walk without slipping because of?", "o": ["Friction", "Magnetism", "Buoyancy", "Inertia"], "a": 0, "d": 2, "topic": "everyday physics"}
+{"cat": "science", "q": "Regenerative braking in electric vehicles turns motion into?", "o": ["Electrical energy", "Sound energy", "Nuclear energy", "Light energy"], "a": 0, "d": 3, "topic": "motion"}
+{"cat": "science", "q": "The Bose–Einstein condensate is often called which state of matter?", "o": ["Sixth", "Third", "Fourth", "Fifth"], "a": 3, "d": 3, "topic": "heat"}
+{"cat": "science", "q": "In a lever, the force applied by the user is called the?", "o": ["Fulcrum", "Load", "Effort", "Moment"], "a": 2, "d": 1, "topic": "simple machines"}
+{"cat": "science", "q": "Work done by a force acting at 90° to the motion is?", "o": ["Zero", "Negative", "Maximum", "Infinite"], "a": 0, "d": 3, "topic": "motion"}
+{"cat": "science", "q": "When light enters glass from air, its speed?", "o": ["Decreases", "Increases", "Stays the same", "Becomes zero"], "a": 0, "d": 1, "topic": "light"}
+{"cat": "science", "q": "Rutherford's experiment showed an atom is mostly?", "o": ["Electrons", "Solid matter", "Empty space", "Liquid"], "a": 2, "d": 2, "topic": "nuclear physics"}
+{"cat": "science", "q": "A sharp knife cuts better because it exerts more?", "o": ["Mass", "Pressure", "Friction", "Momentum"], "a": 1, "d": 2, "topic": "motion"}
+{"cat": "science", "q": "The Sun produces its energy through?", "o": ["Burning coal", "Chemical burning", "Nuclear fission", "Nuclear fusion"], "a": 3, "d": 2, "topic": "nuclear physics"}
+{"cat": "science", "q": "Tightening a guitar string makes its pitch?", "o": ["Unchanged", "Zero", "Lower", "Higher"], "a": 3, "d": 2, "topic": "sound"}
+{"cat": "science", "q": "What is 50 °C on the Fahrenheit scale?", "o": ["150 °F", "122 °F", "82 °F", "90 °F"], "a": 1, "d": 3, "topic": "heat"}
+{"cat": "science", "q": "The force with which Earth pulls an object is the object's?", "o": ["Volume", "Density", "Weight", "Mass"], "a": 2, "d": 1, "topic": "gravity"}
+{"cat": "science", "q": "Which quality lets us tell a flute from a violin on the same note?", "o": ["Speed", "Loudness", "Timbre", "Pitch"], "a": 2, "d": 3, "topic": "sound"}
+{"cat": "science", "q": "What is the SI unit of pressure?", "o": ["Hertz", "Newton", "Joule", "Pascal"], "a": 3, "d": 1, "topic": "si units"}
+{"cat": "science", "q": "Regions of low pressure in a sound wave are called?", "o": ["Compressions", "Rarefactions", "Troughs", "Crests"], "a": 1, "d": 2, "topic": "sound"}
+{"cat": "science", "q": "The Richter scale measures?", "o": ["Temperature", "Wind speed", "Earthquake magnitude", "Rainfall"], "a": 2, "d": 1, "topic": "si units"}
+{"cat": "science", "q": "The Moon stays in orbit because of?", "o": ["Air pressure", "Sunlight", "Earth's gravity", "Magnetism"], "a": 2, "d": 1, "topic": "gravity"}
+{"cat": "science", "q": "Who invented the phonograph?", "o": ["Guglielmo Marconi", "Nikola Tesla", "Alexander Graham Bell", "Thomas Edison"], "a": 3, "d": 2, "topic": "physicists"}
+{"cat": "science", "q": "Evaporation of a liquid takes place at?", "o": ["Only below 0 °C", "Any temperature", "Only 100 °C", "Only at night"], "a": 1, "d": 2, "topic": "heat"}
+{"cat": "science", "q": "In E = mc², what does 'c' stand for?", "o": ["Speed of light", "Heat capacity", "Charge", "Current"], "a": 0, "d": 1, "topic": "physicists"}
+{"cat": "science", "q": "How much heat raises 1 kg of water by 10 °C (c = 4,200 J/kg°C)?", "o": ["420,000 J", "420 J", "42,000 J", "4,200 J"], "a": 2, "d": 2, "topic": "heat"}
+{"cat": "science", "q": "Which physicist predicted that black holes emit radiation?", "o": ["Carl Sagan", "Stephen Hawking", "Albert Einstein", "Edwin Hubble"], "a": 1, "d": 2, "topic": "physicists"}
+{"cat": "science", "q": "Waves on a plucked string are?", "o": ["Longitudinal", "Transverse", "Seismic", "Electromagnetic"], "a": 1, "d": 2, "topic": "sound"}
+{"cat": "science", "q": "As an approaching siren comes towards you, its pitch sounds?", "o": ["Lower", "Higher", "Silent", "Unchanged"], "a": 1, "d": 2, "topic": "sound"}
+{"cat": "science", "q": "A stone falls from rest for 2 s (g = 10 m/s²). Its speed?", "o": ["40 m/s", "5 m/s", "20 m/s", "10 m/s"], "a": 2, "d": 2, "topic": "gravity"}

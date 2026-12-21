@@ -1,0 +1,100 @@
+{"cat": "sports", "q": "Real Madrid is a football club from which country?", "o": ["Italy", "Portugal", "Spain", "Argentina"], "a": 2, "d": 1, "topic": "football clubs"}
+{"cat": "sports", "q": "Bayern Munich is a football club from which country?", "o": ["Austria", "Switzerland", "Germany", "Netherlands"], "a": 2, "d": 1, "topic": "football clubs"}
+{"cat": "sports", "q": "Manchester United play in which country's league?", "o": ["Scotland", "Wales", "England", "Ireland"], "a": 2, "d": 1, "topic": "football clubs"}
+{"cat": "sports", "q": "Flamengo is a famous club from which country?", "o": ["Brazil", "Argentina", "Portugal", "Colombia"], "a": 0, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "Peñarol is a famous club from which country?", "o": ["Argentina", "Paraguay", "Chile", "Uruguay"], "a": 3, "d": 3, "topic": "football clubs"}
+{"cat": "sports", "q": "Olympiacos is a football club from which country?", "o": ["Turkey", "Cyprus", "Greece", "Italy"], "a": 2, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "Anderlecht is a football club from which country?", "o": ["Netherlands", "France", "Luxembourg", "Belgium"], "a": 3, "d": 3, "topic": "football clubs"}
+{"cat": "sports", "q": "Club Brugge is a football club from which country?", "o": ["Belgium", "Netherlands", "Denmark", "France"], "a": 0, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "PSV Eindhoven is a football club from which country?", "o": ["Netherlands", "Belgium", "Germany", "Denmark"], "a": 0, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "Dynamo Kyiv is a football club from which country?", "o": ["Russia", "Ukraine", "Belarus", "Poland"], "a": 1, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "Dinamo Zagreb is a football club from which country?", "o": ["Serbia", "Slovenia", "Croatia", "Bosnia"], "a": 2, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "Sparta Prague is a football club from which country?", "o": ["Slovakia", "Poland", "Hungary", "Czech Republic"], "a": 3, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "Ferencváros is a football club from which country?", "o": ["Austria", "Romania", "Hungary", "Slovakia"], "a": 2, "d": 3, "topic": "football clubs"}
+{"cat": "sports", "q": "Rapid Vienna is a football club from which country?", "o": ["Germany", "Switzerland", "Hungary", "Austria"], "a": 3, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "FC Basel is a football club from which country?", "o": ["Germany", "France", "Switzerland", "Austria"], "a": 2, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "Malmö FF is a football club from which country?", "o": ["Denmark", "Norway", "Sweden", "Finland"], "a": 2, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "Al Ahly, Africa's famous club, is from which country?", "o": ["Morocco", "Tunisia", "Egypt", "Algeria"], "a": 2, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "Kaizer Chiefs is a football club from which country?", "o": ["Nigeria", "Kenya", "Ghana", "South Africa"], "a": 3, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "Club América is a football club from which country?", "o": ["Mexico", "USA", "Colombia", "Argentina"], "a": 0, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "Al Hilal is a football club from which country?", "o": ["Qatar", "UAE", "Kuwait", "Saudi Arabia"], "a": 3, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "Kashima Antlers is a football club from which country?", "o": ["South Korea", "China", "Australia", "Japan"], "a": 3, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "Sevilla FC is a football club from which country?", "o": ["Portugal", "Italy", "Spain", "Mexico"], "a": 2, "d": 1, "topic": "football clubs"}
+{"cat": "sports", "q": "Athletic Bilbao is a football club from which country?", "o": ["Portugal", "France", "Italy", "Spain"], "a": 3, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "Napoli is a football club from which country?", "o": ["Italy", "Spain", "France", "Greece"], "a": 0, "d": 1, "topic": "football clubs"}
+{"cat": "sports", "q": "Borussia Dortmund is a football club from which country?", "o": ["Austria", "Belgium", "Germany", "Netherlands"], "a": 2, "d": 1, "topic": "football clubs"}
+{"cat": "sports", "q": "Arsenal is a football club from which country?", "o": ["England", "Scotland", "Wales", "USA"], "a": 0, "d": 1, "topic": "football clubs"}
+{"cat": "sports", "q": "Colo-Colo is a famous club from which country?", "o": ["Chile", "Argentina", "Peru", "Bolivia"], "a": 0, "d": 3, "topic": "football clubs"}
+{"cat": "sports", "q": "TP Mazembe is a famous club from which country?", "o": ["DR Congo", "Cameroon", "Nigeria", "Senegal"], "a": 0, "d": 3, "topic": "football clubs"}
+{"cat": "sports", "q": "Old Trafford is the home ground of which club?", "o": ["Manchester United", "Manchester City", "Liverpool", "Everton"], "a": 0, "d": 1, "topic": "football clubs"}
+{"cat": "sports", "q": "Anfield is the home ground of which club?", "o": ["Liverpool", "Everton", "Chelsea", "Arsenal"], "a": 0, "d": 1, "topic": "football clubs"}
+{"cat": "sports", "q": "Camp Nou is the home ground of which club?", "o": ["Real Madrid", "Barcelona", "Valencia", "Sevilla"], "a": 1, "d": 1, "topic": "football clubs"}
+{"cat": "sports", "q": "The Santiago Bernabéu is the home ground of which club?", "o": ["Real Madrid", "Barcelona", "Atlético Madrid", "Getafe"], "a": 0, "d": 1, "topic": "football clubs"}
+{"cat": "sports", "q": "Stamford Bridge is the home ground of which club?", "o": ["Fulham", "Arsenal", "Chelsea", "Tottenham Hotspur"], "a": 2, "d": 1, "topic": "football clubs"}
+{"cat": "sports", "q": "In which city is the San Siro stadium?", "o": ["Rome", "Turin", "Milan", "Naples"], "a": 2, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "Parc des Princes is the home ground of which club?", "o": ["Marseille", "Lyon", "Paris Saint-Germain", "Monaco"], "a": 2, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "La Bombonera is the home ground of which club?", "o": ["River Plate", "Boca Juniors", "Independiente", "Racing Club"], "a": 1, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "In which city is the Maracanã stadium?", "o": ["São Paulo", "Rio de Janeiro", "Brasília", "Salvador"], "a": 1, "d": 1, "topic": "football clubs"}
+{"cat": "sports", "q": "In which city is the Estadio Azteca?", "o": ["Guadalajara", "Mexico City", "Monterrey", "Puebla"], "a": 1, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "Ibrox Stadium is the home ground of which club?", "o": ["Celtic", "Rangers", "Hearts", "Aberdeen"], "a": 1, "d": 3, "topic": "football clubs"}
+{"cat": "sports", "q": "Estádio da Luz is the home ground of which club?", "o": ["Porto", "Sporting CP", "Benfica", "Braga"], "a": 2, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "The Johan Cruyff Arena is the home ground of which club?", "o": ["PSV Eindhoven", "Feyenoord", "AZ Alkmaar", "Ajax"], "a": 3, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "Which club played at Highbury until 2006?", "o": ["Tottenham Hotspur", "Arsenal", "Chelsea", "West Ham United"], "a": 1, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "Which club played at White Hart Lane until 2017?", "o": ["Arsenal", "Tottenham Hotspur", "Fulham", "West Ham United"], "a": 1, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "Goodison Park was the long-time home of which club?", "o": ["Liverpool", "Everton", "Aston Villa", "Leeds United"], "a": 1, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "In which city is Hampden Park?", "o": ["Glasgow", "Edinburgh", "Aberdeen", "Dundee"], "a": 0, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "In which city is the Stadio Olimpico?", "o": ["Milan", "Turin", "Rome", "Florence"], "a": 2, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "The Westfalenstadion is the home ground of which club?", "o": ["Schalke 04", "Borussia Dortmund", "Bayer Leverkusen", "Bayern Munich"], "a": 1, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "De Kuip stadium is the home ground of which club?", "o": ["Ajax", "Feyenoord", "PSV Eindhoven", "Twente"], "a": 1, "d": 3, "topic": "football clubs"}
+{"cat": "sports", "q": "Which club played at the Vicente Calderón until 2017?", "o": ["Real Madrid", "Getafe", "Atlético Madrid", "Rayo Vallecano"], "a": 2, "d": 3, "topic": "football clubs"}
+{"cat": "sports", "q": "Which English club is nicknamed the 'Red Devils'?", "o": ["Manchester United", "Liverpool", "Arsenal", "Nottingham Forest"], "a": 0, "d": 1, "topic": "football clubs"}
+{"cat": "sports", "q": "Which club is nicknamed 'The Gunners'?", "o": ["Chelsea", "Arsenal", "Everton", "Aston Villa"], "a": 1, "d": 1, "topic": "football clubs"}
+{"cat": "sports", "q": "Which Italian club is nicknamed 'The Old Lady'?", "o": ["AC Milan", "Juventus", "Napoli", "Roma"], "a": 1, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "Which club is nicknamed 'Los Blancos'?", "o": ["Barcelona", "Valencia", "Real Madrid", "Sevilla"], "a": 2, "d": 1, "topic": "football clubs"}
+{"cat": "sports", "q": "Which club is nicknamed 'Blaugrana'?", "o": ["Real Madrid", "Atlético Madrid", "Barcelona", "Villarreal"], "a": 2, "d": 1, "topic": "football clubs"}
+{"cat": "sports", "q": "Which Milan club is nicknamed the 'Rossoneri'?", "o": ["Inter Milan", "Juventus", "AC Milan", "Roma"], "a": 2, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "Which club is nicknamed the 'Nerazzurri'?", "o": ["Inter Milan", "AC Milan", "Lazio", "Napoli"], "a": 0, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "Which English club is nicknamed 'The Toffees'?", "o": ["Fulham", "Burnley", "Everton", "Wolves"], "a": 2, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "Which English club is nicknamed 'The Hammers'?", "o": ["Arsenal", "West Ham United", "Leeds United", "Sunderland"], "a": 1, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "Which English club is nicknamed 'The Citizens'?", "o": ["Leicester City", "Norwich City", "Stoke City", "Manchester City"], "a": 3, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "Which Spanish club is nicknamed 'Los Colchoneros'?", "o": ["Real Madrid", "Sevilla", "Atlético Madrid", "Real Betis"], "a": 2, "d": 3, "topic": "football clubs"}
+{"cat": "sports", "q": "Which national team is nicknamed 'Les Bleus'?", "o": ["Italy", "Belgium", "France", "Uruguay"], "a": 2, "d": 1, "topic": "national teams"}
+{"cat": "sports", "q": "Which national team is called 'La Albiceleste'?", "o": ["Uruguay", "Chile", "Spain", "Argentina"], "a": 3, "d": 2, "topic": "national teams"}
+{"cat": "sports", "q": "Which national team is called the 'Seleção'?", "o": ["Brazil", "Portugal", "Argentina", "Colombia"], "a": 0, "d": 1, "topic": "national teams"}
+{"cat": "sports", "q": "Which national team is nicknamed 'Oranje'?", "o": ["Ivory Coast", "Netherlands", "Belgium", "Denmark"], "a": 1, "d": 1, "topic": "national teams"}
+{"cat": "sports", "q": "Which national team is nicknamed the 'Azzurri'?", "o": ["Argentina", "Greece", "Italy", "France"], "a": 2, "d": 1, "topic": "national teams"}
+{"cat": "sports", "q": "Which national team is nicknamed the 'Three Lions'?", "o": ["Wales", "Cameroon", "Belgium", "England"], "a": 3, "d": 1, "topic": "national teams"}
+{"cat": "sports", "q": "Which national team is nicknamed the 'Socceroos'?", "o": ["New Zealand", "USA", "Canada", "Australia"], "a": 3, "d": 2, "topic": "national teams"}
+{"cat": "sports", "q": "Which national team is nicknamed the 'Super Eagles'?", "o": ["Ghana", "Nigeria", "Egypt", "Zambia"], "a": 1, "d": 2, "topic": "national teams"}
+{"cat": "sports", "q": "Which national team is nicknamed the 'Black Stars'?", "o": ["Nigeria", "Ghana", "Senegal", "Kenya"], "a": 1, "d": 2, "topic": "national teams"}
+{"cat": "sports", "q": "Which national team is nicknamed the 'Indomitable Lions'?", "o": ["Cameroon", "Senegal", "Morocco", "Kenya"], "a": 0, "d": 2, "topic": "national teams"}
+{"cat": "sports", "q": "Which national team is nicknamed 'Bafana Bafana'?", "o": ["South Africa", "Zimbabwe", "Botswana", "Zambia"], "a": 0, "d": 2, "topic": "national teams"}
+{"cat": "sports", "q": "Which national team is nicknamed 'Samurai Blue'?", "o": ["South Korea", "China", "Thailand", "Japan"], "a": 3, "d": 2, "topic": "national teams"}
+{"cat": "sports", "q": "Which national team is nicknamed 'The Elephants'?", "o": ["Ghana", "Kenya", "Gabon", "Ivory Coast"], "a": 3, "d": 3, "topic": "national teams"}
+{"cat": "sports", "q": "Which national team is nicknamed 'The Pharaohs'?", "o": ["Morocco", "Egypt", "Tunisia", "Algeria"], "a": 1, "d": 2, "topic": "national teams"}
+{"cat": "sports", "q": "Which national team is nicknamed the 'Atlas Lions'?", "o": ["Algeria", "Tunisia", "Cameroon", "Morocco"], "a": 3, "d": 2, "topic": "national teams"}
+{"cat": "sports", "q": "Which national team is nicknamed the 'All Whites'?", "o": ["England", "New Zealand", "Australia", "Fiji"], "a": 1, "d": 3, "topic": "national teams"}
+{"cat": "sports", "q": "Which national team is nicknamed the 'Blue Tigers'?", "o": ["Sri Lanka", "India", "Nepal", "Bangladesh"], "a": 1, "d": 1, "topic": "national teams"}
+{"cat": "sports", "q": "Which national team is called 'Die Mannschaft'?", "o": ["Germany", "Austria", "Switzerland", "Denmark"], "a": 0, "d": 1, "topic": "national teams"}
+{"cat": "sports", "q": "Which national team is nicknamed the 'Lions of Teranga'?", "o": ["Cameroon", "Senegal", "Morocco", "Mali"], "a": 1, "d": 3, "topic": "national teams"}
+{"cat": "sports", "q": "Which national team is nicknamed 'Vatreni'?", "o": ["Croatia", "Serbia", "Slovenia", "Poland"], "a": 0, "d": 3, "topic": "national teams"}
+{"cat": "sports", "q": "Which national team is called 'La Celeste'?", "o": ["Argentina", "Paraguay", "Chile", "Uruguay"], "a": 3, "d": 3, "topic": "national teams"}
+{"cat": "sports", "q": "Which club won the first five European Cups?", "o": ["Benfica", "AC Milan", "Barcelona", "Real Madrid"], "a": 3, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "Which became the first English club to win the European Cup, in 1968?", "o": ["Manchester United", "Liverpool", "Leeds United", "Tottenham Hotspur"], "a": 0, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "Which became the first British club to win the European Cup, in 1967?", "o": ["Rangers", "Manchester United", "Liverpool", "Celtic"], "a": 3, "d": 3, "topic": "football clubs"}
+{"cat": "sports", "q": "Which Dutch club won three European Cups in a row from 1971?", "o": ["Feyenoord", "Ajax", "PSV Eindhoven", "AZ Alkmaar"], "a": 1, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "Which German club won three European Cups in a row from 1974?", "o": ["Hamburg", "Borussia Dortmund", "Borussia Mönchengladbach", "Bayern Munich"], "a": 3, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "Which club came from 3-0 down to win the 2005 Champions League final?", "o": ["AC Milan", "Liverpool", "Chelsea", "Barcelona"], "a": 1, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "Which English club won the European Cup in 1979 and 1980?", "o": ["Nottingham Forest", "Liverpool", "Aston Villa", "Leeds United"], "a": 0, "d": 3, "topic": "football clubs"}
+{"cat": "sports", "q": "Which Belgrade club won the 1991 European Cup?", "o": ["Partizan Belgrade", "OFK Belgrade", "Rad Belgrade", "Red Star Belgrade"], "a": 3, "d": 3, "topic": "football clubs"}
+{"cat": "sports", "q": "Which Portuguese club won the 2004 Champions League?", "o": ["Porto", "Benfica", "Sporting CP", "Braga"], "a": 0, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "Which club won the 2015-16 Premier League at 5000-1 odds?", "o": ["Leicester City", "Southampton", "Everton", "West Ham United"], "a": 0, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "Which club went unbeaten in the 2003-04 Premier League season?", "o": ["Arsenal", "Chelsea", "Manchester United", "Liverpool"], "a": 0, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "The 1958 Munich air disaster struck which club's team?", "o": ["Arsenal", "Chelsea", "Manchester United", "Leeds United"], "a": 2, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "What does 'Real' in Real Madrid mean in English?", "o": ["Red", "True", "Great", "Royal"], "a": 3, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "Juventus is based in which Italian city?", "o": ["Milan", "Rome", "Genoa", "Turin"], "a": 3, "d": 1, "topic": "football clubs"}
+{"cat": "sports", "q": "Celtic and Rangers are both based in which city?", "o": ["Edinburgh", "Glasgow", "Dundee", "Aberdeen"], "a": 1, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "Benfica and Sporting CP are both based in which city?", "o": ["Porto", "Braga", "Coimbra", "Lisbon"], "a": 3, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "Galatasaray and Fenerbahçe are both based in which city?", "o": ["Istanbul", "Ankara", "Izmir", "Antalya"], "a": 0, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "Boca Juniors and River Plate are both based in which city?", "o": ["Montevideo", "Buenos Aires", "Rosario", "Córdoba"], "a": 1, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "Which London club is nicknamed 'Spurs'?", "o": ["Arsenal", "Chelsea", "Fulham", "Tottenham Hotspur"], "a": 3, "d": 1, "topic": "football clubs"}

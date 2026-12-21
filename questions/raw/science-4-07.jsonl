@@ -1,0 +1,100 @@
+{"cat": "science", "q": "One light-year is roughly how many kilometres?", "o": ["9.46 billion", "9.46 million", "946 trillion", "9.46 trillion"], "a": 3, "d": 3, "topic": "units"}
+{"cat": "science", "q": "One parsec equals about how many light-years?", "o": ["3.26", "1.5", "9.46", "10"], "a": 0, "d": 3, "topic": "units"}
+{"cat": "science", "q": "Who formulated the law of universal gravitation?", "o": ["Galileo Galilei", "Albert Einstein", "Johannes Kepler", "Isaac Newton"], "a": 3, "d": 2, "topic": "astronomers"}
+{"cat": "science", "q": "Who showed that Andromeda is a separate galaxy?", "o": ["Harlow Shapley", "Carl Sagan", "Edmond Halley", "Edwin Hubble"], "a": 3, "d": 3, "topic": "astronomers"}
+{"cat": "science", "q": "Johannes Kepler worked with data collected by?", "o": ["Copernicus", "Galileo", "Ptolemy", "Tycho Brahe"], "a": 3, "d": 3, "topic": "astronomers"}
+{"cat": "science", "q": "Who described an Earth-centred universe in the Almagest?", "o": ["Aristotle", "Copernicus", "Ptolemy", "Hipparchus"], "a": 2, "d": 2, "topic": "astronomers"}
+{"cat": "science", "q": "Which ancient Indian astronomer said Earth spins on its axis?", "o": ["Varahamihira", "Brahmagupta", "Bhaskara II", "Aryabhata"], "a": 3, "d": 2, "topic": "astronomers"}
+{"cat": "science", "q": "Which ancient Indian astronomer wrote the Brihat Samhita?", "o": ["Aryabhata", "Brahmagupta", "Varahamihira", "Bhaskara II"], "a": 2, "d": 3, "topic": "astronomers"}
+{"cat": "science", "q": "The Saha ionisation equation is named after?", "o": ["C.V. Raman", "S.N. Bose", "Meghnad Saha", "J.C. Bose"], "a": 2, "d": 3, "topic": "astronomers"}
+{"cat": "science", "q": "Who discovered Pluto in 1930?", "o": ["Clyde Tombaugh", "Percival Lowell", "Edwin Hubble", "William Herschel"], "a": 0, "d": 3, "topic": "astronomers"}
+{"cat": "science", "q": "Who built the first practical reflecting telescope?", "o": ["Galileo Galilei", "Isaac Newton", "Hans Lippershey", "Johannes Kepler"], "a": 1, "d": 3, "topic": "astronomers"}
+{"cat": "science", "q": "Einstein's theory predicted ripples in space-time called?", "o": ["Radio waves", "Gravitational waves", "Solar winds", "Sound waves"], "a": 1, "d": 2, "topic": "space science"}
+{"cat": "science", "q": "Gravitational waves were first directly detected in?", "o": ["2005", "2015", "2010", "2019"], "a": 1, "d": 3, "topic": "space science"}
+{"cat": "science", "q": "The first image of a black hole was released in?", "o": ["2009", "2019", "2014", "2022"], "a": 1, "d": 3, "topic": "space science"}
+{"cat": "science", "q": "The cosmic microwave background was discovered by?", "o": ["Hubble and Humason", "Michelson and Morley", "Ryle and Hewish", "Penzias and Wilson"], "a": 3, "d": 3, "topic": "space science"}
+{"cat": "science", "q": "Which planet has the most elongated (eccentric) orbit?", "o": ["Mars", "Mercury", "Earth", "Venus"], "a": 1, "d": 3, "topic": "planets"}
+{"cat": "science", "q": "Which planet moves fastest around the Sun?", "o": ["Venus", "Earth", "Mercury", "Jupiter"], "a": 2, "d": 2, "topic": "planets"}
+{"cat": "science", "q": "Which planet's axial tilt is closest to Earth's?", "o": ["Jupiter", "Uranus", "Mars", "Venus"], "a": 2, "d": 3, "topic": "planets"}
+{"cat": "science", "q": "Earth's axis is tilted by about?", "o": ["10.5°", "45°", "23.5°", "90°"], "a": 2, "d": 2, "topic": "planets"}
+{"cat": "science", "q": "Seasons on Earth are mainly caused by?", "o": ["Distance from the Sun", "Speed of rotation", "Solar flares", "Tilt of Earth's axis"], "a": 3, "d": 2, "topic": "planets"}
+{"cat": "science", "q": "In which month is Earth closest to the Sun?", "o": ["July", "January", "March", "October"], "a": 1, "d": 3, "topic": "planets"}
+{"cat": "science", "q": "The longest day in the Northern Hemisphere falls around?", "o": ["21 March", "21 June", "23 September", "22 December"], "a": 1, "d": 1, "topic": "planets"}
+{"cat": "science", "q": "A leap day is added to the calendar every how many years?", "o": ["2", "5", "10", "4"], "a": 3, "d": 1, "topic": "planets"}
+{"cat": "science", "q": "In 'ISRO', what does the 'R' stand for?", "o": ["Rocket", "Remote", "Research", "Regional"], "a": 2, "d": 2, "topic": "space missions"}
+{"cat": "science", "q": "In which year was Chandrayaan-2 launched?", "o": ["2017", "2019", "2021", "2015"], "a": 1, "d": 2, "topic": "space missions"}
+{"cat": "science", "q": "A large floating mass of ice broken off a glacier is an?", "o": ["Glacier", "Moraine", "Crevasse", "Iceberg"], "a": 3, "d": 1, "topic": "glaciers"}
+{"cat": "science", "q": "About what share of an iceberg lies under water?", "o": ["About 90%", "About 50%", "About 10%", "About 30%"], "a": 0, "d": 2, "topic": "glaciers"}
+{"cat": "science", "q": "Deep cracks in a glacier are called?", "o": ["Moraines", "Cirques", "Crevasses", "Fjords"], "a": 2, "d": 3, "topic": "glaciers"}
+{"cat": "science", "q": "A long, deep sea inlet carved by a glacier is a?", "o": ["Delta", "Estuary", "Lagoon", "Fjord"], "a": 3, "d": 2, "topic": "glaciers"}
+{"cat": "science", "q": "Which continent is almost completely covered by an ice sheet?", "o": ["Australia", "Antarctica", "Europe", "South America"], "a": 1, "d": 1, "topic": "glaciers"}
+{"cat": "science", "q": "The area drained by a river and its tributaries is its?", "o": ["Delta", "Estuary", "Catchment area", "Floodplain"], "a": 2, "d": 2, "topic": "rivers"}
+{"cat": "science", "q": "Flat land beside a river that gets flooded is a?", "o": ["Plateau", "Delta", "Mesa", "Floodplain"], "a": 3, "d": 2, "topic": "rivers"}
+{"cat": "science", "q": "Large, looping bends in a river are called?", "o": ["Meanders", "Deltas", "Gorges", "Levees"], "a": 0, "d": 2, "topic": "rivers"}
+{"cat": "science", "q": "A deep, narrow, steep-sided valley cut by a river is a?", "o": ["Gorge", "Delta", "Plain", "Basin"], "a": 0, "d": 2, "topic": "rivers"}
+{"cat": "science", "q": "Where a river meets the sea and waters mix is an?", "o": ["Oasis", "Isthmus", "Archipelago", "Estuary"], "a": 3, "d": 2, "topic": "oceans"}
+{"cat": "science", "q": "The Gulf Stream in the Atlantic is best described as a?", "o": ["Warm current", "Cold current", "Tidal bore", "Deep trench"], "a": 0, "d": 2, "topic": "oceans"}
+{"cat": "science", "q": "Coral reefs are built by tiny animals called?", "o": ["Plankton", "Coral polyps", "Sea urchins", "Jellyfish"], "a": 1, "d": 2, "topic": "oceans"}
+{"cat": "science", "q": "The Great Barrier Reef lies off the coast of?", "o": ["Indonesia", "Brazil", "South Africa", "Australia"], "a": 3, "d": 1, "topic": "oceans"}
+{"cat": "science", "q": "How many high tides do most coasts get each day?", "o": ["1", "2", "3", "4"], "a": 1, "d": 2, "topic": "oceans"}
+{"cat": "science", "q": "The word 'tsunami' comes from which language?", "o": ["Chinese", "Korean", "Malay", "Japanese"], "a": 3, "d": 2, "topic": "oceans"}
+{"cat": "science", "q": "The deep, flat plains of the ocean floor are called?", "o": ["Continental shelves", "Abyssal plains", "Mid-ocean ridges", "Trenches"], "a": 1, "d": 3, "topic": "oceans"}
+{"cat": "science", "q": "The shallow, underwater edge of a continent is the?", "o": ["Continental shelf", "Abyssal plain", "Ocean trench", "Seamount"], "a": 0, "d": 2, "topic": "oceans"}
+{"cat": "science", "q": "A fertile spot in a desert with water is an?", "o": ["Dune", "Lagoon", "Delta", "Oasis"], "a": 3, "d": 1, "topic": "deserts"}
+{"cat": "science", "q": "Crescent-shaped sand dunes are called?", "o": ["Seifs", "Moraines", "Barchans", "Eskers"], "a": 2, "d": 3, "topic": "deserts"}
+{"cat": "science", "q": "A wide, flat-topped area of high land is a?", "o": ["Valley", "Plateau", "Delta", "Basin"], "a": 1, "d": 1, "topic": "landforms"}
+{"cat": "science", "q": "Block mountains are formed mainly by?", "o": ["Faulting", "Folding", "Volcanic eruptions", "Erosion"], "a": 0, "d": 3, "topic": "landforms"}
+{"cat": "science", "q": "Which rock makes up most of the ocean floor?", "o": ["Granite", "Limestone", "Marble", "Basalt"], "a": 3, "d": 3, "topic": "rocks"}
+{"cat": "science", "q": "The continental crust is made mainly of rocks like?", "o": ["Granite", "Basalt", "Marble", "Coal"], "a": 0, "d": 3, "topic": "earth layers"}
+{"cat": "science", "q": "A rock containing a useful metal worth mining is an?", "o": ["Fossil", "Ore", "Gem", "Crystal"], "a": 1, "d": 1, "topic": "rocks"}
+{"cat": "science", "q": "Ruby and sapphire are both forms of which mineral?", "o": ["Quartz", "Beryl", "Corundum", "Topaz"], "a": 2, "d": 3, "topic": "minerals"}
+{"cat": "science", "q": "In 'URL', what does the 'L' stand for?", "o": ["Link", "Language", "Layer", "Locator"], "a": 3, "d": 3, "topic": "internet"}
+{"cat": "science", "q": "In 'HTTP', what does the 'P' stand for?", "o": ["Page", "Program", "Processor", "Protocol"], "a": 3, "d": 2, "topic": "internet"}
+{"cat": "science", "q": "The main page of a website is usually called its?", "o": ["Home page", "Landing pad", "Cover page", "Index card"], "a": 0, "d": 1, "topic": "internet"}
+{"cat": "science", "q": "Clickable text that takes you to another page is a?", "o": ["Hyperlink", "Cookie", "Cache", "Domain"], "a": 0, "d": 1, "topic": "internet"}
+{"cat": "science", "q": "The '.com' in web addresses originally stood for?", "o": ["Computer", "Community", "Commercial", "Communication"], "a": 2, "d": 2, "topic": "internet"}
+{"cat": "science", "q": "The '.edu' domain is mainly used by?", "o": ["Editors", "Electronics firms", "Energy companies", "Educational institutions"], "a": 3, "d": 1, "topic": "internet"}
+{"cat": "science", "q": "What does VPN stand for?", "o": ["Very Private Network", "Visual Public Node", "Virtual Private Network", "Virtual Public Net"], "a": 2, "d": 2, "topic": "internet"}
+{"cat": "science", "q": "Wi-Fi sends data mainly using?", "o": ["Light beams", "Radio waves", "Sound waves", "Copper wires"], "a": 1, "d": 2, "topic": "internet"}
+{"cat": "science", "q": "Bluetooth is named after a medieval king of?", "o": ["Sweden", "Finland", "Iceland", "Denmark"], "a": 3, "d": 3, "topic": "internet"}
+{"cat": "science", "q": "Optical fibre cables carry data as pulses of?", "o": ["Light", "Sound", "Heat", "Electric current"], "a": 0, "d": 2, "topic": "internet"}
+{"cat": "science", "q": "Vint Cerf and Bob Kahn designed which internet protocols?", "o": ["HTTP", "TCP/IP", "FTP", "SMTP"], "a": 1, "d": 3, "topic": "internet"}
+{"cat": "science", "q": "Which protocol is used to send email?", "o": ["SMTP", "FTP", "HTTP", "DNS"], "a": 0, "d": 3, "topic": "internet"}
+{"cat": "science", "q": "In 'FTP', what does the 'F' stand for?", "o": ["File", "Fast", "Free", "Full"], "a": 0, "d": 2, "topic": "internet"}
+{"cat": "science", "q": "Computer design with programs stored in memory is named after?", "o": ["John von Neumann", "Alan Turing", "Charles Babbage", "Claude Shannon"], "a": 0, "d": 2, "topic": "history"}
+{"cat": "science", "q": "Who is called the father of information theory?", "o": ["Claude Shannon", "Alan Turing", "Norbert Wiener", "John von Neumann"], "a": 0, "d": 3, "topic": "history"}
+{"cat": "science", "q": "In 'BASIC', what does the 'B' stand for?", "o": ["Basic", "Binary", "Beginner's", "Business"], "a": 2, "d": 3, "topic": "history"}
+{"cat": "science", "q": "JavaScript was created mainly to make what interactive?", "o": ["Web pages", "Spreadsheets", "Databases", "Printers"], "a": 0, "d": 2, "topic": "history"}
+{"cat": "science", "q": "What does CSS stand for?", "o": ["Computer Style System", "Cascading Style Sheets", "Creative Style Sheets", "Coded Style Syntax"], "a": 1, "d": 2, "topic": "history"}
+{"cat": "science", "q": "SQL is a language used mainly to work with?", "o": ["Images", "Databases", "Music", "Animations"], "a": 1, "d": 2, "topic": "history"}
+{"cat": "science", "q": "'Brain' (1986) is known as the first what for IBM PCs?", "o": ["Computer virus", "Web browser", "Video game", "Spreadsheet"], "a": 0, "d": 3, "topic": "history"}
+{"cat": "science", "q": "The 'Y2K bug' was linked to which year?", "o": ["1999", "2001", "2000", "1900"], "a": 2, "d": 1, "topic": "history"}
+{"cat": "science", "q": "Which logic gate outputs 1 only when its inputs differ?", "o": ["XOR", "AND", "OR", "NOR"], "a": 0, "d": 2, "topic": "logic"}
+{"cat": "science", "q": "In Boolean logic, the value 1 usually means?", "o": ["False", "True", "Null", "Error"], "a": 1, "d": 1, "topic": "logic"}
+{"cat": "science", "q": "What is the binary number 1010 in decimal?", "o": ["8", "12", "10", "5"], "a": 2, "d": 2, "topic": "number systems"}
+{"cat": "science", "q": "What is the decimal number 7 in binary?", "o": ["101", "110", "100", "111"], "a": 3, "d": 2, "topic": "number systems"}
+{"cat": "science", "q": "Animals that live mainly in trees are called?", "o": ["Aquatic", "Terrestrial", "Arboreal", "Nocturnal"], "a": 2, "d": 2, "topic": "adaptation"}
+{"cat": "science", "q": "Plants adapted to very dry places are called?", "o": ["Hydrophytes", "Xerophytes", "Epiphytes", "Halophytes"], "a": 1, "d": 3, "topic": "adaptation"}
+{"cat": "science", "q": "Seasonal long-distance travel by animals is called?", "o": ["Migration", "Hibernation", "Aestivation", "Camouflage"], "a": 0, "d": 1, "topic": "adaptation"}
+{"cat": "science", "q": "Blending into the surroundings to stay hidden is called?", "o": ["Mimicry", "Migration", "Camouflage", "Hibernation"], "a": 2, "d": 1, "topic": "adaptation"}
+{"cat": "science", "q": "Protecting species in their natural habitat is called?", "o": ["Ex-situ conservation", "In-situ conservation", "Cryopreservation", "Cloning"], "a": 1, "d": 2, "topic": "conservation"}
+{"cat": "science", "q": "Biosphere reserves are part of which UNESCO programme?", "o": ["World Heritage", "Man and the Biosphere", "Green Earth", "Save Our Planet"], "a": 1, "d": 3, "topic": "conservation"}
+{"cat": "science", "q": "The Svalbard Global Seed Vault is in which country?", "o": ["Norway", "Sweden", "Iceland", "Canada"], "a": 0, "d": 3, "topic": "conservation"}
+{"cat": "science", "q": "The WWF logo shows which animal?", "o": ["Tiger", "Giant panda", "Polar bear", "Elephant"], "a": 1, "d": 1, "topic": "conservation"}
+{"cat": "science", "q": "The passenger pigeon became extinct in which year?", "o": ["1814", "1964", "1914", "1884"], "a": 2, "d": 3, "topic": "conservation"}
+{"cat": "science", "q": "Wangari Maathai, founder of the Green Belt Movement, was from?", "o": ["Kenya", "Nigeria", "Ghana", "Uganda"], "a": 0, "d": 3, "topic": "conservation"}
+{"cat": "science", "q": "Jane Goodall is famous for her study of?", "o": ["Gorillas", "Orangutans", "Elephants", "Chimpanzees"], "a": 3, "d": 2, "topic": "conservation"}
+{"cat": "science", "q": "Salim Ali was a famous Indian expert on?", "o": ["Snakes", "Tigers", "Butterflies", "Birds"], "a": 3, "d": 1, "topic": "conservation"}
+{"cat": "science", "q": "The rise in Earth's average temperature is called?", "o": ["Global warming", "Ozone depletion", "Acid rain", "El Niño"], "a": 0, "d": 1, "topic": "greenhouse"}
+{"cat": "science", "q": "Without the greenhouse effect, Earth's average temperature would be?", "o": ["About 15 °C", "About 40 °C", "About -100 °C", "About -18 °C"], "a": 3, "d": 3, "topic": "greenhouse"}
+{"cat": "science", "q": "Which UN body assesses the science of climate change?", "o": ["IUCN", "WHO", "IPCC", "UNESCO"], "a": 2, "d": 2, "topic": "greenhouse"}
+{"cat": "science", "q": "Nitrous oxide is commonly known as?", "o": ["Laughing gas", "Marsh gas", "Tear gas", "Mustard gas"], "a": 0, "d": 2, "topic": "greenhouse"}
+{"cat": "science", "q": "Methane is commonly known as?", "o": ["Laughing gas", "Marsh gas", "Tear gas", "Noble gas"], "a": 1, "d": 2, "topic": "greenhouse"}
+{"cat": "science", "q": "The total greenhouse gases a person causes is their?", "o": ["Carbon credit", "Ecological niche", "Carbon footprint", "Carbon sink"], "a": 2, "d": 2, "topic": "greenhouse"}
+{"cat": "science", "q": "Forests and oceans that soak up CO2 are called?", "o": ["Carbon footprints", "Carbon credits", "Carbon sinks", "Heat islands"], "a": 2, "d": 2, "topic": "greenhouse"}
+{"cat": "science", "q": "Cities being warmer than the nearby countryside is the?", "o": ["Greenhouse effect", "Albedo effect", "Doppler effect", "Heat island effect"], "a": 3, "d": 2, "topic": "greenhouse"}
+{"cat": "science", "q": "The Antarctic ozone hole is largest in which season there?", "o": ["Summer", "Autumn", "Spring", "Winter"], "a": 2, "d": 3, "topic": "ozone"}
+{"cat": "science", "q": "Who shared the 1995 Chemistry Nobel for ozone research?", "o": ["Mario Molina", "James Lovelock", "Rachel Carson", "Svante Arrhenius"], "a": 0, "d": 3, "topic": "ozone"}
+{"cat": "science", "q": "Who first calculated CO2's warming effect, in 1896?", "o": ["Charles Keeling", "Svante Arrhenius", "John Tyndall", "Joseph Fourier"], "a": 1, "d": 3, "topic": "greenhouse"}
+{"cat": "science", "q": "The Keeling Curve tracks levels of which gas in the air?", "o": ["Ozone", "Methane", "Carbon dioxide", "Nitrogen"], "a": 2, "d": 3, "topic": "greenhouse"}
+{"cat": "science", "q": "A car's catalytic converter turns which gas into CO2?", "o": ["Nitrogen", "Oxygen", "Carbon monoxide", "Argon"], "a": 2, "d": 2, "topic": "pollution"}

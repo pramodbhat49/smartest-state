@@ -1,0 +1,100 @@
+{"cat": "geography", "q": "Winds blowing from subtropical highs toward the Equator are called what?", "o": ["Westerlies", "Polar easterlies", "Trade winds", "Jet streams"], "a": 2, "d": 2, "topic": "trade winds"}
+{"cat": "geography", "q": "Which planetary winds blow between 30° and 60° latitude?", "o": ["Monsoons", "Westerlies", "Trade winds", "Polar easterlies"], "a": 1, "d": 2, "topic": "westerlies"}
+{"cat": "geography", "q": "The calm low-pressure belt near the Equator is called what?", "o": ["Roaring Forties", "Horse latitudes", "Trade belt", "Doldrums"], "a": 3, "d": 2, "topic": "doldrums"}
+{"cat": "geography", "q": "The calm high-pressure belts near 30° latitude are called what?", "o": ["Doldrums", "Furious Fifties", "Horse latitudes", "Roaring Forties"], "a": 2, "d": 3, "topic": "horse latitudes"}
+{"cat": "geography", "q": "Strong westerly winds near 40° South are called what?", "o": ["Roaring Forties", "Doldrums", "Horse latitudes", "Furious Fifties"], "a": 0, "d": 2, "topic": "roaring forties"}
+{"cat": "geography", "q": "Winds in the Northern Hemisphere are deflected which way?", "o": ["To the right", "To the left", "Straight up", "Not at all"], "a": 0, "d": 3, "topic": "coriolis"}
+{"cat": "geography", "q": "The effect of Earth's spin that deflects winds is called what?", "o": ["Albedo effect", "Greenhouse effect", "Coriolis effect", "Doppler effect"], "a": 2, "d": 2, "topic": "coriolis"}
+{"cat": "geography", "q": "Cyclones in the Northern Hemisphere spin which way?", "o": ["Clockwise", "Up and down", "Anticlockwise", "They do not spin"], "a": 2, "d": 3, "topic": "cyclones"}
+{"cat": "geography", "q": "Tropical cyclones in the Atlantic are called what?", "o": ["Tornadoes", "Monsoons", "Typhoons", "Hurricanes"], "a": 3, "d": 1, "topic": "cyclones"}
+{"cat": "geography", "q": "Tropical cyclones in the north-west Pacific are called what?", "o": ["Typhoons", "Hurricanes", "Blizzards", "Tornadoes"], "a": 0, "d": 2, "topic": "cyclones"}
+{"cat": "geography", "q": "The calm centre of a cyclone is called what?", "o": ["Hub", "Eye", "Funnel", "Core"], "a": 1, "d": 1, "topic": "cyclones"}
+{"cat": "geography", "q": "The hot dry summer wind of north India is called what?", "o": ["Chinook", "Mistral", "Loo", "Bora"], "a": 2, "d": 1, "topic": "local winds"}
+{"cat": "geography", "q": "The warm dry wind on the Rockies' eastern slopes is called what?", "o": ["Sirocco", "Mistral", "Foehn", "Chinook"], "a": 3, "d": 3, "topic": "local winds"}
+{"cat": "geography", "q": "The cold north wind down France's Rhône valley is called what?", "o": ["Mistral", "Sirocco", "Foehn", "Harmattan"], "a": 0, "d": 3, "topic": "local winds"}
+{"cat": "geography", "q": "The dry dusty wind of West Africa, nicknamed \"the doctor\", is called what?", "o": ["Khamsin", "Harmattan", "Sirocco", "Mistral"], "a": 1, "d": 3, "topic": "local winds"}
+{"cat": "geography", "q": "The warm dry wind on the north side of the Alps is called what?", "o": ["Mistral", "Foehn", "Chinook", "Bora"], "a": 1, "d": 3, "topic": "local winds"}
+{"cat": "geography", "q": "The hot wind from the Sahara to southern Italy is called what?", "o": ["Chinook", "Mistral", "Bora", "Sirocco"], "a": 3, "d": 3, "topic": "local winds"}
+{"cat": "geography", "q": "The word monsoon comes from an Arabic word meaning what?", "o": ["Wind", "Rain", "Season", "Sea"], "a": 2, "d": 2, "topic": "monsoon"}
+{"cat": "geography", "q": "During the day, a sea breeze blows in which direction?", "o": ["Hills to valley", "Sea to land", "Pole to Equator", "Land to sea"], "a": 1, "d": 2, "topic": "breezes"}
+{"cat": "geography", "q": "Fast narrow winds high in the atmosphere are called what?", "o": ["Sea breezes", "Monsoons", "Trade winds", "Jet streams"], "a": 3, "d": 2, "topic": "jet streams"}
+{"cat": "geography", "q": "Which instrument measures wind speed?", "o": ["Anemometer", "Seismograph", "Barometer", "Hygrometer"], "a": 0, "d": 2, "topic": "instruments"}
+{"cat": "geography", "q": "A weather vane shows what about the wind?", "o": ["Its moisture", "Its speed", "Its direction", "Its temperature"], "a": 2, "d": 1, "topic": "wind vane"}
+{"cat": "geography", "q": "Winds are named after what?", "o": ["Their speed", "Their season", "Direction they come from", "Direction they go to"], "a": 2, "d": 2, "topic": "wind naming"}
+{"cat": "geography", "q": "The warm Gulf Stream flows in which ocean?", "o": ["Arctic", "Indian", "Atlantic", "Pacific"], "a": 2, "d": 1, "topic": "currents"}
+{"cat": "geography", "q": "Which warm ocean flow keeps north-west Europe's ports ice-free?", "o": ["North Atlantic Drift", "Canary Current", "Labrador Current", "Benguela Current"], "a": 0, "d": 2, "topic": "currents"}
+{"cat": "geography", "q": "La Niña brings unusually cool waters to which ocean?", "o": ["Atlantic", "Indian", "Pacific", "Arctic"], "a": 2, "d": 3, "topic": "La Niña"}
+{"cat": "geography", "q": "The cold ocean flow off the coast of Peru is called what?", "o": ["Gulf Stream", "Agulhas Current", "Humboldt Current", "Kuroshio Current"], "a": 2, "d": 3, "topic": "currents"}
+{"cat": "geography", "q": "The warm Kuroshio flows past which country?", "o": ["South Africa", "Norway", "Chile", "Japan"], "a": 3, "d": 3, "topic": "currents"}
+{"cat": "geography", "q": "The cold Benguela flow runs off which coast?", "o": ["North-east Africa", "South-west Africa", "Western Europe", "East Asia"], "a": 1, "d": 3, "topic": "currents"}
+{"cat": "geography", "q": "Which ocean flow circles Antarctica from west to east?", "o": ["Gulf Stream", "Kuroshio", "North Atlantic Drift", "Antarctic Circumpolar"], "a": 3, "d": 3, "topic": "currents"}
+{"cat": "geography", "q": "The Gulf Stream meets cold Labrador waters at which fishing ground?", "o": ["Grand Banks", "Bay of Fundy", "Sargasso Sea", "Dogger Bank"], "a": 0, "d": 3, "topic": "currents"}
+{"cat": "geography", "q": "Which sea in the Atlantic has no coastline?", "o": ["Weddell Sea", "Sargasso Sea", "Caribbean Sea", "North Sea"], "a": 1, "d": 3, "topic": "seas"}
+{"cat": "geography", "q": "El Niño is the unusual warming of which ocean?", "o": ["Atlantic", "Indian", "Pacific", "Arctic"], "a": 2, "d": 2, "topic": "El Niño"}
+{"cat": "geography", "q": "The warm Agulhas flow passes which country?", "o": ["Morocco", "South Africa", "Peru", "Chile"], "a": 1, "d": 3, "topic": "currents"}
+{"cat": "geography", "q": "The cold Canary flow runs off which continent's west coast?", "o": ["South America", "Africa", "Asia", "Australia"], "a": 1, "d": 3, "topic": "currents"}
+{"cat": "geography", "q": "What mainly causes ocean tides?", "o": ["Winds", "Moon's gravity", "Ocean currents", "Earth's heat"], "a": 1, "d": 1, "topic": "tides"}
+{"cat": "geography", "q": "Spring tides occur at which phases of the Moon?", "o": ["New and full moon", "Waxing crescent", "First and last quarter", "Waning gibbous"], "a": 0, "d": 3, "topic": "tides"}
+{"cat": "geography", "q": "Which Canadian bay has the world's highest tides?", "o": ["Baffin Bay", "James Bay", "Bay of Fundy", "Hudson Bay"], "a": 2, "d": 2, "topic": "tides"}
+{"cat": "geography", "q": "The word tsunami comes from which language?", "o": ["Japanese", "Hawaiian", "Chinese", "Malay"], "a": 0, "d": 2, "topic": "tsunami"}
+{"cat": "geography", "q": "Huge circular systems of ocean flow are called what?", "o": ["Swells", "Gyres", "Eddies", "Fronts"], "a": 1, "d": 3, "topic": "currents"}
+{"cat": "geography", "q": "A delta forms where a river does what?", "o": ["Enters a sea or lake", "Begins at a spring", "Falls over a cliff", "Cuts a gorge"], "a": 0, "d": 1, "topic": "deltas"}
+{"cat": "geography", "q": "The landform delta is named after a letter of which alphabet?", "o": ["Hebrew", "Greek", "Latin", "Arabic"], "a": 1, "d": 2, "topic": "deltas"}
+{"cat": "geography", "q": "A fjord is a narrow sea inlet carved by what?", "o": ["Rivers", "Glaciers", "Waves", "Wind"], "a": 1, "d": 2, "topic": "fjords"}
+{"cat": "geography", "q": "The Sognefjord is in which country?", "o": ["Finland", "Denmark", "Sweden", "Norway"], "a": 3, "d": 3, "topic": "fjords"}
+{"cat": "geography", "q": "A ring-shaped coral reef enclosing a lagoon is called what?", "o": ["Fjord", "Atoll", "Tombolo", "Delta"], "a": 1, "d": 2, "topic": "atolls"}
+{"cat": "geography", "q": "Who proposed that atolls form around sinking volcanic islands?", "o": ["Alfred Wegener", "Isaac Newton", "James Hutton", "Charles Darwin"], "a": 3, "d": 3, "topic": "atolls"}
+{"cat": "geography", "q": "A lake formed from a cut-off river bend is called what?", "o": ["Oxbow lake", "Lagoon", "Crater lake", "Tarn"], "a": 0, "d": 2, "topic": "oxbow lakes"}
+{"cat": "geography", "q": "A loop-like bend in a river is called what?", "o": ["Meander", "Gorge", "Delta", "Levee"], "a": 0, "d": 2, "topic": "meanders"}
+{"cat": "geography", "q": "Icicle-like formations hanging from a cave roof are called what?", "o": ["Stalactites", "Geodes", "Stalagmites", "Pillars"], "a": 0, "d": 2, "topic": "caves"}
+{"cat": "geography", "q": "A U-shaped valley is carved by what?", "o": ["River", "Wind", "Glacier", "Sea waves"], "a": 2, "d": 2, "topic": "glaciers"}
+{"cat": "geography", "q": "A V-shaped valley is usually cut by what?", "o": ["River", "Glacier", "Sea waves", "Wind"], "a": 0, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "Mushroom rocks in deserts are shaped mainly by what?", "o": ["Waves", "Wind", "Rivers", "Glaciers"], "a": 1, "d": 2, "topic": "wind erosion"}
+{"cat": "geography", "q": "Crescent-shaped sand dunes are called what?", "o": ["Barchans", "Drumlins", "Moraines", "Seifs"], "a": 0, "d": 2, "topic": "sand dunes"}
+{"cat": "geography", "q": "Rock debris dumped by a glacier is called what?", "o": ["Levee", "Moraine", "Delta", "Loess"], "a": 1, "d": 2, "topic": "moraines"}
+{"cat": "geography", "q": "Fine wind-blown dust deposits are called what?", "o": ["Laterite", "Loess", "Moraine", "Till"], "a": 1, "d": 3, "topic": "loess"}
+{"cat": "geography", "q": "A huge crater left when a volcano collapses is called what?", "o": ["Crater lake", "Caldera", "Cone", "Vent"], "a": 1, "d": 2, "topic": "calderas"}
+{"cat": "geography", "q": "A hot spring that shoots water into the air is called what?", "o": ["Lagoon", "Caldera", "Fumarole", "Geyser"], "a": 3, "d": 1, "topic": "geysers"}
+{"cat": "geography", "q": "The Old Faithful geyser is in which US national park?", "o": ["Yosemite", "Everglades", "Yellowstone", "Grand Canyon"], "a": 2, "d": 2, "topic": "geysers"}
+{"cat": "geography", "q": "Which river carved the Grand Canyon?", "o": ["Mississippi", "Colorado", "Missouri", "Rio Grande"], "a": 1, "d": 1, "topic": "canyons"}
+{"cat": "geography", "q": "The Himalayas are which type of mountains?", "o": ["Volcanic mountains", "Block mountains", "Fold mountains", "Residual mountains"], "a": 2, "d": 2, "topic": "fold mountains"}
+{"cat": "geography", "q": "Patna stands on which river?", "o": ["Yamuna", "Ganga", "Gomti", "Narmada"], "a": 1, "d": 1, "topic": "river cities"}
+{"cat": "geography", "q": "Kanpur stands on which river?", "o": ["Yamuna", "Betwa", "Gomti", "Ganga"], "a": 3, "d": 1, "topic": "river cities"}
+{"cat": "geography", "q": "Haridwar stands on which river?", "o": ["Ganga", "Beas", "Sutlej", "Yamuna"], "a": 0, "d": 1, "topic": "river cities"}
+{"cat": "geography", "q": "Nashik stands on which river?", "o": ["Godavari", "Bhima", "Krishna", "Tapi"], "a": 0, "d": 2, "topic": "river cities"}
+{"cat": "geography", "q": "Tiruchirappalli stands on which river?", "o": ["Kaveri", "Vaigai", "Penna", "Krishna"], "a": 0, "d": 2, "topic": "river cities"}
+{"cat": "geography", "q": "Madurai stands on which river?", "o": ["Tamirabarani", "Vaigai", "Palar", "Kaveri"], "a": 1, "d": 2, "topic": "river cities"}
+{"cat": "geography", "q": "Hyderabad stands on which river?", "o": ["Tungabhadra", "Krishna", "Godavari", "Musi"], "a": 3, "d": 2, "topic": "river cities"}
+{"cat": "geography", "q": "Srinagar stands on which river?", "o": ["Chenab", "Ravi", "Indus", "Jhelum"], "a": 3, "d": 2, "topic": "river cities"}
+{"cat": "geography", "q": "Ludhiana lies near which river?", "o": ["Ravi", "Chenab", "Sutlej", "Beas"], "a": 2, "d": 3, "topic": "river cities"}
+{"cat": "geography", "q": "Kota stands on which river?", "o": ["Luni", "Mahi", "Chambal", "Banas"], "a": 2, "d": 2, "topic": "river cities"}
+{"cat": "geography", "q": "Ujjain stands on which river?", "o": ["Betwa", "Narmada", "Shipra", "Chambal"], "a": 2, "d": 2, "topic": "river cities"}
+{"cat": "geography", "q": "Rajahmundry stands on which river?", "o": ["Godavari", "Krishna", "Penna", "Mahanadi"], "a": 0, "d": 3, "topic": "river cities"}
+{"cat": "geography", "q": "At Prayagraj, the Ganga meets which river?", "o": ["Yamuna", "Gomti", "Ghaghara", "Son"], "a": 0, "d": 1, "topic": "river cities"}
+{"cat": "geography", "q": "Pune stands where the Mula meets which river?", "o": ["Mutha", "Krishna", "Godavari", "Bhima"], "a": 0, "d": 3, "topic": "river cities"}
+{"cat": "geography", "q": "Leh lies in which river's valley?", "o": ["Chenab", "Sutlej", "Indus", "Jhelum"], "a": 2, "d": 3, "topic": "river cities"}
+{"cat": "geography", "q": "Buckingham Palace is in which city?", "o": ["London", "Windsor", "Oxford", "Edinburgh"], "a": 0, "d": 1, "topic": "landmarks"}
+{"cat": "geography", "q": "Topkapı Palace stands in which city?", "o": ["Cairo", "Ankara", "Athens", "Istanbul"], "a": 3, "d": 3, "topic": "landmarks"}
+{"cat": "geography", "q": "The Tivoli Gardens are in which city?", "o": ["Oslo", "Amsterdam", "Copenhagen", "Stockholm"], "a": 2, "d": 2, "topic": "landmarks"}
+{"cat": "geography", "q": "The Rijksmuseum is in which city?", "o": ["Rotterdam", "Amsterdam", "Antwerp", "Brussels"], "a": 1, "d": 2, "topic": "landmarks"}
+{"cat": "geography", "q": "Schönbrunn Palace is in which city?", "o": ["Munich", "Budapest", "Vienna", "Prague"], "a": 2, "d": 3, "topic": "landmarks"}
+{"cat": "geography", "q": "Mehrangarh Fort overlooks which city?", "o": ["Bikaner", "Jaipur", "Jodhpur", "Udaipur"], "a": 2, "d": 2, "topic": "landmarks"}
+{"cat": "geography", "q": "The Lake Palace stands in a lake in which city?", "o": ["Udaipur", "Bhopal", "Jaipur", "Srinagar"], "a": 0, "d": 2, "topic": "landmarks"}
+{"cat": "geography", "q": "Rashtrapati Bhavan is in which city?", "o": ["Shimla", "Mumbai", "Kolkata", "New Delhi"], "a": 3, "d": 2, "topic": "landmarks"}
+{"cat": "geography", "q": "The Rumi Darwaza stands in which city?", "o": ["Agra", "Lucknow", "Bhopal", "Patna"], "a": 1, "d": 3, "topic": "landmarks"}
+{"cat": "geography", "q": "The Genbaku Dome peace memorial is in which city?", "o": ["Tokyo", "Nagasaki", "Osaka", "Hiroshima"], "a": 3, "d": 2, "topic": "landmarks"}
+{"cat": "geography", "q": "Sugarloaf Mountain rises over which city's bay?", "o": ["Lisbon", "Salvador", "São Paulo", "Rio de Janeiro"], "a": 3, "d": 3, "topic": "landmarks"}
+{"cat": "geography", "q": "The Obelisco is a famous landmark of which city?", "o": ["Bogotá", "Lima", "Santiago", "Buenos Aires"], "a": 3, "d": 3, "topic": "landmarks"}
+{"cat": "geography", "q": "The Zócalo is the main square of which city?", "o": ["Bogotá", "Lima", "Mexico City", "Madrid"], "a": 2, "d": 3, "topic": "landmarks"}
+{"cat": "geography", "q": "The Willis Tower skyscraper is in which city?", "o": ["Detroit", "Houston", "New York", "Chicago"], "a": 3, "d": 2, "topic": "landmarks"}
+{"cat": "geography", "q": "The Lincoln Memorial is in which city?", "o": ["Washington DC", "New York", "Boston", "Philadelphia"], "a": 0, "d": 2, "topic": "landmarks"}
+{"cat": "geography", "q": "The Soo Locks link Lake Superior with which lake?", "o": ["Lake Erie", "Lake Michigan", "Lake Huron", "Lake Ontario"], "a": 2, "d": 3, "topic": "canals"}
+{"cat": "geography", "q": "The White Sea-Baltic Canal is in which country?", "o": ["Sweden", "Finland", "Norway", "Russia"], "a": 3, "d": 2, "topic": "canals"}
+{"cat": "geography", "q": "The Rhine-Main-Danube Canal is in which country?", "o": ["France", "Hungary", "Austria", "Germany"], "a": 3, "d": 3, "topic": "canals"}
+{"cat": "geography", "q": "Which is India's longest canal?", "o": ["Sirhind Canal", "Buckingham Canal", "Agra Canal", "Indira Gandhi Canal"], "a": 3, "d": 2, "topic": "canals"}
+{"cat": "geography", "q": "The Buckingham Canal runs along which Indian coast?", "o": ["Malabar Coast", "Konkan Coast", "Kutch coast", "Coromandel Coast"], "a": 3, "d": 3, "topic": "canals"}
+{"cat": "geography", "q": "Valparaíso is a major port of which country?", "o": ["Argentina", "Peru", "Brazil", "Chile"], "a": 3, "d": 2, "topic": "ports"}
+{"cat": "geography", "q": "Callao is the main port serving which capital?", "o": ["Santiago", "Bogotá", "Quito", "Lima"], "a": 3, "d": 3, "topic": "ports"}
+{"cat": "geography", "q": "Mombasa is a major port of which country?", "o": ["Kenya", "Uganda", "Tanzania", "Somalia"], "a": 0, "d": 2, "topic": "ports"}
+{"cat": "geography", "q": "Durban is a major port of which country?", "o": ["Mozambique", "South Africa", "Kenya", "Namibia"], "a": 1, "d": 2, "topic": "ports"}
+{"cat": "geography", "q": "Gdańsk is a port on which sea?", "o": ["Black Sea", "Baltic Sea", "North Sea", "Adriatic Sea"], "a": 1, "d": 2, "topic": "ports"}

@@ -1,0 +1,100 @@
+{"cat": "sports", "q": "What is the official length of a marathon?", "o": ["40 km", "42.195 km", "42 km", "45.5 km"], "a": 1, "d": 1, "topic": "Marathon"}
+{"cat": "sports", "q": "The 42.195 km marathon distance was first run at which Games?", "o": ["1908 London", "1896 Athens", "1924 Paris", "1900 Paris"], "a": 0, "d": 2, "topic": "Marathon"}
+{"cat": "sports", "q": "The marathon recalls the legendary run of which Greek messenger?", "o": ["Leonidas", "Pheidippides", "Achilles", "Spyridon"], "a": 1, "d": 2, "topic": "Marathon"}
+{"cat": "sports", "q": "What is the distance of a half marathon, roughly?", "o": ["20 km", "21.1 km", "25 km", "18 km"], "a": 1, "d": 1, "topic": "Marathon"}
+{"cat": "sports", "q": "What is a race longer than a marathon called?", "o": ["Steeplechase", "Half marathon", "Relay", "Ultramarathon"], "a": 3, "d": 1, "topic": "Marathon"}
+{"cat": "sports", "q": "Which city hosts the world's oldest annual marathon?", "o": ["London", "New York", "Boston", "Berlin"], "a": 2, "d": 3, "topic": "Marathon"}
+{"cat": "sports", "q": "How many events make up the decathlon?", "o": ["8", "7", "10", "12"], "a": 2, "d": 1, "topic": "Combined events"}
+{"cat": "sports", "q": "How many events make up the heptathlon?", "o": ["5", "6", "7", "10"], "a": 2, "d": 1, "topic": "Combined events"}
+{"cat": "sports", "q": "Who competes in the Olympic heptathlon?", "o": ["Women", "Men", "Juniors", "Mixed teams"], "a": 0, "d": 2, "topic": "Combined events"}
+{"cat": "sports", "q": "Over how many days is the decathlon held?", "o": ["1", "3", "4", "2"], "a": 3, "d": 2, "topic": "Combined events"}
+{"cat": "sports", "q": "What is the final event of the decathlon?", "o": ["400 m", "1500 m", "Javelin", "Pole vault"], "a": 1, "d": 2, "topic": "Combined events"}
+{"cat": "sports", "q": "What is the final event of the heptathlon?", "o": ["200 m", "Javelin", "800 m", "Long jump"], "a": 2, "d": 2, "topic": "Combined events"}
+{"cat": "sports", "q": "What is the first event of the decathlon?", "o": ["100 m", "Long jump", "Shot put", "400 m"], "a": 0, "d": 3, "topic": "Combined events"}
+{"cat": "sports", "q": "What is the distance of the men's sprint hurdles race?", "o": ["110 m", "100 m", "120 m", "90 m"], "a": 0, "d": 2, "topic": "Hurdles"}
+{"cat": "sports", "q": "What is the distance of the women's sprint hurdles race?", "o": ["110 m", "80 m", "100 m", "120 m"], "a": 2, "d": 2, "topic": "Hurdles"}
+{"cat": "sports", "q": "How many hurdles are there in a 400 m hurdles race?", "o": ["10", "8", "12", "9"], "a": 0, "d": 2, "topic": "Hurdles"}
+{"cat": "sports", "q": "In which race do runners jump over barriers in their lanes?", "o": ["Hurdles", "Steeplechase", "Relay", "Sprint walk"], "a": 0, "d": 1, "topic": "Hurdles"}
+{"cat": "sports", "q": "Which track race has barriers and a water pit?", "o": ["Hurdles", "Cross-country", "Relay", "Steeplechase"], "a": 3, "d": 1, "topic": "Steeplechase"}
+{"cat": "sports", "q": "What is the standard Olympic steeplechase distance?", "o": ["2000 m", "3000 m", "5000 m", "1500 m"], "a": 1, "d": 2, "topic": "Steeplechase"}
+{"cat": "sports", "q": "What does the men's shot weigh?", "o": ["7.26 kg", "5 kg", "6 kg", "8.5 kg"], "a": 0, "d": 3, "topic": "Throws"}
+{"cat": "sports", "q": "What does the men's javelin weigh?", "o": ["600 g", "1 kg", "700 g", "800 g"], "a": 3, "d": 3, "topic": "Throws"}
+{"cat": "sports", "q": "What does the men's discus weigh?", "o": ["1 kg", "1.5 kg", "2 kg", "3 kg"], "a": 2, "d": 3, "topic": "Throws"}
+{"cat": "sports", "q": "The hammer is a metal ball attached to what?", "o": ["A steel wire", "A chain", "A rope", "A wooden rod"], "a": 0, "d": 2, "topic": "Throws"}
+{"cat": "sports", "q": "Discus and hammer are thrown from inside a protective what?", "o": ["Trench", "Cage", "Tunnel", "Tent"], "a": 1, "d": 2, "topic": "Throws"}
+{"cat": "sports", "q": "In shot put, the shot must start close to which body part?", "o": ["Hip", "Waist", "Neck", "Knee"], "a": 2, "d": 2, "topic": "Throws"}
+{"cat": "sports", "q": "For a valid javelin throw, which part must land first?", "o": ["Tail", "Grip", "Metal tip", "Middle"], "a": 2, "d": 2, "topic": "Throws"}
+{"cat": "sports", "q": "How many throwing events are there in Olympic athletics?", "o": ["3", "5", "4", "6"], "a": 2, "d": 2, "topic": "Throws"}
+{"cat": "sports", "q": "Which field event involves pushing a heavy metal ball?", "o": ["Shot put", "Discus throw", "Hammer throw", "Javelin throw"], "a": 0, "d": 1, "topic": "Throws"}
+{"cat": "sports", "q": "What are the three phases of the triple jump?", "o": ["Skip, hop, jump", "Run, step, leap", "Hop, step, jump", "Step, skip, hop"], "a": 2, "d": 1, "topic": "Jumps"}
+{"cat": "sports", "q": "Which high jump style goes over the bar backwards?", "o": ["Western Roll", "Fosbury Flop", "Scissors", "Straddle"], "a": 1, "d": 1, "topic": "Jumps"}
+{"cat": "sports", "q": "Dick Fosbury won high jump gold with his flop at which Games?", "o": ["1964 Tokyo", "1968 Mexico City", "1972 Munich", "1976 Montreal"], "a": 1, "d": 2, "topic": "Jumps"}
+{"cat": "sports", "q": "How many failed attempts in a row eliminate a high jumper?", "o": ["2", "4", "5", "3"], "a": 3, "d": 2, "topic": "Jumps"}
+{"cat": "sports", "q": "In long jump, overstepping which board is a foul?", "o": ["Starting block", "Landing board", "Take-off board", "Runway marker"], "a": 2, "d": 2, "topic": "Jumps"}
+{"cat": "sports", "q": "A long jump is measured to which mark in the sand?", "o": ["Furthest from board", "Heel mark only", "Middle mark", "Nearest to take-off"], "a": 3, "d": 2, "topic": "Jumps"}
+{"cat": "sports", "q": "Where does a pole vaulter plant the pole before take-off?", "o": ["The pit", "The box", "The cup", "The groove"], "a": 1, "d": 3, "topic": "Jumps"}
+{"cat": "sports", "q": "In which event do athletes clear a bar without a pole?", "o": ["Long jump", "Pole vault", "Triple jump", "High jump"], "a": 3, "d": 1, "topic": "Jumps"}
+{"cat": "sports", "q": "Which jumping event lands in a sand pit after one leap?", "o": ["High jump", "Pole vault", "Hurdles", "Long jump"], "a": 3, "d": 1, "topic": "Jumps"}
+{"cat": "sports", "q": "Starting blocks are used in races up to what distance?", "o": ["200 m", "400 m", "800 m", "100 m"], "a": 1, "d": 2, "topic": "Sprints"}
+{"cat": "sports", "q": "What is the command after \"On your marks\" in a sprint start?", "o": ["Ready", "Set", "Steady", "Go now"], "a": 1, "d": 1, "topic": "Sprints"}
+{"cat": "sports", "q": "Under World Athletics rules since 2010, how many false starts disqualify?", "o": ["2", "3", "0", "1"], "a": 3, "d": 2, "topic": "Sprints"}
+{"cat": "sports", "q": "A reaction time under how many seconds counts as a false start?", "o": ["0.2 s", "0.05 s", "0.3 s", "0.1 s"], "a": 3, "d": 3, "topic": "Sprints"}
+{"cat": "sports", "q": "What is the shortest outdoor sprint at the Olympics?", "o": ["60 m", "50 m", "200 m", "100 m"], "a": 3, "d": 1, "topic": "Sprints"}
+{"cat": "sports", "q": "Which race is called the \"blue riband\" event of athletics?", "o": ["Marathon", "1500 m", "400 m", "100 m"], "a": 3, "d": 2, "topic": "Sprints"}
+{"cat": "sports", "q": "Which body part decides when a runner has finished a race?", "o": ["Torso", "Head", "Foot", "Hand"], "a": 0, "d": 2, "topic": "Sprints"}
+{"cat": "sports", "q": "A sprint is ruled wind-assisted if the tailwind exceeds what?", "o": ["2 m/s", "1 m/s", "3 m/s", "5 m/s"], "a": 0, "d": 3, "topic": "Sprints"}
+{"cat": "sports", "q": "Which official fires the gun to start a race?", "o": ["Umpire", "Starter", "Marshal", "Timekeeper"], "a": 1, "d": 1, "topic": "Sprints"}
+{"cat": "sports", "q": "What object do relay runners pass to each other?", "o": ["Torch", "Baton", "Flag", "Ribbon"], "a": 1, "d": 1, "topic": "Relays"}
+{"cat": "sports", "q": "How many runners make up a relay team?", "o": ["3", "4", "5", "6"], "a": 1, "d": 1, "topic": "Relays"}
+{"cat": "sports", "q": "What is the runner on the last leg of a relay called?", "o": ["Anchor", "Captain", "Closer", "Pacer"], "a": 0, "d": 1, "topic": "Relays"}
+{"cat": "sports", "q": "Where must the baton be passed in a relay?", "o": ["Penalty zone", "Exchange zone", "Neutral zone", "End zone"], "a": 1, "d": 2, "topic": "Relays"}
+{"cat": "sports", "q": "Which sprint relay is run entirely in lanes?", "o": ["4x400 m", "4x100 m", "4x800 m", "4x1500 m"], "a": 1, "d": 2, "topic": "Relays"}
+{"cat": "sports", "q": "The mixed 4x400 m relay debuted at which Olympics?", "o": ["Tokyo 2020", "Rio 2016", "London 2012", "Paris 2024"], "a": 0, "d": 2, "topic": "Relays"}
+{"cat": "sports", "q": "What is the total distance of a 4x400 m relay?", "o": ["1200 m", "2000 m", "800 m", "1600 m"], "a": 3, "d": 1, "topic": "Relays"}
+{"cat": "sports", "q": "In race walking, what must always be in contact with the ground?", "o": ["Both feet", "One foot", "Both heels", "A toe"], "a": 1, "d": 2, "topic": "Race walking"}
+{"cat": "sports", "q": "Which race walk was dropped from the Olympics after Tokyo 2020?", "o": ["20 km", "10 km", "50 km", "35 km"], "a": 2, "d": 3, "topic": "Race walking"}
+{"cat": "sports", "q": "How long is one lap of a standard outdoor athletics track?", "o": ["200 m", "300 m", "500 m", "400 m"], "a": 3, "d": 1, "topic": "Track"}
+{"cat": "sports", "q": "In which direction do athletes run around a track?", "o": ["Clockwise", "Anticlockwise", "Either way", "Changes each lap"], "a": 1, "d": 1, "topic": "Track"}
+{"cat": "sports", "q": "How much of a 400 m race is run in lanes?", "o": ["First bend", "First 100 m", "Whole race", "Last 100 m"], "a": 2, "d": 2, "topic": "Track"}
+{"cat": "sports", "q": "In the 800 m, runners stay in lanes until when?", "o": ["End of first lap", "End of first bend", "Whole race", "Last 100 m"], "a": 1, "d": 3, "topic": "Track"}
+{"cat": "sports", "q": "How long is one lap of a standard indoor track?", "o": ["400 m", "300 m", "200 m", "150 m"], "a": 2, "d": 2, "topic": "Track"}
+{"cat": "sports", "q": "Which race is known as the \"metric mile\"?", "o": ["1500 m", "1000 m", "1600 m", "800 m"], "a": 0, "d": 2, "topic": "Track"}
+{"cat": "sports", "q": "To the nearest metre, how long is a mile?", "o": ["1609 m", "1500 m", "1650 m", "1700 m"], "a": 0, "d": 2, "topic": "Track"}
+{"cat": "sports", "q": "The 1500 m is how many laps of a 400 m track?", "o": ["3.5", "4", "4.25", "3.75"], "a": 3, "d": 2, "topic": "Track"}
+{"cat": "sports", "q": "The 10,000 m is how many laps of a 400 m track?", "o": ["25", "20", "24", "30"], "a": 0, "d": 2, "topic": "Track"}
+{"cat": "sports", "q": "What does a bell signal during a track race?", "o": ["False start", "Halfway", "Water break", "Final lap"], "a": 3, "d": 1, "topic": "Track"}
+{"cat": "sports", "q": "A pacemaker in a distance race is often nicknamed what?", "o": ["Tortoise", "Fox", "Rabbit", "Cheetah"], "a": 2, "d": 2, "topic": "Track"}
+{"cat": "sports", "q": "Which Swedish term for \"speed play\" names a training method?", "o": ["Tabata", "Fartlek", "Plyometrics", "Intervals"], "a": 1, "d": 3, "topic": "Training"}
+{"cat": "sports", "q": "In athletics results, what does DNF stand for?", "o": ["Did Not Falter", "Do Not Follow", "Did Not Finish", "Disqualified"], "a": 2, "d": 1, "topic": "Terms"}
+{"cat": "sports", "q": "In athletics, what does PB stand for?", "o": ["Point bonus", "Pace break", "Prime bid", "Personal best"], "a": 3, "d": 1, "topic": "Terms"}
+{"cat": "sports", "q": "Running, jumping and throwing events are together called what?", "o": ["Gymnastics", "Aquatics", "Combat sports", "Track and field"], "a": 3, "d": 1, "topic": "Terms"}
+{"cat": "sports", "q": "What is athletics' world governing body called?", "o": ["FIFA", "World Athletics", "World Aquatics", "IWF"], "a": 1, "d": 1, "topic": "Governing bodies"}
+{"cat": "sports", "q": "In which year was the IAAF renamed World Athletics?", "o": ["2012", "2001", "2019", "2021"], "a": 2, "d": 3, "topic": "Governing bodies"}
+{"cat": "sports", "q": "Where is World Athletics headquartered?", "o": ["Monaco", "Lausanne", "Paris", "Geneva"], "a": 0, "d": 3, "topic": "Governing bodies"}
+{"cat": "sports", "q": "In which year was the IAAF founded?", "o": ["1896", "1924", "1912", "1946"], "a": 2, "d": 3, "topic": "Governing bodies"}
+{"cat": "sports", "q": "What is India's national athletics body called?", "o": ["AFI", "SAI", "IOA", "BFI"], "a": 0, "d": 2, "topic": "Governing bodies"}
+{"cat": "sports", "q": "Where were the first World Athletics Championships held in 1983?", "o": ["Helsinki", "Rome", "Tokyo", "Stuttgart"], "a": 0, "d": 2, "topic": "Championships"}
+{"cat": "sports", "q": "In which year did the Diamond League series begin?", "o": ["1998", "2005", "2010", "2015"], "a": 2, "d": 3, "topic": "Championships"}
+{"cat": "sports", "q": "Which Indian sprinter was called the \"Flying Sikh\"?", "o": ["Milkha Singh", "Gurbachan Singh", "Sriram Singh", "Makhan Singh"], "a": 0, "d": 1, "topic": "Indian athletes"}
+{"cat": "sports", "q": "Milkha Singh finished fourth in which event at the 1960 Olympics?", "o": ["200 m", "800 m", "400 m hurdles", "400 m"], "a": 3, "d": 2, "topic": "Indian athletes"}
+{"cat": "sports", "q": "Milkha Singh won 1958 Commonwealth Games gold in which city?", "o": ["London", "Perth", "Cardiff", "Vancouver"], "a": 2, "d": 3, "topic": "Indian athletes"}
+{"cat": "sports", "q": "Which Indian athlete is called the \"Payyoli Express\"?", "o": ["Shiny Wilson", "Hima Das", "PT Usha", "Dutee Chand"], "a": 2, "d": 1, "topic": "Indian athletes"}
+{"cat": "sports", "q": "PT Usha missed a 1984 Olympic medal by 1/100 s in which event?", "o": ["400 m", "400 m hurdles", "200 m", "100 m hurdles"], "a": 1, "d": 2, "topic": "Indian athletes"}
+{"cat": "sports", "q": "Anju Bobby George won 2003 World Championships bronze in which event?", "o": ["Long jump", "Triple jump", "High jump", "Heptathlon"], "a": 0, "d": 2, "topic": "Indian athletes"}
+{"cat": "sports", "q": "Where did Neeraj Chopra win the 2023 World Championships gold?", "o": ["Eugene", "Doha", "Tokyo", "Budapest"], "a": 3, "d": 2, "topic": "Indian athletes"}
+{"cat": "sports", "q": "What was Neeraj Chopra's gold-winning throw at Tokyo 2020?", "o": ["89.94 m", "87.58 m", "86.47 m", "90.00 m"], "a": 1, "d": 3, "topic": "Indian athletes"}
+{"cat": "sports", "q": "National Javelin Day in India is marked on which date?", "o": ["29 August", "7 August", "15 August", "23 June"], "a": 1, "d": 2, "topic": "Indian athletes"}
+{"cat": "sports", "q": "Gurbachan Singh Randhawa was fifth at the 1964 Olympics in which event?", "o": ["High jump", "Decathlon", "400 m", "110 m hurdles"], "a": 3, "d": 3, "topic": "Indian athletes"}
+{"cat": "sports", "q": "Who was the first Indian woman to win Asian Games individual gold?", "o": ["PT Usha", "Shiny Wilson", "Kamaljeet Sandhu", "Geeta Zutshi"], "a": 2, "d": 3, "topic": "Indian athletes"}
+{"cat": "sports", "q": "Hima Das won the 2018 World U20 gold in which event?", "o": ["400 m", "200 m", "100 m", "800 m"], "a": 0, "d": 2, "topic": "Indian athletes"}
+{"cat": "sports", "q": "Avinash Sable is known for which athletics event?", "o": ["Marathon", "Javelin", "Steeplechase", "High jump"], "a": 2, "d": 2, "topic": "Indian athletes"}
+{"cat": "sports", "q": "Krishna Poonia won 2010 Commonwealth Games gold in which event?", "o": ["Shot put", "Discus throw", "Javelin throw", "Long jump"], "a": 1, "d": 2, "topic": "Indian athletes"}
+{"cat": "sports", "q": "Neeraj Chopra won the 2022 Diamond League final in which city?", "o": ["Brussels", "Doha", "Zurich", "Monaco"], "a": 2, "d": 3, "topic": "Indian athletes"}
+{"cat": "sports", "q": "The 5000 m is how many laps of a 400 m track?", "o": ["12.5", "12", "13", "11.5"], "a": 0, "d": 2, "topic": "Track"}
+{"cat": "sports", "q": "Which throwing implement is shaped like a spear?", "o": ["Javelin", "Discus", "Hammer", "Shot"], "a": 0, "d": 1, "topic": "Throws"}
+{"cat": "sports", "q": "In which event is a flat, round plate thrown?", "o": ["Shot put", "Hammer throw", "Javelin throw", "Discus throw"], "a": 3, "d": 1, "topic": "Throws"}
+{"cat": "sports", "q": "Which sprint race is run around exactly one bend?", "o": ["100 m", "400 m", "60 m", "200 m"], "a": 3, "d": 2, "topic": "Sprints"}
+{"cat": "sports", "q": "What is the shortest sprint at the World Indoor Championships?", "o": ["50 m", "100 m", "60 m", "40 m"], "a": 2, "d": 2, "topic": "Sprints"}
+{"cat": "sports", "q": "What is the standard individual Olympic race walk distance?", "o": ["20 km", "10 km", "30 km", "42 km"], "a": 0, "d": 2, "topic": "Race walking"}
+{"cat": "sports", "q": "Decathlon and heptathlon are known together as what?", "o": ["Field events", "Road events", "Relay events", "Combined events"], "a": 3, "d": 2, "topic": "Combined events"}
+{"cat": "sports", "q": "What is the straight stretch before the finish line called?", "o": ["Back straight", "Bend", "Apron", "Home straight"], "a": 3, "d": 1, "topic": "Track"}

@@ -1,0 +1,100 @@
+{"cat": "india", "q": "Who replaced D.P. Khaitan on the Drafting Committee?", "o": ["K.M. Munshi", "N. Madhava Rau", "T.T. Krishnamachari", "B.N. Rau"], "a": 2, "d": 3, "topic": "Drafting Committee"}
+{"cat": "india", "q": "As used in the Preamble, 'Republic' means the head of state is?", "o": ["Hereditary", "Elected", "Nominated", "Appointed"], "a": 1, "d": 2, "topic": "Preamble"}
+{"cat": "india", "q": "Who is known as the Father of the Indian Constitution?", "o": ["Jawaharlal Nehru", "B.R. Ambedkar", "Sardar Patel", "Rajendra Prasad"], "a": 1, "d": 1, "topic": "Constitution makers"}
+{"cat": "india", "q": "The national calendar is used officially alongside which calendar?", "o": ["Gregorian", "Julian", "Chinese", "Mayan"], "a": 0, "d": 2, "topic": "National Calendar"}
+{"cat": "india", "q": "In which year was the Council of States renamed Rajya Sabha?", "o": ["1950", "1952", "1954", "1956"], "a": 2, "d": 3, "topic": "Rajya Sabha"}
+{"cat": "india", "q": "A Lok Sabha where no party has a majority is called a?", "o": ["Coalition House", "Lame-duck House", "Minority House", "Hung Parliament"], "a": 3, "d": 1, "topic": "Parliament"}
+{"cat": "india", "q": "How long can the Rajya Sabha hold a money bill?", "o": ["14 days", "6 months", "30 days", "7 days"], "a": 0, "d": 2, "topic": "Parliament"}
+{"cat": "india", "q": "At most, how long can a Legislative Council hold up an ordinary bill?", "o": ["4 months", "14 days", "1 year", "6 months"], "a": 0, "d": 3, "topic": "State Legislature"}
+{"cat": "india", "q": "Who fixes the date for electing the Lok Sabha Speaker?", "o": ["Pro-tem Speaker", "President", "Election Commission", "Prime Minister"], "a": 1, "d": 3, "topic": "Speaker"}
+{"cat": "india", "q": "The saffron band of the flag stands for?", "o": ["Wealth and trade", "Strength and courage", "Peace and truth", "Growth and fertility"], "a": 1, "d": 2, "topic": "National Flag"}
+{"cat": "india", "q": "Who wrote India's National Anthem?", "o": ["Rabindranath Tagore", "Muhammad Iqbal", "Bankim Chandra", "Sarojini Naidu"], "a": 0, "d": 1, "topic": "National Anthem"}
+{"cat": "india", "q": "To be an SC judge, how many years must one have been a HC judge?", "o": ["3 years", "5 years", "7 years", "10 years"], "a": 1, "d": 3, "topic": "Supreme Court"}
+{"cat": "india", "q": "Who decides defection cases of Lok Sabha members?", "o": ["Speaker", "Election Commission", "President", "Supreme Court"], "a": 0, "d": 2, "topic": "Speaker"}
+{"cat": "india", "q": "Which Act introduced dyarchy in the provinces?", "o": ["Regulating Act 1773", "Govt of India Act 1919", "Indian Councils Act 1892", "Govt of India Act 1935"], "a": 1, "d": 3, "topic": "Sources"}
+{"cat": "india", "q": "Which 1967 case held Parliament cannot amend Fundamental Rights?", "o": ["Shankari Prasad", "Golaknath", "Minerva Mills", "Kesavananda Bharati"], "a": 1, "d": 2, "topic": "Fundamental Rights"}
+{"cat": "india", "q": "Which right was dropped from Fundamental Rights in 1978?", "o": ["Right to vote", "Right to equality", "Right to education", "Right to property"], "a": 3, "d": 1, "topic": "Fundamental Rights"}
+{"cat": "india", "q": "In a normal year, the national calendar's year begins on?", "o": ["21 June", "22 March", "1 January", "14 April"], "a": 1, "d": 3, "topic": "National Calendar"}
+{"cat": "india", "q": "Under Article 226, High Courts can issue writs for rights and also for?", "o": ["Tax rates", "Other legal purposes", "Foreign treaties", "Election results"], "a": 1, "d": 3, "topic": "High Court"}
+{"cat": "india", "q": "The Vice-President is a member of which House?", "o": ["Both Houses", "Lok Sabha", "Rajya Sabha", "Neither House"], "a": 3, "d": 3, "topic": "Vice-President"}
+{"cat": "india", "q": "Which Schedule contains the anti-defection law?", "o": ["Ninth", "Eighth", "Eleventh", "Tenth"], "a": 3, "d": 2, "topic": "Schedules"}
+{"cat": "india", "q": "A member of a state Legislative Assembly is called an?", "o": ["Alderman", "MLC", "MP", "MLA"], "a": 3, "d": 1, "topic": "State Legislature"}
+{"cat": "india", "q": "Criminal law is a subject in which list?", "o": ["Concurrent List", "Residuary", "Union List", "State List"], "a": 0, "d": 3, "topic": "Seventh Schedule"}
+{"cat": "india", "q": "Who called Article 32 the 'heart and soul' of the Constitution?", "o": ["K.M. Munshi", "Jawaharlal Nehru", "Rajendra Prasad", "B.R. Ambedkar"], "a": 3, "d": 2, "topic": "Fundamental Rights"}
+{"cat": "india", "q": "Which article lists the Fundamental Duties?", "o": ["Article 51", "Article 51A", "Article 21A", "Article 50"], "a": 1, "d": 2, "topic": "Fundamental Duties"}
+{"cat": "india", "q": "In which year was the Public Accounts Committee first set up?", "o": ["1921", "1935", "1947", "1950"], "a": 0, "d": 3, "topic": "Committees"}
+{"cat": "india", "q": "The Union, State and Concurrent Lists are in which Schedule?", "o": ["Eighth", "Seventh", "Ninth", "Sixth"], "a": 1, "d": 2, "topic": "Schedules"}
+{"cat": "india", "q": "After the 92nd Amendment, how many languages are in the Eighth Schedule?", "o": ["18", "20", "22", "24"], "a": 2, "d": 2, "topic": "Official language"}
+{"cat": "india", "q": "In which year did the Cabinet Mission visit India?", "o": ["1942", "1945", "1946", "1947"], "a": 2, "d": 2, "topic": "Cabinet Mission"}
+{"cat": "india", "q": "A Financial Emergency must be approved by Parliament within?", "o": ["6 months", "1 month", "2 months", "14 days"], "a": 2, "d": 3, "topic": "Emergency"}
+{"cat": "india", "q": "How many times can the President return an ordinary bill to Parliament?", "o": ["Never", "Twice", "Once", "Thrice"], "a": 2, "d": 2, "topic": "President"}
+{"cat": "india", "q": "The Speaker is removed by a Lok Sabha resolution passed by?", "o": ["Three-fourths", "Two-thirds present", "Majority of all members", "Simple majority"], "a": 2, "d": 3, "topic": "Speaker"}
+{"cat": "india", "q": "In which year was the rupee symbol ₹ adopted?", "o": ["2005", "2008", "2010", "2012"], "a": 2, "d": 2, "topic": "National symbols"}
+{"cat": "india", "q": "How many Fundamental Duties were there originally?", "o": ["9", "10", "11", "12"], "a": 1, "d": 2, "topic": "Fundamental Duties"}
+{"cat": "india", "q": "Who was the first President of India?", "o": ["Rajendra Prasad", "Zakir Husain", "V.V. Giri", "S. Radhakrishnan"], "a": 0, "d": 1, "topic": "President"}
+{"cat": "india", "q": "Who was the Constitutional Adviser to the Constituent Assembly?", "o": ["H.C. Mukherjee", "B.N. Rau", "T.T. Krishnamachari", "K.M. Munshi"], "a": 1, "d": 2, "topic": "Constituent Assembly"}
+{"cat": "india", "q": "Which article covers the composition of the Lok Sabha?", "o": ["Article 80", "Article 79", "Article 83", "Article 81"], "a": 3, "d": 3, "topic": "Parliament"}
+{"cat": "india", "q": "Which 1940 offer first accepted Indians framing their constitution?", "o": ["Cripps Offer", "August Offer", "Wavell Plan", "Simon Report"], "a": 1, "d": 3, "topic": "Constituent Assembly"}
+{"cat": "india", "q": "A grant for an urgent need that can't be fully described is a?", "o": ["Token grant", "Supplementary grant", "Vote on account", "Vote of credit"], "a": 3, "d": 3, "topic": "Union Budget"}
+{"cat": "india", "q": "Which article protects laws placed in the Ninth Schedule?", "o": ["Article 368", "Article 31C", "Article 31A", "Article 31B"], "a": 3, "d": 3, "topic": "Fundamental Rights"}
+{"cat": "india", "q": "Who administers the oath of office to the Prime Minister?", "o": ["President", "Chief Justice of India", "Speaker", "Vice-President"], "a": 0, "d": 2, "topic": "Prime Minister"}
+{"cat": "india", "q": "An Assembly resolution to abolish its Council needs what majority?", "o": ["Special majority", "Voice vote", "Simple majority", "Unanimous vote"], "a": 0, "d": 3, "topic": "State Legislature"}
+{"cat": "india", "q": "Some amendments must also be ratified by how many state legislatures?", "o": ["One-third", "Two-thirds", "All of them", "Half of them"], "a": 3, "d": 2, "topic": "Amendments"}
+{"cat": "india", "q": "In which year was the Rajya Sabha first constituted?", "o": ["1947", "1950", "1952", "1954"], "a": 2, "d": 2, "topic": "Rajya Sabha"}
+{"cat": "india", "q": "Which Part is called the Magna Carta of India?", "o": ["Part XX", "Part I", "Part III", "Part IV"], "a": 2, "d": 2, "topic": "Parts"}
+{"cat": "india", "q": "Who handwrote the original English Constitution?", "o": ["Nandalal Bose", "Prem Behari Raizada", "Jamini Roy", "Vasant Krishan Vaidya"], "a": 1, "d": 3, "topic": "Original Constitution"}
+{"cat": "india", "q": "Who is the head of government in India?", "o": ["Chief Justice", "Prime Minister", "President", "Vice-President"], "a": 1, "d": 1, "topic": "Constitution features"}
+{"cat": "india", "q": "In which year was the Railway Budget first separated?", "o": ["1924", "1935", "1947", "1950"], "a": 0, "d": 3, "topic": "Union Budget"}
+{"cat": "india", "q": "In which year was the Right to Information Act passed?", "o": ["1998", "2002", "2005", "2009"], "a": 2, "d": 2, "topic": "Fundamental Rights"}
+{"cat": "india", "q": "Which 1950 case took a narrow view of Article 21 on detention?", "o": ["Golaknath", "Maneka Gandhi", "Olga Tellis", "A.K. Gopalan"], "a": 3, "d": 3, "topic": "Fundamental Rights"}
+{"cat": "india", "q": "Which list has subjects on which both Union and states can legislate?", "o": ["Residuary List", "State List", "Concurrent List", "Union List"], "a": 2, "d": 1, "topic": "Seventh Schedule"}
+{"cat": "india", "q": "What is a Governor's usual term of office?", "o": ["3 years", "4 years", "5 years", "6 years"], "a": 2, "d": 1, "topic": "Governor"}
+{"cat": "india", "q": "Committees set up for a specific task and then dissolved are?", "o": ["Standing committees", "Ad hoc committees", "Permanent committees", "Statutory committees"], "a": 1, "d": 2, "topic": "Committees"}
+{"cat": "india", "q": "Indian federalism is tilted towards the?", "o": ["Districts", "States", "Centre", "Panchayats"], "a": 2, "d": 2, "topic": "Constitution features"}
+{"cat": "india", "q": "India's amendment procedure was borrowed from which country?", "o": ["South Africa", "USA", "Australia", "Canada"], "a": 0, "d": 3, "topic": "Sources"}
+{"cat": "india", "q": "Which 1997 case set guidelines against sexual harassment at work?", "o": ["Maneka Gandhi", "Minerva Mills", "Golaknath", "Vishaka case"], "a": 3, "d": 2, "topic": "Supreme Court"}
+{"cat": "india", "q": "How many members can the President nominate to the Rajya Sabha?", "o": ["2", "10", "12", "14"], "a": 2, "d": 1, "topic": "President"}
+{"cat": "india", "q": "Who chairs the Zonal Councils?", "o": ["Union Home Minister", "President", "Finance Minister", "Prime Minister"], "a": 0, "d": 3, "topic": "Centre-State"}
+{"cat": "india", "q": "Which article deals with the Election Commission?", "o": ["Article 324", "Article 315", "Article 280", "Article 326"], "a": 0, "d": 2, "topic": "Election Commission"}
+{"cat": "india", "q": "Who was independent India's first CAG?", "o": ["V. Narahari Rao", "A.K. Roy", "T.N. Chaturvedi", "A.K. Chanda"], "a": 0, "d": 3, "topic": "CAG"}
+{"cat": "india", "q": "Which article provides for administrative tribunals?", "o": ["Article 323A", "Article 312", "Article 323B", "Article 315"], "a": 0, "d": 3, "topic": "Tribunals"}
+{"cat": "india", "q": "The Prime Minister's resignation is addressed to the?", "o": ["Chief Justice", "Vice-President", "Speaker", "President"], "a": 3, "d": 2, "topic": "Prime Minister"}
+{"cat": "india", "q": "Which article lets the President seek the Supreme Court's opinion?", "o": ["Article 32", "Article 131", "Article 143", "Article 72"], "a": 2, "d": 2, "topic": "President"}
+{"cat": "india", "q": "Which article allows one High Court for two or more states?", "o": ["Article 226", "Article 214", "Article 231", "Article 241"], "a": 2, "d": 3, "topic": "High Court"}
+{"cat": "india", "q": "Directive Principles were borrowed from which country's constitution?", "o": ["Australia", "USA", "Ireland", "USSR"], "a": 2, "d": 2, "topic": "Sources"}
+{"cat": "india", "q": "A municipal body for an area changing from rural to urban is a?", "o": ["Municipal Council", "Nagar Panchayat", "Cantonment Board", "Municipal Corporation"], "a": 1, "d": 3, "topic": "Local Government"}
+{"cat": "india", "q": "The Election Commission of India is a?", "o": ["Seasonal body", "Ad hoc body", "Temporary body", "Permanent body"], "a": 3, "d": 2, "topic": "Election Commission"}
+{"cat": "india", "q": "Fraternity in the Preamble assures the dignity of the?", "o": ["Community", "Individual", "Family", "Parliament"], "a": 1, "d": 2, "topic": "Preamble"}
+{"cat": "india", "q": "Who summons the Houses of Parliament?", "o": ["Prime Minister", "Speaker", "Vice-President", "President"], "a": 3, "d": 2, "topic": "Parliament"}
+{"cat": "india", "q": "An ordinary bill can be introduced in?", "o": ["Joint sitting only", "Either House", "Lok Sabha only", "Rajya Sabha only"], "a": 1, "d": 1, "topic": "Parliament"}
+{"cat": "india", "q": "By what margin was the Kesavananda Bharati case decided?", "o": ["11 to 2", "7 to 6", "8 to 5", "9 to 4"], "a": 1, "d": 3, "topic": "Amendments"}
+{"cat": "india", "q": "Prisons are a subject in which list?", "o": ["Concurrent List", "Union List", "Residuary", "State List"], "a": 3, "d": 2, "topic": "Seventh Schedule"}
+{"cat": "india", "q": "Ministers sit on which benches in Parliament?", "o": ["Back benches", "Opposition benches", "Cross benches", "Treasury benches"], "a": 3, "d": 2, "topic": "Parliament"}
+{"cat": "india", "q": "Which of these Fundamental Rights is available to foreigners too?", "o": ["Article 19", "Article 21", "Article 15", "Article 16"], "a": 1, "d": 3, "topic": "Fundamental Rights"}
+{"cat": "india", "q": "Who was India's first Attorney General?", "o": ["Niren De", "M.C. Setalvad", "H.M. Seervai", "C.K. Daphtary"], "a": 1, "d": 2, "topic": "Attorney General"}
+{"cat": "india", "q": "Which article provides a High Court for each state?", "o": ["Article 226", "Article 214", "Article 231", "Article 124"], "a": 1, "d": 3, "topic": "High Court"}
+{"cat": "india", "q": "What is the retirement age of a Supreme Court judge?", "o": ["60 years", "62 years", "65 years", "70 years"], "a": 2, "d": 1, "topic": "Supreme Court"}
+{"cat": "india", "q": "The Saka era begins in which year?", "o": ["AD 78", "AD 57", "AD 320", "AD 1"], "a": 0, "d": 3, "topic": "National Calendar"}
+{"cat": "india", "q": "Provident fund deposits and savings go into the?", "o": ["Public Account", "Consolidated Fund", "Contingency Fund", "Reserve Fund"], "a": 0, "d": 3, "topic": "Union Budget"}
+{"cat": "india", "q": "Which article directs the State to organise village panchayats?", "o": ["Article 50", "Article 48", "Article 40", "Article 43"], "a": 2, "d": 2, "topic": "DPSP"}
+{"cat": "india", "q": "Police is a subject in which list?", "o": ["State List", "Union List", "Concurrent List", "Residuary"], "a": 0, "d": 2, "topic": "Seventh Schedule"}
+{"cat": "india", "q": "Who handwrote the original Hindi version of the Constitution?", "o": ["Prem Behari Raizada", "Jamini Roy", "Nandalal Bose", "Vasant Krishan Vaidya"], "a": 3, "d": 3, "topic": "Original Constitution"}
+{"cat": "india", "q": "The National Anthem was originally written in which language?", "o": ["Hindi", "Sanskrit", "Bengali", "Urdu"], "a": 2, "d": 1, "topic": "National Anthem"}
+{"cat": "india", "q": "Who appoints the Chief Justice of India?", "o": ["Law Minister", "Parliament", "President", "Prime Minister"], "a": 2, "d": 1, "topic": "President"}
+{"cat": "india", "q": "Which article allows creating or abolishing a Legislative Council?", "o": ["Article 170", "Article 171", "Article 168", "Article 169"], "a": 3, "d": 3, "topic": "State Legislature"}
+{"cat": "india", "q": "India's financial year runs from?", "o": ["1 October to 30 Sept", "1 July to 30 June", "1 January to 31 December", "1 April to 31 March"], "a": 3, "d": 1, "topic": "Union Budget"}
+{"cat": "india", "q": "A starred question in Parliament gets what kind of answer?", "o": ["Written answer", "Later answer", "No answer", "Oral answer"], "a": 3, "d": 2, "topic": "Parliament"}
+{"cat": "india", "q": "Which Directive Principle article mentions equal pay for equal work?", "o": ["Article 43", "Article 39", "Article 41", "Article 42"], "a": 1, "d": 3, "topic": "DPSP"}
+{"cat": "india", "q": "How long does the short version of the National Anthem take?", "o": ["About 20 seconds", "About 10 seconds", "About 30 seconds", "About 40 seconds"], "a": 0, "d": 2, "topic": "National Anthem"}
+{"cat": "india", "q": "Which article defines 'State' for Fundamental Rights?", "o": ["Article 12", "Article 14", "Article 36", "Article 13"], "a": 0, "d": 3, "topic": "Fundamental Rights"}
+{"cat": "india", "q": "Project Tiger was launched at which national park?", "o": ["Jim Corbett", "Ranthambore", "Sundarbans", "Kanha"], "a": 0, "d": 3, "topic": "National symbols"}
+{"cat": "india", "q": "A formal recorded vote in Parliament is called a?", "o": ["Quorum", "Guillotine", "Closure", "Division"], "a": 3, "d": 2, "topic": "Parliament"}
+{"cat": "india", "q": "Which article empowers Parliament to regulate citizenship?", "o": ["Article 10", "Article 9", "Article 11", "Article 5"], "a": 2, "d": 3, "topic": "Citizenship"}
+{"cat": "india", "q": "If Parliament passes a returned bill again, the President must?", "o": ["Return it again", "Hold a referendum", "Send it to the SC", "Give assent"], "a": 3, "d": 2, "topic": "President"}
+{"cat": "india", "q": "A flag flown at half-mast is a sign of?", "o": ["Victory", "War", "Celebration", "Mourning"], "a": 3, "d": 1, "topic": "National Flag"}
+{"cat": "india", "q": "What is the term of a Public Accounts Committee member?", "o": ["1 year", "5 years", "6 months", "2 years"], "a": 0, "d": 3, "topic": "Committees"}
+{"cat": "india", "q": "Who laid the foundation stone of the old Parliament House?", "o": ["Lord Irwin", "King George V", "Lord Curzon", "Duke of Connaught"], "a": 3, "d": 3, "topic": "Parliament House"}
+{"cat": "india", "q": "Who was the first woman Deputy Chairman of the Rajya Sabha?", "o": ["Margaret Alva", "Sushila Nayar", "Violet Alva", "Najma Heptulla"], "a": 2, "d": 3, "topic": "Rajya Sabha"}
+{"cat": "india", "q": "Which article provides for an Inter-State Council?", "o": ["Article 263", "Article 280", "Article 256", "Article 262"], "a": 0, "d": 3, "topic": "Inter-State Council"}
+{"cat": "india", "q": "How many members does the Public Accounts Committee have?", "o": ["10", "15", "22", "30"], "a": 2, "d": 3, "topic": "Committees"}
+{"cat": "india", "q": "Election petitions against MPs are first heard by the?", "o": ["High Court", "Election Commission", "Speaker", "Supreme Court"], "a": 0, "d": 3, "topic": "Elections"}

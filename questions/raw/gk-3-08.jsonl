@@ -1,0 +1,100 @@
+{"cat":"gk","q":"The word 'leonine' refers to which animal?","o":["Lion","Leopard","Horse","Eagle"],"a":0,"d":2,"topic":"animal words"}
+{"cat":"gk","q":"The word 'piscine' refers to?","o":["Pigs","Birds","Insects","Fish"],"a":3,"d":3,"topic":"animal words"}
+{"cat":"gk","q":"The word 'aquiline' refers to which bird?","o":["Duck","Eagle","Swan","Parrot"],"a":1,"d":3,"topic":"animal words"}
+{"cat":"gk","q":"About how far can an owl turn its head?","o":["90°","180°","270°","360°"],"a":2,"d":2,"topic":"animal facts"}
+{"cat":"gk","q":"'Hippopotamus' comes from the Greek for?","o":["Water pig","River horse","Big mouth","Mud bull"],"a":1,"d":2,"topic":"animal names"}
+{"cat":"gk","q":"The dodo bird lived on which island?","o":["Madagascar","Sri Lanka","Fiji","Mauritius"],"a":3,"d":2,"topic":"extinct animals"}
+{"cat":"gk","q":"Besides the platypus, which mammal lays eggs?","o":["Echidna","Armadillo","Pangolin","Hedgehog"],"a":0,"d":3,"topic":"mammals"}
+{"cat":"gk","q":"Flamingos get their pink colour from their?","o":["Sunlight","Blood","Diet","Old age"],"a":2,"d":2,"topic":"birds"}
+{"cat":"gk","q":"Termites mainly feed on?","o":["Leaves","Blood","Honey","Wood"],"a":3,"d":2,"topic":"insects"}
+{"cat":"gk","q":"Bees make honey from flower?","o":["Pollen","Nectar","Seeds","Petals"],"a":1,"d":1,"topic":"insects"}
+{"cat":"gk","q":"A locust is a type of?","o":["Beetle","Cricket","Grasshopper","Cicada"],"a":2,"d":2,"topic":"insects"}
+{"cat":"gk","q":"A butterfly pupa is also called a?","o":["Chrysalis","Larva","Nymph","Spore"],"a":0,"d":2,"topic":"insects"}
+{"cat":"gk","q":"Which insect can live underground for up to 17 years?","o":["Cicada","Termite","Ant","Earwig"],"a":0,"d":3,"topic":"insects"}
+{"cat":"gk","q":"Butterflies taste using sensors on their?","o":["Wings","Eyes","Feet","Tails"],"a":2,"d":3,"topic":"insects"}
+{"cat":"gk","q":"Which mosquitoes bite to feed on blood?","o":["Only males","Only females","Both sexes","Only larvae"],"a":1,"d":2,"topic":"insects"}
+{"cat":"gk","q":"Which bird is the national bird of the USA?","o":["Turkey","Golden eagle","Condor","Bald eagle"],"a":3,"d":1,"topic":"birds"}
+{"cat":"gk","q":"Wild penguins live almost entirely in the?","o":["Northern Hemisphere","Arctic Circle","Sahara","Southern Hemisphere"],"a":3,"d":2,"topic":"birds"}
+{"cat":"gk","q":"Which bird lays the largest eggs?","o":["Ostrich","Emu","Eagle","Swan"],"a":0,"d":1,"topic":"birds"}
+{"cat":"gk","q":"What colour is a giraffe's tongue?","o":["Pink","Bluish-black","Red","Yellow"],"a":1,"d":3,"topic":"animal facts"}
+{"cat":"gk","q":"Blending in with the surroundings is called?","o":["Migration","Hibernation","Camouflage","Moulting"],"a":2,"d":2,"topic":"animal behaviour"}
+{"cat":"gk","q":"An animal that eats both plants and meat is an?","o":["Herbivore","Carnivore","Omnivore","Insectivore"],"a":2,"d":1,"topic":"animal diets"}
+{"cat":"gk","q":"Plants make their own food by a process called?","o":["Photosynthesis","Respiration","Digestion","Evaporation"],"a":0,"d":1,"topic":"plants"}
+{"cat":"gk","q":"A cauliflower's white head is made of?","o":["Leaves","Roots","Seeds","Flower buds"],"a":3,"d":2,"topic":"plants"}
+{"cat":"gk","q":"An onion is which part of a plant?","o":["Root","Bulb","Fruit","Flower"],"a":1,"d":2,"topic":"plants"}
+{"cat":"gk","q":"Sunflowers are native to which continent?","o":["Africa","Asia","Europe","North America"],"a":3,"d":3,"topic":"plants"}
+{"cat":"gk","q":"Gorgonzola is a blue cheese from which country?","o":["France","Spain","Italy","Greece"],"a":2,"d":2,"topic":"cheese"}
+{"cat":"gk","q":"Edam cheese comes from which country?","o":["Denmark","Netherlands","Germany","Belgium"],"a":1,"d":2,"topic":"cheese"}
+{"cat":"gk","q":"A quesadilla is a tortilla filled mainly with?","o":["Cheese","Rice","Beans","Fish"],"a":0,"d":2,"topic":"world dishes"}
+{"cat":"gk","q":"Asado is a barbecue tradition of which country?","o":["Mexico","Peru","Cuba","Argentina"],"a":3,"d":2,"topic":"world dishes"}
+{"cat":"gk","q":"Pastel de nata is a custard tart from which country?","o":["Spain","Portugal","Italy","Brazil"],"a":1,"d":2,"topic":"world desserts"}
+{"cat":"gk","q":"A Spanish tortilla is an omelette made with?","o":["Potato","Rice","Spinach","Cheese"],"a":0,"d":2,"topic":"world dishes"}
+{"cat":"gk","q":"Blini are thin pancakes from which country?","o":["Italy","Spain","Russia","Greece"],"a":2,"d":2,"topic":"world dishes"}
+{"cat":"gk","q":"Beef Stroganoff comes from which country?","o":["France","Germany","Hungary","Russia"],"a":3,"d":2,"topic":"world dishes"}
+{"cat":"gk","q":"Gravlax, cured salmon, comes from which country?","o":["Italy","Spain","Sweden","Greece"],"a":2,"d":3,"topic":"world dishes"}
+{"cat":"gk","q":"Stroopwafels are syrup waffles from which country?","o":["Belgium","Netherlands","Austria","Denmark"],"a":1,"d":2,"topic":"world desserts"}
+{"cat":"gk","q":"In 'bangers and mash', what are bangers?","o":["Sausages","Beans","Pancakes","Meatballs"],"a":0,"d":1,"topic":"world dishes"}
+{"cat":"gk","q":"Traditional shepherd's pie is made with which meat?","o":["Lamb","Beef","Chicken","Pork"],"a":0,"d":3,"topic":"world dishes"}
+{"cat":"gk","q":"Chocolate brownies were first made in which country?","o":["France","Belgium","USA","Austria"],"a":2,"d":2,"topic":"world desserts"}
+{"cat":"gk","q":"Ackee is the national fruit of which country?","o":["Mexico","Jamaica","Ghana","Fiji"],"a":1,"d":3,"topic":"fruits"}
+{"cat":"gk","q":"Bobotie is a baked mince dish from which country?","o":["Brazil","Morocco","Malaysia","South Africa"],"a":3,"d":3,"topic":"world dishes"}
+{"cat":"gk","q":"Kung pao chicken comes from which country?","o":["Thailand","Japan","China","Korea"],"a":2,"d":2,"topic":"world dishes"}
+{"cat":"gk","q":"Xiaolongbao are soup dumplings from which country?","o":["Japan","Vietnam","Korea","China"],"a":3,"d":2,"topic":"world dishes"}
+{"cat":"gk","q":"Congee is a type of?","o":["Noodle soup","Rice porridge","Bean stew","Fried bread"],"a":1,"d":2,"topic":"world dishes"}
+{"cat":"gk","q":"Japanese yakitori is grilled?","o":["Chicken","Fish","Tofu","Beef"],"a":0,"d":2,"topic":"world dishes"}
+{"cat":"gk","q":"Japanese takoyaki are balls filled with?","o":["Shrimp","Pork","Cheese","Octopus"],"a":3,"d":3,"topic":"world dishes"}
+{"cat":"gk","q":"Thai som tam is a spicy salad of shredded green?","o":["Mango","Papaya","Apple","Cabbage"],"a":1,"d":3,"topic":"world dishes"}
+{"cat":"gk","q":"Gado-gado, a salad with peanut sauce, is from?","o":["Mexico","Peru","Indonesia","Greece"],"a":2,"d":3,"topic":"world dishes"}
+{"cat":"gk","q":"Ayran is a salty yoghurt drink from which country?","o":["Turkey","Mexico","Brazil","Russia"],"a":0,"d":3,"topic":"world drinks"}
+{"cat":"gk","q":"Chamomile tea is made from dried?","o":["Roots","Flowers","Bark","Seeds"],"a":1,"d":2,"topic":"world drinks"}
+{"cat":"gk","q":"Which is the largest fruit that grows on a tree?","o":["Coconut","Watermelon","Jackfruit","Papaya"],"a":2,"d":2,"topic":"fruits"}
+{"cat":"gk","q":"Besides French, what is an official language of Madagascar?","o":["Swahili","Portuguese","Afrikaans","Malagasy"],"a":3,"d":3,"topic":"official languages"}
+{"cat":"gk","q":"Guarani is an official language of which country?","o":["Paraguay","Peru","Chile","Mexico"],"a":0,"d":3,"topic":"official languages"}
+{"cat":"gk","q":"What is the official language of Jamaica?","o":["Spanish","French","English","Portuguese"],"a":2,"d":1,"topic":"official languages"}
+{"cat":"gk","q":"Which South American country has English as its official language?","o":["Suriname","Uruguay","Paraguay","Guyana"],"a":3,"d":3,"topic":"official languages"}
+{"cat":"gk","q":"What is the official language of Monaco?","o":["French","Italian","Spanish","Monegasque"],"a":0,"d":2,"topic":"official languages"}
+{"cat":"gk","q":"What is the official language of San Marino?","o":["French","Italian","Spanish","Latin"],"a":1,"d":1,"topic":"official languages"}
+{"cat":"gk","q":"What is the official language of the Maldives?","o":["Dhivehi","Sinhala","Tamil","Malay"],"a":0,"d":3,"topic":"official languages"}
+{"cat":"gk","q":"Which of these is an official UN language?","o":["Hindi","German","Japanese","Arabic"],"a":3,"d":2,"topic":"world languages"}
+{"cat":"gk","q":"Korea's Hangul alphabet was created under which king?","o":["Taejo","Gojong","Sejong","Jumong"],"a":2,"d":3,"topic":"scripts"}
+{"cat":"gk","q":"How many letters are in the Arabic alphabet?","o":["22","28","26","33"],"a":1,"d":3,"topic":"alphabets"}
+{"cat":"gk","q":"Amharic is written in which script?","o":["Arabic","Latin","Ge'ez","Coptic"],"a":2,"d":3,"topic":"scripts"}
+{"cat":"gk","q":"What does 'ASL' stand for?","o":["American Sign Language","Australian Sign Language","Arabic Script Letters","Audio Speech Lessons"],"a":0,"d":2,"topic":"sign language"}
+{"cat":"gk","q":"Semaphore sends messages using?","o":["Drums","Flags","Mirrors","Smoke"],"a":1,"d":2,"topic":"codes"}
+{"cat":"gk","q":"The prefix 'auto' means?","o":["Car","Fast","Many","Self"],"a":3,"d":2,"topic":"word parts"}
+{"cat":"gk","q":"The prefix 'poly' means?","o":["One","Few","Half","Many"],"a":3,"d":1,"topic":"word parts"}
+{"cat":"gk","q":"The prefix 'mono' means?","o":["Two","One","Many","None"],"a":1,"d":1,"topic":"word parts"}
+{"cat":"gk","q":"The prefix 'hydro' refers to?","o":["Water","Air","Fire","Earth"],"a":0,"d":1,"topic":"word parts"}
+{"cat":"gk","q":"Arachnophobia is the fear of?","o":["Heights","Water","Spiders","Darkness"],"a":2,"d":1,"topic":"phobias"}
+{"cat":"gk","q":"Claustrophobia is the fear of?","o":["Open spaces","Crowds","Heights","Closed spaces"],"a":3,"d":2,"topic":"phobias"}
+{"cat":"gk","q":"'A piece of cake' means something is?","o":["Very sweet","Shared","Very easy","Small"],"a":2,"d":1,"topic":"idioms"}
+{"cat":"gk","q":"Feeling 'under the weather' means feeling?","o":["Cold","Unwell","Happy","Wet"],"a":1,"d":1,"topic":"idioms"}
+{"cat":"gk","q":"To 'spill the beans' means to?","o":["Reveal a secret","Waste food","Make a mess","Cook badly"],"a":0,"d":2,"topic":"idioms"}
+{"cat":"gk","q":"'Raining cats and dogs' means it is raining?","o":["Lightly","Briefly","Very heavily","At night"],"a":2,"d":1,"topic":"idioms"}
+{"cat":"gk","q":"What does 'status quo' mean?","o":["The existing state","A high rank","A legal case","A fixed price"],"a":0,"d":2,"topic":"latin"}
+{"cat":"gk","q":"The word 'bazaar' comes from which language?","o":["Greek","Spanish","Latin","Persian"],"a":3,"d":2,"topic":"word origins"}
+{"cat":"gk","q":"A 'red-letter day' is a?","o":["Day of mourning","Special day","Payday","Rainy day"],"a":1,"d":2,"topic":"idioms"}
+{"cat":"gk","q":"Calling someone 'yellow-bellied' means they are?","o":["Greedy","Sick","Cowardly","Lazy"],"a":2,"d":3,"topic":"idioms"}
+{"cat":"gk","q":"What shape is a 'give way' road sign?","o":["Circle","Inverted triangle","Octagon","Square"],"a":1,"d":2,"topic":"shapes"}
+{"cat":"gk","q":"Which country's flag is made of two stacked triangles?","o":["Bhutan","Sri Lanka","Qatar","Nepal"],"a":3,"d":2,"topic":"flags"}
+{"cat":"gk","q":"An ounce is about how many grams?","o":["28","14","50","100"],"a":0,"d":3,"topic":"units"}
+{"cat":"gk","q":"TV screen sizes are usually measured in?","o":["Inches","Centimetres","Pixels","Feet"],"a":0,"d":1,"topic":"units"}
+{"cat":"gk","q":"Paper weight in GSM means grams per?","o":["Sheet","Square metre","Ream","Cubic metre"],"a":1,"d":3,"topic":"units"}
+{"cat":"gk","q":"Tyre pressure is often measured in?","o":["Watts","Joules","Lux","PSI"],"a":3,"d":2,"topic":"units"}
+{"cat":"gk","q":"The prefix 'milli' means one?","o":["Hundredth","Tenth","Thousandth","Millionth"],"a":2,"d":2,"topic":"units"}
+{"cat":"gk","q":"About how many weeks are in a year?","o":["52","48","50","54"],"a":0,"d":1,"topic":"calendar"}
+{"cat":"gk","q":"1800 hours in 24-hour time is what time?","o":["8 pm","6 am","4 pm","6 pm"],"a":3,"d":2,"topic":"time"}
+{"cat":"gk","q":"A triangle with an exclamation mark warns of?","o":["A school","General danger","A hospital","Parking"],"a":1,"d":1,"topic":"signs"}
+{"cat":"gk","q":"The three-bladed trefoil symbol warns of?","o":["Electricity","Poison","Radiation","Fire"],"a":2,"d":2,"topic":"signs"}
+{"cat":"gk","q":"Fire extinguishers are usually painted which colour?","o":["Blue","Green","Yellow","Red"],"a":3,"d":1,"topic":"signs"}
+{"cat":"gk","q":"What is the symbol '#' commonly called?","o":["Star","Hash","Slash","Tilde"],"a":1,"d":1,"topic":"symbols"}
+{"cat":"gk","q":"What does the sign '¢' stand for?","o":["Copyright","Celsius","Cent","Credit"],"a":2,"d":2,"topic":"currency signs"}
+{"cat":"gk","q":"Which currency uses the sign '₩'?","o":["Won","Yen","Baht","Rupiah"],"a":0,"d":2,"topic":"currency signs"}
+{"cat":"gk","q":"In 'SIM card', what does the 'S' stand for?","o":["Secure","System","Subscriber","Signal"],"a":2,"d":2,"topic":"abbreviations"}
+{"cat":"gk","q":"In 'LED', what does the 'L' stand for?","o":["Light","Laser","Low","Liquid"],"a":0,"d":1,"topic":"abbreviations"}
+{"cat":"gk","q":"What does 'ASAP' stand for?","o":["As short as possible","As safe as possible","As slow as possible","As soon as possible"],"a":3,"d":1,"topic":"abbreviations"}
+{"cat":"gk","q":"In the radio alphabet, which word stands for 'B'?","o":["Baker","Bravo","Boston","Bingo"],"a":1,"d":2,"topic":"radio alphabet"}
+{"cat":"gk","q":"An hourglass is a symbol of?","o":["Wealth","Love","Danger","Passing time"],"a":3,"d":1,"topic":"symbols"}
+{"cat":"gk","q":"A crystal wedding anniversary marks how many years?","o":["5","20","15","35"],"a":2,"d":3,"topic":"anniversaries"}
+{"cat":"gk","q":"What number is 'V' in Roman numerals?","o":["5","10","50","1"],"a":0,"d":1,"topic":"roman numerals"}
+{"cat":"gk","q":"What number is 'XIX' in Roman numerals?","o":["21","19","11","29"],"a":1,"d":2,"topic":"roman numerals"}

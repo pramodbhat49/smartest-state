@@ -1,0 +1,57 @@
+{"cat": "geography", "q": "Average height of the Himadri range?", "o": ["6,000 m", "1,500 m", "9,000 m", "3,000 m"], "a": 0, "d": 3, "topic": "himalayas"}
+{"cat": "geography", "q": "The Siliguri Corridor lies between Nepal and?", "o": ["Bangladesh", "Myanmar", "China", "Pakistan"], "a": 0, "d": 3, "topic": "borders"}
+{"cat": "geography", "q": "The Barakar is a tributary of which river?", "o": ["Damodar", "Mahanadi", "Son", "Subarnarekha"], "a": 0, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "The Seonath is a tributary of which river?", "o": ["Mahanadi", "Narmada", "Godavari", "Son"], "a": 0, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "The Rapti is a tributary of which river?", "o": ["Gomti", "Kosi", "Ghaghara", "Gandak"], "a": 2, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "The Kollidam (Coleroon) is a distributary of which river?", "o": ["Vaigai", "Godavari", "Krishna", "Kaveri"], "a": 3, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "In which direction do the Aravallis run?", "o": ["N-S", "E-W", "SW-NE", "NW-SE"], "a": 2, "d": 3, "topic": "ranges"}
+{"cat": "geography", "q": "The Standard Meridian passes through how many Indian states?", "o": ["3", "9", "7", "5"], "a": 3, "d": 3, "topic": "ist"}
+{"cat": "geography", "q": "Length of the Ganga is about?", "o": ["2,500 km", "4,000 km", "900 km", "1,200 km"], "a": 0, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "Myanmar's Chindwin river is a tributary of?", "o": ["Salween", "Irrawaddy", "Mekong", "Brahmaputra"], "a": 1, "d": 3, "topic": "neighbours"}
+{"cat": "geography", "q": "Khardung La links Leh with which valley?", "o": ["Kangra", "Spiti", "Nubra", "Kullu"], "a": 2, "d": 3, "topic": "passes"}
+{"cat": "geography", "q": "Pre-monsoon showers that make coffee flowers bloom are?", "o": ["Nor'westers", "Mango showers", "Loo", "Blossom showers"], "a": 3, "d": 2, "topic": "monsoon"}
+{"cat": "geography", "q": "In Nepal, Mount Everest is called?", "o": ["Sagarmatha", "Dhaulagiri", "Annapurna", "Chomolungma"], "a": 0, "d": 2, "topic": "peaks"}
+{"cat": "geography", "q": "Where does the Godavari rise?", "o": ["Amarkantak", "Talakaveri", "Mahabaleshwar", "Trimbakeshwar"], "a": 3, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "Which is the only ocean named after a country?", "o": ["Atlantic Ocean", "Indian Ocean", "Arctic Ocean", "Pacific Ocean"], "a": 1, "d": 1, "topic": "seas"}
+{"cat": "geography", "q": "The Kaveri flows almost all year as it gets rain from?", "o": ["SW monsoon only", "Glaciers", "Snowmelt", "Both monsoons"], "a": 3, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "Mount Everest lies in which Himalayan range?", "o": ["Annapurna Himal", "Ganesh Himal", "Mahalangur Himal", "Langtang Himal"], "a": 2, "d": 3, "topic": "peaks"}
+{"cat": "geography", "q": "Most cyclones that hit India form over the?", "o": ["Persian Gulf", "Bay of Bengal", "Red Sea", "Arabian Sea"], "a": 1, "d": 2, "topic": "cyclones"}
+{"cat": "geography", "q": "Saline soils are also known as?", "o": ["Regur", "Usar", "Bhabar", "Kankar"], "a": 1, "d": 3, "topic": "soils"}
+{"cat": "geography", "q": "The Tibetan plateau is often called the?", "o": ["Cradle of Mankind", "Dark Continent", "Land of Rising Sun", "Roof of the World"], "a": 3, "d": 2, "topic": "neighbours"}
+{"cat": "geography", "q": "The Ganges river dolphin is India's national?", "o": ["Aquatic animal", "Marine reptile", "Heritage fish", "River bird"], "a": 0, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "The Mizo hills are also known as?", "o": ["Garo hills", "Naga hills", "Patkai hills", "Lushai hills"], "a": 3, "d": 3, "topic": "ranges"}
+{"cat": "geography", "q": "Which soil is formed by deposits left by rivers?", "o": ["Laterite", "Black", "Alluvial", "Red"], "a": 2, "d": 1, "topic": "soils"}
+{"cat": "geography", "q": "The main stream of the Ganga enters Bangladesh as?", "o": ["Padma", "Meghna", "Jamuna", "Hooghly"], "a": 0, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "The Brahmaputra enters India under which name?", "o": ["Siang", "Teesta", "Lohit", "Subansiri"], "a": 0, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "The Himalayas shield India from cold winds blowing from?", "o": ["Bay of Bengal", "Central Asia", "Arabian Sea", "Indian Ocean"], "a": 1, "d": 2, "topic": "himalayas"}
+{"cat": "geography", "q": "Saddle Peak, highest point of the Andamans, is on which island?", "o": ["South Andaman", "North Andaman", "Little Andaman", "Great Nicobar"], "a": 1, "d": 3, "topic": "peaks"}
+{"cat": "geography", "q": "The Terai belt also stretches across southern?", "o": ["Bhutan", "Nepal", "Myanmar", "Bangladesh"], "a": 1, "d": 2, "topic": "neighbours"}
+{"cat": "geography", "q": "At Karnaprayag, the Alaknanda meets which river?", "o": ["Bhagirathi", "Nandakini", "Mandakini", "Pindar"], "a": 3, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "Shimla is cooler than Delhi in summer mainly due to its?", "o": ["Longitude", "Population", "Latitude", "Altitude"], "a": 3, "d": 1, "topic": "climate"}
+{"cat": "geography", "q": "The Brahmaputra flows through China, India and?", "o": ["Bangladesh", "Bhutan", "Myanmar", "Nepal"], "a": 0, "d": 1, "topic": "neighbours"}
+{"cat": "geography", "q": "Black soil is found mainly on the?", "o": ["Himalayas", "Deccan plateau", "Thar Desert", "Northern plains"], "a": 1, "d": 2, "topic": "soils"}
+{"cat": "geography", "q": "The southern stretch of India's west coast is called?", "o": ["Northern Circars", "Konkan", "Coromandel", "Malabar"], "a": 3, "d": 2, "topic": "coasts"}
+{"cat": "geography", "q": "Which strait near the Nicobars links the Indian and Pacific oceans?", "o": ["Palk Strait", "Strait of Hormuz", "Strait of Malacca", "Bab-el-Mandeb"], "a": 2, "d": 2, "topic": "seas"}
+{"cat": "geography", "q": "The Bhakra Dam is built on which river?", "o": ["Ravi", "Chenab", "Sutlej", "Beas"], "a": 2, "d": 2, "topic": "dams"}
+{"cat": "geography", "q": "Which is the world's largest delta?", "o": ["Mekong", "Nile", "Ganga-Brahmaputra", "Mississippi"], "a": 2, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "Pachmarhi hill station lies in which range?", "o": ["Aravalli", "Vindhya", "Satpura", "Nilgiri"], "a": 2, "d": 3, "topic": "hills"}
+{"cat": "geography", "q": "The Arakan Yoma range lies in which country?", "o": ["Myanmar", "Nepal", "Bangladesh", "Bhutan"], "a": 0, "d": 2, "topic": "ranges"}
+{"cat": "geography", "q": "The Yamuna joins the Ganga at which city?", "o": ["Patna", "Prayagraj", "Kanpur", "Varanasi"], "a": 1, "d": 1, "topic": "rivers"}
+{"cat": "geography", "q": "India ranks where among countries by area?", "o": ["7th", "9th", "3rd", "5th"], "a": 0, "d": 2, "topic": "location"}
+{"cat": "geography", "q": "The Eastern and Western Ghats meet in which hills?", "o": ["Nilgiri hills", "Cardamom hills", "Garo hills", "Palani hills"], "a": 0, "d": 2, "topic": "ranges"}
+{"cat": "geography", "q": "Which rivers built the Northern Plains?", "o": ["Godavari-Krishna-Kaveri", "Narmada-Tapi-Mahi", "Indus-Ganga-Brahmaputra", "Mahanadi-Son-Damodar"], "a": 2, "d": 2, "topic": "plains"}
+{"cat": "geography", "q": "In Bangladesh, the Brahmaputra is called?", "o": ["Surma", "Jamuna", "Padma", "Meghna"], "a": 1, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "The Zaskar river is a tributary of which river?", "o": ["Sutlej", "Beas", "Indus", "Chenab"], "a": 2, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "The southern part of India's east coast is called?", "o": ["Northern Circars", "Coromandel", "Malabar", "Konkan"], "a": 1, "d": 2, "topic": "coasts"}
+{"cat": "geography", "q": "The monsoon is driven mainly by unequal heating of?", "o": ["Day and night", "Forests and deserts", "Hills and plains", "Land and sea"], "a": 3, "d": 2, "topic": "climate"}
+{"cat": "geography", "q": "Which river is called the \"Sorrow of Bihar\"?", "o": ["Gandak", "Kosi", "Son", "Ghaghara"], "a": 1, "d": 2, "topic": "rivers"}
+{"cat": "geography", "q": "India has about what share of the world's land area?", "o": ["8.4%", "5.4%", "1.2%", "2.4%"], "a": 3, "d": 2, "topic": "location"}
+{"cat": "geography", "q": "The Luni's water turns what in its lower course?", "o": ["Muddy", "Frozen", "Salty", "Red"], "a": 2, "d": 3, "topic": "rivers"}
+{"cat": "geography", "q": "Jelep La was on the old trade route from Kalimpong to?", "o": ["Kathmandu", "Lhasa", "Thimphu", "Mandalay"], "a": 1, "d": 3, "topic": "passes"}
+{"cat": "geography", "q": "Shimla and Mussoorie lie in which Himalayan range?", "o": ["Trans-Himalaya", "Lesser Himalaya", "Shiwalik", "Greater Himalaya"], "a": 1, "d": 3, "topic": "himalayas"}
+{"cat": "geography", "q": "Intense summer heating of which plateau helps drive the monsoon?", "o": ["Malwa plateau", "Chota Nagpur", "Deccan plateau", "Tibetan plateau"], "a": 3, "d": 3, "topic": "climate"}
+{"cat": "geography", "q": "Laterite soil forms through intense?", "o": ["Leaching", "Volcanic activity", "Wind erosion", "Freezing"], "a": 0, "d": 2, "topic": "soils"}
+{"cat": "geography", "q": "In which water body do the Andaman and Nicobar islands lie?", "o": ["Red Sea", "Bay of Bengal", "Arabian Sea", "Persian Gulf"], "a": 1, "d": 1, "topic": "islands"}
+{"cat": "geography", "q": "The snout of the Gangotri glacier is called?", "o": ["Yamunotri", "Satopanth", "Kedarnath", "Gaumukh"], "a": 3, "d": 2, "topic": "glaciers"}
+{"cat": "geography", "q": "Which place in India gets the highest average annual rainfall?", "o": ["Mawsynram", "Agumbe", "Dharamshala", "Mahabaleshwar"], "a": 0, "d": 2, "topic": "climate"}
+{"cat": "geography", "q": "The Gulf of Kutch and Gulf of Khambhat flank which peninsula?", "o": ["Malabar", "Kutch", "Kathiawar", "Konkan"], "a": 2, "d": 3, "topic": "seas"}

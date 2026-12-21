@@ -1,0 +1,100 @@
+{"cat": "science", "q": "Who discovered the neutron?", "o": ["Ernest Rutherford", "Enrico Fermi", "J. J. Thomson", "James Chadwick"], "a": 3, "d": 2, "topic": "physicists"}
+{"cat": "science", "q": "Momentum is conserved when no external what acts on a system?", "o": ["Heat", "Force", "Light", "Charge"], "a": 1, "d": 2, "topic": "motion"}
+{"cat": "science", "q": "Control rods in nuclear reactors are made of?", "o": ["Lead", "Boron or cadmium", "Uranium", "Graphite"], "a": 1, "d": 3, "topic": "electricity"}
+{"cat": "science", "q": "The magnitude of an electron's charge is about?", "o": ["3 × 10⁸ C", "6.6 × 10⁻³⁴ C", "1.6 × 10⁻¹⁹ C", "9.1 × 10⁻³¹ C"], "a": 2, "d": 3, "topic": "electricity"}
+{"cat": "science", "q": "An ohmmeter measures?", "o": ["Power", "Resistance", "Voltage", "Current"], "a": 1, "d": 2, "topic": "instruments"}
+{"cat": "science", "q": "The claw of a hammer pulling out a nail acts as a?", "o": ["Pulley", "Screw", "Wedge", "Lever"], "a": 3, "d": 1, "topic": "simple machines"}
+{"cat": "science", "q": "In a car engine, the fuel's chemical energy becomes?", "o": ["Light energy", "Sound energy", "Nuclear energy", "Mechanical energy"], "a": 3, "d": 1, "topic": "motion"}
+{"cat": "science", "q": "Air resistance on a moving object is also called?", "o": ["Thrust", "Drag", "Lift", "Weight"], "a": 1, "d": 2, "topic": "motion"}
+{"cat": "science", "q": "Who proposed the corpuscular (particle) theory of light?", "o": ["Thomas Young", "Christiaan Huygens", "Isaac Newton", "James Maxwell"], "a": 2, "d": 3, "topic": "light"}
+{"cat": "science", "q": "An object's weight acts through its?", "o": ["Centre of gravity", "Top surface", "Lowest edge", "Front face"], "a": 0, "d": 2, "topic": "motion"}
+{"cat": "science", "q": "Long-sightedness (hypermetropia) is corrected with a?", "o": ["Concave lens", "Plane glass", "Convex lens", "Cylindrical lens"], "a": 2, "d": 2, "topic": "light"}
+{"cat": "science", "q": "Thermal power plants burn coal mainly to produce?", "o": ["Hydrogen", "Steam", "Light", "Magnetism"], "a": 1, "d": 2, "topic": "electricity"}
+{"cat": "science", "q": "The least count of an ordinary metre scale is?", "o": ["1 mm", "0.1 mm", "1 cm", "10 cm"], "a": 0, "d": 2, "topic": "instruments"}
+{"cat": "science", "q": "Which mirror is used as a rear-view mirror in vehicles?", "o": ["Plane mirror", "Cylindrical mirror", "Concave mirror", "Convex mirror"], "a": 3, "d": 1, "topic": "light"}
+{"cat": "science", "q": "The change in pitch of a passing siren is called the?", "o": ["Echo effect", "Raman effect", "Tyndall effect", "Doppler effect"], "a": 3, "d": 2, "topic": "sound"}
+{"cat": "science", "q": "Your weight on the Moon is about what fraction of your weight on Earth?", "o": ["One-tenth", "One-half", "One-sixth", "One-third"], "a": 2, "d": 1, "topic": "gravity"}
+{"cat": "science", "q": "What is the voltage of a single AA cell?", "o": ["1.5 V", "9 V", "12 V", "3 V"], "a": 0, "d": 1, "topic": "electricity"}
+{"cat": "science", "q": "Impulse on a body equals its change in?", "o": ["Volume", "Momentum", "Temperature", "Mass"], "a": 1, "d": 2, "topic": "motion"}
+{"cat": "science", "q": "A harmonium produces sound through vibrating?", "o": ["Bells", "Reeds", "Membranes", "Strings"], "a": 1, "d": 2, "topic": "sound"}
+{"cat": "science", "q": "The area under a velocity-time graph gives?", "o": ["Displacement", "Acceleration", "Momentum", "Force"], "a": 0, "d": 3, "topic": "motion"}
+{"cat": "science", "q": "Standard atmospheric pressure is about?", "o": ["1,000 kPa", "1 kPa", "10 kPa", "101 kPa"], "a": 3, "d": 3, "topic": "si units"}
+{"cat": "science", "q": "On a high mountain, water boils at a temperature?", "o": ["Below 100 °C", "Exactly 100 °C", "Below 0 °C", "Above 100 °C"], "a": 0, "d": 2, "topic": "heat"}
+{"cat": "science", "q": "How many SI base units are there?", "o": ["5", "6", "7", "9"], "a": 2, "d": 2, "topic": "si units"}
+{"cat": "science", "q": "Pressure at the bottom of a liquid depends on its depth and?", "o": ["Density", "Container shape", "Colour", "Surface area"], "a": 0, "d": 2, "topic": "fluids"}
+{"cat": "science", "q": "Musical sounds differ from noise because they have?", "o": ["Regular vibrations", "Higher loudness", "More energy", "No frequency"], "a": 0, "d": 2, "topic": "sound"}
+{"cat": "science", "q": "A machine gives 80 J of output for 100 J of input. Efficiency?", "o": ["125%", "20%", "100%", "80%"], "a": 3, "d": 2, "topic": "simple machines"}
+{"cat": "science", "q": "The hottest stars appear which colour?", "o": ["Blue", "Orange", "Yellow", "Red"], "a": 0, "d": 2, "topic": "heat"}
+{"cat": "science", "q": "Which state of matter fills its whole container?", "o": ["Gas", "Crystal", "Solid", "Liquid"], "a": 0, "d": 1, "topic": "heat"}
+{"cat": "science", "q": "Escape velocity from the Moon is about?", "o": ["2.4 km/s", "11.2 km/s", "7.9 km/s", "0.5 km/s"], "a": 0, "d": 3, "topic": "gravity"}
+{"cat": "science", "q": "The prefix 'centi' means one?", "o": ["Millionth", "Thousandth", "Tenth", "Hundredth"], "a": 3, "d": 1, "topic": "si units"}
+{"cat": "science", "q": "The highest point of a transverse wave is called the?", "o": ["Node", "Amplitude", "Trough", "Crest"], "a": 3, "d": 1, "topic": "sound"}
+{"cat": "science", "q": "One nautical mile is?", "o": ["1,500 m", "1,852 m", "1,000 m", "1,609 m"], "a": 1, "d": 3, "topic": "si units"}
+{"cat": "science", "q": "The commercial unit of electrical energy is the?", "o": ["Kilowatt", "Volt", "Ampere", "Kilowatt-hour"], "a": 3, "d": 2, "topic": "electricity"}
+{"cat": "science", "q": "One astronomical unit is the average distance from Earth to the?", "o": ["Moon", "Mars", "Pole Star", "Sun"], "a": 3, "d": 2, "topic": "si units"}
+{"cat": "science", "q": "What is the time period of a seconds pendulum?", "o": ["4 seconds", "1 second", "0.5 seconds", "2 seconds"], "a": 3, "d": 3, "topic": "motion"}
+{"cat": "science", "q": "Which metal is the best conductor of electricity?", "o": ["Aluminium", "Silver", "Gold", "Copper"], "a": 1, "d": 2, "topic": "electricity"}
+{"cat": "science", "q": "For waves of the same speed, higher frequency means a shorter?", "o": ["Amplitude", "Speed", "Wavelength", "Loudness"], "a": 2, "d": 2, "topic": "sound"}
+{"cat": "science", "q": "Does sound travel faster in humid air or dry air?", "o": ["It depends on pitch", "Same in both", "Dry air", "Humid air"], "a": 3, "d": 3, "topic": "sound"}
+{"cat": "science", "q": "An ammeter is connected in a circuit in?", "o": ["Series", "Either way", "Parallel", "Across the battery"], "a": 0, "d": 2, "topic": "electricity"}
+{"cat": "science", "q": "Light hitting a rough surface undergoes?", "o": ["Regular reflection", "Refraction", "Dispersion", "Diffuse reflection"], "a": 3, "d": 2, "topic": "light"}
+{"cat": "science", "q": "The gravitational force between two masses is always?", "o": ["Repulsive", "Magnetic", "Attractive", "Zero"], "a": 2, "d": 1, "topic": "gravity"}
+{"cat": "science", "q": "The Sun's surface temperature is about?", "o": ["55,000 °C", "5 million °C", "5,500 °C", "550 °C"], "a": 2, "d": 3, "topic": "heat"}
+{"cat": "science", "q": "A long coil of wire that carries electricity is called a?", "o": ["Capacitor", "Solenoid", "Resistor", "Diode"], "a": 1, "d": 2, "topic": "magnetism"}
+{"cat": "science", "q": "A lens has a focal length of 0.5 m. Its power?", "o": ["2 D", "0.5 D", "5 D", "20 D"], "a": 0, "d": 2, "topic": "light"}
+{"cat": "science", "q": "The spring constant is measured in?", "o": ["N/m", "N/s", "N m", "J/s"], "a": 0, "d": 3, "topic": "si units"}
+{"cat": "science", "q": "Optical fibre cables carry internet data as?", "o": ["Pulses of light", "Radio echoes", "Sound waves", "Electric sparks"], "a": 0, "d": 2, "topic": "light"}
+{"cat": "science", "q": "Who first produced and detected radio waves in a laboratory?", "o": ["Thomas Edison", "Heinrich Hertz", "Guglielmo Marconi", "Nikola Tesla"], "a": 1, "d": 3, "topic": "physicists"}
+{"cat": "science", "q": "The prefix 'mega' means?", "o": ["10⁹", "10¹²", "10⁶", "10³"], "a": 2, "d": 1, "topic": "si units"}
+{"cat": "science", "q": "Which physicist is famous for a thought experiment with a cat?", "o": ["Niels Bohr", "Max Born", "Erwin Schrödinger", "Werner Heisenberg"], "a": 2, "d": 2, "topic": "physicists"}
+{"cat": "science", "q": "Marie Curie was born in which country?", "o": ["Poland", "France", "Germany", "Sweden"], "a": 0, "d": 2, "topic": "physicists"}
+{"cat": "science", "q": "The Kelvin scale is named after?", "o": ["Lord Kelvin", "James Joule", "Daniel Fahrenheit", "Anders Celsius"], "a": 0, "d": 2, "topic": "heat"}
+{"cat": "science", "q": "What is the SI unit of amount of substance?", "o": ["Gram", "Mole", "Litre", "Kilogram"], "a": 1, "d": 2, "topic": "si units"}
+{"cat": "science", "q": "Who noticed that a pendulum's swing time stays nearly constant?", "o": ["Isaac Newton", "Galileo Galilei", "Blaise Pascal", "Robert Hooke"], "a": 1, "d": 3, "topic": "physicists"}
+{"cat": "science", "q": "Earth's geographic North Pole is near which magnetic pole?", "o": ["Magnetic north pole", "No magnetic pole", "Magnetic equator", "Magnetic south pole"], "a": 3, "d": 3, "topic": "magnetism"}
+{"cat": "science", "q": "'SI' in SI units stands for Système?", "o": ["International", "Impérial", "Indien", "Industriel"], "a": 0, "d": 2, "topic": "si units"}
+{"cat": "science", "q": "Optical fibres carry light by total internal what?", "o": ["Dispersion", "Refraction", "Reflection", "Diffraction"], "a": 2, "d": 2, "topic": "light"}
+{"cat": "science", "q": "What is the momentum of a 2 kg ball moving at 5 m/s?", "o": ["2.5 kg m/s", "25 kg m/s", "7 kg m/s", "10 kg m/s"], "a": 3, "d": 2, "topic": "motion"}
+{"cat": "science", "q": "Who proposed the wave theory of light?", "o": ["Isaac Newton", "Christiaan Huygens", "Georg Ohm", "Michael Faraday"], "a": 1, "d": 3, "topic": "light"}
+{"cat": "science", "q": "A reflected sound heard clearly is called an?", "o": ["Beat", "Echo", "Tone", "Pitch"], "a": 1, "d": 1, "topic": "sound"}
+{"cat": "science", "q": "Radiocarbon dating uses which isotope?", "o": ["Carbon-14", "Carbon-12", "Uranium-238", "Hydrogen-2"], "a": 0, "d": 2, "topic": "nuclear physics"}
+{"cat": "science", "q": "The image in a plane mirror compared to the object is?", "o": ["Larger", "The same size", "Half the size", "Smaller"], "a": 1, "d": 1, "topic": "light"}
+{"cat": "science", "q": "The unit 'ampere' is named after?", "o": ["Alessandro Volta", "Charles Coulomb", "André-Marie Ampère", "Georg Ohm"], "a": 2, "d": 2, "topic": "electricity"}
+{"cat": "science", "q": "Mechanical advantage of a machine equals load divided by?", "o": ["Time", "Effort", "Distance", "Work"], "a": 1, "d": 2, "topic": "simple machines"}
+{"cat": "science", "q": "Which electromagnetic waves have the longest wavelength?", "o": ["X-rays", "Radio waves", "Gamma rays", "Infrared"], "a": 1, "d": 2, "topic": "light"}
+{"cat": "science", "q": "One foot is equal to?", "o": ["3 inches", "10 inches", "12 inches", "36 inches"], "a": 2, "d": 1, "topic": "si units"}
+{"cat": "science", "q": "Who invented the mercury barometer?", "o": ["Blaise Pascal", "Galileo Galilei", "Evangelista Torricelli", "Robert Boyle"], "a": 2, "d": 2, "topic": "physicists"}
+{"cat": "science", "q": "The formula for kinetic energy is?", "o": ["½mv²", "mv", "mgh", "ma"], "a": 0, "d": 2, "topic": "gravity"}
+{"cat": "science", "q": "Newton's Principia was first published in?", "o": ["1687", "1642", "1665", "1705"], "a": 0, "d": 3, "topic": "physicists"}
+{"cat": "science", "q": "Thick glass may crack when hot water is poured in due to uneven?", "o": ["Magnetism", "Friction", "Melting", "Expansion"], "a": 3, "d": 3, "topic": "heat"}
+{"cat": "science", "q": "How long does it take to cover 300 km at 60 km/h?", "o": ["3 hours", "6 hours", "5 hours", "4 hours"], "a": 2, "d": 1, "topic": "motion"}
+{"cat": "science", "q": "One millilitre is equal to?", "o": ["1 cm³", "1 m³", "10 cm³", "1 mm³"], "a": 0, "d": 2, "topic": "si units"}
+{"cat": "science", "q": "Which common substance has an unusually high specific heat?", "o": ["Sand", "Iron", "Water", "Copper"], "a": 2, "d": 2, "topic": "heat"}
+{"cat": "science", "q": "The eye's ability to change focus for near and far objects is?", "o": ["Persistence", "Refraction", "Accommodation", "Dispersion"], "a": 2, "d": 3, "topic": "light"}
+{"cat": "science", "q": "Outside a magnet, magnetic field lines run from?", "o": ["South to north", "North to south", "Centre outwards", "East to west"], "a": 1, "d": 2, "topic": "magnetism"}
+{"cat": "science", "q": "Which colour bends the most when light passes through a prism?", "o": ["Orange", "Yellow", "Violet", "Red"], "a": 2, "d": 2, "topic": "light"}
+{"cat": "science", "q": "In an Indian three-pin plug, the longest and thickest pin is the?", "o": ["Fuse pin", "Neutral pin", "Earth pin", "Live pin"], "a": 2, "d": 2, "topic": "electricity"}
+{"cat": "science", "q": "Wireless phone chargers work by electromagnetic?", "o": ["Induction", "Convection", "Conduction", "Radiation"], "a": 0, "d": 2, "topic": "everyday physics"}
+{"cat": "science", "q": "What is the kinetic energy of a 2 kg ball moving at 3 m/s?", "o": ["6 J", "3 J", "18 J", "9 J"], "a": 3, "d": 2, "topic": "motion"}
+{"cat": "science", "q": "For the same rise in temperature, which expands the most?", "o": ["Liquids", "Solids", "Gases", "All equally"], "a": 2, "d": 2, "topic": "heat"}
+{"cat": "science", "q": "Speed is distance divided by?", "o": ["Force", "Mass", "Area", "Time"], "a": 3, "d": 1, "topic": "motion"}
+{"cat": "science", "q": "Temperature measures the average ___ of particles in a substance?", "o": ["Potential energy", "Mass", "Charge", "Kinetic energy"], "a": 3, "d": 3, "topic": "heat"}
+{"cat": "science", "q": "The zeroth law of thermodynamics is the basis for defining?", "o": ["Pressure", "Temperature", "Entropy", "Power"], "a": 1, "d": 3, "topic": "heat"}
+{"cat": "science", "q": "Weight is a type of?", "o": ["Speed", "Force", "Energy", "Mass"], "a": 1, "d": 1, "topic": "gravity"}
+{"cat": "science", "q": "Mach 1 is equal to the?", "o": ["Speed of light", "Speed of sound", "Escape velocity", "Speed of a bullet"], "a": 1, "d": 2, "topic": "sound"}
+{"cat": "science", "q": "A nutcracker is which class of lever?", "o": ["Third", "First", "Fourth", "Second"], "a": 3, "d": 3, "topic": "simple machines"}
+{"cat": "science", "q": "Who proposed that protons and neutrons are made of quarks?", "o": ["Niels Bohr", "Paul Dirac", "Richard Feynman", "Murray Gell-Mann"], "a": 3, "d": 3, "topic": "physicists"}
+{"cat": "science", "q": "In reflection, the angle of incidence equals the angle of?", "o": ["Emergence", "Refraction", "Reflection", "Deviation"], "a": 2, "d": 1, "topic": "light"}
+{"cat": "science", "q": "Gas pressure is caused by its particles?", "o": ["Sticking together", "Being charged", "Hitting the walls", "Being heavy"], "a": 2, "d": 2, "topic": "heat"}
+{"cat": "science", "q": "Georg Ohm, after whom the unit of resistance is named, was from?", "o": ["Italy", "Britain", "France", "Germany"], "a": 3, "d": 3, "topic": "physicists"}
+{"cat": "science", "q": "Soap bubbles show colours because of?", "o": ["Dispersion", "Polarisation", "Interference", "Refraction"], "a": 2, "d": 3, "topic": "light"}
+{"cat": "science", "q": "The Magdeburg hemispheres demonstrated the force of?", "o": ["Air pressure", "Friction", "Gravity", "Magnetism"], "a": 0, "d": 3, "topic": "fluids"}
+{"cat": "science", "q": "What is the SI unit of speed?", "o": ["Knot", "km/h", "m/s²", "m/s"], "a": 3, "d": 1, "topic": "si units"}
+{"cat": "science", "q": "What is the SI unit of radioactivity?", "o": ["Gray", "Becquerel", "Sievert", "Curie"], "a": 1, "d": 3, "topic": "si units"}
+{"cat": "science", "q": "A lever lifts a 200 N load with a 50 N effort. Mechanical advantage?", "o": ["0.25", "250", "150", "4"], "a": 3, "d": 2, "topic": "simple machines"}
+{"cat": "science", "q": "Stars twinkle because of atmospheric?", "o": ["Pollution", "Refraction", "Reflection", "Dispersion"], "a": 1, "d": 2, "topic": "light"}
+{"cat": "science", "q": "Which uses more energy: 100 W for 1 hour or 50 W for 3 hours?", "o": ["50 W for 3 hours", "Both use the same", "Cannot be compared", "100 W for 1 hour"], "a": 0, "d": 3, "topic": "electricity"}
+{"cat": "science", "q": "The upward force that keeps a ship afloat is called?", "o": ["Tension", "Friction", "Buoyancy", "Gravity"], "a": 2, "d": 1, "topic": "fluids"}
+{"cat": "science", "q": "The Moon has almost no atmosphere mainly because of its weak?", "o": ["Sunlight", "Gravity", "Rotation", "Magnetism"], "a": 1, "d": 2, "topic": "gravity"}
+{"cat": "science", "q": "The critical angle for ordinary glass is about?", "o": ["42°", "60°", "12°", "90°"], "a": 0, "d": 3, "topic": "light"}
+{"cat": "science", "q": "The electrical heating law H = I²Rt is known as?", "o": ["Coulomb's law", "Ohm's law", "Joule's law", "Faraday's law"], "a": 2, "d": 3, "topic": "physicists"}

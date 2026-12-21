@@ -1,0 +1,100 @@
+{"cat": "geography", "q": "Earth's axis is tilted by about how many degrees?", "o": ["30°", "23.5°", "45°", "10°"], "a": 1, "d": 2, "topic": "axial tilt"}
+{"cat": "geography", "q": "What mainly causes Earth's seasons?", "o": ["Ocean currents", "Distance from Sun", "Moon's pull", "Tilt of its axis"], "a": 3, "d": 1, "topic": "seasons"}
+{"cat": "geography", "q": "Which date has the longest day north of the Equator?", "o": ["23 September", "21 June", "22 December", "21 March"], "a": 1, "d": 2, "topic": "solstice"}
+{"cat": "geography", "q": "On 22 December, the noon Sun is overhead at which line?", "o": ["Equator", "Tropic of Capricorn", "Arctic Circle", "Tropic of Cancer"], "a": 1, "d": 2, "topic": "solstice"}
+{"cat": "geography", "q": "On an equinox, the noon Sun is overhead at which line?", "o": ["Equator", "Tropic of Capricorn", "Arctic Circle", "Tropic of Cancer"], "a": 0, "d": 2, "topic": "equinox"}
+{"cat": "geography", "q": "On an equinox, day and night are about what?", "o": ["Longest night", "Equal in length", "Longest day", "24 hours of day"], "a": 1, "d": 2, "topic": "equinox"}
+{"cat": "geography", "q": "Earth is closest to the Sun in which month?", "o": ["June", "July", "March", "January"], "a": 3, "d": 3, "topic": "perihelion"}
+{"cat": "geography", "q": "In June, which season is it in Australia?", "o": ["Summer", "Spring", "Winter", "Autumn"], "a": 2, "d": 2, "topic": "seasons"}
+{"cat": "geography", "q": "The summer midnight sun is seen north of which line?", "o": ["Tropic of Cancer", "Prime Meridian", "Equator", "Arctic Circle"], "a": 3, "d": 2, "topic": "midnight sun"}
+{"cat": "geography", "q": "The North Pole has about how long of continuous daylight a year?", "o": ["9 months", "3 months", "12 months", "6 months"], "a": 3, "d": 3, "topic": "polar day"}
+{"cat": "geography", "q": "In which direction does Earth spin on its axis?", "o": ["West to east", "East to west", "North to south", "South to north"], "a": 0, "d": 1, "topic": "rotation"}
+{"cat": "geography", "q": "About how long does Earth take to spin once on its axis?", "o": ["24 hours", "30 days", "12 hours", "365 days"], "a": 0, "d": 1, "topic": "rotation"}
+{"cat": "geography", "q": "Earth takes about how long to go round the Sun?", "o": ["100 days", "30 days", "24 hours", "365 days"], "a": 3, "d": 1, "topic": "revolution"}
+{"cat": "geography", "q": "How many days does a leap year have?", "o": ["364", "366", "360", "365"], "a": 1, "d": 1, "topic": "leap year"}
+{"cat": "geography", "q": "At the Equator, daytime lasts about how long all year?", "o": ["14 hours", "8 hours", "10 hours", "12 hours"], "a": 3, "d": 2, "topic": "day length"}
+{"cat": "geography", "q": "The March equinox falls around which date?", "o": ["22 December", "21 March", "23 September", "21 June"], "a": 1, "d": 2, "topic": "equinox"}
+{"cat": "geography", "q": "The Torrid Zone lies between which two lines?", "o": ["Tropic and polar circle", "The two polar circles", "Equator and N Pole", "The two Tropics"], "a": 3, "d": 2, "topic": "torrid zone"}
+{"cat": "geography", "q": "The Frigid Zones lie beyond which lines?", "o": ["Prime Meridian", "Tropics", "Polar circles", "Equator"], "a": 2, "d": 2, "topic": "frigid zone"}
+{"cat": "geography", "q": "The temperate grasslands of North America are called what?", "o": ["Pampas", "Prairies", "Veld", "Steppes"], "a": 1, "d": 2, "topic": "grasslands"}
+{"cat": "geography", "q": "The temperate grasslands of Argentina are called what?", "o": ["Downs", "Prairies", "Pampas", "Llanos"], "a": 2, "d": 2, "topic": "grasslands"}
+{"cat": "geography", "q": "The vast grasslands of Central Asia are called what?", "o": ["Prairies", "Pampas", "Steppes", "Selvas"], "a": 2, "d": 2, "topic": "grasslands"}
+{"cat": "geography", "q": "The temperate grasslands of South Africa are called what?", "o": ["Downs", "Llanos", "Veld", "Pampas"], "a": 2, "d": 3, "topic": "grasslands"}
+{"cat": "geography", "q": "The temperate grasslands of Australia are called what?", "o": ["Downs", "Campos", "Veld", "Steppes"], "a": 0, "d": 3, "topic": "grasslands"}
+{"cat": "geography", "q": "Tropical grasslands with scattered trees are called what?", "o": ["Steppe", "Savanna", "Tundra", "Taiga"], "a": 1, "d": 1, "topic": "savanna"}
+{"cat": "geography", "q": "The vast coniferous forest belt of Siberia is called what?", "o": ["Savanna", "Tundra", "Selva", "Taiga"], "a": 3, "d": 2, "topic": "taiga"}
+{"cat": "geography", "q": "Treeless frozen plains near the Arctic are called what?", "o": ["Taiga", "Tundra", "Steppe", "Savanna"], "a": 1, "d": 2, "topic": "tundra"}
+{"cat": "geography", "q": "The Amazon rainforests are also known as what?", "o": ["Selvas", "Llanos", "Pampas", "Campos"], "a": 0, "d": 3, "topic": "selvas"}
+{"cat": "geography", "q": "Mediterranean climates get most rain in which season?", "o": ["Monsoon", "Summer", "Spring", "Winter"], "a": 3, "d": 2, "topic": "mediterranean"}
+{"cat": "geography", "q": "Ground that stays frozen all year round is called what?", "o": ["Moraine", "Glacier", "Tundra", "Permafrost"], "a": 3, "d": 2, "topic": "permafrost"}
+{"cat": "geography", "q": "Which is the largest hot desert on Earth?", "o": ["Kalahari", "Thar", "Sahara", "Gobi"], "a": 2, "d": 1, "topic": "deserts"}
+{"cat": "geography", "q": "Which is the driest non-polar desert?", "o": ["Sahara", "Thar", "Gobi", "Atacama"], "a": 3, "d": 2, "topic": "deserts"}
+{"cat": "geography", "q": "The Gobi Desert lies in which two countries?", "o": ["Iran and Iraq", "Chad and Niger", "India and Pakistan", "China and Mongolia"], "a": 3, "d": 2, "topic": "deserts"}
+{"cat": "geography", "q": "The Namib Desert lies mainly in which country?", "o": ["Mali", "Namibia", "Egypt", "Kenya"], "a": 1, "d": 1, "topic": "deserts"}
+{"cat": "geography", "q": "The dry side of a mountain, away from rain winds, is called what?", "o": ["Rain shadow", "Windward side", "Monsoon trough", "Flood plain"], "a": 0, "d": 2, "topic": "rain shadow"}
+{"cat": "geography", "q": "Daily afternoon rain from rising hot air is called what?", "o": ["Relief rain", "Frontal rain", "Convectional rain", "Cyclonic rain"], "a": 2, "d": 2, "topic": "rainfall"}
+{"cat": "geography", "q": "Rain caused when moist air rises over mountains is called what?", "o": ["Relief rain", "Convectional rain", "Frontal rain", "Acid rain"], "a": 0, "d": 2, "topic": "rainfall"}
+{"cat": "geography", "q": "Who created the climate classification with codes like Af and BWh?", "o": ["Köppen", "Mercator", "Wegener", "Humboldt"], "a": 0, "d": 3, "topic": "climate"}
+{"cat": "geography", "q": "Antarctica counts as a desert mainly because of what?", "o": ["Very low precipitation", "No people", "Lack of plants", "Extreme cold"], "a": 0, "d": 3, "topic": "deserts"}
+{"cat": "geography", "q": "Moscow stands on which river?", "o": ["Don", "Moskva", "Neva", "Volga"], "a": 1, "d": 2, "topic": "river cities"}
+{"cat": "geography", "q": "St Petersburg stands on which river?", "o": ["Volga", "Neva", "Moskva", "Dnieper"], "a": 1, "d": 2, "topic": "river cities"}
+{"cat": "geography", "q": "Kyiv stands on which river?", "o": ["Volga", "Dnieper", "Danube", "Don"], "a": 1, "d": 2, "topic": "river cities"}
+{"cat": "geography", "q": "Cologne stands on which river?", "o": ["Main", "Danube", "Elbe", "Rhine"], "a": 3, "d": 2, "topic": "river cities"}
+{"cat": "geography", "q": "Hamburg stands on which river?", "o": ["Elbe", "Weser", "Rhine", "Oder"], "a": 0, "d": 2, "topic": "river cities"}
+{"cat": "geography", "q": "Frankfurt am Main lies on the Main near which bigger river?", "o": ["Rhine", "Danube", "Oder", "Elbe"], "a": 0, "d": 3, "topic": "river cities"}
+{"cat": "geography", "q": "Munich stands on which river?", "o": ["Danube", "Main", "Inn", "Isar"], "a": 3, "d": 3, "topic": "river cities"}
+{"cat": "geography", "q": "Florence stands on which river?", "o": ["Arno", "Tiber", "Po", "Adige"], "a": 0, "d": 3, "topic": "river cities"}
+{"cat": "geography", "q": "Turin stands on which river?", "o": ["Adige", "Tiber", "Po", "Arno"], "a": 2, "d": 3, "topic": "river cities"}
+{"cat": "geography", "q": "Seville stands on which river?", "o": ["Guadalquivir", "Douro", "Ebro", "Tagus"], "a": 0, "d": 2, "topic": "river cities"}
+{"cat": "geography", "q": "Porto stands near the mouth of which river?", "o": ["Minho", "Douro", "Ebro", "Tagus"], "a": 1, "d": 3, "topic": "river cities"}
+{"cat": "geography", "q": "Dublin stands on which river?", "o": ["Clyde", "Liffey", "Thames", "Shannon"], "a": 1, "d": 2, "topic": "river cities"}
+{"cat": "geography", "q": "Glasgow stands on which river?", "o": ["Clyde", "Forth", "Tyne", "Thames"], "a": 0, "d": 2, "topic": "river cities"}
+{"cat": "geography", "q": "Washington DC stands on which river?", "o": ["Potomac", "Mississippi", "Hudson", "Delaware"], "a": 0, "d": 2, "topic": "river cities"}
+{"cat": "geography", "q": "New Orleans stands on which river?", "o": ["Ohio", "Missouri", "Mississippi", "Colorado"], "a": 2, "d": 2, "topic": "river cities"}
+{"cat": "geography", "q": "Montreal stands on which river?", "o": ["Yukon", "St Lawrence", "Mackenzie", "Hudson"], "a": 1, "d": 2, "topic": "river cities"}
+{"cat": "geography", "q": "Kinshasa stands on which river?", "o": ["Congo", "Zambezi", "Nile", "Niger"], "a": 0, "d": 2, "topic": "river cities"}
+{"cat": "geography", "q": "Bamako stands on which river?", "o": ["Niger", "Volta", "Senegal", "Congo"], "a": 0, "d": 3, "topic": "river cities"}
+{"cat": "geography", "q": "Wuhan stands on which river?", "o": ["Mekong", "Yellow River", "Yangtze", "Pearl"], "a": 2, "d": 2, "topic": "river cities"}
+{"cat": "geography", "q": "Guangzhou stands on which river?", "o": ["Yangtze", "Pearl", "Mekong", "Yellow River"], "a": 1, "d": 3, "topic": "river cities"}
+{"cat": "geography", "q": "Seoul stands on which river?", "o": ["Taedong", "Yalu", "Nakdong", "Han"], "a": 3, "d": 2, "topic": "river cities"}
+{"cat": "geography", "q": "Lahore stands on which river?", "o": ["Chenab", "Indus", "Jhelum", "Ravi"], "a": 3, "d": 2, "topic": "river cities"}
+{"cat": "geography", "q": "Dhaka stands on which river?", "o": ["Padma", "Jamuna", "Meghna", "Buriganga"], "a": 3, "d": 3, "topic": "river cities"}
+{"cat": "geography", "q": "The Louvre museum is in which city?", "o": ["Madrid", "London", "Paris", "Rome"], "a": 2, "d": 1, "topic": "landmarks"}
+{"cat": "geography", "q": "The Arc de Triomphe stands at the top of which city's Champs-Élysées?", "o": ["Rome", "Brussels", "Paris", "Madrid"], "a": 2, "d": 2, "topic": "landmarks"}
+{"cat": "geography", "q": "The Trevi Fountain is in which city?", "o": ["Milan", "Venice", "Rome", "Florence"], "a": 2, "d": 2, "topic": "landmarks"}
+{"cat": "geography", "q": "The Rialto Bridge is in which city?", "o": ["Rome", "Florence", "Milan", "Venice"], "a": 3, "d": 2, "topic": "landmarks"}
+{"cat": "geography", "q": "The Ponte Vecchio bridge is in which city?", "o": ["Florence", "Venice", "Rome", "Pisa"], "a": 0, "d": 2, "topic": "landmarks"}
+{"cat": "geography", "q": "The Atomium stands in which city?", "o": ["Luxembourg", "Amsterdam", "Paris", "Brussels"], "a": 3, "d": 2, "topic": "landmarks"}
+{"cat": "geography", "q": "The Charles Bridge is in which city?", "o": ["Warsaw", "Prague", "Budapest", "Vienna"], "a": 1, "d": 2, "topic": "landmarks"}
+{"cat": "geography", "q": "The Space Needle stands in which city?", "o": ["Chicago", "Denver", "Portland", "Seattle"], "a": 3, "d": 2, "topic": "landmarks"}
+{"cat": "geography", "q": "The Gateway Arch stands in which US city?", "o": ["Denver", "St Louis", "Kansas City", "Chicago"], "a": 1, "d": 2, "topic": "landmarks"}
+{"cat": "geography", "q": "The White House is in which city?", "o": ["New York", "Washington DC", "Philadelphia", "Boston"], "a": 1, "d": 1, "topic": "landmarks"}
+{"cat": "geography", "q": "The Empire State Building is in which city?", "o": ["Chicago", "Los Angeles", "New York", "Boston"], "a": 2, "d": 1, "topic": "landmarks"}
+{"cat": "geography", "q": "The Great Pyramid stands at which site near Cairo?", "o": ["Giza", "Alexandria", "Aswan", "Luxor"], "a": 0, "d": 2, "topic": "landmarks"}
+{"cat": "geography", "q": "Table Mountain overlooks which city?", "o": ["Nairobi", "Durban", "Cape Town", "Johannesburg"], "a": 2, "d": 2, "topic": "landmarks"}
+{"cat": "geography", "q": "The Merlion statue is a symbol of which city?", "o": ["Singapore", "Kuala Lumpur", "Bangkok", "Hong Kong"], "a": 0, "d": 2, "topic": "landmarks"}
+{"cat": "geography", "q": "The Terracotta Army was found near which city?", "o": ["Shanghai", "Nanjing", "Xi'an", "Beijing"], "a": 2, "d": 2, "topic": "landmarks"}
+{"cat": "geography", "q": "The Potala Palace stands in which city?", "o": ["Kathmandu", "Thimphu", "Leh", "Lhasa"], "a": 3, "d": 2, "topic": "landmarks"}
+{"cat": "geography", "q": "The Oriental Pearl Tower stands in which city?", "o": ["Hong Kong", "Guangzhou", "Shanghai", "Beijing"], "a": 2, "d": 2, "topic": "landmarks"}
+{"cat": "geography", "q": "The Hermitage Museum is in which city?", "o": ["Minsk", "Kyiv", "Moscow", "St Petersburg"], "a": 3, "d": 3, "topic": "landmarks"}
+{"cat": "geography", "q": "The Prado Museum is in which city?", "o": ["Barcelona", "Lisbon", "Madrid", "Seville"], "a": 2, "d": 2, "topic": "landmarks"}
+{"cat": "geography", "q": "Golconda Fort stands on the edge of which city?", "o": ["Bengaluru", "Chennai", "Pune", "Hyderabad"], "a": 3, "d": 2, "topic": "landmarks"}
+{"cat": "geography", "q": "The Amber Fort stands near which city?", "o": ["Jaipur", "Jodhpur", "Ajmer", "Udaipur"], "a": 0, "d": 2, "topic": "landmarks"}
+{"cat": "geography", "q": "The Buland Darwaza stands in which town?", "o": ["Jhansi", "Gwalior", "Fatehpur Sikri", "Lucknow"], "a": 2, "d": 3, "topic": "landmarks"}
+{"cat": "geography", "q": "Which lake forms a large part of the Panama Canal route?", "o": ["Lake Titicaca", "Lake Nicaragua", "Lake Erie", "Gatun Lake"], "a": 3, "d": 2, "topic": "canals"}
+{"cat": "geography", "q": "The Panama Canal raises and lowers ships using what?", "o": ["Ramps", "Tides", "Locks", "Cranes"], "a": 2, "d": 2, "topic": "canals"}
+{"cat": "geography", "q": "The Kiel Canal links the North Sea with which sea?", "o": ["White Sea", "Irish Sea", "Baltic Sea", "Black Sea"], "a": 2, "d": 2, "topic": "canals"}
+{"cat": "geography", "q": "The Erie Canal was built in which US state?", "o": ["Ohio", "Michigan", "Pennsylvania", "New York"], "a": 3, "d": 3, "topic": "canals"}
+{"cat": "geography", "q": "China's Grand Canal is the longest of which kind of waterway?", "o": ["Natural river", "Sea strait", "Man-made canal", "Lake chain"], "a": 2, "d": 2, "topic": "canals"}
+{"cat": "geography", "q": "The Welland Canal lets ships bypass which falls?", "o": ["Niagara Falls", "Victoria Falls", "Iguazu Falls", "Angel Falls"], "a": 0, "d": 3, "topic": "canals"}
+{"cat": "geography", "q": "The Canal du Midi is in which country?", "o": ["France", "Belgium", "Italy", "Spain"], "a": 0, "d": 3, "topic": "canals"}
+{"cat": "geography", "q": "The Strait of Hormuz links the Persian Gulf to which gulf?", "o": ["Gulf of Suez", "Gulf of Mexico", "Gulf of Oman", "Gulf of Aden"], "a": 2, "d": 2, "topic": "straits"}
+{"cat": "geography", "q": "The Bab-el-Mandeb strait links the Red Sea with which gulf?", "o": ["Gulf of Oman", "Gulf of Aden", "Gulf of Suez", "Persian Gulf"], "a": 1, "d": 3, "topic": "straits"}
+{"cat": "geography", "q": "The Strait of Malacca separates Malaysia from which island?", "o": ["Borneo", "Sumatra", "Sri Lanka", "Java"], "a": 1, "d": 2, "topic": "straits"}
+{"cat": "geography", "q": "The Dardanelles strait is in which country?", "o": ["Greece", "Turkey", "Egypt", "Italy"], "a": 1, "d": 2, "topic": "straits"}
+{"cat": "geography", "q": "The Strait of Magellan lies near the tip of which continent?", "o": ["South America", "Asia", "Australia", "Africa"], "a": 0, "d": 3, "topic": "straits"}
+{"cat": "geography", "q": "Bass Strait separates mainland Australia from which island?", "o": ["Tasmania", "New Zealand", "Sri Lanka", "New Guinea"], "a": 0, "d": 2, "topic": "straits"}
+{"cat": "geography", "q": "Cook Strait separates which country's two main islands?", "o": ["Japan", "Indonesia", "New Zealand", "Philippines"], "a": 2, "d": 2, "topic": "straits"}
+{"cat": "geography", "q": "Jawaharlal Nehru Port is also known by which name?", "o": ["Kandla", "Nhava Sheva", "Mormugao", "Ennore"], "a": 1, "d": 3, "topic": "ports"}
+{"cat": "geography", "q": "Which major Indian port is in Goa?", "o": ["Mangaluru", "Mormugao", "Kochi", "Kandla"], "a": 1, "d": 2, "topic": "ports"}
+{"cat": "geography", "q": "Vladivostok is a port on which ocean?", "o": ["Arctic", "Indian", "Pacific", "Atlantic"], "a": 2, "d": 2, "topic": "ports"}

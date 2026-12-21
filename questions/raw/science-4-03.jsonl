@@ -1,0 +1,100 @@
+{"cat": "science", "q": "Who was the second person to walk on the Moon?", "o": ["Michael Collins", "Pete Conrad", "Buzz Aldrin", "Alan Shepard"], "a": 2, "d": 2, "topic": "space missions"}
+{"cat": "science", "q": "Which Apollo 11 astronaut stayed in lunar orbit?", "o": ["Buzz Aldrin", "Neil Armstrong", "Jim Lovell", "Michael Collins"], "a": 3, "d": 3, "topic": "space missions"}
+{"cat": "science", "q": "Which mission first landed humans on the Moon?", "o": ["Apollo 13", "Gemini 4", "Apollo 11", "Apollo 8"], "a": 2, "d": 1, "topic": "space missions"}
+{"cat": "science", "q": "In which year did Rakesh Sharma go to space?", "o": ["1975", "1990", "1981", "1984"], "a": 3, "d": 2, "topic": "space missions"}
+{"cat": "science", "q": "Rakesh Sharma was launched aboard which spacecraft?", "o": ["Vostok 6", "Soyuz T-11", "Apollo 15", "Salyut 1"], "a": 1, "d": 3, "topic": "space missions"}
+{"cat": "science", "q": "Which dog became the first animal to orbit Earth?", "o": ["Belka", "Laika", "Strelka", "Bobik"], "a": 1, "d": 2, "topic": "space missions"}
+{"cat": "science", "q": "In which year was India's first satellite Aryabhata launched?", "o": ["1969", "1975", "1980", "1984"], "a": 1, "d": 2, "topic": "space missions"}
+{"cat": "science", "q": "Aryabhata was launched on a rocket from which country?", "o": ["USA", "France", "Soviet Union", "Japan"], "a": 2, "d": 3, "topic": "space missions"}
+{"cat": "science", "q": "Who is known as the father of the Indian space programme?", "o": ["Homi Bhabha", "Satish Dhawan", "APJ Abdul Kalam", "Vikram Sarabhai"], "a": 3, "d": 1, "topic": "space missions"}
+{"cat": "science", "q": "In which year was Chandrayaan-1 launched?", "o": ["2003", "2011", "2008", "2014"], "a": 2, "d": 2, "topic": "space missions"}
+{"cat": "science", "q": "Chandrayaan-1 found evidence of what on the Moon?", "o": ["Water", "Oil", "Coal", "Living cells"], "a": 0, "d": 2, "topic": "space missions"}
+{"cat": "science", "q": "Chandrayaan-3 landed near which region of the Moon?", "o": ["North pole", "Equator", "Far side", "South pole"], "a": 3, "d": 1, "topic": "space missions"}
+{"cat": "science", "q": "In which year did Chandrayaan-3 land on the Moon?", "o": ["2019", "2021", "2025", "2023"], "a": 3, "d": 1, "topic": "space missions"}
+{"cat": "science", "q": "What was the name of Chandrayaan-3's rover?", "o": ["Vikram", "Aditya", "Pragyan", "Mangal"], "a": 2, "d": 2, "topic": "space missions"}
+{"cat": "science", "q": "What is the name of India's first space mission to study the Sun?", "o": ["Surya-1", "Chandrayaan-2", "AstroSat", "Aditya-L1"], "a": 3, "d": 2, "topic": "space missions"}
+{"cat": "science", "q": "India's Mars Orbiter Mission is also called?", "o": ["Chandrayaan", "Mangalyaan", "Gaganyaan", "Shukrayaan"], "a": 1, "d": 2, "topic": "space missions"}
+{"cat": "science", "q": "In which year was India's Mars Orbiter Mission launched?", "o": ["2008", "2016", "2013", "2019"], "a": 2, "d": 2, "topic": "space missions"}
+{"cat": "science", "q": "Gaganyaan is India's programme for what?", "o": ["Human spaceflight", "Moon landing", "Mars sample return", "Solar study"], "a": 0, "d": 1, "topic": "space missions"}
+{"cat": "science", "q": "ISRO's main spaceport is located at?", "o": ["Thumba", "Chandipur", "Mahendragiri", "Sriharikota"], "a": 3, "d": 2, "topic": "space missions"}
+{"cat": "science", "q": "In 2017, PSLV-C37 launched how many satellites at once?", "o": ["64", "88", "120", "104"], "a": 3, "d": 3, "topic": "space missions"}
+{"cat": "science", "q": "In PSLV, what does the 'P' stand for?", "o": ["Polar", "Primary", "Payload", "Precision"], "a": 0, "d": 2, "topic": "space missions"}
+{"cat": "science", "q": "What is the outermost layer of the Sun's atmosphere?", "o": ["Photosphere", "Chromosphere", "Convection zone", "Corona"], "a": 3, "d": 2, "topic": "stars"}
+{"cat": "science", "q": "What type of star is the Sun?", "o": ["Red giant", "White dwarf", "Blue giant", "Yellow dwarf"], "a": 3, "d": 2, "topic": "stars"}
+{"cat": "science", "q": "A huge explosion of a dying massive star is called?", "o": ["Nebula", "Supernova", "Pulsar", "Quasar"], "a": 1, "d": 1, "topic": "stars"}
+{"cat": "science", "q": "A rapidly spinning neutron star that emits beams is a?", "o": ["Quasar", "Pulsar", "Nova", "Comet"], "a": 1, "d": 2, "topic": "stars"}
+{"cat": "science", "q": "Rocks formed from layers of deposited sediment are called?", "o": ["Igneous", "Metamorphic", "Volcanic", "Sedimentary"], "a": 3, "d": 1, "topic": "rocks"}
+{"cat": "science", "q": "Rocks changed by great heat and pressure are called?", "o": ["Metamorphic", "Sedimentary", "Igneous", "Volcanic"], "a": 0, "d": 1, "topic": "rocks"}
+{"cat": "science", "q": "Fossils are most commonly found in which type of rock?", "o": ["Igneous", "Metamorphic", "Volcanic", "Sedimentary"], "a": 3, "d": 2, "topic": "rocks"}
+{"cat": "science", "q": "Obsidian is a natural form of what?", "o": ["Limestone", "Coal", "Volcanic glass", "Clay"], "a": 2, "d": 3, "topic": "rocks"}
+{"cat": "science", "q": "Molten rock that reaches Earth's surface is called?", "o": ["Lava", "Magma", "Basalt", "Ash"], "a": 0, "d": 1, "topic": "rocks"}
+{"cat": "science", "q": "Icicle-like deposits hanging from cave roofs are called?", "o": ["Stalactites", "Stalagmites", "Geodes", "Fossils"], "a": 0, "d": 2, "topic": "rocks"}
+{"cat": "science", "q": "Breaking down of rocks in place by weather is called?", "o": ["Erosion", "Deposition", "Subduction", "Weathering"], "a": 3, "d": 1, "topic": "weathering"}
+{"cat": "science", "q": "Fine, wind-blown silt deposits are called?", "o": ["Laterite", "Loess", "Moraine", "Alluvium"], "a": 1, "d": 3, "topic": "weathering"}
+{"cat": "science", "q": "Dark, decayed organic matter in soil is called?", "o": ["Silt", "Clay", "Loam", "Humus"], "a": 3, "d": 2, "topic": "soil"}
+{"cat": "science", "q": "Black soil in India is also known as?", "o": ["Regur", "Laterite", "Alluvium", "Loess"], "a": 0, "d": 3, "topic": "soil"}
+{"cat": "science", "q": "Black soil is best suited for growing which crop?", "o": ["Cotton", "Tea", "Rice", "Wheat"], "a": 0, "d": 2, "topic": "soil"}
+{"cat": "science", "q": "Haematite is a major ore of which metal?", "o": ["Aluminium", "Copper", "Iron", "Lead"], "a": 2, "d": 2, "topic": "minerals"}
+{"cat": "science", "q": "Cinnabar is the main ore of which metal?", "o": ["Lead", "Mercury", "Tin", "Zinc"], "a": 1, "d": 3, "topic": "minerals"}
+{"cat": "science", "q": "What is the hardness of quartz on the Mohs scale?", "o": ["5", "9", "3", "7"], "a": 3, "d": 3, "topic": "minerals"}
+{"cat": "science", "q": "The Mohs scale measures which property of minerals?", "o": ["Density", "Lustre", "Hardness", "Colour"], "a": 2, "d": 1, "topic": "minerals"}
+{"cat": "science", "q": "The point inside Earth where an earthquake starts is its?", "o": ["Epicentre", "Fault", "Focus", "Crust"], "a": 2, "d": 2, "topic": "earthquakes"}
+{"cat": "science", "q": "The scientific study of earthquakes is called?", "o": ["Volcanology", "Seismology", "Meteorology", "Geomorphology"], "a": 1, "d": 1, "topic": "earthquakes"}
+{"cat": "science", "q": "Each step up the Richter scale means how many times the amplitude?", "o": ["2 times", "5 times", "10 times", "100 times"], "a": 2, "d": 3, "topic": "earthquakes"}
+{"cat": "science", "q": "The 1960 Valdivia earthquake struck which country?", "o": ["Peru", "Japan", "Chile", "Mexico"], "a": 2, "d": 3, "topic": "earthquakes"}
+{"cat": "science", "q": "A volcano not expected to ever erupt again is called?", "o": ["Dormant", "Active", "Shield", "Extinct"], "a": 3, "d": 1, "topic": "volcanoes"}
+{"cat": "science", "q": "Which Roman city was buried by Mount Vesuvius in 79 AD?", "o": ["Rome", "Pompeii", "Naples", "Venice"], "a": 1, "d": 2, "topic": "volcanoes"}
+{"cat": "science", "q": "A hot spring that shoots water and steam into the air is a?", "o": ["Fumarole", "Crater", "Geyser", "Lagoon"], "a": 2, "d": 1, "topic": "volcanoes"}
+{"cat": "science", "q": "Which layer of the atmosphere lies just above the troposphere?", "o": ["Mesosphere", "Thermosphere", "Exosphere", "Stratosphere"], "a": 3, "d": 2, "topic": "atmosphere"}
+{"cat": "science", "q": "Which is the outermost layer of Earth's atmosphere?", "o": ["Thermosphere", "Mesosphere", "Exosphere", "Ionosphere"], "a": 2, "d": 2, "topic": "atmosphere"}
+{"cat": "science", "q": "Which is the third most abundant gas in dry air?", "o": ["Argon", "Carbon dioxide", "Neon", "Helium"], "a": 0, "d": 3, "topic": "atmosphere"}
+{"cat": "science", "q": "What does LED stand for?", "o": ["Low Energy Display", "Light Energy Device", "Light Emitting Diode", "Liquid Electric Diode"], "a": 2, "d": 1, "topic": "terms"}
+{"cat": "science", "q": "What does LCD stand for?", "o": ["Light Coloured Display", "Liquid Colour Diode", "Low Contrast Display", "Liquid Crystal Display"], "a": 3, "d": 2, "topic": "terms"}
+{"cat": "science", "q": "The smallest dot of colour on a digital screen is called a?", "o": ["Pixel", "Byte", "Bit", "Vector"], "a": 0, "d": 1, "topic": "terms"}
+{"cat": "science", "q": "One megapixel equals how many pixels?", "o": ["1 thousand", "1 billion", "1 million", "100 thousand"], "a": 2, "d": 2, "topic": "terms"}
+{"cat": "science", "q": "DNS translates domain names into?", "o": ["Email addresses", "IP addresses", "Passwords", "File names"], "a": 1, "d": 2, "topic": "internet"}
+{"cat": "science", "q": "In 'IP address', what does IP stand for?", "o": ["Internal Port", "Internet Protocol", "Internet Provider", "Input Port"], "a": 1, "d": 2, "topic": "internet"}
+{"cat": "science", "q": "What does 'www' in a web address stand for?", "o": ["World Web Website", "World Wide Web", "Wide World Web", "Web World Wide"], "a": 1, "d": 1, "topic": "internet"}
+{"cat": "science", "q": "A device that forwards data between networks is a?", "o": ["Monitor", "Scanner", "Router", "Plotter"], "a": 2, "d": 2, "topic": "networks"}
+{"cat": "science", "q": "The word 'modem' is short for?", "o": ["Modulator-demodulator", "Mobile-device emulator", "Modern data module", "Memory-demand module"], "a": 0, "d": 2, "topic": "networks"}
+{"cat": "science", "q": "A network where all devices link to one central hub is a?", "o": ["Star topology", "Bus topology", "Ring topology", "Mesh topology"], "a": 0, "d": 2, "topic": "networks"}
+{"cat": "science", "q": "How many bits long is an IPv4 address?", "o": ["16", "32", "64", "128"], "a": 1, "d": 3, "topic": "networks"}
+{"cat": "science", "q": "How many bits long is an IPv6 address?", "o": ["128", "32", "64", "256"], "a": 0, "d": 3, "topic": "networks"}
+{"cat": "science", "q": "Which is the largest of these data units?", "o": ["Gigabyte", "Megabyte", "Terabyte", "Kilobyte"], "a": 2, "d": 1, "topic": "units"}
+{"cat": "science", "q": "How many different values can one byte represent?", "o": ["128", "512", "256", "1024"], "a": 2, "d": 2, "topic": "units"}
+{"cat": "science", "q": "Half a byte, or 4 bits, is called a?", "o": ["Word", "Block", "Packet", "Nibble"], "a": 3, "d": 3, "topic": "units"}
+{"cat": "science", "q": "Third-generation computers were based on?", "o": ["Vacuum tubes", "Integrated circuits", "Transistors", "Relays"], "a": 1, "d": 2, "topic": "history"}
+{"cat": "science", "q": "Which was the first commercial microprocessor (1971)?", "o": ["Intel 4004", "Intel 8086", "Zilog Z80", "Motorola 68000"], "a": 0, "d": 3, "topic": "history"}
+{"cat": "science", "q": "The transistor was invented in 1947 at?", "o": ["IBM", "Bell Labs", "Intel", "Xerox PARC"], "a": 1, "d": 3, "topic": "history"}
+{"cat": "science", "q": "Blaise Pascal invented which early machine?", "o": ["Mechanical calculator", "Steam engine", "Printing press", "Telescope"], "a": 0, "d": 2, "topic": "history"}
+{"cat": "science", "q": "Who invented the punched-card tabulating machine?", "o": ["Herman Hollerith", "Charles Babbage", "Joseph Jacquard", "Blaise Pascal"], "a": 0, "d": 3, "topic": "history"}
+{"cat": "science", "q": "Which is the earliest known calculating device?", "o": ["Slide rule", "Abacus", "Calculator", "Pascaline"], "a": 1, "d": 1, "topic": "history"}
+{"cat": "science", "q": "Which logic gate outputs 1 if at least one input is 1?", "o": ["OR", "AND", "NOT", "NAND"], "a": 0, "d": 2, "topic": "logic"}
+{"cat": "science", "q": "Boolean algebra is named after which mathematician?", "o": ["George Boole", "Alan Turing", "John Napier", "Leonhard Euler"], "a": 0, "d": 2, "topic": "logic"}
+{"cat": "science", "q": "Malicious code that attaches to files and spreads is a?", "o": ["Firewall", "Driver", "Virus", "Cookie"], "a": 2, "d": 2, "topic": "security"}
+{"cat": "science", "q": "Malware that spreads across networks with no host file is a?", "o": ["Virus", "Worm", "Trojan", "Cookie"], "a": 1, "d": 3, "topic": "security"}
+{"cat": "science", "q": "In 'grass → grasshopper → frog → ?', what comes next?", "o": ["Deer", "Rabbit", "Snake", "Cow"], "a": 2, "d": 1, "topic": "food chains"}
+{"cat": "science", "q": "What are the main producers in the oceans?", "o": ["Phytoplankton", "Zooplankton", "Fish", "Whales"], "a": 0, "d": 2, "topic": "food chains"}
+{"cat": "science", "q": "Each step in a food chain is called a?", "o": ["Biome", "Niche", "Trophic level", "Habitat"], "a": 2, "d": 2, "topic": "food chains"}
+{"cat": "science", "q": "What is the main source of energy for all ecosystems?", "o": ["The Sun", "The Moon", "Soil", "Water"], "a": 0, "d": 1, "topic": "food chains"}
+{"cat": "science", "q": "In an ecosystem, energy flows in which way?", "o": ["Two ways", "In cycles", "At random", "One way"], "a": 3, "d": 2, "topic": "food chains"}
+{"cat": "science", "q": "Animals that eat both plants and animals are called?", "o": ["Herbivores", "Omnivores", "Carnivores", "Decomposers"], "a": 1, "d": 1, "topic": "food chains"}
+{"cat": "science", "q": "Bacteria in legume root nodules that fix nitrogen are?", "o": ["Lactobacillus", "E. coli", "Rhizobium", "Streptococcus"], "a": 2, "d": 2, "topic": "ecology"}
+{"cat": "science", "q": "A lichen is a partnership between an alga and a?", "o": ["Moss", "Fern", "Bacterium", "Fungus"], "a": 3, "d": 2, "topic": "ecology"}
+{"cat": "science", "q": "Lichens are good natural indicators of?", "o": ["Soil fertility", "Air pollution", "Water depth", "Earthquakes"], "a": 1, "d": 2, "topic": "ecology"}
+{"cat": "science", "q": "A relationship where both organisms benefit is called?", "o": ["Parasitism", "Commensalism", "Predation", "Mutualism"], "a": 3, "d": 2, "topic": "ecology"}
+{"cat": "science", "q": "One species benefits, the other is unaffected. This is?", "o": ["Mutualism", "Parasitism", "Competition", "Commensalism"], "a": 3, "d": 3, "topic": "ecology"}
+{"cat": "science", "q": "Which are usually the first organisms to colonise bare rock?", "o": ["Lichens", "Ferns", "Grasses", "Trees"], "a": 0, "d": 2, "topic": "ecology"}
+{"cat": "science", "q": "A cold, treeless biome with frozen subsoil is called?", "o": ["Taiga", "Tundra", "Savanna", "Steppe"], "a": 1, "d": 2, "topic": "biomes"}
+{"cat": "science", "q": "The coniferous forest belt of the far north is called?", "o": ["Tundra", "Savanna", "Taiga", "Prairie"], "a": 2, "d": 2, "topic": "biomes"}
+{"cat": "science", "q": "The breathing roots of mangrove trees are called?", "o": ["Rhizomes", "Tubers", "Tendrils", "Pneumatophores"], "a": 3, "d": 3, "topic": "biomes"}
+{"cat": "science", "q": "A long winter sleep by some animals is called?", "o": ["Aestivation", "Hibernation", "Migration", "Moulting"], "a": 1, "d": 1, "topic": "adaptation"}
+{"cat": "science", "q": "A dormant period during hot, dry summers is called?", "o": ["Aestivation", "Hibernation", "Migration", "Moulting"], "a": 0, "d": 3, "topic": "adaptation"}
+{"cat": "science", "q": "The Ramsar Convention is an international treaty on?", "o": ["Deserts", "Wetlands", "Ozone", "Whaling"], "a": 1, "d": 2, "topic": "conservation"}
+{"cat": "science", "q": "The town of Ramsar, which named the convention, is in?", "o": ["Iraq", "Turkey", "Egypt", "Iran"], "a": 3, "d": 3, "topic": "conservation"}
+{"cat": "science", "q": "CITES regulates international trade in?", "o": ["Fossil fuels", "Endangered species", "Toxic waste", "Ozone gases"], "a": 1, "d": 3, "topic": "conservation"}
+{"cat": "science", "q": "The 1992 Earth Summit was held in which city?", "o": ["Stockholm", "Rio de Janeiro", "Kyoto", "Paris"], "a": 1, "d": 2, "topic": "conservation"}
+{"cat": "science", "q": "The first UN conference on the environment (1972) was held in?", "o": ["Stockholm", "Rio de Janeiro", "Geneva", "Nairobi"], "a": 0, "d": 3, "topic": "conservation"}
+{"cat": "science", "q": "The UN Environment Programme (UNEP) is headquartered in?", "o": ["Nairobi", "Geneva", "New York", "Paris"], "a": 0, "d": 3, "topic": "conservation"}
+{"cat": "science", "q": "Which of these is biodegradable?", "o": ["Banana peel", "Plastic bottle", "Glass jar", "Aluminium can"], "a": 0, "d": 1, "topic": "pollution"}
+{"cat": "science", "q": "The 3 Rs of waste management are Reduce, Reuse and?", "o": ["Refill", "Repair", "Recycle", "Return"], "a": 2, "d": 1, "topic": "waste"}

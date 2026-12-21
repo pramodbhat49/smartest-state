@@ -1,0 +1,51 @@
+18536	DROP	old F1 season champion, obscure
+18537	DROP	old F1 season champion, obscure
+18538	DROP	old F1 season champion, obscure
+18539	DROP	old F1 title year, obscure
+18540	DROP	old F1 season champion, obscure
+18541	DROP	old F1 season trivia, obscure
+18542	DROP	old F1 season champion, obscure
+18543	DROP	old F1 season champions, obscure
+18558	DROP	obscure F1 founding year
+18596	DROP	obscure F1 technical history
+18626	DROP	old baseball year, not known in India
+18630	DROP	US baseball history, not known in India
+18633	DROP	old baseball statistic
+18639	DROP	obscure Olympic baseball result
+18653	DROP	obscure old baseball rule
+18690	DROP	obscure old rugby split year
+18692	DROP	old rugby event year, obscure
+18694	DROP	old rugby result, little interest in India
+18695	DROP	old rugby result, little interest in India
+18698	DROP	old rugby results, obscure
+18722	DROP	obscure rugby year
+18752	DROP	obscure old venue trivia
+18754	DROP	obscure trophy start year
+18763	KEEP	famous football fact, Brazil and Jules Rimet
+18780	DROP	obscure award start year
+18783	DROP	obscure award start year
+18785	DROP	obscure award start year
+18796	DROP	obscure old badminton year
+18799	DROP	obscure old tennis year
+18801	DROP	old award year, obscure
+18805	DROP	old award year, obscure
+18811	DROP	US baseball record, not known in India
+18812	DROP	old baseball statistic
+18813	DROP	old baseball trivia
+18821	DROP	obscure 1964 volleyball trivia
+18840	DROP	obscure old venue
+18844	DROP	obscure old sailing year
+18846	DROP	obscure old badminton year
+18856	DROP	obscure old rugby year
+18857	DROP	obscure old rugby year
+18879	DROP	obscure old race venue
+18880	DROP	obscure old race venue
+18881	DROP	old F1 trivia, minor detail
+18891	DROP	obscure old golf result
+18896	DROP	obscure old golf result
+18905	DROP	unclear wording, chess not named
+18906	DROP	tricky: 1996 game vs famous 1997 match
+18925	DROP	obscure US league founding year
+18926	DROP	obscure NBA rule year
+18946	DROP	old F1 statistic, obscure
+18973	DROP	obscure old rugby league venue

@@ -1,0 +1,100 @@
+{"cat": "sports", "q": "What was the old hockey restart where two players tapped sticks?", "o": ["Face-off", "Drop ball", "Tip-off", "Bully"], "a": 3, "d": 2, "topic": "Hockey rules"}
+{"cat": "sports", "q": "What are a hockey goalkeeper's foot protectors called?", "o": ["Boots", "Clogs", "Stompers", "Kickers"], "a": 3, "d": 2, "topic": "Hockey gear"}
+{"cat": "sports", "q": "Which Indian hockey goalkeeper is nicknamed \"The Wall\"?", "o": ["Savita Punia", "Adrian D'Souza", "Baljit Singh", "PR Sreejesh"], "a": 3, "d": 2, "topic": "Hockey legends"}
+{"cat": "sports", "q": "Hockey sticks were traditionally made of what?", "o": ["Steel", "Wood", "Bamboo", "Plastic"], "a": 1, "d": 1, "topic": "Hockey gear"}
+{"cat": "sports", "q": "What is a modern field hockey ball made of?", "o": ["Leather", "Rubber foam", "Hard plastic", "Cork"], "a": 2, "d": 2, "topic": "Hockey gear"}
+{"cat": "sports", "q": "Top-level field hockey is played on which surface?", "o": ["Artificial turf", "Grass", "Clay", "Wooden floor"], "a": 0, "d": 1, "topic": "Hockey basics"}
+{"cat": "sports", "q": "Field hockey is part of which Olympic Games?", "o": ["Winter", "Youth only", "Paralympic", "Summer"], "a": 3, "d": 1, "topic": "Hockey basics"}
+{"cat": "sports", "q": "Who coached India's men to hockey bronze at Tokyo 2020?", "o": ["Craig Fulton", "Graham Reid", "Roelant Oltmans", "Sjoerd Marijne"], "a": 1, "d": 3, "topic": "Hockey Olympics"}
+{"cat": "sports", "q": "How many teams played men's hockey at the 1932 Olympics?", "o": ["6", "8", "3", "12"], "a": 2, "d": 3, "topic": "Hockey Olympics"}
+{"cat": "sports", "q": "The Sultan Azlan Shah Cup hockey event is held in which country?", "o": ["Indonesia", "Singapore", "Malaysia", "Thailand"], "a": 2, "d": 2, "topic": "Hockey tournaments"}
+{"cat": "sports", "q": "The Beighton Cup, among the oldest hockey events, is held in which city?", "o": ["Mumbai", "Kolkata", "Chennai", "Lucknow"], "a": 1, "d": 3, "topic": "Hockey tournaments"}
+{"cat": "sports", "q": "How many players per side play in Hockey5s?", "o": ["6", "5", "7", "4"], "a": 1, "d": 1, "topic": "Hockey rules"}
+{"cat": "sports", "q": "How are substitutions made in field hockey?", "o": ["Only three", "Only at half-time", "Unlimited, rolling", "None allowed"], "a": 2, "d": 2, "topic": "Hockey rules"}
+{"cat": "sports", "q": "Three goals by one player in a match is called what?", "o": ["Hat-trick", "Brace", "Clean sheet", "Double"], "a": 0, "d": 1, "topic": "Hockey terms"}
+{"cat": "sports", "q": "A hit with the stick turned over to its edge is called what?", "o": ["Drag flick", "Push", "Scoop", "Reverse hit"], "a": 3, "d": 2, "topic": "Hockey terms"}
+{"cat": "sports", "q": "Which civilian award did Dhyan Chand receive in 1956?", "o": ["Padma Bhushan", "Bharat Ratna", "Padma Vibhushan", "Param Vir Chakra"], "a": 0, "d": 2, "topic": "Dhyan Chand"}
+{"cat": "sports", "q": "At a penalty corner, where must the ball go before a shot?", "o": ["Into the goal", "To the centre line", "Over the backline", "Outside the circle"], "a": 3, "d": 2, "topic": "Hockey rules"}
+{"cat": "sports", "q": "Which country won women's hockey gold at Tokyo 2020?", "o": ["Netherlands", "Argentina", "Australia", "Great Britain"], "a": 0, "d": 2, "topic": "Women's hockey"}
+{"cat": "sports", "q": "Which country won Olympic men's hockey gold in 1984?", "o": ["Pakistan", "India", "Australia", "West Germany"], "a": 0, "d": 2, "topic": "Hockey Olympics"}
+{"cat": "sports", "q": "Australia's men's hockey team is nicknamed what?", "o": ["Kookaburras", "Wallabies", "Kangaroos", "Boomers"], "a": 0, "d": 2, "topic": "Hockey teams"}
+{"cat": "sports", "q": "How many goals did India concede at the 1928 Olympic hockey?", "o": ["1", "2", "0", "5"], "a": 2, "d": 3, "topic": "Hockey Olympics"}
+{"cat": "sports", "q": "Shielding the ball with your body to block a tackle is called what?", "o": ["Interference", "Blocking", "Screening", "Obstruction"], "a": 3, "d": 2, "topic": "Hockey rules"}
+{"cat": "sports", "q": "Taking a free hit and then playing it yourself is called what?", "o": ["Solo hit", "Free run", "Re-hit", "Self-pass"], "a": 3, "d": 2, "topic": "Hockey rules"}
+{"cat": "sports", "q": "Which country won the 1982 Hockey World Cup held in India?", "o": ["Netherlands", "Australia", "West Germany", "Pakistan"], "a": 3, "d": 3, "topic": "Hockey World Cup"}
+{"cat": "sports", "q": "The 1948 Olympic hockey final was played at which stadium?", "o": ["White City", "Wembley", "Lord's", "Twickenham"], "a": 1, "d": 3, "topic": "Hockey Olympics"}
+{"cat": "sports", "q": "A field hockey stick's head is curved like which letter?", "o": ["L", "J", "S", "U"], "a": 1, "d": 2, "topic": "Hockey gear"}
+{"cat": "sports", "q": "What is awarded for most fouls outside the circle in hockey?", "o": ["Free hit", "Penalty stroke", "Penalty corner", "Bully"], "a": 0, "d": 1, "topic": "Hockey rules"}
+{"cat": "sports", "q": "When the ball crosses the sideline in hockey, play restarts with what?", "o": ["Free hit", "Throw-in", "Bully", "Corner"], "a": 0, "d": 2, "topic": "Hockey rules"}
+{"cat": "sports", "q": "What may hockey defenders wear when facing a penalty corner?", "o": ["Face masks", "Helmets with grills", "Goggles", "Chest armour"], "a": 0, "d": 2, "topic": "Hockey gear"}
+{"cat": "sports", "q": "What do hockey players wear to protect their shins?", "o": ["Shin guards", "Knee caps", "Leg wraps", "Ankle braces"], "a": 0, "d": 1, "topic": "Hockey gear"}
+{"cat": "sports", "q": "Which country won Olympic men's hockey gold in 1996 and 2000?", "o": ["Australia", "Germany", "Spain", "Netherlands"], "a": 3, "d": 3, "topic": "Hockey Olympics"}
+{"cat": "sports", "q": "Which country won the 2002 and 2006 Hockey World Cups?", "o": ["Germany", "Netherlands", "Australia", "Pakistan"], "a": 0, "d": 3, "topic": "Hockey World Cup"}
+{"cat": "sports", "q": "Which country won the 2010 and 2014 Hockey World Cups?", "o": ["Australia", "Germany", "Netherlands", "Belgium"], "a": 0, "d": 3, "topic": "Hockey World Cup"}
+{"cat": "sports", "q": "The Netherlands beat which team in the Paris 2024 hockey final?", "o": ["India", "Spain", "Australia", "Germany"], "a": 3, "d": 2, "topic": "Hockey Olympics"}
+{"cat": "sports", "q": "India beat which team in a shootout in the Paris 2024 quarter-final?", "o": ["Belgium", "Argentina", "Great Britain", "Australia"], "a": 2, "d": 2, "topic": "Hockey Olympics"}
+{"cat": "sports", "q": "India lost the Tokyo 2020 hockey semi-final to which team?", "o": ["Australia", "Belgium", "Germany", "Netherlands"], "a": 1, "d": 2, "topic": "Hockey Olympics"}
+{"cat": "sports", "q": "India lost the Paris 2024 hockey semi-final to which team?", "o": ["Netherlands", "Belgium", "Australia", "Germany"], "a": 3, "d": 2, "topic": "Hockey Olympics"}
+{"cat": "sports", "q": "India's women beat which team in the Tokyo 2020 quarter-final?", "o": ["Argentina", "Great Britain", "Germany", "Australia"], "a": 3, "d": 2, "topic": "Women's hockey"}
+{"cat": "sports", "q": "Who scored the first Olympic hat-trick by an Indian woman hockey player?", "o": ["Rani Rampal", "Vandana Katariya", "Gurjit Kaur", "Navneet Kaur"], "a": 1, "d": 3, "topic": "Women's hockey"}
+{"cat": "sports", "q": "Dhanraj Pillay is a legend of which sport?", "o": ["Football", "Cricket", "Kabaddi", "Hockey"], "a": 3, "d": 1, "topic": "Hockey legends"}
+{"cat": "sports", "q": "Pargat Singh captained India in which sport?", "o": ["Cricket", "Hockey", "Football", "Volleyball"], "a": 1, "d": 1, "topic": "Hockey legends"}
+{"cat": "sports", "q": "Dilip Tirkey played for India in which sport?", "o": ["Football", "Archery", "Hockey", "Athletics"], "a": 2, "d": 1, "topic": "Hockey legends"}
+{"cat": "sports", "q": "Mohammed Shahid, famed for dribbling, played which sport?", "o": ["Football", "Hockey", "Squash", "Polo"], "a": 1, "d": 1, "topic": "Hockey legends"}
+{"cat": "sports", "q": "Leslie Claudius won Olympic medals in which sport?", "o": ["Hockey", "Athletics", "Boxing", "Shooting"], "a": 0, "d": 2, "topic": "Hockey legends"}
+{"cat": "sports", "q": "Sardar Singh is a former India captain in which sport?", "o": ["Kabaddi", "Hockey", "Wrestling", "Boxing"], "a": 1, "d": 1, "topic": "Hockey legends"}
+{"cat": "sports", "q": "After a knockdown, where must the other boxer go?", "o": ["Own corner", "Ring centre", "Neutral corner", "Outside ropes"], "a": 2, "d": 2, "topic": "Boxing rules"}
+{"cat": "sports", "q": "In boxing training, what is \"roadwork\"?", "o": ["Running", "Sparring", "Skipping", "Weightlifting"], "a": 0, "d": 2, "topic": "Boxing terms"}
+{"cat": "sports", "q": "Which rope exercise is a staple of boxing training?", "o": ["Climbing", "Skipping", "Tug of war", "Rope walking"], "a": 1, "d": 1, "topic": "Boxing training"}
+{"cat": "sports", "q": "Which pro class lies between light heavyweight and heavyweight?", "o": ["Middleweight", "Welterweight", "Super middleweight", "Cruiserweight"], "a": 3, "d": 2, "topic": "Boxing weights"}
+{"cat": "sports", "q": "A boxer who is easily knocked out is said to have a what?", "o": ["Iron chin", "Glass jaw", "Soft spot", "Weak guard"], "a": 1, "d": 2, "topic": "Boxing terms"}
+{"cat": "sports", "q": "A wild, powerful swinging punch is called a what?", "o": ["Haymaker", "Jab", "Rabbit punch", "Feint"], "a": 0, "d": 2, "topic": "Boxing terms"}
+{"cat": "sports", "q": "How many times did Muhammad Ali and Joe Frazier fight each other?", "o": ["2", "4", "3", "1"], "a": 2, "d": 2, "topic": "Boxing legends"}
+{"cat": "sports", "q": "Kinshasa, scene of the \"Rumble in the Jungle\", is in which country today?", "o": ["Nigeria", "Kenya", "Ghana", "DR Congo"], "a": 3, "d": 2, "topic": "Boxing legends"}
+{"cat": "sports", "q": "Which heavyweight was nicknamed \"The Real Deal\"?", "o": ["Lennox Lewis", "Evander Holyfield", "Larry Holmes", "Riddick Bowe"], "a": 1, "d": 2, "topic": "Boxing legends"}
+{"cat": "sports", "q": "What is a boxing match also called?", "o": ["Rally", "Innings", "Heat", "Bout"], "a": 3, "d": 1, "topic": "Boxing terms"}
+{"cat": "sports", "q": "Moving the head and body under punches is called what?", "o": ["Shuffle", "Bob and weave", "Clinch", "Jab step"], "a": 1, "d": 2, "topic": "Boxing terms"}
+{"cat": "sports", "q": "Ranking boxers regardless of weight class is called what?", "o": ["Open class", "All-weight", "Pound for pound", "Catchweight"], "a": 2, "d": 2, "topic": "Boxing terms"}
+{"cat": "sports", "q": "Which large hanging bag do boxers punch in training?", "o": ["Sand sack", "Heavy bag", "Kit bag", "Bean bag"], "a": 1, "d": 1, "topic": "Boxing training"}
+{"cat": "sports", "q": "Which boxer was nicknamed \"Smokin' Joe\"?", "o": ["Joe Louis", "Joe Calzaghe", "Joe Frazier", "Joe Walcott"], "a": 2, "d": 2, "topic": "Boxing legends"}
+{"cat": "sports", "q": "Boxing great Julio Cesar Chavez is from which country?", "o": ["Cuba", "Mexico", "Panama", "Argentina"], "a": 1, "d": 2, "topic": "Boxing legends"}
+{"cat": "sports", "q": "Which heavyweight boxer is nicknamed the \"Gypsy King\"?", "o": ["Anthony Joshua", "Tyson Fury", "Deontay Wilder", "Dillian Whyte"], "a": 1, "d": 2, "topic": "Boxing legends"}
+{"cat": "sports", "q": "Oleksandr Usyk won 2012 Olympic gold for which country?", "o": ["Russia", "Kazakhstan", "Belarus", "Ukraine"], "a": 3, "d": 2, "topic": "Boxing legends"}
+{"cat": "sports", "q": "Roy Jones Jr controversially lost the 1988 Olympic final in which class?", "o": ["Heavyweight", "Flyweight", "Light middleweight", "Featherweight"], "a": 2, "d": 3, "topic": "Boxing legends"}
+{"cat": "sports", "q": "How many times did Muhammad Ali win the world heavyweight title?", "o": ["3", "2", "4", "1"], "a": 0, "d": 2, "topic": "Boxing legends"}
+{"cat": "sports", "q": "Mike Tyson suffered a famous 1990 upset defeat to whom?", "o": ["Evander Holyfield", "Lennox Lewis", "Michael Spinks", "Buster Douglas"], "a": 3, "d": 2, "topic": "Boxing legends"}
+{"cat": "sports", "q": "Who won the 2015 Mayweather vs Pacquiao fight?", "o": ["Manny Pacquiao", "Canelo Alvarez", "Floyd Mayweather", "Oscar De La Hoya"], "a": 2, "d": 2, "topic": "Boxing legends"}
+{"cat": "sports", "q": "Muhammad Ali's hometown was which US city?", "o": ["Louisville", "Chicago", "Philadelphia", "Detroit"], "a": 0, "d": 2, "topic": "Boxing legends"}
+{"cat": "sports", "q": "What cloth strips do boxers wind around their hands?", "o": ["Bandanas", "Sweatbands", "Hand wraps", "Knuckle tape"], "a": 2, "d": 2, "topic": "Boxing gear"}
+{"cat": "sports", "q": "Sugar Ray Robinson was a famous champion in which sport?", "o": ["Wrestling", "Athletics", "Boxing", "Swimming"], "a": 2, "d": 2, "topic": "Boxing legends"}
+{"cat": "sports", "q": "Amit Panghal is known for which sport?", "o": ["Boxing", "Wrestling", "Judo", "Weightlifting"], "a": 0, "d": 1, "topic": "Indian boxing"}
+{"cat": "sports", "q": "Shiva Thapa is known for which sport?", "o": ["Shooting", "Archery", "Boxing", "Wrestling"], "a": 2, "d": 1, "topic": "Indian boxing"}
+{"cat": "sports", "q": "Pooja Rani is known for which sport?", "o": ["Boxing", "Weightlifting", "Athletics", "Hockey"], "a": 0, "d": 2, "topic": "Indian boxing"}
+{"cat": "sports", "q": "Mary Kom's 2012 Olympic bronze came in which weight class?", "o": ["Flyweight", "Bantamweight", "Featherweight", "Lightweight"], "a": 0, "d": 3, "topic": "Indian boxing"}
+{"cat": "sports", "q": "The Refugee Olympic Team's first medal, in 2024, came in which sport?", "o": ["Wrestling", "Boxing", "Judo", "Taekwondo"], "a": 1, "d": 2, "topic": "Olympic history"}
+{"cat": "sports", "q": "A hold wrapping an arm around the opponent's head is called?", "o": ["Armbar", "Leg lock", "Bear hug", "Headlock"], "a": 3, "d": 1, "topic": "Wrestling terms"}
+{"cat": "sports", "q": "The \"half nelson\" is a hold in which sport?", "o": ["Boxing", "Judo", "Wrestling", "Fencing"], "a": 2, "d": 1, "topic": "Wrestling terms"}
+{"cat": "sports", "q": "A backward throw lifting the opponent over is called a what?", "o": ["Sprawl", "Suplex", "Bridge", "Takedown"], "a": 1, "d": 2, "topic": "Wrestling terms"}
+{"cat": "sports", "q": "Which heavy club do Indian wrestlers swing in training?", "o": ["Lathi", "Gada", "Bat", "Kettlebell"], "a": 1, "d": 2, "topic": "Indian wrestling"}
+{"cat": "sports", "q": "What is the traditional loincloth worn in kushti called?", "o": ["Dhoti", "Langot", "Lungi", "Kurta"], "a": 1, "d": 2, "topic": "Indian wrestling"}
+{"cat": "sports", "q": "Which Indian wrestler became world champion in 2010?", "o": ["Yogeshwar Dutt", "Bajrang Punia", "Sushil Kumar", "Narsingh Yadav"], "a": 2, "d": 3, "topic": "Indian wrestling"}
+{"cat": "sports", "q": "How does a wrestling referee signal a fall?", "o": ["Slapping the mat", "Blowing a whistle", "Raising a flag", "Ringing a bell"], "a": 0, "d": 2, "topic": "Wrestling rules"}
+{"cat": "sports", "q": "A bout ending early due to a big points lead is won by what?", "o": ["Fall", "Disqualification", "Forfeit", "Technical superiority"], "a": 3, "d": 2, "topic": "Wrestling rules"}
+{"cat": "sports", "q": "\"Hind Kesari\" is a famous title in which Indian sport?", "o": ["Boxing", "Weightlifting", "Wrestling", "Kabaddi"], "a": 2, "d": 2, "topic": "Indian wrestling"}
+{"cat": "sports", "q": "How many weight classes does professional sumo have?", "o": ["None", "Three", "Six", "Ten"], "a": 0, "d": 2, "topic": "Sumo"}
+{"cat": "sports", "q": "Kurt Angle won 1996 Olympic gold in which sport?", "o": ["Boxing", "Judo", "Weightlifting", "Wrestling"], "a": 3, "d": 2, "topic": "Wrestling history"}
+{"cat": "sports", "q": "Deepak Punia is known for which sport?", "o": ["Boxing", "Hockey", "Wrestling", "Shooting"], "a": 2, "d": 1, "topic": "Indian wrestling"}
+{"cat": "sports", "q": "Antim Panghal is known for which sport?", "o": ["Athletics", "Boxing", "Wrestling", "Weightlifting"], "a": 2, "d": 2, "topic": "Indian wrestling"}
+{"cat": "sports", "q": "Narsingh Yadav is known for which sport?", "o": ["Boxing", "Wrestling", "Weightlifting", "Athletics"], "a": 1, "d": 1, "topic": "Indian wrestling"}
+{"cat": "sports", "q": "What is it called when a lifter fails all attempts in a lift?", "o": ["Bomb out", "Wipe out", "Strike out", "Blank out"], "a": 0, "d": 3, "topic": "Weightlifting"}
+{"cat": "sports", "q": "Weightlifters perform their lifts on a square what?", "o": ["Mat", "Stage", "Platform", "Court"], "a": 2, "d": 1, "topic": "Weightlifting"}
+{"cat": "sports", "q": "Weightlifting plates are rubber-coated so they can be what?", "o": ["Dropped safely", "Lifted faster", "Stacked higher", "Painted easily"], "a": 0, "d": 2, "topic": "Weightlifting"}
+{"cat": "sports", "q": "Weightlifting shoes have raised what?", "o": ["Toes", "Heels", "Arches", "Laces"], "a": 1, "d": 2, "topic": "Weightlifting"}
+{"cat": "sports", "q": "Hidilyn Diaz won her country's first Olympic gold in which sport?", "o": ["Boxing", "Swimming", "Shooting", "Weightlifting"], "a": 3, "d": 2, "topic": "Weightlifting"}
+{"cat": "sports", "q": "Which lift comes first in a weightlifting competition?", "o": ["Clean and jerk", "Snatch", "Press", "Deadlift"], "a": 1, "d": 1, "topic": "Weightlifting"}
+{"cat": "sports", "q": "Fully straightening the arms with the bar overhead is called what?", "o": ["Pull-up", "Catch", "Lockout", "Hold-down"], "a": 2, "d": 2, "topic": "Weightlifting"}
+{"cat": "sports", "q": "The heaviest weight a person can lift once is called their what?", "o": ["Top set", "Peak load", "Full rep", "One-rep max"], "a": 3, "d": 2, "topic": "Weightlifting"}
+{"cat": "sports", "q": "The rough grip pattern on a barbell is called what?", "o": ["Taping", "Ridging", "Coating", "Knurling"], "a": 3, "d": 2, "topic": "Weightlifting"}
+{"cat": "sports", "q": "What one-piece suit do weightlifters compete in?", "o": ["Leotard", "Tracksuit", "Singlet", "Gi"], "a": 2, "d": 2, "topic": "Weightlifting"}
+{"cat": "sports", "q": "Which jerk style has one foot forward and one foot back?", "o": ["Split jerk", "Push jerk", "Squat jerk", "Power jerk"], "a": 0, "d": 2, "topic": "Weightlifting"}
+{"cat": "sports", "q": "Whose medal was India's first of the Tokyo 2020 Olympics?", "o": ["PV Sindhu", "Ravi Kumar Dahiya", "Mirabai Chanu", "Lovlina Borgohain"], "a": 2, "d": 2, "topic": "India at Olympics"}

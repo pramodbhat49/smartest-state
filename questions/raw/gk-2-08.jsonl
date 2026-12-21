@@ -1,0 +1,100 @@
+{"cat": "gk", "q": "Which country's soldiers were nicknamed 'Redcoats'?", "o": ["France", "Britain", "Spain", "Russia"], "a": 1, "d": 1, "topic": "britain"}
+{"cat": "gk", "q": "Which ocean did the Pilgrims cross on the Mayflower?", "o": ["Pacific", "Indian", "Atlantic", "Arctic"], "a": 2, "d": 1, "topic": "voyages"}
+{"cat": "gk", "q": "Which US President gave the Gettysburg Address?", "o": ["George Washington", "Thomas Jefferson", "Ulysses Grant", "Abraham Lincoln"], "a": 3, "d": 1, "topic": "usa history"}
+{"cat": "gk", "q": "The Boston Tea Party was a protest against which country's taxes?", "o": ["Britain", "France", "Spain", "Netherlands"], "a": 0, "d": 1, "topic": "usa history"}
+{"cat": "gk", "q": "Which king led the 300 Spartans at Thermopylae?", "o": ["Leonidas", "Pericles", "Agamemnon", "Xerxes"], "a": 0, "d": 1, "topic": "ancient greece"}
+{"cat": "gk", "q": "Which city is called the 'Eternal City'?", "o": ["Athens", "Rome", "Jerusalem", "Paris"], "a": 1, "d": 1, "topic": "ancient rome"}
+{"cat": "gk", "q": "The Gold Rush of 1849 took place in which US state?", "o": ["Texas", "Alaska", "Nevada", "California"], "a": 3, "d": 1, "topic": "usa history"}
+{"cat": "gk", "q": "Which railway runs across Russia from Moscow to Vladivostok?", "o": ["Orient Express", "Silk Road", "Trans-Siberian", "Ural Line"], "a": 2, "d": 1, "topic": "monuments"}
+{"cat": "gk", "q": "Istanbul was formerly known by which name?", "o": ["Alexandria", "Antioch", "Constantinople", "Carthage"], "a": 2, "d": 1, "topic": "world history"}
+{"cat": "gk", "q": "Beijing was formerly spelt as what in English?", "o": ["Canton", "Nanking", "Shanghai", "Peking"], "a": 3, "d": 1, "topic": "world history"}
+{"cat": "gk", "q": "Iran was formerly known as what?", "o": ["Mesopotamia", "Persia", "Arabia", "Anatolia"], "a": 1, "d": 1, "topic": "world history"}
+{"cat": "gk", "q": "Sri Lanka was formerly called what?", "o": ["Ceylon", "Burma", "Siam", "Formosa"], "a": 0, "d": 1, "topic": "world history"}
+{"cat": "gk", "q": "Myanmar was formerly called what?", "o": ["Siam", "Ceylon", "Malaya", "Burma"], "a": 3, "d": 1, "topic": "world history"}
+{"cat": "gk", "q": "The Pyramids of Giza stand near which city?", "o": ["Cairo", "Alexandria", "Luxor", "Aswan"], "a": 0, "d": 1, "topic": "monuments"}
+{"cat": "gk", "q": "What does the Statue of Liberty wear on her head?", "o": ["Helmet", "Crown", "Laurel wreath", "Hood"], "a": 1, "d": 1, "topic": "monuments"}
+{"cat": "gk", "q": "Whose face is carved on Mount Rushmore?", "o": ["John F Kennedy", "Richard Nixon", "Abraham Lincoln", "Harry Truman"], "a": 2, "d": 1, "topic": "monuments"}
+{"cat": "gk", "q": "Why does the Leaning Tower of Pisa lean?", "o": ["Earthquake", "War damage", "Strong winds", "Soft ground"], "a": 3, "d": 1, "topic": "monuments"}
+{"cat": "gk", "q": "In which building does the US Congress meet?", "o": ["Capitol", "White House", "Pentagon", "Lincoln Memorial"], "a": 0, "d": 1, "topic": "monuments"}
+{"cat": "gk", "q": "Which London bridge lifts up to let ships pass?", "o": ["London Bridge", "Tower Bridge", "Westminster Bridge", "Millennium Bridge"], "a": 1, "d": 1, "topic": "monuments"}
+{"cat": "gk", "q": "In which London fortress was Anne Boleyn executed?", "o": ["Windsor Castle", "Hampton Court", "Tower of London", "Westminster Abbey"], "a": 2, "d": 1, "topic": "monuments"}
+{"cat": "gk", "q": "Which part of the Great Sphinx's face is missing?", "o": ["Ears", "Chin", "Eyes", "Nose"], "a": 3, "d": 1, "topic": "monuments"}
+{"cat": "gk", "q": "Which country is named after Christopher Columbus?", "o": ["Costa Rica", "Ecuador", "Colombia", "Bolivia"], "a": 2, "d": 1, "topic": "explorers"}
+{"cat": "gk", "q": "Complete Armstrong's words: 'One small step for...'", "o": ["mankind", "man", "America", "science"], "a": 1, "d": 1, "topic": "space race"}
+{"cat": "gk", "q": "Amundsen and Scott raced to the pole on which continent?", "o": ["Antarctica", "Asia", "Arctic", "North America"], "a": 0, "d": 1, "topic": "polar"}
+{"cat": "gk", "q": "Soviet and Russian space travellers are called what?", "o": ["Astronauts", "Taikonauts", "Aeronauts", "Cosmonauts"], "a": 3, "d": 1, "topic": "space race"}
+{"cat": "gk", "q": "In which ocean does the wreck of the Titanic lie?", "o": ["Pacific", "Atlantic", "Indian", "Arctic"], "a": 1, "d": 1, "topic": "titanic"}
+{"cat": "gk", "q": "Amelia Earhart was from which country?", "o": ["UK", "Canada", "USA", "Australia"], "a": 2, "d": 1, "topic": "aviation"}
+{"cat": "gk", "q": "Saturday is named after which Roman god?", "o": ["Saturn", "Jupiter", "Mars", "Mercury"], "a": 0, "d": 1, "topic": "roman myth"}
+{"cat": "gk", "q": "Which instrument did Orpheus play?", "o": ["Lyre", "Flute", "Drum", "Harp"], "a": 0, "d": 1, "topic": "greek myth"}
+{"cat": "gk", "q": "Which lion-bodied monster posed riddles at Thebes?", "o": ["Chimera", "Sphinx", "Griffin", "Manticore"], "a": 1, "d": 1, "topic": "greek myth"}
+{"cat": "gk", "q": "Which pet animal did ancient Egyptians famously mummify?", "o": ["Horses", "Parrots", "Rabbits", "Cats"], "a": 3, "d": 1, "topic": "ancient egypt"}
+{"cat": "gk", "q": "What were the armed fighters of Roman arenas called?", "o": ["Centurions", "Legionaries", "Gladiators", "Senators"], "a": 2, "d": 1, "topic": "ancient rome"}
+{"cat": "gk", "q": "Which Greek storyteller told 'The Tortoise and the Hare'?", "o": ["Homer", "Aesop", "Plato", "Sophocles"], "a": 1, "d": 1, "topic": "ancient greece"}
+{"cat": "gk", "q": "Alfred Nobel invented which explosive?", "o": ["Gunpowder", "TNT", "Dynamite", "Nitroglycerine"], "a": 2, "d": 1, "topic": "inventions"}
+{"cat": "gk", "q": "The Manhattan Project built which weapon?", "o": ["Atomic bomb", "Jet fighter", "Radar", "Tank"], "a": 0, "d": 1, "topic": "world war 2"}
+{"cat": "gk", "q": "Which country was split into East and West after World War II?", "o": ["Austria", "Italy", "Poland", "Germany"], "a": 3, "d": 1, "topic": "cold war"}
+{"cat": "gk", "q": "What was the Soviet Union's main secret police agency called?", "o": ["KGB", "CIA", "MI6", "Stasi"], "a": 0, "d": 1, "topic": "cold war"}
+{"cat": "gk", "q": "The USA–USSR contest to reach space first was called the?", "o": ["Star Wars", "Moon Rush", "Sky Duel", "Space Race"], "a": 3, "d": 1, "topic": "space race"}
+{"cat": "gk", "q": "El Dorado was a legendary city of what?", "o": ["Silver", "Gold", "Spices", "Silk"], "a": 1, "d": 1, "topic": "explorers"}
+{"cat": "gk", "q": "Which god rules over Valhalla?", "o": ["Thor", "Loki", "Odin", "Freyr"], "a": 2, "d": 1, "topic": "norse myth"}
+{"cat": "gk", "q": "Ra, Isis and Osiris are gods of which mythology?", "o": ["Greek", "Egyptian", "Norse", "Roman"], "a": 1, "d": 1, "topic": "egyptian myth"}
+{"cat": "gk", "q": "What was left in Pandora's box after the evils escaped?", "o": ["Love", "Peace", "Truth", "Hope"], "a": 3, "d": 2, "topic": "greek myth"}
+{"cat": "gk", "q": "Who was Japan's emperor during World War II?", "o": ["Hirohito", "Meiji", "Akihito", "Taisho"], "a": 0, "d": 2, "topic": "world war 2"}
+{"cat": "gk", "q": "Which scientist led the Manhattan Project's lab?", "o": ["Albert Einstein", "Enrico Fermi", "Robert Oppenheimer", "Niels Bohr"], "a": 2, "d": 2, "topic": "world war 2"}
+{"cat": "gk", "q": "Which city was the capital of West Germany?", "o": ["Berlin", "Frankfurt", "Munich", "Bonn"], "a": 3, "d": 2, "topic": "cold war"}
+{"cat": "gk", "q": "Who gave the 1946 'Iron Curtain' speech?", "o": ["Harry Truman", "Joseph Stalin", "Winston Churchill", "Clement Attlee"], "a": 2, "d": 2, "topic": "cold war"}
+{"cat": "gk", "q": "Which British PM promised 'peace for our time' in 1938?", "o": ["Neville Chamberlain", "Winston Churchill", "Stanley Baldwin", "Anthony Eden"], "a": 0, "d": 2, "topic": "world history"}
+{"cat": "gk", "q": "In which year was the Battle of the Somme?", "o": ["1914", "1916", "1918", "1915"], "a": 1, "d": 3, "topic": "world war 1"}
+{"cat": "gk", "q": "On which date is VE Day marked in Britain?", "o": ["6 June", "11 November", "15 August", "8 May"], "a": 3, "d": 3, "topic": "world war 2"}
+{"cat": "gk", "q": "Paul Revere's 1775 ride warned that whose troops were coming?", "o": ["British", "French", "Spanish", "Mexican"], "a": 0, "d": 2, "topic": "usa history"}
+{"cat": "gk", "q": "In which city was the Titanic built?", "o": ["Southampton", "Liverpool", "Belfast", "Glasgow"], "a": 2, "d": 2, "topic": "titanic"}
+{"cat": "gk", "q": "What did the Romans call Paris?", "o": ["Londinium", "Lutetia", "Massilia", "Aquae Sulis"], "a": 1, "d": 3, "topic": "ancient rome"}
+{"cat": "gk", "q": "What were the heavily armed foot soldiers of Greece called?", "o": ["Legionaries", "Samurai", "Hoplites", "Knights"], "a": 2, "d": 2, "topic": "ancient greece"}
+{"cat": "gk", "q": "Which country first used paper money?", "o": ["China", "Italy", "Egypt", "Persia"], "a": 0, "d": 2, "topic": "inventions"}
+{"cat": "gk", "q": "The Klondike Gold Rush took place in which country?", "o": ["USA", "Australia", "South Africa", "Canada"], "a": 3, "d": 2, "topic": "usa history"}
+{"cat": "gk", "q": "Which Greek philosopher founded the Academy in Athens?", "o": ["Aristotle", "Plato", "Socrates", "Zeno"], "a": 1, "d": 2, "topic": "ancient greece"}
+{"cat": "gk", "q": "Which philosopher founded the Lyceum in Athens?", "o": ["Plato", "Socrates", "Aristotle", "Epicurus"], "a": 2, "d": 3, "topic": "ancient greece"}
+{"cat": "gk", "q": "Which Greek mathematician wrote the 'Elements'?", "o": ["Pythagoras", "Euclid", "Archimedes", "Thales"], "a": 1, "d": 2, "topic": "ancient greece"}
+{"cat": "gk", "q": "Which Roman poet wrote the 'Metamorphoses'?", "o": ["Virgil", "Horace", "Cicero", "Ovid"], "a": 3, "d": 3, "topic": "ancient rome"}
+{"cat": "gk", "q": "Under which emperor did the Roman Empire reach its largest size?", "o": ["Trajan", "Augustus", "Hadrian", "Constantine"], "a": 0, "d": 3, "topic": "ancient rome"}
+{"cat": "gk", "q": "Which Byzantine emperor built the Hagia Sophia of 537 AD?", "o": ["Constantine I", "Theodosius I", "Justinian I", "Basil II"], "a": 2, "d": 3, "topic": "monuments"}
+{"cat": "gk", "q": "Who led the Franks to victory at Tours in 732?", "o": ["Charlemagne", "Clovis", "Pepin", "Charles Martel"], "a": 3, "d": 3, "topic": "medieval"}
+{"cat": "gk", "q": "Which Spanish monarchs sponsored Columbus's 1492 voyage?", "o": ["Philip and Mary", "Ferdinand and Isabella", "Charles and Joanna", "Henry and Catherine"], "a": 1, "d": 2, "topic": "medieval"}
+{"cat": "gk", "q": "The Jamestown colony of 1607 is in which US state today?", "o": ["Virginia", "Massachusetts", "New York", "Georgia"], "a": 0, "d": 2, "topic": "usa history"}
+{"cat": "gk", "q": "New York City was earlier named New what?", "o": ["London", "Paris", "Amsterdam", "Holland"], "a": 2, "d": 2, "topic": "usa history"}
+{"cat": "gk", "q": "Tokyo was formerly called what?", "o": ["Edo", "Kyoto", "Nara", "Osaka"], "a": 0, "d": 2, "topic": "japan"}
+{"cat": "gk", "q": "What was St Petersburg called in Soviet times?", "o": ["Stalingrad", "Kaliningrad", "Volgograd", "Leningrad"], "a": 3, "d": 2, "topic": "russia"}
+{"cat": "gk", "q": "Thailand was formerly known as what?", "o": ["Burma", "Siam", "Annam", "Malaya"], "a": 1, "d": 2, "topic": "world history"}
+{"cat": "gk", "q": "Ethiopia was formerly known as what?", "o": ["Nubia", "Abyssinia", "Somaliland", "Eritrea"], "a": 1, "d": 2, "topic": "world history"}
+{"cat": "gk", "q": "Ghana was formerly known as the?", "o": ["Ivory Coast", "Slave Coast", "Gold Coast", "Pepper Coast"], "a": 2, "d": 2, "topic": "world history"}
+{"cat": "gk", "q": "Which country was formerly the Dutch East Indies?", "o": ["Indonesia", "Malaysia", "Philippines", "Sri Lanka"], "a": 0, "d": 2, "topic": "world history"}
+{"cat": "gk", "q": "Which European country ruled the Congo under King Leopold II?", "o": ["France", "Portugal", "Germany", "Belgium"], "a": 3, "d": 2, "topic": "world history"}
+{"cat": "gk", "q": "Angola and Mozambique were colonies of which country?", "o": ["Spain", "France", "Portugal", "Belgium"], "a": 2, "d": 2, "topic": "world history"}
+{"cat": "gk", "q": "Which European country colonised the Philippines first?", "o": ["Portugal", "Spain", "Netherlands", "Britain"], "a": 1, "d": 2, "topic": "world history"}
+{"cat": "gk", "q": "The Eiffel Tower was built for what event in 1889?", "o": ["World's Fair", "Olympic Games", "Coronation", "Peace treaty"], "a": 0, "d": 2, "topic": "monuments"}
+{"cat": "gk", "q": "The Arc de Triomphe holds the tomb of the?", "o": ["Napoleon", "Joan of Arc", "Victor Hugo", "Unknown Soldier"], "a": 3, "d": 2, "topic": "monuments"}
+{"cat": "gk", "q": "The Rijksmuseum is in which city?", "o": ["Rotterdam", "Amsterdam", "Brussels", "Copenhagen"], "a": 1, "d": 2, "topic": "monuments"}
+{"cat": "gk", "q": "The Prado museum is in which city?", "o": ["Madrid", "Barcelona", "Lisbon", "Seville"], "a": 0, "d": 2, "topic": "monuments"}
+{"cat": "gk", "q": "The Uffizi Gallery is in which city?", "o": ["Rome", "Milan", "Venice", "Florence"], "a": 3, "d": 2, "topic": "monuments"}
+{"cat": "gk", "q": "In which London museum is the Rosetta Stone?", "o": ["Louvre", "Natural History", "British Museum", "Science Museum"], "a": 2, "d": 2, "topic": "monuments"}
+{"cat": "gk", "q": "The Smithsonian museums are in which city?", "o": ["New York", "Boston", "Chicago", "Washington DC"], "a": 3, "d": 2, "topic": "monuments"}
+{"cat": "gk", "q": "Petra is nicknamed the what-coloured city?", "o": ["Golden", "Rose-red", "White", "Blue"], "a": 1, "d": 3, "topic": "monuments"}
+{"cat": "gk", "q": "Which ancient people carved the city of Petra?", "o": ["Phoenicians", "Romans", "Nabataeans", "Persians"], "a": 2, "d": 3, "topic": "monuments"}
+{"cat": "gk", "q": "The medieval walled city of Carcassonne is in which country?", "o": ["France", "Spain", "Italy", "Portugal"], "a": 0, "d": 2, "topic": "monuments"}
+{"cat": "gk", "q": "The Roman aqueduct Pont du Gard is in which country?", "o": ["Italy", "Spain", "Greece", "France"], "a": 3, "d": 2, "topic": "monuments"}
+{"cat": "gk", "q": "Lewis and Clark's expedition reached which ocean?", "o": ["Atlantic", "Arctic", "Pacific", "Indian"], "a": 2, "d": 2, "topic": "explorers"}
+{"cat": "gk", "q": "Which Wright brother piloted the first powered flight?", "o": ["Wilbur", "Orville", "Lorin", "Reuchlin"], "a": 1, "d": 2, "topic": "aviation"}
+{"cat": "gk", "q": "Besides dogs, which animals did Scott take to Antarctica?", "o": ["Ponies", "Camels", "Reindeer", "Mules"], "a": 0, "d": 3, "topic": "polar"}
+{"cat": "gk", "q": "Scott's first Antarctic expedition sailed in which ship?", "o": ["Terra Nova", "Discovery", "Fram", "Endurance"], "a": 1, "d": 3, "topic": "polar"}
+{"cat": "gk", "q": "Which ocean did Thor Heyerdahl cross on the Kon-Tiki?", "o": ["Atlantic", "Indian", "Pacific", "Arctic"], "a": 2, "d": 2, "topic": "voyages"}
+{"cat": "gk", "q": "The 1975 Apollo-Soyuz mission linked the USA with?", "o": ["China", "Japan", "France", "Soviet Union"], "a": 3, "d": 2, "topic": "space race"}
+{"cat": "gk", "q": "On which planet did NASA's Viking 1 land in 1976?", "o": ["Mars", "Venus", "Jupiter", "Mercury"], "a": 0, "d": 2, "topic": "space race"}
+{"cat": "gk", "q": "What did Perseus use as a mirror to face Medusa?", "o": ["Sword", "Helmet", "Shield", "Lake"], "a": 2, "d": 2, "topic": "greek myth"}
+{"cat": "gk", "q": "Which tree did Athena give to the city of Athens?", "o": ["Fig", "Oak", "Laurel", "Olive"], "a": 3, "d": 2, "topic": "greek myth"}
+{"cat": "gk", "q": "What are the goat-legged male spirits of the wild called?", "o": ["Satyrs", "Centaurs", "Nymphs", "Titans"], "a": 0, "d": 2, "topic": "greek myth"}
+{"cat": "gk", "q": "What is the Roman name for Demeter?", "o": ["Vesta", "Ceres", "Juno", "Flora"], "a": 1, "d": 2, "topic": "roman myth"}
+{"cat": "gk", "q": "Which bird is sacred to Hera?", "o": ["Owl", "Eagle", "Dove", "Peacock"], "a": 3, "d": 2, "topic": "greek myth"}
+{"cat": "gk", "q": "Who shot the arrow that killed Achilles?", "o": ["Paris", "Hector", "Aeneas", "Odysseus"], "a": 0, "d": 2, "topic": "greek myth"}
+{"cat": "gk", "q": "Which country flew the first space shuttle, in 1981?", "o": ["Soviet Union", "USA", "France", "Japan"], "a": 1, "d": 1, "topic": "space race"}
+{"cat": "gk", "q": "Which space probes carry the Golden Record?", "o": ["Voyager", "Pioneer", "Viking", "Mariner"], "a": 0, "d": 2, "topic": "space race"}

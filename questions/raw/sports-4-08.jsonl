@@ -1,0 +1,100 @@
+{"cat": "sports", "q": "Which country joined rugby's Five Nations in 2000?", "o": ["Italy", "Georgia", "Romania", "Spain"], "a": 0, "d": 2, "topic": "rugby"}
+{"cat": "sports", "q": "The Calcutta Cup is contested by England and which team?", "o": ["Wales", "Ireland", "France", "Scotland"], "a": 3, "d": 2, "topic": "rugby"}
+{"cat": "sports", "q": "The Calcutta Cup was made from melted-down what?", "o": ["Gold mohurs", "Brass medals", "Silver rupees", "Copper coins"], "a": 2, "d": 2, "topic": "rugby"}
+{"cat": "sports", "q": "The Bledisloe Cup is contested by New Zealand and which team?", "o": ["South Africa", "Australia", "Argentina", "Fiji"], "a": 1, "d": 2, "topic": "rugby"}
+{"cat": "sports", "q": "Which touring rugby side picks players from England, Ireland, Scotland and Wales?", "o": ["British & Irish Lions", "Barbarians", "Home Nations XV", "Celtic Warriors"], "a": 0, "d": 2, "topic": "rugby"}
+{"cat": "sports", "q": "Rugby sevens made its Olympic debut at which Games?", "o": ["London 2012", "Tokyo 2020", "Beijing 2008", "Rio 2016"], "a": 3, "d": 2, "topic": "rugby"}
+{"cat": "sports", "q": "Which country won the first Olympic men's rugby sevens gold in 2016?", "o": ["New Zealand", "South Africa", "Fiji", "Great Britain"], "a": 2, "d": 2, "topic": "rugby"}
+{"cat": "sports", "q": "Which country won the first Olympic women's rugby sevens gold?", "o": ["New Zealand", "Australia", "Canada", "Fiji"], "a": 1, "d": 3, "topic": "rugby"}
+{"cat": "sports", "q": "Rugby's world governing body World Rugby was formerly called what?", "o": ["IRB", "IRFU", "RFU", "FIRA"], "a": 0, "d": 2, "topic": "rugby"}
+{"cat": "sports", "q": "Winning all your Six Nations matches earns what?", "o": ["Triple Crown", "Clean Sweep", "Golden Boot", "Grand Slam"], "a": 3, "d": 1, "topic": "rugby"}
+{"cat": "sports", "q": "Which Six Nations prize goes to a home nation beating the other three?", "o": ["Grand Slam", "Calcutta Cup", "Triple Crown", "Millennium Trophy"], "a": 2, "d": 3, "topic": "rugby"}
+{"cat": "sports", "q": "Which \"prize\" goes to the last-placed Six Nations team?", "o": ["Iron boot", "Wooden spoon", "Paper plate", "Tin cup"], "a": 1, "d": 1, "topic": "rugby"}
+{"cat": "sports", "q": "Rugby league's State of Origin series is played in which country?", "o": ["Australia", "New Zealand", "England", "France"], "a": 0, "d": 2, "topic": "rugby"}
+{"cat": "sports", "q": "Which country joined the Tri Nations in 2012 to form the Rugby Championship?", "o": ["Fiji", "Japan", "Italy", "Argentina"], "a": 3, "d": 2, "topic": "rugby"}
+{"cat": "sports", "q": "Which trophy goes to the winners of the Rugby World Cup Sevens?", "o": ["Webb Ellis Cup", "Calcutta Cup", "Melrose Cup", "Cook Cup"], "a": 2, "d": 3, "topic": "rugby"}
+{"cat": "sports", "q": "In which year did rugby union officially turn professional?", "o": ["1987", "1995", "1999", "2003"], "a": 1, "d": 3, "topic": "rugby"}
+{"cat": "sports", "q": "At which Games did Fiji win its second Olympic rugby sevens gold?", "o": ["Tokyo 2020", "London 2012", "Paris 2024", "Rio 2016"], "a": 0, "d": 2, "topic": "rugby"}
+{"cat": "sports", "q": "The Davis Cup is a team competition in which sport?", "o": ["Badminton", "Golf", "Table tennis", "Tennis"], "a": 3, "d": 1, "topic": "trophies"}
+{"cat": "sports", "q": "The Billie Jean King Cup is a women's team event in which sport?", "o": ["Golf", "Badminton", "Tennis", "Squash"], "a": 2, "d": 2, "topic": "trophies"}
+{"cat": "sports", "q": "The Thomas Cup is a men's team competition in which sport?", "o": ["Tennis", "Badminton", "Table tennis", "Squash"], "a": 1, "d": 1, "topic": "trophies"}
+{"cat": "sports", "q": "The Uber Cup is a women's team event in which sport?", "o": ["Badminton", "Tennis", "Table tennis", "Volleyball"], "a": 0, "d": 1, "topic": "trophies"}
+{"cat": "sports", "q": "The Sudirman Cup is a mixed team event in which sport?", "o": ["Table tennis", "Tennis", "Squash", "Badminton"], "a": 3, "d": 2, "topic": "trophies"}
+{"cat": "sports", "q": "In 2022, India won which badminton team trophy for the first time?", "o": ["Uber Cup", "Sudirman Cup", "Thomas Cup", "Davis Cup"], "a": 2, "d": 1, "topic": "trophies"}
+{"cat": "sports", "q": "The Stanley Cup is awarded in which sport?", "o": ["Field hockey", "Ice hockey", "Baseball", "Basketball"], "a": 1, "d": 1, "topic": "trophies"}
+{"cat": "sports", "q": "The Stanley Cup was donated by a Governor General of which country?", "o": ["Canada", "Australia", "India", "New Zealand"], "a": 0, "d": 2, "topic": "trophies"}
+{"cat": "sports", "q": "The America's Cup is a famous trophy in which sport?", "o": ["Rowing", "Polo", "Golf", "Sailing"], "a": 3, "d": 2, "topic": "trophies"}
+{"cat": "sports", "q": "The Durand Cup is a tournament in which sport?", "o": ["Hockey", "Cricket", "Football", "Polo"], "a": 2, "d": 1, "topic": "trophies"}
+{"cat": "sports", "q": "In which year was the Durand Cup first held?", "o": ["1900", "1888", "1920", "1947"], "a": 1, "d": 3, "topic": "trophies"}
+{"cat": "sports", "q": "The Santosh Trophy is a national championship in which sport?", "o": ["Football", "Cricket", "Hockey", "Kabaddi"], "a": 0, "d": 1, "topic": "trophies"}
+{"cat": "sports", "q": "The IFA Shield is a tournament in which sport?", "o": ["Hockey", "Cricket", "Polo", "Football"], "a": 3, "d": 2, "topic": "trophies"}
+{"cat": "sports", "q": "The Rovers Cup was a tournament in which sport?", "o": ["Hockey", "Cricket", "Football", "Rowing"], "a": 2, "d": 3, "topic": "trophies"}
+{"cat": "sports", "q": "The Subroto Cup is an inter-school tournament in which sport?", "o": ["Cricket", "Football", "Hockey", "Kabaddi"], "a": 1, "d": 1, "topic": "trophies"}
+{"cat": "sports", "q": "The Ranji Trophy is a domestic competition in which sport?", "o": ["Cricket", "Football", "Hockey", "Tennis"], "a": 0, "d": 1, "topic": "trophies"}
+{"cat": "sports", "q": "The Ranji Trophy is named after which cricketer?", "o": ["Duleepsinhji", "C K Nayudu", "Lala Amarnath", "Ranjitsinhji"], "a": 3, "d": 1, "topic": "trophies"}
+{"cat": "sports", "q": "In which season was the Ranji Trophy first played?", "o": ["1928-29", "1947-48", "1934-35", "1951-52"], "a": 2, "d": 3, "topic": "trophies"}
+{"cat": "sports", "q": "The Irani Cup pits the Ranji Trophy champions against which team?", "o": ["India A", "Rest of India", "Board XI", "Duleep XI"], "a": 1, "d": 2, "topic": "trophies"}
+{"cat": "sports", "q": "The Duleep Trophy is a domestic tournament in which sport?", "o": ["Cricket", "Football", "Hockey", "Badminton"], "a": 0, "d": 1, "topic": "trophies"}
+{"cat": "sports", "q": "The Vijay Hazare Trophy is played in which cricket format?", "o": ["T20", "First-class", "Test", "One-day"], "a": 3, "d": 1, "topic": "trophies"}
+{"cat": "sports", "q": "The Syed Mushtaq Ali Trophy is played in which cricket format?", "o": ["One-day", "First-class", "T20", "Test"], "a": 2, "d": 1, "topic": "trophies"}
+{"cat": "sports", "q": "The Cooch Behar Trophy is an under-19 tournament in which sport?", "o": ["Football", "Cricket", "Hockey", "Polo"], "a": 1, "d": 2, "topic": "trophies"}
+{"cat": "sports", "q": "The Deodhar Trophy is a tournament in which sport?", "o": ["Cricket", "Hockey", "Football", "Badminton"], "a": 0, "d": 1, "topic": "trophies"}
+{"cat": "sports", "q": "The Beighton Cup is a famous tournament in which sport?", "o": ["Football", "Cricket", "Rowing", "Hockey"], "a": 3, "d": 3, "topic": "trophies"}
+{"cat": "sports", "q": "The Aga Khan Gold Cup is a tournament in which sport?", "o": ["Football", "Polo", "Hockey", "Cricket"], "a": 2, "d": 3, "topic": "trophies"}
+{"cat": "sports", "q": "The Rangaswamy Cup was the trophy of which national championship?", "o": ["Hockey", "Football", "Cricket", "Basketball"], "a": 0, "d": 3, "topic": "trophies"}
+{"cat": "sports", "q": "The Sultan Azlan Shah Cup is an event in which sport?", "o": ["Football", "Badminton", "Squash", "Hockey"], "a": 3, "d": 1, "topic": "trophies"}
+{"cat": "sports", "q": "The Merdeka Cup is a tournament in which sport?", "o": ["Hockey", "Badminton", "Football", "Sepak takraw"], "a": 2, "d": 3, "topic": "trophies"}
+{"cat": "sports", "q": "The Swaythling Cup is the men's world team trophy in which sport?", "o": ["Badminton", "Table tennis", "Squash", "Tennis"], "a": 1, "d": 3, "topic": "trophies"}
+{"cat": "sports", "q": "The Corbillon Cup is the women's world team trophy in which sport?", "o": ["Table tennis", "Badminton", "Tennis", "Volleyball"], "a": 0, "d": 3, "topic": "trophies"}
+{"cat": "sports", "q": "The Ashes is a cricket series between England and which team?", "o": ["India", "South Africa", "New Zealand", "Australia"], "a": 3, "d": 1, "topic": "trophies"}
+{"cat": "sports", "q": "The Ashes legend began after a defeat at which ground in 1882?", "o": ["Lord's", "Old Trafford", "The Oval", "Headingley"], "a": 2, "d": 3, "topic": "trophies"}
+{"cat": "sports", "q": "The Border-Gavaskar Trophy is a Test series between India and?", "o": ["England", "Australia", "Pakistan", "South Africa"], "a": 1, "d": 1, "topic": "trophies"}
+{"cat": "sports", "q": "In which year was the Border-Gavaskar Trophy first contested?", "o": ["1996", "1986", "1992", "2001"], "a": 0, "d": 3, "topic": "trophies"}
+{"cat": "sports", "q": "The Frank Worrell Trophy is contested by Australia and which team?", "o": ["England", "India", "Pakistan", "West Indies"], "a": 3, "d": 2, "topic": "trophies"}
+{"cat": "sports", "q": "The Chappell-Hadlee Trophy is contested by Australia and which team?", "o": ["England", "South Africa", "New Zealand", "Sri Lanka"], "a": 2, "d": 2, "topic": "trophies"}
+{"cat": "sports", "q": "The first three Cricket World Cups were known as what?", "o": ["Reliance Cup", "Prudential Cup", "Benson Cup", "Wills Cup"], "a": 1, "d": 2, "topic": "trophies"}
+{"cat": "sports", "q": "The Vince Lombardi Trophy goes to the winners of which game?", "o": ["Super Bowl", "World Series", "Stanley Cup final", "NBA Finals"], "a": 0, "d": 2, "topic": "trophies"}
+{"cat": "sports", "q": "The Larry O'Brien Trophy is awarded in which sport?", "o": ["Baseball", "Ice hockey", "American football", "Basketball"], "a": 3, "d": 2, "topic": "trophies"}
+{"cat": "sports", "q": "The Grey Cup is the championship trophy of which sport?", "o": ["Ice hockey", "Lacrosse", "Canadian football", "Curling"], "a": 2, "d": 3, "topic": "trophies"}
+{"cat": "sports", "q": "The Heisman Trophy honours the top college player in which sport?", "o": ["Basketball", "American football", "Baseball", "Ice hockey"], "a": 1, "d": 2, "topic": "trophies"}
+{"cat": "sports", "q": "The original FIFA World Cup trophy was named after whom?", "o": ["Jules Rimet", "Henri Delaunay", "Pierre de Coubertin", "Sepp Blatter"], "a": 0, "d": 1, "topic": "trophies"}
+{"cat": "sports", "q": "Which country kept the Jules Rimet Trophy for good in 1970?", "o": ["Italy", "West Germany", "Uruguay", "Brazil"], "a": 3, "d": 2, "topic": "trophies"}
+{"cat": "sports", "q": "The Henri Delaunay Trophy goes to the champions of which event?", "o": ["Copa America", "FIFA World Cup", "Euro", "Champions League"], "a": 2, "d": 3, "topic": "trophies"}
+{"cat": "sports", "q": "The Ballon d'Or is given to the best player in which sport?", "o": ["Tennis", "Football", "Cricket", "Hockey"], "a": 1, "d": 1, "topic": "trophies"}
+{"cat": "sports", "q": "Which award goes to the best player of a FIFA World Cup?", "o": ["Golden Ball", "Golden Boot", "Golden Glove", "Silver Shoe"], "a": 0, "d": 1, "topic": "trophies"}
+{"cat": "sports", "q": "Which award goes to the best goalkeeper of a FIFA World Cup?", "o": ["Golden Ball", "Golden Boot", "Silver Ball", "Golden Glove"], "a": 3, "d": 1, "topic": "trophies"}
+{"cat": "sports", "q": "The Eisenhower Trophy is a world team event for which golfers?", "o": ["Professionals", "Seniors", "Amateurs", "Women pros"], "a": 2, "d": 3, "topic": "trophies"}
+{"cat": "sports", "q": "The Hopman Cup is a mixed team event in which sport?", "o": ["Badminton", "Tennis", "Golf", "Squash"], "a": 1, "d": 2, "topic": "trophies"}
+{"cat": "sports", "q": "The Laver Cup pits Team Europe against Team World in which sport?", "o": ["Tennis", "Golf", "Badminton", "Athletics"], "a": 0, "d": 2, "topic": "trophies"}
+{"cat": "sports", "q": "The Venus Rosewater Dish goes to which Wimbledon champion?", "o": ["Men's singles", "Mixed doubles", "Women's doubles", "Women's singles"], "a": 3, "d": 2, "topic": "trophies"}
+{"cat": "sports", "q": "The Coupe des Mousquetaires goes to which Grand Slam's men's champion?", "o": ["Wimbledon", "US Open", "French Open", "Australian Open"], "a": 2, "d": 2, "topic": "trophies"}
+{"cat": "sports", "q": "The Sam Maguire Cup is the top prize in which sport?", "o": ["Hurling", "Gaelic football", "Rugby league", "Shinty"], "a": 1, "d": 3, "topic": "trophies"}
+{"cat": "sports", "q": "The Liam MacCarthy Cup is the top prize in which sport?", "o": ["Hurling", "Gaelic football", "Rugby union", "Polo"], "a": 0, "d": 3, "topic": "trophies"}
+{"cat": "sports", "q": "The Melbourne Cup is a famous event in which sport?", "o": ["Cricket", "Tennis", "Rowing", "Horse racing"], "a": 3, "d": 2, "topic": "trophies"}
+{"cat": "sports", "q": "The Lonsdale Belt is awarded in which sport?", "o": ["Wrestling", "Judo", "Boxing", "Weightlifting"], "a": 2, "d": 3, "topic": "trophies"}
+{"cat": "sports", "q": "The Borg-Warner Trophy goes to the winner of which race?", "o": ["Monaco Grand Prix", "Indianapolis 500", "Le Mans 24 Hours", "Daytona 500"], "a": 1, "d": 3, "topic": "trophies"}
+{"cat": "sports", "q": "The Wightman Cup was a women's tennis contest between the USA and?", "o": ["Great Britain", "Australia", "France", "Germany"], "a": 0, "d": 3, "topic": "trophies"}
+{"cat": "sports", "q": "What is India's highest sporting honour?", "o": ["Arjuna Award", "Khel Ratna", "Padma Shri", "Dronacharya Award"], "a": 1, "d": 1, "topic": "sports awards"}
+{"cat": "sports", "q": "India's Khel Ratna award is named after which hockey legend?", "o": ["Balbir Singh", "K D Singh Babu", "Dhyan Chand", "Leslie Claudius"], "a": 2, "d": 1, "topic": "sports awards"}
+{"cat": "sports", "q": "In which year was the Khel Ratna renamed after Dhyan Chand?", "o": ["2016", "2018", "2023", "2021"], "a": 3, "d": 2, "topic": "sports awards"}
+{"cat": "sports", "q": "In which year was the Khel Ratna first awarded?", "o": ["1991-92", "1985-86", "1961-62", "2001-02"], "a": 0, "d": 2, "topic": "sports awards"}
+{"cat": "sports", "q": "Who was the first recipient of India's Khel Ratna award?", "o": ["Sachin Tendulkar", "Viswanathan Anand", "Leander Paes", "Geet Sethi"], "a": 1, "d": 1, "topic": "sports awards"}
+{"cat": "sports", "q": "Which Indian award honours athletes for outstanding performance?", "o": ["Dronacharya Award", "Bharat Ratna", "Arjuna Award", "Kirti Chakra"], "a": 2, "d": 1, "topic": "sports awards"}
+{"cat": "sports", "q": "In which year was India's Arjuna Award instituted?", "o": ["1947", "1975", "1991", "1961"], "a": 3, "d": 2, "topic": "sports awards"}
+{"cat": "sports", "q": "India's Dronacharya Award honours which group?", "o": ["Coaches", "Athletes", "Umpires", "Sports writers"], "a": 0, "d": 1, "topic": "sports awards"}
+{"cat": "sports", "q": "In which year was the Dronacharya Award instituted?", "o": ["1961", "1985", "1975", "1991"], "a": 1, "d": 2, "topic": "sports awards"}
+{"cat": "sports", "q": "The Dhyan Chand Award, instituted in 2002, honoured what?", "o": ["Coaching", "Promoting sport", "Lifetime achievement", "Adventure"], "a": 2, "d": 2, "topic": "sports awards"}
+{"cat": "sports", "q": "The Rashtriya Khel Protsahan Puraskar honours whom?", "o": ["Coaches", "Young athletes", "Sports journalists", "Bodies promoting sport"], "a": 3, "d": 2, "topic": "sports awards"}
+{"cat": "sports", "q": "The Maulana Abul Kalam Azad Trophy goes to the best what in sport?", "o": ["University", "School", "State", "Club"], "a": 0, "d": 3, "topic": "sports awards"}
+{"cat": "sports", "q": "Which national award honours achievement in adventure activities?", "o": ["Arjuna Award", "Tenzing Norgay Award", "Dronacharya Award", "Khel Ratna"], "a": 1, "d": 1, "topic": "sports awards"}
+{"cat": "sports", "q": "India's National Sports Day is observed on which date?", "o": ["15 August", "2 October", "29 August", "14 November"], "a": 2, "d": 1, "topic": "sports awards"}
+{"cat": "sports", "q": "Which ministry gives India's national sports awards?", "o": ["Culture", "Home Affairs", "Education", "Youth Affairs & Sports"], "a": 3, "d": 2, "topic": "sports awards"}
+{"cat": "sports", "q": "Who presents India's national sports awards?", "o": ["President of India", "Prime Minister", "Chief Justice", "Sports Minister"], "a": 0, "d": 1, "topic": "sports awards"}
+{"cat": "sports", "q": "Where are India's national sports awards usually presented?", "o": ["Parliament House", "Rashtrapati Bhavan", "India Gate", "Red Fort"], "a": 1, "d": 1, "topic": "sports awards"}
+{"cat": "sports", "q": "Which cricketer became the first to win the Khel Ratna?", "o": ["Kapil Dev", "Sunil Gavaskar", "Sachin Tendulkar", "Anil Kumble"], "a": 2, "d": 1, "topic": "sports awards"}
+{"cat": "sports", "q": "Who was the first hockey player to win the Khel Ratna?", "o": ["Pargat Singh", "Mohammed Shahid", "Dilip Tirkey", "Dhanraj Pillay"], "a": 3, "d": 2, "topic": "sports awards"}
+{"cat": "sports", "q": "Which coach of P T Usha was among the first Dronacharya awardees?", "o": ["O M Nambiar", "Bahadur Singh", "Ilyas Babar", "Satpal Singh"], "a": 0, "d": 3, "topic": "sports awards"}
+{"cat": "sports", "q": "In which year was the Thomas Cup first contested?", "o": ["1936", "1949", "1958", "1965"], "a": 1, "d": 3, "topic": "trophies"}
+{"cat": "sports", "q": "The Uber Cup is named after Betty Uber, a player from which country?", "o": ["USA", "Denmark", "England", "Malaysia"], "a": 2, "d": 3, "topic": "trophies"}
+{"cat": "sports", "q": "The Sudirman Cup honours a badminton pioneer from which country?", "o": ["Malaysia", "China", "Thailand", "Indonesia"], "a": 3, "d": 2, "topic": "trophies"}
+{"cat": "sports", "q": "In which year was the Davis Cup first held?", "o": ["1900", "1877", "1920", "1913"], "a": 0, "d": 3, "topic": "trophies"}

@@ -1,0 +1,100 @@
+{"cat": "science", "q": "Which rocket launched Chandrayaan-3?", "o": ["LVM3", "PSLV", "SLV-3", "ASLV"], "a": 0, "d": 3, "topic": "space missions"}
+{"cat": "science", "q": "SLV-3 put which satellite into orbit in 1980?", "o": ["Rohini", "Aryabhata", "Bhaskara", "INSAT-1A"], "a": 0, "d": 3, "topic": "space missions"}
+{"cat": "science", "q": "APJ Abdul Kalam was project director of which launch vehicle?", "o": ["SLV-3", "PSLV", "GSLV", "ASLV"], "a": 0, "d": 3, "topic": "space missions"}
+{"cat": "science", "q": "The upper stage of ISRO's GSLV uses which kind of engine?", "o": ["Solid fuel", "Cryogenic", "Ion", "Nuclear"], "a": 1, "d": 3, "topic": "space missions"}
+{"cat": "science", "q": "Kalpana Chawla died aboard which space shuttle in 2003?", "o": ["Challenger", "Columbia", "Discovery", "Atlantis"], "a": 1, "d": 2, "topic": "space missions"}
+{"cat": "science", "q": "The Space Shuttle Challenger disaster happened in which year?", "o": ["1986", "1981", "1996", "2003"], "a": 0, "d": 2, "topic": "space missions"}
+{"cat": "science", "q": "Which was the first Space Shuttle to fly in space?", "o": ["Challenger", "Discovery", "Columbia", "Endeavour"], "a": 2, "d": 3, "topic": "space missions"}
+{"cat": "science", "q": "In which year was the Hubble Space Telescope launched?", "o": ["1990", "1980", "1998", "2004"], "a": 0, "d": 2, "topic": "space missions"}
+{"cat": "science", "q": "In which year was the James Webb Space Telescope launched?", "o": ["2015", "2021", "2018", "2024"], "a": 1, "d": 2, "topic": "space missions"}
+{"cat": "science", "q": "The James Webb Space Telescope mainly observes in which light?", "o": ["X-ray", "Ultraviolet", "Radio", "Infrared"], "a": 3, "d": 2, "topic": "space missions"}
+{"cat": "science", "q": "Which spacecraft was the first to reach interstellar space?", "o": ["Voyager 2", "Voyager 1", "Pioneer 10", "New Horizons"], "a": 1, "d": 2, "topic": "space missions"}
+{"cat": "science", "q": "In which year was Voyager 1 launched?", "o": ["1969", "1977", "1983", "1990"], "a": 1, "d": 3, "topic": "space missions"}
+{"cat": "science", "q": "NASA was established in which year?", "o": ["1947", "1961", "1969", "1958"], "a": 3, "d": 2, "topic": "space missions"}
+{"cat": "science", "q": "Who made the first ever spacewalk, in 1965?", "o": ["Yuri Gagarin", "Alexei Leonov", "Ed White", "Gherman Titov"], "a": 1, "d": 2, "topic": "space missions"}
+{"cat": "science", "q": "Who was the first American to travel into space?", "o": ["John Glenn", "Neil Armstrong", "Alan Shepard", "Gus Grissom"], "a": 2, "d": 3, "topic": "space missions"}
+{"cat": "science", "q": "Which mission was the last crewed Apollo Moon landing?", "o": ["Apollo 15", "Apollo 13", "Apollo 17", "Apollo 20"], "a": 2, "d": 3, "topic": "space missions"}
+{"cat": "science", "q": "How many astronauts walked on the Moon in the Apollo programme?", "o": ["6", "9", "24", "12"], "a": 3, "d": 2, "topic": "space missions"}
+{"cat": "science", "q": "In which year did Shubhanshu Shukla become the first Indian on the ISS?", "o": ["2023", "2024", "2025", "2021"], "a": 2, "d": 2, "topic": "space missions"}
+{"cat": "science", "q": "Which planet does the moon Io orbit?", "o": ["Saturn", "Uranus", "Mars", "Jupiter"], "a": 3, "d": 2, "topic": "moons"}
+{"cat": "science", "q": "Jupiter's moon Europa is believed to hide what under its ice?", "o": ["Molten iron", "Frozen methane", "Lava lakes", "Liquid water ocean"], "a": 3, "d": 3, "topic": "moons"}
+{"cat": "science", "q": "Which moon has a thick, nitrogen-rich atmosphere?", "o": ["Titan", "Europa", "Ganymede", "Phobos"], "a": 0, "d": 3, "topic": "moons"}
+{"cat": "science", "q": "Io, Europa, Ganymede and Callisto are together called the?", "o": ["Jovian rings", "Trojan moons", "Kepler moons", "Galilean moons"], "a": 3, "d": 2, "topic": "moons"}
+{"cat": "science", "q": "The Moon's surface gravity is about what fraction of Earth's?", "o": ["1/2", "1/6", "1/10", "1/3"], "a": 1, "d": 1, "topic": "moons"}
+{"cat": "science", "q": "The large dark plains on the Moon are called?", "o": ["Craters", "Rilles", "Maria", "Highlands"], "a": 2, "d": 3, "topic": "moons"}
+{"cat": "science", "q": "Apollo 11 landed in which region of the Moon?", "o": ["Sea of Storms", "Sea of Rains", "Sea of Crises", "Sea of Tranquillity"], "a": 3, "d": 2, "topic": "moons"}
+{"cat": "science", "q": "Mid-ocean ridges form at which type of plate boundary?", "o": ["Convergent", "Transform", "Subduction", "Divergent"], "a": 3, "d": 2, "topic": "plate tectonics"}
+{"cat": "science", "q": "Which is the deepest known part of the world's oceans?", "o": ["Java Trench", "Puerto Rico Trench", "Mariana Trench", "Tonga Trench"], "a": 2, "d": 1, "topic": "oceans"}
+{"cat": "science", "q": "What is Earth's average radius?", "o": ["6,371 km", "3,371 km", "9,371 km", "12,371 km"], "a": 0, "d": 2, "topic": "earth"}
+{"cat": "science", "q": "Roughly what is Earth's circumference at the equator?", "o": ["25,000 km", "40,000 km", "60,000 km", "12,000 km"], "a": 1, "d": 2, "topic": "earth"}
+{"cat": "science", "q": "Which Greek scholar first measured Earth's circumference?", "o": ["Aristotle", "Eratosthenes", "Ptolemy", "Pythagoras"], "a": 1, "d": 3, "topic": "earth"}
+{"cat": "science", "q": "Earth's shape, slightly flattened at the poles, is called an?", "o": ["Perfect sphere", "Prolate spheroid", "Oblate spheroid", "Flat disc"], "a": 2, "d": 2, "topic": "earth"}
+{"cat": "science", "q": "In which direction does Earth rotate?", "o": ["East to west", "North to south", "West to east", "South to north"], "a": 2, "d": 1, "topic": "earth"}
+{"cat": "science", "q": "Roughly how old is the Earth?", "o": ["45 million years", "450 million years", "45 billion years", "4.5 billion years"], "a": 3, "d": 2, "topic": "earth"}
+{"cat": "science", "q": "Earth's magnetic field is generated mainly in the?", "o": ["Inner core", "Outer core", "Crust", "Mantle"], "a": 1, "d": 3, "topic": "magnetism"}
+{"cat": "science", "q": "Belts of charged particles trapped by Earth's magnetic field?", "o": ["Kuiper belts", "Ozone layers", "Jet streams", "Van Allen belts"], "a": 3, "d": 3, "topic": "magnetism"}
+{"cat": "science", "q": "What is the study of fossils called?", "o": ["Palaeontology", "Archaeology", "Anthropology", "Petrology"], "a": 0, "d": 2, "topic": "geology"}
+{"cat": "science", "q": "Which isotope is used in radiocarbon dating?", "o": ["Carbon-12", "Uranium-235", "Carbon-14", "Oxygen-18"], "a": 2, "d": 2, "topic": "geology"}
+{"cat": "science", "q": "Non-bird dinosaurs died out about how long ago?", "o": ["6.6 million years", "660 million years", "66 million years", "6,600 years"], "a": 2, "d": 2, "topic": "geology"}
+{"cat": "science", "q": "In which geological era did dinosaurs mainly live?", "o": ["Palaeozoic", "Mesozoic", "Cenozoic", "Precambrian"], "a": 1, "d": 3, "topic": "geology"}
+{"cat": "science", "q": "Rock debris deposited by a glacier is called?", "o": ["Delta", "Moraine", "Loess", "Levee"], "a": 1, "d": 2, "topic": "glaciers"}
+{"cat": "science", "q": "U-shaped valleys are carved by?", "o": ["Glaciers", "Rivers", "Wind", "Waves"], "a": 0, "d": 2, "topic": "glaciers"}
+{"cat": "science", "q": "V-shaped valleys are mainly carved by?", "o": ["Rivers", "Glaciers", "Wind", "Waves"], "a": 0, "d": 2, "topic": "rivers"}
+{"cat": "science", "q": "A crescent lake formed from a cut-off river bend is an?", "o": ["Crater lake", "Lagoon", "Oxbow lake", "Tarn"], "a": 2, "d": 2, "topic": "rivers"}
+{"cat": "science", "q": "A delta forms at which part of a river?", "o": ["Source", "Middle course", "Mouth", "Waterfall"], "a": 2, "d": 1, "topic": "rivers"}
+{"cat": "science", "q": "Mushroom-shaped rocks in deserts are mainly shaped by?", "o": ["Rain", "Wind", "Glaciers", "Rivers"], "a": 1, "d": 2, "topic": "wind"}
+{"cat": "science", "q": "An underground layer of rock that holds water is an?", "o": ["Reservoir", "Moraine", "Geyser", "Aquifer"], "a": 3, "d": 2, "topic": "water"}
+{"cat": "science", "q": "Very high tides when Sun, Moon and Earth align are called?", "o": ["Neap tides", "Spring tides", "Ebb tides", "Rip tides"], "a": 1, "d": 2, "topic": "oceans"}
+{"cat": "science", "q": "Which salt is most abundant in sea water?", "o": ["Sodium chloride", "Potassium nitrate", "Calcium carbonate", "Magnesium oxide"], "a": 0, "d": 1, "topic": "oceans"}
+{"cat": "science", "q": "What is the average salinity of sea water?", "o": ["35 parts per 1000", "3.5 parts per 1000", "350 parts per 1000", "1 part per 1000"], "a": 0, "d": 3, "topic": "oceans"}
+{"cat": "science", "q": "On Windows, a file ending in .exe is usually a?", "o": ["Program", "Photo", "Song", "Font file"], "a": 0, "d": 2, "topic": "file formats"}
+{"cat": "science", "q": "A file with the .html extension is usually a?", "o": ["Spreadsheet", "Song", "Web page", "Photo"], "a": 2, "d": 2, "topic": "file formats"}
+{"cat": "science", "q": "A file with the .xlsx extension is usually a?", "o": ["Presentation", "Spreadsheet", "Video", "Audio clip"], "a": 1, "d": 2, "topic": "file formats"}
+{"cat": "science", "q": "A file with the .pptx extension is usually a?", "o": ["Spreadsheet", "Presentation", "Database", "Audio clip"], "a": 1, "d": 2, "topic": "file formats"}
+{"cat": "science", "q": "A file with the .txt extension holds?", "o": ["Plain text", "Images", "Video", "Music"], "a": 0, "d": 1, "topic": "file formats"}
+{"cat": "science", "q": "A file with the .py extension holds code in which language?", "o": ["Perl", "Pascal", "Python", "PHP"], "a": 2, "d": 2, "topic": "file formats"}
+{"cat": "science", "q": "In 'PNG', what does the 'N' stand for?", "o": ["New", "Network", "Native", "Numeric"], "a": 1, "d": 3, "topic": "file formats"}
+{"cat": "science", "q": "In 'GIF', what does the 'G' stand for?", "o": ["Graphics", "General", "Global", "Group"], "a": 0, "d": 3, "topic": "file formats"}
+{"cat": "science", "q": "ASCII is a code for representing?", "o": ["Text characters", "Colours", "Sounds", "Web addresses"], "a": 0, "d": 2, "topic": "file formats"}
+{"cat": "science", "q": "What was the name of the first web browser?", "o": ["Mosaic", "Netscape", "Lynx", "WorldWideWeb"], "a": 3, "d": 3, "topic": "history"}
+{"cat": "science", "q": "Who led the team that built India's PARAM supercomputer?", "o": ["Raj Reddy", "Narayana Murthy", "Sam Pitroda", "Vijay Bhatkar"], "a": 3, "d": 3, "topic": "history"}
+{"cat": "science", "q": "Which Indian-American co-invented the USB?", "o": ["Vinod Dham", "Sabeer Bhatia", "Raj Reddy", "Ajay Bhatt"], "a": 3, "d": 3, "topic": "history"}
+{"cat": "science", "q": "Grace Hopper was a key figure in creating which language?", "o": ["FORTRAN", "BASIC", "COBOL", "Pascal"], "a": 2, "d": 3, "topic": "history"}
+{"cat": "science", "q": "FORTRAN was mainly designed for what kind of work?", "o": ["Scientific computing", "Business records", "Web pages", "Video games"], "a": 0, "d": 3, "topic": "history"}
+{"cat": "science", "q": "In which year was Google founded?", "o": ["1994", "2001", "1998", "2004"], "a": 2, "d": 2, "topic": "history"}
+{"cat": "science", "q": "Who designed the QWERTY keyboard layout?", "o": ["Christopher Sholes", "Thomas Edison", "Charles Babbage", "Herman Hollerith"], "a": 0, "d": 3, "topic": "history"}
+{"cat": "science", "q": "Punched cards were first used to control which machines?", "o": ["Printing presses", "Steam engines", "Clocks", "Weaving looms"], "a": 3, "d": 3, "topic": "history"}
+{"cat": "science", "q": "Who invented logarithms, a big aid to early calculation?", "o": ["Isaac Newton", "Blaise Pascal", "John Napier", "Leonhard Euler"], "a": 2, "d": 3, "topic": "history"}
+{"cat": "science", "q": "What does SMS stand for?", "o": ["Simple Mail System", "Short Message Service", "Secure Message Send", "Short Mobile Signal"], "a": 1, "d": 2, "topic": "terms"}
+{"cat": "science", "q": "In email, what does 'CC' stand for?", "o": ["Closed copy", "Common copy", "Carbon copy", "Central copy"], "a": 2, "d": 1, "topic": "terms"}
+{"cat": "science", "q": "What does the 'Q' in 'QR code' stand for?", "o": ["Quick", "Quality", "Query", "Quantum"], "a": 0, "d": 2, "topic": "terms"}
+{"cat": "science", "q": "QR codes were invented in which country?", "o": ["USA", "South Korea", "Germany", "Japan"], "a": 3, "d": 3, "topic": "terms"}
+{"cat": "science", "q": "What is the main purpose of a CAPTCHA?", "o": ["Speed up websites", "Store passwords", "Block pop-ups", "Tell humans from bots"], "a": 3, "d": 2, "topic": "security"}
+{"cat": "science", "q": "Moore's law says chip transistor counts double about every?", "o": ["6 months", "2 years", "5 years", "10 years"], "a": 1, "d": 2, "topic": "terms"}
+{"cat": "science", "q": "Which fuel has the highest calorific value?", "o": ["Petrol", "Coal", "Wood", "Hydrogen"], "a": 3, "d": 2, "topic": "energy"}
+{"cat": "science", "q": "CNG is mainly made up of which gas?", "o": ["Methane", "Butane", "Propane", "Hydrogen"], "a": 0, "d": 2, "topic": "energy"}
+{"cat": "science", "q": "LPG used in Indian homes is mainly which gas?", "o": ["Methane", "Ethane", "Butane", "Hydrogen"], "a": 2, "d": 2, "topic": "energy"}
+{"cat": "science", "q": "Gobar gas is produced mainly from?", "o": ["Coal", "Cow dung", "Petroleum", "Sea water"], "a": 1, "d": 1, "topic": "energy"}
+{"cat": "science", "q": "Solar cells that turn sunlight into electricity are called?", "o": ["Fuel cells", "Photovoltaic cells", "Dry cells", "Voltaic piles"], "a": 1, "d": 2, "topic": "energy"}
+{"cat": "science", "q": "Geothermal energy comes from?", "o": ["Earth's internal heat", "Ocean waves", "Wind", "Sunlight on panels"], "a": 0, "d": 1, "topic": "energy"}
+{"cat": "science", "q": "Hydroelectric power uses the energy of?", "o": ["Wind", "Sunlight", "Flowing water", "Coal"], "a": 2, "d": 1, "topic": "energy"}
+{"cat": "science", "q": "Nuclear power plants commonly use which fuel?", "o": ["Coal", "Uranium", "Diesel", "Hydrogen"], "a": 1, "d": 1, "topic": "energy"}
+{"cat": "science", "q": "India's first nuclear power plant was set up at?", "o": ["Kudankulam", "Kalpakkam", "Narora", "Tarapur"], "a": 3, "d": 2, "topic": "energy"}
+{"cat": "science", "q": "Fly ash is mainly a by-product of?", "o": ["Hydro power plants", "Solar farms", "Thermal power plants", "Wind farms"], "a": 2, "d": 2, "topic": "pollution"}
+{"cat": "science", "q": "The Chernobyl nuclear disaster happened in which year?", "o": ["1979", "1986", "1991", "1996"], "a": 1, "d": 2, "topic": "pollution"}
+{"cat": "science", "q": "The Fukushima nuclear disaster happened in which year?", "o": ["2011", "2001", "2008", "2015"], "a": 0, "d": 2, "topic": "pollution"}
+{"cat": "science", "q": "The 1989 Exxon Valdez oil spill happened off the coast of?", "o": ["Alaska", "Florida", "California", "Mexico"], "a": 0, "d": 3, "topic": "pollution"}
+{"cat": "science", "q": "The 2010 Deepwater Horizon oil spill was in the?", "o": ["North Sea", "Persian Gulf", "Bay of Bengal", "Gulf of Mexico"], "a": 3, "d": 3, "topic": "pollution"}
+{"cat": "science", "q": "The Great Pacific Garbage Patch is made up mostly of?", "o": ["Oil", "Plastic", "Timber", "Seaweed"], "a": 1, "d": 2, "topic": "pollution"}
+{"cat": "science", "q": "Microplastics are plastic pieces smaller than?", "o": ["5 mm", "5 cm", "5 m", "50 cm"], "a": 0, "d": 3, "topic": "pollution"}
+{"cat": "science", "q": "PM2.5 means airborne particles 2.5 of what unit or smaller?", "o": ["Millimetres", "Centimetres", "Micrometres", "Nanometres"], "a": 2, "d": 2, "topic": "pollution"}
+{"cat": "science", "q": "In India's BS-VI emission norms, 'BS' stands for?", "o": ["Basic Standard", "Best Safety", "Bharat Stage", "Bureau Standard"], "a": 2, "d": 2, "topic": "pollution"}
+{"cat": "science", "q": "High BOD in a river usually indicates?", "o": ["Cleaner water", "More fish", "More organic pollution", "Less bacteria"], "a": 2, "d": 3, "topic": "pollution"}
+{"cat": "science", "q": "Ozone at ground level is considered a?", "o": ["Pollutant", "Fertiliser", "Coolant", "Fuel"], "a": 0, "d": 2, "topic": "pollution"}
+{"cat": "science", "q": "Acid rain is rain with a pH below about?", "o": ["7.0", "8.5", "9.6", "5.6"], "a": 3, "d": 3, "topic": "pollution"}
+{"cat": "science", "q": "Vermicompost is made with the help of?", "o": ["Termites", "Ants", "Earthworms", "Snails"], "a": 2, "d": 1, "topic": "waste"}
+{"cat": "science", "q": "Discarded mobiles, computers and TVs are called?", "o": ["Bio-waste", "Agro-waste", "Fly ash", "E-waste"], "a": 3, "d": 2, "topic": "waste"}
+{"cat": "science", "q": "The cheetah was declared extinct in India in which year?", "o": ["1972", "1952", "1947", "1992"], "a": 1, "d": 3, "topic": "conservation"}
+{"cat": "science", "q": "In 2022, cheetahs were brought to India from which country?", "o": ["Kenya", "Tanzania", "Botswana", "Namibia"], "a": 3, "d": 3, "topic": "conservation"}
+{"cat": "science", "q": "Which instrument measures humidity?", "o": ["Barometer", "Anemometer", "Altimeter", "Hygrometer"], "a": 3, "d": 1, "topic": "weather"}
+{"cat": "science", "q": "In 'SIM card', what does the 'S' stand for?", "o": ["Secure", "System", "Serial", "Subscriber"], "a": 3, "d": 3, "topic": "terms"}

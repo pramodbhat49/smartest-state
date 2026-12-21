@@ -1,0 +1,100 @@
+{"cat": "science", "q": "How many lungs does a human have?", "o": ["1", "3", "2", "4"], "a": 2, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "In which part of the body is the heart?", "o": ["Abdomen", "Chest", "Neck", "Pelvis"], "a": 1, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "What colour is oxygen-rich blood?", "o": ["Bright red", "Blue", "Green", "Yellow"], "a": 0, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "Which joint connects the foot to the leg?", "o": ["Wrist", "Knee", "Hip", "Ankle"], "a": 3, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "Which organ is roughly the size of its owner's fist?", "o": ["Liver", "Brain", "Heart", "Stomach"], "a": 2, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "The kidneys are part of which body system?", "o": ["Digestive system", "Nervous system", "Respiratory system", "Excretory system"], "a": 3, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "The heart and blood vessels form which system?", "o": ["Circulatory system", "Nervous system", "Digestive system", "Excretory system"], "a": 0, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "The brain, spinal cord and nerves form which system?", "o": ["Circulatory system", "Nervous system", "Muscular system", "Digestive system"], "a": 1, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "The windpipe and lungs belong to which system?", "o": ["Digestive system", "Excretory system", "Nervous system", "Respiratory system"], "a": 3, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "All the bones of the body together form the?", "o": ["Skeletal system", "Muscular system", "Nervous system", "Digestive system"], "a": 0, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "A broken bone is called a?", "o": ["Sprain", "Fracture", "Strain", "Bruise"], "a": 1, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "A sudden, painful tightening of a muscle is a?", "o": ["Sprain", "Fracture", "Cramp", "Bruise"], "a": 2, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "Hiccups are caused by sudden spasms of the?", "o": ["Diaphragm", "Heart", "Stomach", "Larynx"], "a": 0, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "An injury where a ligament is overstretched is a?", "o": ["Fracture", "Sprain", "Cramp", "Bruise"], "a": 1, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Red blood cells are shaped like?", "o": ["Spheres", "Cubes", "Biconcave discs", "Long fibres"], "a": 2, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "The tough white outer layer of the eye is the?", "o": ["Cornea", "Retina", "Iris", "Sclera"], "a": 3, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "The part of a tooth seen above the gum is the?", "o": ["Root", "Crown", "Pulp", "Socket"], "a": 1, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "The Adam's apple is part of the?", "o": ["Trachea", "Thyroid", "Oesophagus", "Larynx"], "a": 3, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Goosebumps are caused by tiny muscles attached to?", "o": ["Sweat glands", "Blood vessels", "Hair follicles", "Nerves"], "a": 2, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "What do bees collect from flowers to make honey?", "o": ["Nectar", "Pollen", "Sap", "Resin"], "a": 0, "d": 1, "topic": "plants"}
+{"cat": "science", "q": "The trunk of a tree is its?", "o": ["Root", "Stem", "Leaf", "Fruit"], "a": 1, "d": 1, "topic": "plants"}
+{"cat": "science", "q": "A cactus stores water mainly in its?", "o": ["Leaves", "Roots", "Flowers", "Stem"], "a": 3, "d": 1, "topic": "plants"}
+{"cat": "science", "q": "Twigs of which tree are a traditional toothbrush in India?", "o": ["Mango", "Banyan", "Neem", "Peepal"], "a": 2, "d": 1, "topic": "plants"}
+{"cat": "science", "q": "Tea is made from which part of the tea plant?", "o": ["Leaves", "Roots", "Seeds", "Flowers"], "a": 0, "d": 1, "topic": "plants"}
+{"cat": "science", "q": "Coffee is made from which part of the coffee plant?", "o": ["Leaves", "Seeds", "Roots", "Bark"], "a": 1, "d": 1, "topic": "plants"}
+{"cat": "science", "q": "Which part of the sugarcane plant stores the sugar?", "o": ["Stem", "Leaves", "Roots", "Flowers"], "a": 0, "d": 1, "topic": "plants"}
+{"cat": "science", "q": "Chocolate is made from the seeds of which plant?", "o": ["Coffee", "Tamarind", "Cacao", "Coconut"], "a": 2, "d": 1, "topic": "plants"}
+{"cat": "science", "q": "Which plant folds its leaves when touched?", "o": ["Tulsi", "Aloe vera", "Money plant", "Mimosa"], "a": 3, "d": 1, "topic": "plants"}
+{"cat": "science", "q": "Bamboo is actually a type of?", "o": ["Tree", "Grass", "Fern", "Shrub"], "a": 1, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Where do peanut pods develop?", "o": ["Underground", "On tree branches", "Floating on water", "Inside the flower"], "a": 0, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Linen cloth is made from which plant?", "o": ["Jute", "Cotton", "Flax", "Coconut"], "a": 2, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Vanilla flavour comes from the pods of which kind of plant?", "o": ["Rose", "Lotus", "Lily", "Orchid"], "a": 3, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Black peppercorns are the dried?", "o": ["Fruits", "Leaves", "Roots", "Flower buds"], "a": 0, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Bryophyllum can grow new plants from buds on its?", "o": ["Roots", "Flowers", "Leaves", "Seeds"], "a": 2, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Rose plants are commonly grown from?", "o": ["Seeds", "Stem cuttings", "Leaves", "Spores"], "a": 1, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Ferns reproduce by?", "o": ["Seeds", "Bulbs", "Tubers", "Spores"], "a": 3, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "In a food chain, which organisms are the producers?", "o": ["Herbivores", "Carnivores", "Decomposers", "Green plants"], "a": 3, "d": 1, "topic": "ecology"}
+{"cat": "science", "q": "Grass → deer → ? Which animal completes this food chain?", "o": ["Tiger", "Rabbit", "Goat", "Cow"], "a": 0, "d": 1, "topic": "ecology"}
+{"cat": "science", "q": "The energy in a food chain first comes from the?", "o": ["Soil", "Sun", "Water", "Wind"], "a": 1, "d": 1, "topic": "ecology"}
+{"cat": "science", "q": "Which animal uses a long sticky tongue to eat ants?", "o": ["Sloth", "Hedgehog", "Anteater", "Otter"], "a": 2, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "A frog catches insects with its?", "o": ["Claws", "Sticky tongue", "Teeth", "Beak"], "a": 1, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "Which animal can sleep standing up?", "o": ["Dog", "Cat", "Pig", "Horse"], "a": 3, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "Animals that eat only plants are called?", "o": ["Carnivores", "Omnivores", "Herbivores", "Decomposers"], "a": 2, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "A lion, which eats only meat, is a?", "o": ["Carnivore", "Herbivore", "Omnivore", "Decomposer"], "a": 0, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "Which of these animals is cold-blooded?", "o": ["Dog", "Cow", "Snake", "Sparrow"], "a": 2, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "Which of these is a reptile?", "o": ["Frog", "Tortoise", "Salamander", "Whale"], "a": 1, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "Which of these is an insect?", "o": ["Spider", "Scorpion", "Centipede", "Ant"], "a": 3, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "Which animal is known for its laugh-like call?", "o": ["Hyena", "Wolf", "Jackal", "Fox"], "a": 0, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "Which scaly mammal rolls into a ball for defence?", "o": ["Porcupine", "Otter", "Mongoose", "Pangolin"], "a": 3, "d": 2, "topic": "animals"}
+{"cat": "science", "q": "How many legs does a crab have, counting its claws?", "o": ["10", "8", "6", "12"], "a": 0, "d": 2, "topic": "animals"}
+{"cat": "science", "q": "A species that has died out completely is called?", "o": ["Endangered", "Extinct", "Rare", "Migratory"], "a": 1, "d": 1, "topic": "ecology"}
+{"cat": "science", "q": "African elephants flap their big ears mainly to?", "o": ["Hear better", "Scare birds", "Keep cool", "Fly"], "a": 2, "d": 2, "topic": "animals"}
+{"cat": "science", "q": "Which instrument is used to see cells?", "o": ["Telescope", "Periscope", "Microscope", "Stethoscope"], "a": 2, "d": 1, "topic": "cells"}
+{"cat": "science", "q": "An organism made of only one cell is called?", "o": ["Multicellular", "Unicellular", "Colonial", "Hybrid"], "a": 1, "d": 1, "topic": "cells"}
+{"cat": "science", "q": "Which of these is a single-celled organism?", "o": ["Earthworm", "Hydra", "Sponge", "Amoeba"], "a": 3, "d": 1, "topic": "cells"}
+{"cat": "science", "q": "Cells are usually measured in?", "o": ["Micrometres", "Metres", "Kilometres", "Centimetres"], "a": 0, "d": 2, "topic": "cells"}
+{"cat": "science", "q": "Children resemble their parents because of?", "o": ["Genes", "Vitamins", "Hormones", "Food"], "a": 0, "d": 1, "topic": "genetics"}
+{"cat": "science", "q": "DNA is found mainly in which part of the cell?", "o": ["Cell wall", "Nucleus", "Vacuole", "Ribosome"], "a": 1, "d": 1, "topic": "genetics"}
+{"cat": "science", "q": "Genes are made of?", "o": ["Protein", "Fat", "Starch", "DNA"], "a": 3, "d": 1, "topic": "genetics"}
+{"cat": "science", "q": "Albinism is a lack of which pigment?", "o": ["Chlorophyll", "Haemoglobin", "Melanin", "Keratin"], "a": 2, "d": 2, "topic": "genetics"}
+{"cat": "science", "q": "Thalassaemia is an inherited disorder of?", "o": ["Insulin", "Haemoglobin", "Bones", "Skin"], "a": 1, "d": 2, "topic": "genetics"}
+{"cat": "science", "q": "Haemophilia spread among European royals from which queen?", "o": ["Elizabeth I", "Marie Antoinette", "Catherine the Great", "Queen Victoria"], "a": 3, "d": 2, "topic": "genetics"}
+{"cat": "science", "q": "The common cold is caused by a?", "o": ["Bacterium", "Fungus", "Virus", "Worm"], "a": 2, "d": 1, "topic": "microbes"}
+{"cat": "science", "q": "Dengue fever is caused by a?", "o": ["Virus", "Bacterium", "Fungus", "Protozoan"], "a": 0, "d": 1, "topic": "microbes"}
+{"cat": "science", "q": "Which organ does tuberculosis mainly attack?", "o": ["Liver", "Lungs", "Brain", "Skin"], "a": 1, "d": 1, "topic": "microbes"}
+{"cat": "science", "q": "Tooth decay is mainly caused by?", "o": ["Viruses", "Fungi", "Worms", "Bacteria"], "a": 3, "d": 1, "topic": "microbes"}
+{"cat": "science", "q": "Food spoils mainly because of?", "o": ["Microbes", "Sunlight", "Salt", "Air"], "a": 0, "d": 1, "topic": "microbes"}
+{"cat": "science", "q": "Overuse of antibiotics can make bacteria?", "o": ["Larger", "Harmless", "Resistant", "Visible"], "a": 2, "d": 2, "topic": "microbes"}
+{"cat": "science", "q": "Salt and sugar preserve food mainly by?", "o": ["Adding oxygen", "Adding vitamins", "Drawing out water", "Heating it"], "a": 2, "d": 2, "topic": "microbes"}
+{"cat": "science", "q": "A fridge keeps food fresh longer mainly by?", "o": ["Slowing microbe growth", "Killing all germs", "Adding salt", "Removing air"], "a": 0, "d": 2, "topic": "microbes"}
+{"cat": "science", "q": "Which of these foods is a rich source of calcium?", "o": ["Rice", "Milk", "Sugar", "Oil"], "a": 1, "d": 1, "topic": "nutrients"}
+{"cat": "science", "q": "Eggs are a rich source of which nutrient?", "o": ["Fibre", "Starch", "Vitamin C", "Protein"], "a": 3, "d": 1, "topic": "nutrients"}
+{"cat": "science", "q": "Jaggery is a traditional source of which mineral?", "o": ["Iron", "Iodine", "Fluorine", "Sodium"], "a": 0, "d": 2, "topic": "minerals"}
+{"cat": "science", "q": "Plants make their own food by?", "o": ["Photosynthesis", "Respiration", "Digestion", "Transpiration"], "a": 0, "d": 1, "topic": "plants"}
+{"cat": "science", "q": "Which part of a plant holds it firmly in the soil?", "o": ["Leaves", "Flowers", "Fruits", "Roots"], "a": 3, "d": 1, "topic": "plants"}
+{"cat": "science", "q": "Seeds are usually found inside the?", "o": ["Leaf", "Root", "Fruit", "Stem"], "a": 2, "d": 1, "topic": "plants"}
+{"cat": "science", "q": "Which animal is a mammal that lays eggs, besides the platypus?", "o": ["Kangaroo", "Echidna", "Koala", "Wombat"], "a": 1, "d": 2, "topic": "animals"}
+{"cat": "science", "q": "Which bird is the fastest runner?", "o": ["Emu", "Ostrich", "Peacock", "Hen"], "a": 1, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "What do spiders use to catch insects?", "o": ["Nets of leaves", "Sticky tongues", "Mud traps", "Webs"], "a": 3, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "Which large cat has a mane?", "o": ["Tiger", "Leopard", "Lion", "Cheetah"], "a": 2, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "A tadpole breathes using?", "o": ["Lungs", "Skin only", "Spiracles", "Gills"], "a": 3, "d": 2, "topic": "animals"}
+{"cat": "science", "q": "How many senses are humans traditionally said to have?", "o": ["3", "5", "4", "6"], "a": 1, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "Which feature is different even for identical twins?", "o": ["Blood group", "Eye colour", "Fingerprints", "Hair colour"], "a": 2, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "Which organ lies just below the diaphragm on the right side?", "o": ["Liver", "Spleen", "Heart", "Pancreas"], "a": 0, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Which is the largest vein in the human body?", "o": ["Aorta", "Vena cava", "Jugular vein", "Pulmonary vein"], "a": 1, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "The jugular veins are found in the?", "o": ["Arm", "Leg", "Neck", "Back"], "a": 2, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "The brainstem connects the brain to the?", "o": ["Heart", "Eyes", "Lungs", "Spinal cord"], "a": 3, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Which body system fights germs?", "o": ["Immune system", "Skeletal system", "Digestive system", "Excretory system"], "a": 0, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "Which part of the spinach plant do we eat?", "o": ["Roots", "Leaves", "Stem", "Flowers"], "a": 1, "d": 1, "topic": "plants"}
+{"cat": "science", "q": "Like animals, plants use which gas for respiration?", "o": ["Nitrogen", "Helium", "Oxygen", "Hydrogen"], "a": 2, "d": 2, "topic": "plants"}
+{"cat": "science", "q": "Which animal can drop its tail to escape predators?", "o": ["Snake", "Frog", "Tortoise", "Lizard"], "a": 3, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "Which animal is the main source of wool?", "o": ["Sheep", "Cow", "Pig", "Horse"], "a": 0, "d": 1, "topic": "animals"}
+{"cat": "science", "q": "Pashmina wool comes from which animal?", "o": ["Sheep", "Goat", "Yak", "Rabbit"], "a": 1, "d": 2, "topic": "animals"}
+{"cat": "science", "q": "Which is the largest wild member of the dog family?", "o": ["Fox", "Jackal", "Grey wolf", "Dhole"], "a": 2, "d": 2, "topic": "animals"}
+{"cat": "science", "q": "Washing hands with soap mainly removes?", "o": ["Vitamins", "Oxygen", "Salt", "Germs"], "a": 3, "d": 1, "topic": "microbes"}
+{"cat": "science", "q": "How many sets of chromosomes does a child get from each parent?", "o": ["1", "2", "3", "4"], "a": 0, "d": 2, "topic": "genetics"}
+{"cat": "science", "q": "A crop with a gene added from another species is?", "o": ["Hybrid", "Genetically modified", "Mutant", "Clone"], "a": 1, "d": 2, "topic": "genetics"}
+{"cat": "science", "q": "Bacterial cells do not have which organelle?", "o": ["Ribosomes", "Cell membrane", "Mitochondria", "Cytoplasm"], "a": 2, "d": 2, "topic": "cells"}
+{"cat": "science", "q": "Which is the largest cell in the human body?", "o": ["Nerve cell", "Muscle cell", "Skin cell", "Egg cell"], "a": 3, "d": 2, "topic": "cells"}
+{"cat": "science", "q": "The natural home of a plant or animal is its?", "o": ["Habitat", "Niche", "Biome", "Territory"], "a": 0, "d": 1, "topic": "ecology"}

@@ -1,0 +1,100 @@
+{"cat": "sports", "q": "How many Grand Slam tournaments are there in a tennis year?", "o": ["3", "5", "4", "6"], "a": 2, "d": 1, "topic": "tennis majors"}
+{"cat": "sports", "q": "Which Grand Slam tournament is played on grass?", "o": ["US Open", "French Open", "Wimbledon", "Australian Open"], "a": 2, "d": 1, "topic": "tennis majors"}
+{"cat": "sports", "q": "Which Grand Slam tournament is played on clay?", "o": ["Wimbledon", "French Open", "US Open", "Australian Open"], "a": 1, "d": 1, "topic": "tennis majors"}
+{"cat": "sports", "q": "The French Open is held at which venue?", "o": ["Flushing Meadows", "Roland Garros", "Melbourne Park", "Foro Italico"], "a": 1, "d": 2, "topic": "tennis majors"}
+{"cat": "sports", "q": "Roland Garros, after whom the venue is named, was a famous?", "o": ["Tennis player", "Aviator", "President", "General"], "a": 1, "d": 2, "topic": "tennis majors"}
+{"cat": "sports", "q": "Wimbledon is held in which city?", "o": ["Paris", "Manchester", "Edinburgh", "London"], "a": 3, "d": 1, "topic": "tennis majors"}
+{"cat": "sports", "q": "The Australian Open is held in which city?", "o": ["Sydney", "Brisbane", "Melbourne", "Perth"], "a": 2, "d": 1, "topic": "tennis majors"}
+{"cat": "sports", "q": "The US Open tennis is held in which city?", "o": ["Boston", "New York", "Chicago", "Los Angeles"], "a": 1, "d": 1, "topic": "tennis majors"}
+{"cat": "sports", "q": "Which Grand Slam comes first in the tennis calendar?", "o": ["Australian Open", "French Open", "Wimbledon", "US Open"], "a": 0, "d": 1, "topic": "tennis majors"}
+{"cat": "sports", "q": "In which month is the Australian Open usually held?", "o": ["March", "January", "May", "November"], "a": 1, "d": 2, "topic": "tennis majors"}
+{"cat": "sports", "q": "What surface is the Australian Open played on?", "o": ["Grass", "Hard court", "Clay", "Carpet"], "a": 1, "d": 1, "topic": "tennis majors"}
+{"cat": "sports", "q": "What surface is the US Open played on?", "o": ["Grass", "Clay", "Carpet", "Hard court"], "a": 3, "d": 1, "topic": "tennis majors"}
+{"cat": "sports", "q": "Until 1988, the Australian Open was played on which surface?", "o": ["Clay", "Carpet", "Hard court", "Grass"], "a": 3, "d": 2, "topic": "tennis majors"}
+{"cat": "sports", "q": "The Australian Open's main court is named after whom?", "o": ["Rod Laver", "Ken Rosewall", "Roy Emerson", "Lew Hoad"], "a": 0, "d": 2, "topic": "tennis majors"}
+{"cat": "sports", "q": "The US Open's main stadium is named after whom?", "o": ["Jimmy Connors", "Pete Sampras", "John McEnroe", "Arthur Ashe"], "a": 3, "d": 2, "topic": "tennis majors"}
+{"cat": "sports", "q": "The US Open's tennis centre is named after which player?", "o": ["Chris Evert", "Serena Williams", "Billie Jean King", "Venus Williams"], "a": 2, "d": 2, "topic": "tennis majors"}
+{"cat": "sports", "q": "In which year did the US Open move to Flushing Meadows?", "o": ["1978", "1968", "1988", "1975"], "a": 0, "d": 3, "topic": "tennis majors"}
+{"cat": "sports", "q": "Before 1978, the US Open was held at which New York venue?", "o": ["Forest Hills", "Newport", "Long Island", "Brooklyn"], "a": 0, "d": 3, "topic": "tennis majors"}
+{"cat": "sports", "q": "Which club runs the Wimbledon Championships?", "o": ["All England Club", "Queen's Club", "Hurlingham Club", "Marylebone Club"], "a": 0, "d": 2, "topic": "tennis majors"}
+{"cat": "sports", "q": "In which year was the first Wimbledon Championships held?", "o": ["1900", "1877", "1868", "1891"], "a": 1, "d": 2, "topic": "tennis history"}
+{"cat": "sports", "q": "Who won the first Wimbledon title in 1877?", "o": ["William Renshaw", "Fred Perry", "Spencer Gore", "Arthur Gore"], "a": 2, "d": 3, "topic": "tennis history"}
+{"cat": "sports", "q": "Wimbledon requires players to wear almost entirely which colour?", "o": ["White", "Green", "Purple", "Black"], "a": 0, "d": 1, "topic": "tennis majors"}
+{"cat": "sports", "q": "In which year was Centre Court's roof first used at Wimbledon?", "o": ["2009", "2001", "2012", "1997"], "a": 0, "d": 3, "topic": "tennis majors"}
+{"cat": "sports", "q": "What is the Wimbledon women's singles trophy called?", "o": ["Daphne Akhurst Cup", "Suzanne Lenglen Cup", "Venus Rosewater Dish", "Norman Brookes Cup"], "a": 2, "d": 3, "topic": "tennis majors"}
+{"cat": "sports", "q": "What is the French Open men's singles trophy called?", "o": ["Norman Brookes Cup", "Coupe des Mousquetaires", "Davis Cup", "Venus Rosewater Dish"], "a": 1, "d": 3, "topic": "tennis majors"}
+{"cat": "sports", "q": "The Australian Open men's trophy is named after whom?", "o": ["Rod Laver", "Ken Rosewall", "Norman Brookes", "Lew Hoad"], "a": 2, "d": 3, "topic": "tennis majors"}
+{"cat": "sports", "q": "The Australian Open women's trophy is named after whom?", "o": ["Margaret Court", "Daphne Akhurst", "Evonne Goolagong", "Nancye Wynne"], "a": 1, "d": 3, "topic": "tennis majors"}
+{"cat": "sports", "q": "The French Open women's trophy is named after whom?", "o": ["Chris Evert", "Steffi Graf", "Suzanne Lenglen", "Monica Seles"], "a": 2, "d": 2, "topic": "tennis majors"}
+{"cat": "sports", "q": "Winning all four majors in one calendar year is called a?", "o": ["Golden Slam", "Calendar Grand Slam", "Career Slam", "Triple Crown"], "a": 1, "d": 2, "topic": "tennis terms"}
+{"cat": "sports", "q": "All four majors plus Olympic gold in one year is called a?", "o": ["Career Slam", "Grand Slam", "Super Slam", "Golden Slam"], "a": 3, "d": 2, "topic": "tennis terms"}
+{"cat": "sports", "q": "Winning the French Open and Wimbledon in one year is the?", "o": ["Golden Slam", "Channel Slam", "Career Slam", "Double Crown"], "a": 1, "d": 3, "topic": "tennis terms"}
+{"cat": "sports", "q": "In which year did tennis's Open Era begin?", "o": ["1972", "1968", "1959", "1977"], "a": 1, "d": 2, "topic": "tennis history"}
+{"cat": "sports", "q": "Which was the first Grand Slam event of the Open Era?", "o": ["Wimbledon", "French Open", "US Open", "Australian Open"], "a": 1, "d": 3, "topic": "tennis history"}
+{"cat": "sports", "q": "Who first won the calendar Grand Slam, in 1938?", "o": ["Fred Perry", "Bill Tilden", "Don Budge", "Rod Laver"], "a": 2, "d": 2, "topic": "tennis history"}
+{"cat": "sports", "q": "Which man won the calendar Grand Slam in both 1962 and 1969?", "o": ["Rod Laver", "Ken Rosewall", "Roy Emerson", "Don Budge"], "a": 0, "d": 2, "topic": "tennis history"}
+{"cat": "sports", "q": "Who became the first woman to win the calendar Grand Slam, in 1953?", "o": ["Maureen Connolly", "Margaret Court", "Steffi Graf", "Althea Gibson"], "a": 0, "d": 3, "topic": "tennis history"}
+{"cat": "sports", "q": "In which year did Margaret Court win the calendar Grand Slam?", "o": ["1970", "1965", "1973", "1968"], "a": 0, "d": 3, "topic": "tennis history"}
+{"cat": "sports", "q": "Who won the Golden Slam in 1988?", "o": ["Steffi Graf", "Martina Navratilova", "Chris Evert", "Gabriela Sabatini"], "a": 0, "d": 2, "topic": "tennis history"}
+{"cat": "sports", "q": "In tennis scoring, what does 'love' mean?", "o": ["One point", "A tie", "Zero", "Game won"], "a": 2, "d": 1, "topic": "tennis terms"}
+{"cat": "sports", "q": "What is a score of 40-40 called in tennis?", "o": ["Love", "Advantage", "Deuce", "Tiebreak"], "a": 2, "d": 1, "topic": "tennis terms"}
+{"cat": "sports", "q": "Winning the point after deuce gives a player?", "o": ["The set", "Set point", "Advantage", "Love"], "a": 2, "d": 2, "topic": "tennis terms"}
+{"cat": "sports", "q": "A legal serve the receiver fails to touch is called an?", "o": ["Let", "Volley", "Lob", "Ace"], "a": 3, "d": 1, "topic": "tennis terms"}
+{"cat": "sports", "q": "Two faulty serves on one point make a?", "o": ["Foot fault", "Let", "Net cord", "Double fault"], "a": 3, "d": 1, "topic": "tennis terms"}
+{"cat": "sports", "q": "A serve that clips the net and lands in is called a?", "o": ["Fault", "Let", "Ace", "Net point"], "a": 1, "d": 2, "topic": "tennis terms"}
+{"cat": "sports", "q": "In tennis, hitting the ball before it bounces is a?", "o": ["Lob", "Slice", "Volley", "Drop shot"], "a": 2, "d": 1, "topic": "tennis terms"}
+{"cat": "sports", "q": "A high shot over an opponent at the net is a?", "o": ["Smash", "Volley", "Drive", "Lob"], "a": 3, "d": 1, "topic": "tennis terms"}
+{"cat": "sports", "q": "A hard overhead shot hit downward is a?", "o": ["Lob", "Slice", "Smash", "Drop shot"], "a": 2, "d": 1, "topic": "tennis terms"}
+{"cat": "sports", "q": "A soft shot that falls just over the net is a?", "o": ["Lob", "Smash", "Drop shot", "Passing shot"], "a": 2, "d": 1, "topic": "tennis terms"}
+{"cat": "sports", "q": "In tennis, a player's first point of a game is called?", "o": ["10", "1", "15", "5"], "a": 2, "d": 1, "topic": "tennis terms"}
+{"cat": "sports", "q": "In a tennis game, which score follows 30?", "o": ["45", "40", "35", "50"], "a": 1, "d": 1, "topic": "tennis terms"}
+{"cat": "sports", "q": "A tiebreak is usually played at what game score in a set?", "o": ["5-5", "6-6", "7-7", "4-4"], "a": 1, "d": 2, "topic": "tennis terms"}
+{"cat": "sports", "q": "A standard tiebreak is won by the first to how many points?", "o": ["10", "7", "5", "11"], "a": 1, "d": 2, "topic": "tennis terms"}
+{"cat": "sports", "q": "Men's Grand Slam singles matches are best of how many sets?", "o": ["3", "7", "4", "5"], "a": 3, "d": 2, "topic": "tennis terms"}
+{"cat": "sports", "q": "How many sets must a woman win to take a Grand Slam singles match?", "o": ["3", "4", "2", "1"], "a": 2, "d": 2, "topic": "tennis terms"}
+{"cat": "sports", "q": "How many serves does a tennis player get per point?", "o": ["1", "3", "4", "2"], "a": 3, "d": 1, "topic": "tennis terms"}
+{"cat": "sports", "q": "A 6-0 set in tennis is nicknamed a?", "o": ["Breadstick", "Bagel", "Donut", "Pretzel"], "a": 1, "d": 2, "topic": "tennis terms"}
+{"cat": "sports", "q": "A 6-1 set in tennis is nicknamed a?", "o": ["Bagel", "Croissant", "Breadstick", "Biscuit"], "a": 2, "d": 3, "topic": "tennis terms"}
+{"cat": "sports", "q": "Winning a game on the opponent's serve is called a?", "o": ["Hold", "Ace", "Let", "Break"], "a": 3, "d": 2, "topic": "tennis terms"}
+{"cat": "sports", "q": "A player who loses in qualifying but gets into the main draw is a?", "o": ["Lucky loser", "Wildcard", "Qualifier", "Seed"], "a": 0, "d": 3, "topic": "tennis terms"}
+{"cat": "sports", "q": "A main-draw entry given at the organisers' choice is a?", "o": ["Lucky loser", "Seed", "Wildcard", "Bye"], "a": 2, "d": 2, "topic": "tennis terms"}
+{"cat": "sports", "q": "Stepping on the baseline while serving is a?", "o": ["Let", "Double fault", "Net fault", "Foot fault"], "a": 3, "d": 2, "topic": "tennis terms"}
+{"cat": "sports", "q": "Which system handles line-call challenges in tennis?", "o": ["Hot Spot", "VAR", "Snickometer", "Hawk-Eye"], "a": 3, "d": 2, "topic": "tennis terms"}
+{"cat": "sports", "q": "The line at the back of a tennis court is the?", "o": ["Baseline", "Service line", "Tramline", "Centre mark"], "a": 0, "d": 2, "topic": "tennis terms"}
+{"cat": "sports", "q": "The side alleys used only in doubles are called?", "o": ["Baselines", "Service boxes", "Sidelines", "Tramlines"], "a": 3, "d": 3, "topic": "tennis terms"}
+{"cat": "sports", "q": "How long is a tennis court?", "o": ["20.12 metres", "26 metres", "23.77 metres", "21 metres"], "a": 2, "d": 3, "topic": "tennis rules"}
+{"cat": "sports", "q": "How high is a tennis net at the centre?", "o": ["107 cm", "91.4 cm", "76 cm", "120 cm"], "a": 1, "d": 3, "topic": "tennis rules"}
+{"cat": "sports", "q": "How wide is a tennis court for doubles?", "o": ["8.23 metres", "12 metres", "9.5 metres", "10.97 metres"], "a": 3, "d": 3, "topic": "tennis rules"}
+{"cat": "sports", "q": "In which year was the Davis Cup first contested?", "o": ["1920", "1877", "1900", "1913"], "a": 2, "d": 2, "topic": "tennis history"}
+{"cat": "sports", "q": "In 2020, the Fed Cup was renamed after whom?", "o": ["Chris Evert", "Martina Navratilova", "Margaret Court", "Billie Jean King"], "a": 3, "d": 2, "topic": "tennis history"}
+{"cat": "sports", "q": "The Davis Cup is named after which American player?", "o": ["John Davis", "Henry Davis", "Richard Davis", "Dwight Davis"], "a": 3, "d": 3, "topic": "tennis history"}
+{"cat": "sports", "q": "In the 1973 'Battle of the Sexes', Billie Jean King beat?", "o": ["Jimmy Connors", "John McEnroe", "Bobby Riggs", "Rod Laver"], "a": 2, "d": 2, "topic": "tennis history"}
+{"cat": "sports", "q": "In which year was the men's tour body ATP founded?", "o": ["1972", "1968", "1980", "1990"], "a": 0, "d": 2, "topic": "tennis history"}
+{"cat": "sports", "q": "Who founded the WTA in 1973?", "o": ["Chris Evert", "Margaret Court", "Virginia Wade", "Billie Jean King"], "a": 3, "d": 2, "topic": "tennis history"}
+{"cat": "sports", "q": "Who became the first ATP world No.1, in 1973?", "o": ["John Newcombe", "Jimmy Connors", "Ilie Năstase", "Björn Borg"], "a": 2, "d": 3, "topic": "tennis history"}
+{"cat": "sports", "q": "Who became the first WTA world No.1, in 1975?", "o": ["Chris Evert", "Evonne Goolagong", "Margaret Court", "Virginia Wade"], "a": 0, "d": 2, "topic": "tennis history"}
+{"cat": "sports", "q": "Tennis returned as a full Olympic medal sport in which year?", "o": ["1988", "1984", "1992", "1996"], "a": 0, "d": 3, "topic": "tennis history"}
+{"cat": "sports", "q": "In which year did Arthur Ashe win Wimbledon?", "o": ["1975", "1968", "1980", "1972"], "a": 0, "d": 2, "topic": "tennis history"}
+{"cat": "sports", "q": "Althea Gibson became the first Black Grand Slam singles champion in?", "o": ["1956", "1950", "1962", "1968"], "a": 0, "d": 2, "topic": "tennis history"}
+{"cat": "sports", "q": "Which Grand Slam did Arthur Ashe win in 1968?", "o": ["US Open", "Wimbledon", "French Open", "Australian Open"], "a": 0, "d": 2, "topic": "tennis history"}
+{"cat": "sports", "q": "Why was Wimbledon 2020 cancelled?", "o": ["Heavy rain", "Players' strike", "COVID-19 pandemic", "Stadium rebuild"], "a": 2, "d": 2, "topic": "tennis history"}
+{"cat": "sports", "q": "John Isner beat Nicolas Mahut 70-68 in a final set at Wimbledon in?", "o": ["2008", "2010", "2012", "2014"], "a": 1, "d": 3, "topic": "tennis history"}
+{"cat": "sports", "q": "Which player is known as the 'King of Clay'?", "o": ["Rafael Nadal", "Björn Borg", "Gustavo Kuerten", "Dominic Thiem"], "a": 0, "d": 1, "topic": "tennis players"}
+{"cat": "sports", "q": "Ramanathan Krishnan first reached a Wimbledon semi-final in?", "o": ["1960", "1956", "1966", "1971"], "a": 0, "d": 3, "topic": "India tennis"}
+{"cat": "sports", "q": "India played the 1966 Davis Cup final against?", "o": ["USA", "Sweden", "Australia", "Spain"], "a": 2, "d": 2, "topic": "India tennis"}
+{"cat": "sports", "q": "India lost the 1987 Davis Cup final to?", "o": ["Australia", "Sweden", "USA", "Czechoslovakia"], "a": 1, "d": 2, "topic": "India tennis"}
+{"cat": "sports", "q": "India gave a walkover in the 1974 Davis Cup final to?", "o": ["Australia", "Italy", "Spain", "South Africa"], "a": 3, "d": 2, "topic": "India tennis"}
+{"cat": "sports", "q": "In which year did Leander Paes win Olympic bronze?", "o": ["1992", "2000", "2004", "1996"], "a": 3, "d": 2, "topic": "India tennis"}
+{"cat": "sports", "q": "Who became the first Indian Grand Slam champion, in 1997?", "o": ["Leander Paes", "Vijay Amritraj", "Ramesh Krishnan", "Mahesh Bhupathi"], "a": 3, "d": 1, "topic": "India tennis"}
+{"cat": "sports", "q": "Which Indian woman won a WTA singles title in Hyderabad in 2005?", "o": ["Shikha Uberoi", "Sania Mirza", "Ankita Raina", "Nirupama Vaidyanathan"], "a": 1, "d": 1, "topic": "India tennis"}
+{"cat": "sports", "q": "Rohan Bopanna won the 2024 Australian Open doubles with?", "o": ["John Peers", "Max Purcell", "Nick Kyrgios", "Matthew Ebden"], "a": 3, "d": 2, "topic": "India tennis"}
+{"cat": "sports", "q": "How many Grand Slam singles titles did Steffi Graf win?", "o": ["22", "18", "24", "20"], "a": 0, "d": 2, "topic": "tennis players"}
+{"cat": "sports", "q": "How many Wimbledon singles titles did Pete Sampras win?", "o": ["5", "7", "6", "8"], "a": 1, "d": 2, "topic": "tennis players"}
+{"cat": "sports", "q": "How many Grand Slam singles titles did Roger Federer win?", "o": ["19", "20", "21", "18"], "a": 1, "d": 1, "topic": "tennis players"}
+{"cat": "sports", "q": "How many Grand Slam singles titles did Rafael Nadal win?", "o": ["22", "20", "21", "23"], "a": 0, "d": 1, "topic": "tennis players"}
+{"cat": "sports", "q": "How many French Open singles titles did Rafael Nadal win?", "o": ["12", "13", "14", "11"], "a": 2, "d": 1, "topic": "tennis players"}
+{"cat": "sports", "q": "How many Wimbledon singles titles did Roger Federer win?", "o": ["8", "7", "6", "9"], "a": 0, "d": 1, "topic": "tennis players"}
+{"cat": "sports", "q": "How many Grand Slam singles titles did Serena Williams win?", "o": ["24", "23", "22", "21"], "a": 1, "d": 1, "topic": "tennis players"}
+{"cat": "sports", "q": "How many French Open singles titles did Chris Evert win?", "o": ["6", "5", "8", "7"], "a": 3, "d": 3, "topic": "tennis players"}
+{"cat": "sports", "q": "How many Wimbledon singles titles did Martina Navratilova win?", "o": ["8", "7", "10", "9"], "a": 3, "d": 3, "topic": "tennis players"}
+{"cat": "sports", "q": "How many Wimbledon titles in a row did Björn Borg win?", "o": ["5", "4", "6", "3"], "a": 0, "d": 2, "topic": "tennis players"}

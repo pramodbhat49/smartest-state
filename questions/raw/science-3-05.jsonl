@@ -1,0 +1,100 @@
+{"cat": "science", "q": "Which blood cells carry oxygen?", "o": ["White blood cells", "Platelets", "Plasma cells", "Red blood cells"], "a": 3, "d": 1, "topic": "blood"}
+{"cat": "science", "q": "Which blood cells fight infection?", "o": ["Red blood cells", "White blood cells", "Platelets", "Plasma"], "a": 1, "d": 1, "topic": "blood"}
+{"cat": "science", "q": "Which part of the blood helps it to clot?", "o": ["Platelets", "Red blood cells", "White blood cells", "Lymphocytes"], "a": 0, "d": 2, "topic": "blood"}
+{"cat": "science", "q": "Which protein in red blood cells carries oxygen?", "o": ["Insulin", "Keratin", "Haemoglobin", "Collagen"], "a": 2, "d": 1, "topic": "blood"}
+{"cat": "science", "q": "Haemoglobin contains which metal?", "o": ["Copper", "Iron", "Zinc", "Magnesium"], "a": 1, "d": 1, "topic": "blood"}
+{"cat": "science", "q": "The straw-coloured liquid part of blood is called?", "o": ["Plasma", "Lymph", "Bile", "Mucus"], "a": 0, "d": 2, "topic": "blood"}
+{"cat": "science", "q": "In adults, red blood cells are made mainly in the?", "o": ["Liver", "Spleen", "Bone marrow", "Kidney"], "a": 2, "d": 2, "topic": "blood"}
+{"cat": "science", "q": "What is the average life span of a red blood cell?", "o": ["30 days", "60 days", "365 days", "120 days"], "a": 3, "d": 2, "topic": "blood"}
+{"cat": "science", "q": "Which organ is called the graveyard of red blood cells?", "o": ["Liver", "Kidney", "Pancreas", "Spleen"], "a": 3, "d": 2, "topic": "blood"}
+{"cat": "science", "q": "Which blood group is called the universal donor?", "o": ["AB", "O", "A", "B"], "a": 1, "d": 2, "topic": "blood"}
+{"cat": "science", "q": "Which blood group is called the universal recipient?", "o": ["AB", "O", "A", "B"], "a": 0, "d": 2, "topic": "blood"}
+{"cat": "science", "q": "Roughly how much blood does an adult human body hold?", "o": ["2 litres", "10 litres", "5 litres", "15 litres"], "a": 2, "d": 2, "topic": "blood"}
+{"cat": "science", "q": "The Rh factor in blood is named after which animal?", "o": ["Rabbit", "Rhesus monkey", "Rat", "Horse"], "a": 1, "d": 2, "topic": "blood"}
+{"cat": "science", "q": "Which protein forms the threads of a blood clot?", "o": ["Keratin", "Albumin", "Fibrin", "Collagen"], "a": 2, "d": 2, "topic": "blood"}
+{"cat": "science", "q": "Which substance stops blood clotting inside vessels?", "o": ["Heparin", "Fibrin", "Thrombin", "Insulin"], "a": 0, "d": 3, "topic": "blood"}
+{"cat": "science", "q": "A shortage of red blood cells or haemoglobin is called?", "o": ["Leukaemia", "Haemophilia", "Jaundice", "Anaemia"], "a": 3, "d": 1, "topic": "blood"}
+{"cat": "science", "q": "Cancer of the blood-forming tissues is called?", "o": ["Anaemia", "Haemophilia", "Leukaemia", "Thrombosis"], "a": 2, "d": 2, "topic": "blood"}
+{"cat": "science", "q": "Yellowing of skin and eyes due to excess bilirubin is?", "o": ["Anaemia", "Scurvy", "Rickets", "Jaundice"], "a": 3, "d": 1, "topic": "blood"}
+{"cat": "science", "q": "Which white blood cells make antibodies?", "o": ["B lymphocytes", "Neutrophils", "Eosinophils", "Monocytes"], "a": 0, "d": 3, "topic": "blood"}
+{"cat": "science", "q": "Which is the most common type of white blood cell?", "o": ["Lymphocytes", "Neutrophils", "Monocytes", "Basophils"], "a": 1, "d": 3, "topic": "blood"}
+{"cat": "science", "q": "Proteins made by the body to fight germs are called?", "o": ["Antigens", "Enzymes", "Hormones", "Antibodies"], "a": 3, "d": 1, "topic": "blood"}
+{"cat": "science", "q": "The colourless fluid that drains from tissues into vessels is?", "o": ["Plasma", "Lymph", "Bile", "Saliva"], "a": 1, "d": 2, "topic": "blood"}
+{"cat": "science", "q": "Which gland near the heart helps T cells mature?", "o": ["Thyroid", "Pituitary", "Thymus", "Adrenal"], "a": 2, "d": 3, "topic": "blood"}
+{"cat": "science", "q": "Which gas binds to haemoglobin far more tightly than oxygen?", "o": ["Carbon monoxide", "Carbon dioxide", "Nitrogen", "Helium"], "a": 0, "d": 2, "topic": "blood"}
+{"cat": "science", "q": "Blood passing through the heart twice in one round is called?", "o": ["Single circulation", "Double circulation", "Open circulation", "Portal circulation"], "a": 1, "d": 2, "topic": "blood"}
+{"cat": "science", "q": "Which organ makes insulin?", "o": ["Liver", "Kidney", "Pancreas", "Stomach"], "a": 2, "d": 1, "topic": "hormones"}
+{"cat": "science", "q": "Lack of insulin causes which disease?", "o": ["Goitre", "Anaemia", "Scurvy", "Diabetes"], "a": 3, "d": 1, "topic": "hormones"}
+{"cat": "science", "q": "Which gland is called the master gland?", "o": ["Pituitary", "Thyroid", "Adrenal", "Pineal"], "a": 0, "d": 2, "topic": "hormones"}
+{"cat": "science", "q": "Which is called the fight or flight hormone?", "o": ["Insulin", "Thyroxine", "Oestrogen", "Adrenaline"], "a": 3, "d": 1, "topic": "hormones"}
+{"cat": "science", "q": "Which hormone raises blood sugar levels?", "o": ["Insulin", "Glucagon", "Melatonin", "Oxytocin"], "a": 1, "d": 2, "topic": "hormones"}
+{"cat": "science", "q": "Which gland produces melatonin, the sleep hormone?", "o": ["Pituitary", "Thyroid", "Pineal gland", "Adrenal"], "a": 2, "d": 2, "topic": "hormones"}
+{"cat": "science", "q": "Too much growth hormone in childhood causes?", "o": ["Gigantism", "Dwarfism", "Goitre", "Cretinism"], "a": 0, "d": 2, "topic": "hormones"}
+{"cat": "science", "q": "Which is the main male sex hormone?", "o": ["Testosterone", "Oestrogen", "Progesterone", "Prolactin"], "a": 0, "d": 2, "topic": "hormones"}
+{"cat": "science", "q": "Which hormone makes the uterus contract in childbirth?", "o": ["Insulin", "Adrenaline", "Oxytocin", "Thyroxine"], "a": 2, "d": 2, "topic": "hormones"}
+{"cat": "science", "q": "The islets of Langerhans are found in which organ?", "o": ["Liver", "Pancreas", "Spleen", "Kidney"], "a": 1, "d": 2, "topic": "hormones"}
+{"cat": "science", "q": "Ductless glands that release hormones into blood are?", "o": ["Exocrine glands", "Sweat glands", "Salivary glands", "Endocrine glands"], "a": 3, "d": 2, "topic": "hormones"}
+{"cat": "science", "q": "Which glands sit on top of the kidneys?", "o": ["Thyroid glands", "Adrenal glands", "Pituitary glands", "Pineal glands"], "a": 1, "d": 2, "topic": "hormones"}
+{"cat": "science", "q": "Which butterfly-shaped gland is found in the neck?", "o": ["Thyroid", "Thymus", "Pineal", "Adrenal"], "a": 0, "d": 1, "topic": "hormones"}
+{"cat": "science", "q": "Lack of which hormone in children causes cretinism?", "o": ["Insulin", "Adrenaline", "Oxytocin", "Thyroxine"], "a": 3, "d": 2, "topic": "hormones"}
+{"cat": "science", "q": "Bile helps in the digestion of?", "o": ["Proteins", "Starch", "Fats", "Vitamins"], "a": 2, "d": 2, "topic": "digestion"}
+{"cat": "science", "q": "Wave-like muscle movement that pushes food through the gut is?", "o": ["Peristalsis", "Osmosis", "Diffusion", "Ingestion"], "a": 0, "d": 2, "topic": "digestion"}
+{"cat": "science", "q": "Which is the longest part of the human digestive tract?", "o": ["Large intestine", "Oesophagus", "Small intestine", "Stomach"], "a": 2, "d": 2, "topic": "digestion"}
+{"cat": "science", "q": "What is the main nitrogen waste in human urine?", "o": ["Uric acid", "Ammonia", "Creatinine", "Urea"], "a": 3, "d": 2, "topic": "excretion"}
+{"cat": "science", "q": "In which organ is urea made?", "o": ["Kidney", "Liver", "Bladder", "Lungs"], "a": 1, "d": 3, "topic": "excretion"}
+{"cat": "science", "q": "Dialysis is needed when which organs fail?", "o": ["Lungs", "Kidneys", "Liver", "Heart"], "a": 1, "d": 1, "topic": "excretion"}
+{"cat": "science", "q": "Which gas do we breathe out more of than we breathe in?", "o": ["Oxygen", "Nitrogen", "Argon", "Carbon dioxide"], "a": 3, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "How many lobes does the human left lung have?", "o": ["3", "4", "2", "1"], "a": 2, "d": 3, "topic": "human body"}
+{"cat": "science", "q": "Where does fertilisation usually happen in a woman's body?", "o": ["Fallopian tube", "Uterus", "Ovary", "Cervix"], "a": 0, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "A full-term human pregnancy lasts about how many weeks?", "o": ["30", "40", "36", "52"], "a": 1, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "Which organ connects an unborn baby to its mother?", "o": ["Amnion", "Ovary", "Placenta", "Kidney"], "a": 2, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "Human egg cells are produced in the?", "o": ["Uterus", "Cervix", "Fallopian tubes", "Ovaries"], "a": 3, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "The olfactory nerve carries signals for which sense?", "o": ["Smell", "Taste", "Sight", "Hearing"], "a": 0, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "The outer visible part of the ear is called the?", "o": ["Cochlea", "Eardrum", "Pinna", "Anvil"], "a": 2, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "About what share of the human body is water?", "o": ["30%", "90%", "10%", "60%"], "a": 3, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Which element makes up most of the human body by mass?", "o": ["Carbon", "Oxygen", "Hydrogen", "Nitrogen"], "a": 1, "d": 3, "topic": "human body"}
+{"cat": "science", "q": "Which organ can regrow after part of it is removed?", "o": ["Liver", "Heart", "Brain", "Kidney"], "a": 0, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Which disease causes painful swelling of the joints?", "o": ["Asthma", "Anaemia", "Arthritis", "Hepatitis"], "a": 2, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "Which disease narrows the airways and causes wheezing?", "o": ["Asthma", "Arthritis", "Anaemia", "Gout"], "a": 0, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "Gout is caused by a build-up of which substance in joints?", "o": ["Urea", "Uric acid", "Lactic acid", "Glucose"], "a": 1, "d": 3, "topic": "human body"}
+{"cat": "science", "q": "Weak, brittle bones in old age is a condition called?", "o": ["Arthritis", "Rickets", "Scoliosis", "Osteoporosis"], "a": 3, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "A sideways curve of the spine is called?", "o": ["Osteoporosis", "Arthritis", "Scoliosis", "Sciatica"], "a": 2, "d": 3, "topic": "human body"}
+{"cat": "science", "q": "A nephrologist treats diseases of the?", "o": ["Nerves", "Kidneys", "Heart", "Skin"], "a": 1, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "A cardiologist treats diseases of the?", "o": ["Skin", "Kidneys", "Eyes", "Heart"], "a": 3, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "A dermatologist treats diseases of the?", "o": ["Skin", "Heart", "Bones", "Brain"], "a": 0, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "An ophthalmologist treats diseases of the?", "o": ["Ears", "Teeth", "Eyes", "Lungs"], "a": 2, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "A paediatrician is a doctor for?", "o": ["Women", "Children", "Old people", "Animals"], "a": 1, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "A neurologist treats disorders of the?", "o": ["Nervous system", "Heart", "Skin", "Liver"], "a": 0, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "An orthopaedic doctor treats problems of the?", "o": ["Eyes", "Skin", "Teeth", "Bones"], "a": 3, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Which gland produces tears?", "o": ["Lacrimal gland", "Salivary gland", "Sweat gland", "Thyroid gland"], "a": 0, "d": 3, "topic": "human body"}
+{"cat": "science", "q": "The bones of the fingers and toes are called?", "o": ["Carpals", "Tarsals", "Phalanges", "Metacarpals"], "a": 2, "d": 3, "topic": "human body"}
+{"cat": "science", "q": "The heel bone is called the?", "o": ["Talus", "Patella", "Tibia", "Calcaneus"], "a": 3, "d": 3, "topic": "human body"}
+{"cat": "science", "q": "The hip bones together form the?", "o": ["Sternum", "Pelvis", "Cranium", "Scapula"], "a": 1, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "The vertebrae in the neck are called?", "o": ["Thoracic", "Lumbar", "Cervical", "Sacral"], "a": 2, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Alzheimer's disease mainly affects a person's?", "o": ["Vision", "Memory", "Hearing", "Digestion"], "a": 1, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "Which nerves carry signals from the brain to muscles?", "o": ["Motor nerves", "Sensory nerves", "Optic nerves", "Olfactory nerves"], "a": 0, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "The tiny gap between two nerve cells is called a?", "o": ["Axon", "Dendrite", "Nephron", "Synapse"], "a": 3, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "The long fibre that carries signals away from a neuron is?", "o": ["Dendrite", "Axon", "Synapse", "Myelin"], "a": 1, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "The fatty layer around many nerve fibres is the?", "o": ["Myelin sheath", "Keratin layer", "Cartilage", "Periosteum"], "a": 0, "d": 3, "topic": "human body"}
+{"cat": "science", "q": "Which part of the eye changes shape to focus light?", "o": ["Cornea", "Iris", "Retina", "Lens"], "a": 3, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "The soft inner part of a tooth with nerves is the?", "o": ["Enamel", "Dentine", "Pulp", "Crown"], "a": 2, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Conjunctivitis affects which part of the body?", "o": ["Ears", "Skin", "Eyes", "Throat"], "a": 2, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "Tonsils are found in the?", "o": ["Throat", "Nose", "Ear", "Chest"], "a": 0, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "Which part of the gut stores faeces before they leave the body?", "o": ["Appendix", "Duodenum", "Oesophagus", "Rectum"], "a": 3, "d": 2, "topic": "digestion"}
+{"cat": "science", "q": "The first part of the small intestine is the?", "o": ["Ileum", "Duodenum", "Jejunum", "Colon"], "a": 1, "d": 2, "topic": "digestion"}
+{"cat": "science", "q": "Proteins are broken down into?", "o": ["Fatty acids", "Glucose", "Amino acids", "Glycerol"], "a": 2, "d": 2, "topic": "digestion"}
+{"cat": "science", "q": "Starch is broken down in digestion into?", "o": ["Amino acids", "Fatty acids", "Urea", "Glucose"], "a": 3, "d": 2, "topic": "digestion"}
+{"cat": "science", "q": "Fats are broken down into fatty acids and?", "o": ["Glycerol", "Glucose", "Amino acids", "Urea"], "a": 0, "d": 3, "topic": "digestion"}
+{"cat": "science", "q": "The tube that carries urine out of the body is the?", "o": ["Ureter", "Urethra", "Oesophagus", "Trachea"], "a": 1, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Male gametes (sperm) are produced in the?", "o": ["Prostate", "Kidneys", "Testes", "Bladder"], "a": 2, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "The sac of fluid that cushions an unborn baby is the?", "o": ["Amnion", "Placenta", "Uterus", "Pleura"], "a": 0, "d": 3, "topic": "human body"}
+{"cat": "science", "q": "In which organ does a fertilised egg implant and grow?", "o": ["Ovary", "Uterus", "Fallopian tube", "Cervix"], "a": 1, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Which is the largest joint in the human body?", "o": ["Hip", "Shoulder", "Elbow", "Knee"], "a": 3, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "How many kidneys does a healthy person normally have?", "o": ["2", "1", "3", "4"], "a": 0, "d": 1, "topic": "human body"}
+{"cat": "science", "q": "The pulse is felt in which type of blood vessel?", "o": ["Vein", "Artery", "Capillary", "Lymph vessel"], "a": 1, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Which blood vessels have valves to stop blood flowing back?", "o": ["Arteries", "Capillaries", "Veins", "Arterioles"], "a": 2, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "The valve between the left atrium and left ventricle is the?", "o": ["Tricuspid valve", "Aortic valve", "Pulmonary valve", "Mitral valve"], "a": 3, "d": 3, "topic": "human body"}
+{"cat": "science", "q": "Thinking and memory are controlled mainly by the?", "o": ["Cerebrum", "Cerebellum", "Medulla", "Spinal cord"], "a": 0, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "Skull bones are joined by fixed joints called?", "o": ["Hinges", "Sutures", "Pivots", "Ligaments"], "a": 1, "d": 3, "topic": "human body"}
+{"cat": "science", "q": "Sound in the voice box is produced by the?", "o": ["Epiglottis", "Tonsils", "Vocal cords", "Uvula"], "a": 2, "d": 2, "topic": "human body"}
+{"cat": "science", "q": "The lub-dub sound of the heart is made by?", "o": ["Ribs moving", "Lungs filling", "Blood clotting", "Valves closing"], "a": 3, "d": 2, "topic": "human body"}

@@ -1,0 +1,123 @@
+{"id":225,"cat":"geography","q":"Which of these is a land neighbour of Mozambique?","o":["Botswana","Lesotho","Namibia","South Africa"],"a":3,"d":1,"held_because":"second check picked A) Botswana"}
+{"id":525,"cat":"geography","q":"Which of these countries is in Asia?","o":["Nicaragua","Venezuela","Bangladesh","South Sudan"],"a":2,"d":1,"held_because":"second check picked A) Nicaragua"}
+{"id":537,"cat":"geography","q":"Which of these countries borders Serbia?","o":["Albania","Belarus","Hungary","Estonia"],"a":2,"d":2,"held_because":"flagged AMBIGUOUS"}
+{"id":796,"cat":"geography","q":"Queenstown is a city in which country?","o":["New Zealand","Australia","Tonga","Fiji"],"a":0,"d":2,"held_because":"flagged AMBIGUOUS"}
+{"id":1089,"cat":"geography","q":"Which is the largest lake in China?","o":["Poyang Lake","Dongting Lake","Qinghai Lake","Taihu Lake"],"a":2,"d":3,"held_because":"flagged AMBIGUOUS"}
+{"id":1175,"cat":"geography","q":"Which is the world's highest unclimbed mountain?","o":["Gangkhar Puensum","Lhotse","Makalu","Annapurna"],"a":0,"d":3,"held_because":"flagged DATED"}
+{"id":1324,"cat":"geography","q":"Which is the deepest lake in North America?","o":["Great Slave Lake","Crater Lake","Lake Tahoe","Lake Superior"],"a":0,"d":3,"held_because":"flagged AMBIGUOUS"}
+{"id":1614,"cat":"geography","q":"The Windward Passage lies between Cuba and which country?","o":["Haiti","Jamaica","Mexico","Bahamas"],"a":0,"d":3,"held_because":"second check picked D) Bahamas"}
+{"id":2136,"cat":"geography","q":"Annual rainfall in much of the Thar is below?","o":["1,000 mm","2,000 mm","500 mm","150 mm"],"a":3,"d":3,"held_because":"second check picked C) 500 mm; flagged AMBIGUOUS"}
+{"id":2141,"cat":"geography","q":"Athirappilly Falls are on which river?","o":["Bharathapuzha","Periyar","Pamba","Chalakudy"],"a":3,"d":3,"held_because":"flagged UNFAIR"}
+{"id":2202,"cat":"geography","q":"In Assam, pre-monsoon storms are called?","o":["Bardoli Chheerha","Loo","Mango showers","Kalbaisakhi"],"a":0,"d":3,"held_because":"flagged AMBIGUOUS"}
+{"id":2266,"cat":"geography","q":"Dudhsagar Falls are on which river?","o":["Zuari","Mandovi","Netravati","Sharavathi"],"a":1,"d":3,"held_because":"flagged UNFAIR"}
+{"id":2294,"cat":"geography","q":"Which channel separates Minicoy from the rest of Lakshadweep?","o":["Nine Degree Channel","Ten Degree Channel","Coco Channel","Eight Degree Channel"],"a":0,"d":3,"held_because":"second check picked D) Eight Degree Channel"}
+{"id":2326,"cat":"geography","q":"India's west coast is an example of which coast type?","o":["Coral","Emergent","Submerged","Volcanic"],"a":2,"d":3,"held_because":"flagged UNSURE"}
+{"id":2400,"cat":"geography","q":"The Idukki Dam is on which river?","o":["Bharathapuzha","Pamba","Periyar","Chaliyar"],"a":2,"d":3,"held_because":"flagged UNFAIR"}
+{"id":2536,"cat":"geography","q":"The Dhuandhar Falls are on which river?","o":["Son","Chambal","Narmada","Tapi"],"a":2,"d":2,"held_because":"flagged UNFAIR"}
+{"id":2553,"cat":"geography","q":"Gokak Falls are on which river?","o":["Bhima","Tungabhadra","Ghataprabha","Malaprabha"],"a":2,"d":3,"held_because":"flagged UNFAIR"}
+{"id":2914,"cat":"geography","q":"Shanghai lies near the mouth of which river?","o":["Mekong","Pearl","Yangtze","Yellow River"],"a":2,"d":2,"held_because":"second check picked B) Pearl"}
+{"id":3362,"cat":"geography","q":"Visakhapatnam harbour is shielded by which headland?","o":["Dolphin's Nose","Point Calimere","Cape Comorin","Ross Point"],"a":0,"d":3,"held_because":"flagged UNFAIR"}
+{"id":3520,"cat":"geography","q":"Lalbagh Botanical Garden is in which city?","o":["Bengaluru","Pune","Chennai","Mysuru"],"a":0,"d":2,"held_because":"flagged UNFAIR"}
+{"id":3684,"cat":"gk","q":"Louis Braille, inventor of the Braille script, was from which country?","o":["France","Belgium","Switzerland","Italy"],"a":0,"d":2,"held_because":"second check picked C) Switzerland"}
+{"id":3693,"cat":"gk","q":"Who wrote 'Lord of the Flies'?","o":["George Orwell","Aldous Huxley","Anthony Burgess","William Golding"],"a":3,"d":2,"held_because":"second check picked A) George Orwell"}
+{"id":4425,"cat":"gk","q":"What was Mozart's first name?","o":["Wolfgang","Ludwig","Johann","Franz"],"a":0,"d":1,"held_because":"flagged AMBIGUOUS"}
+{"id":4873,"cat":"gk","q":"Who is the Greek goddess of the hearth?","o":["Hera","Demeter","Hestia","Athena"],"a":2,"d":3,"held_because":"second check picked B) Demeter"}
+{"id":5271,"cat":"gk","q":"Besides dogs, which animals did Scott take to Antarctica?","o":["Ponies","Camels","Reindeer","Mules"],"a":0,"d":3,"held_because":"flagged AMBIGUOUS"}
+{"id":5353,"cat":"gk","q":"Which god made Pandora?","o":["Zeus","Hephaestus","Prometheus","Hermes"],"a":1,"d":3,"held_because":"flagged AMBIGUOUS"}
+{"id":6110,"cat":"gk","q":"Capsicum is also known as?","o":["Bell pepper","Chilli","Okra","Radish"],"a":0,"d":1,"held_because":"flagged AMBIGUOUS"}
+{"id":6231,"cat":"gk","q":"Feeling 'under the weather' means feeling?","o":["Cold","Unwell","Happy","Wet"],"a":1,"d":1,"held_because":"second check picked C) Happy"}
+{"id":6315,"cat":"gk","q":"What does 'chien' mean in French?","o":["Cat","Chain","Dog","Chicken"],"a":2,"d":2,"held_because":"second check picked D) Chicken"}
+{"id":6499,"cat":"gk","q":"What does the 'W' in SWAT stand for?","o":["Watch","Wing","Warfare","Weapons"],"a":3,"d":2,"held_because":"second check picked C) Warfare"}
+{"id":6780,"cat":"gk","q":"In ISO, what does the 'S' stand for?","o":["Systems","Safety","Standardization","Security"],"a":2,"d":2,"held_because":"flagged AMBIGUOUS"}
+{"id":7247,"cat":"gk","q":"In 'HDD', what does the second 'D' stand for?","o":["Data","Drive","Device","Disk"],"a":1,"d":2,"held_because":"second check picked D) Disk"}
+{"id":7468,"cat":"india","q":"India's State Emblem is adapted from the Lion Capital at?","o":["Sanchi","Lumbini","Bodh Gaya","Sarnath"],"a":3,"d":1,"held_because":"second check picked B) Lumbini"}
+{"id":7469,"cat":"india","q":"Which amendment carried out the 1956 reorganisation of states?","o":["1st","7th","10th","15th"],"a":1,"d":3,"held_because":"second check picked C) 10th"}
+{"id":7546,"cat":"india","q":"Who can dissolve a state Legislative Assembly?","o":["Governor","Chief Minister","Speaker","High Court"],"a":0,"d":2,"held_because":"second check picked C) Speaker"}
+{"id":7582,"cat":"india","q":"The CAG audits the accounts of?","o":["Private companies","Union and states","Only the states","Only the Union"],"a":1,"d":2,"held_because":"second check picked D) Only the Union"}
+{"id":7783,"cat":"india","q":"The number of Election Commissioners is fixed by the?","o":["Prime Minister","Chief Justice","Parliament","President"],"a":3,"d":3,"held_because":"flagged AMBIGUOUS"}
+{"id":7800,"cat":"india","q":"A cut motion reducing a demand to Re 1 is called?","o":["Economy cut","Token cut","Policy cut","Guillotine"],"a":2,"d":3,"held_because":"second check picked B) Token cut"}
+{"id":7922,"cat":"india","q":"The national tree is known for its spreading?","o":["Seeds","Aerial roots","Flowers","Thorns"],"a":1,"d":2,"held_because":"flagged AMBIGUOUS"}
+{"id":8138,"cat":"india","q":"How many days does Chaitra have in a normal year?","o":["28","29","30","31"],"a":2,"d":3,"held_because":"flagged AMBIGUOUS"}
+{"id":8216,"cat":"india","q":"The original Constitution is kept in cases filled with?","o":["Argon","Helium","Nitrogen","Neon"],"a":1,"d":2,"held_because":"flagged UNSURE"}
+{"id":8365,"cat":"india","q":"In which year was the river dolphin named national aquatic animal?","o":["1973","2008","2009","2010"],"a":2,"d":3,"held_because":"flagged AMBIGUOUS"}
+{"id":8888,"cat":"india","q":"The Vijay Stambha marks a win over which ruler?","o":["Alauddin Khalji","Mahmud Khalji of Malwa","Akbar","Babur"],"a":1,"d":2,"held_because":"flagged UNFAIR"}
+{"id":8891,"cat":"india","q":"Who founded the city of Jodhpur in 1459?","o":["Rao Bika","Rao Jodha","Udai Singh II","Jai Singh II"],"a":1,"d":2,"held_because":"flagged UNFAIR"}
+{"id":8892,"cat":"india","q":"Bikaner is named after its founder?","o":["Rao Bika","Rao Jodha","Rana Kumbha","Rao Maldeo"],"a":0,"d":2,"held_because":"flagged UNFAIR"}
+{"id":9006,"cat":"india","q":"Which language grew from soldiers' camp speech in this era?","o":["Urdu","Pali","Prakrit","Bengali"],"a":0,"d":2,"held_because":"flagged AMBIGUOUS"}
+{"id":9042,"cat":"india","q":"Which poet is called 'Andhra Kavita Pitamaha'?","o":["Tenali Rama","Nandi Timmana","Allasani Peddana","Pingali Surana"],"a":2,"d":2,"held_because":"flagged UNFAIR"}
+{"id":9228,"cat":"india","q":"Before becoming emperor, Aurangzeb governed the?","o":["Deccan","Kabul","Bengal","Multan"],"a":0,"d":2,"held_because":"flagged AMBIGUOUS"}
+{"id":9278,"cat":"india","q":"The hero of the Battle of Pavan Khind in 1660 was?","o":["Tanaji Malusare","Netaji Palkar","Hambirrao Mohite","Baji Prabhu Deshpande"],"a":3,"d":2,"held_because":"flagged UNFAIR"}
+{"id":9283,"cat":"india","q":"Tanaji Malusare died capturing which fort in 1670?","o":["Sinhagad","Raigad","Torna","Purandar"],"a":0,"d":2,"held_because":"flagged UNFAIR"}
+{"id":9307,"cat":"india","q":"Ahilyabai Holkar ruled from which town?","o":["Indore","Ujjain","Mandu","Maheshwar"],"a":3,"d":2,"held_because":"flagged AMBIGUOUS"}
+{"id":9315,"cat":"india","q":"Which Jat ruler built the Lohagarh fort at Bharatpur?","o":["Churaman","Badan Singh","Jawahar Singh","Suraj Mal"],"a":3,"d":2,"held_because":"flagged UNFAIR"}
+{"id":9357,"cat":"india","q":"Junagarh Fort is in which city?","o":["Bikaner","Jodhpur","Jaisalmer","Ajmer"],"a":0,"d":2,"held_because":"flagged UNFAIR"}
+{"id":9360,"cat":"india","q":"Marthanda Varma defeated the Dutch in 1741 at?","o":["Kolachel","Plassey","Buxar","Wandiwash"],"a":0,"d":2,"held_because":"flagged UNFAIR"}
+{"id":9397,"cat":"india","q":"Who is called the 'Adikavi' of Kannada poetry?","o":["Ranna","Ponna","Kumaravyasa","Pampa"],"a":3,"d":2,"held_because":"flagged UNFAIR"}
+{"id":9470,"cat":"india","q":"Which Act created the post of Governor-General of India?","o":["Charter Act 1813","Regulating Act","Charter Act 1853","Charter Act 1833"],"a":3,"d":2,"held_because":"flagged AMBIGUOUS"}
+{"id":9472,"cat":"india","q":"Who was the first Governor-General of India?","o":["Warren Hastings","Lord Canning","Lord William Bentinck","Lord Dalhousie"],"a":2,"d":1,"held_because":"flagged AMBIGUOUS"}
+{"id":9884,"cat":"india","q":"Who shot Tirunelveli collector Robert Ashe in 1911?","o":["Anant Kanhere","Vanchinathan","Prafulla Chaki","Madan Lal Dhingra"],"a":1,"d":3,"held_because":"flagged UNFAIR"}
+{"id":9888,"cat":"india","q":"Rajguru's birthplace Khed is now named?","o":["Shivajinagar","Rajgurunagar","Azadnagar","Bhagatpura"],"a":1,"d":3,"held_because":"flagged UNFAIR"}
+{"id":9923,"cat":"india","q":"In which year was the Defence of India Act passed?","o":["1919","1915","1909","1939"],"a":1,"d":3,"held_because":"flagged AMBIGUOUS"}
+{"id":9954,"cat":"india","q":"Who led the Azad Hind Fauj?","o":["Rash Behari Bose","Mohan Singh","Shah Nawaz Khan","Subhas Chandra Bose"],"a":3,"d":1,"held_because":"flagged AMBIGUOUS"}
+{"id":10094,"cat":"india","q":"Who led the first excavations at Harappa in 1921?","o":["R.D. Banerji","John Marshall","Daya Ram Sahni","Mortimer Wheeler"],"a":2,"d":3,"held_because":"flagged AMBIGUOUS"}
+{"id":10156,"cat":"india","q":"Who was India's second Prime Minister?","o":["Indira Gandhi","Lal Bahadur Shastri","Morarji Desai","Gulzarilal Nanda"],"a":1,"d":1,"held_because":"flagged AMBIGUOUS"}
+{"id":10183,"cat":"india","q":"Whose dwarf wheat varieties powered India's Green Revolution?","o":["M.S. Swaminathan","Verghese Kurien","Norman Borlaug","Louis Pasteur"],"a":2,"d":2,"held_because":"flagged AMBIGUOUS"}
+{"id":10264,"cat":"india","q":"In which year was India's environment ministry created?","o":["1972","1980","1985","1990"],"a":2,"d":3,"held_because":"flagged AMBIGUOUS"}
+{"id":10304,"cat":"india","q":"In which year was the National Emergency declared?","o":["1975","1971","1977","1984"],"a":0,"d":1,"held_because":"flagged AMBIGUOUS"}
+{"id":10340,"cat":"india","q":"What was India's first indigenously built main battle tank?","o":["Arjun","Ajeya","Vijayanta","Bhishma"],"a":2,"d":3,"held_because":"second check picked A) Arjun"}
+{"id":10737,"cat":"india","q":"Which is the senior-most regiment of the Indian Army?","o":["Rajput Regiment","President's Bodyguard","Grenadiers","Madras Regiment"],"a":1,"d":3,"held_because":"flagged AMBIGUOUS"}
+{"id":10869,"cat":"india","q":"IIT Delhi was set up with help from which country?","o":["USA","UK","Soviet Union","West Germany"],"a":1,"d":3,"held_because":"second check picked C) Soviet Union"}
+{"id":11182,"cat":"india","q":"Who succeeded Vikram Sarabhai as head of ISRO?","o":["Homi J. Bhabha","U. R. Rao","M. G. K. Menon","Satish Dhawan"],"a":2,"d":2,"held_because":"second check picked D) Satish Dhawan; flagged AMBIGUOUS"}
+{"id":11890,"cat":"science","q":"Earth's geographic North Pole is near which magnetic pole?","o":["Magnetic north pole","No magnetic pole","Magnetic equator","Magnetic south pole"],"a":3,"d":3,"held_because":"flagged AMBIGUOUS"}
+{"id":11967,"cat":"science","q":"One kilojoule is equal to?","o":["1,000 J","10 J","1,000,000 J","100 J"],"a":0,"d":1,"held_because":"second check picked B) 10 J"}
+{"id":12120,"cat":"science","q":"Which type of friction is usually the smallest?","o":["Sliding","Static","Rolling","Limiting"],"a":2,"d":3,"held_because":"second check picked B) Static"}
+{"id":12337,"cat":"science","q":"The lowest temperature at which a substance catches fire is?","o":["Ignition temperature","Boiling point","Melting point","Dew point"],"a":0,"d":2,"held_because":"second check picked D) Dew point"}
+{"id":12539,"cat":"science","q":"What is the chemical symbol for zinc?","o":["Zn","Zc","Z","Zi"],"a":0,"d":1,"held_because":"second check picked C) Z"}
+{"id":13080,"cat":"science","q":"Carbon belongs to which group of the periodic table?","o":["16","4","14","12"],"a":2,"d":2,"held_because":"flagged AMBIGUOUS"}
+{"id":13390,"cat":"science","q":"Bt cotton carries a gene taken from a?","o":["Virus","Fungus","Insect","Bacterium"],"a":3,"d":2,"held_because":"second check picked B) Fungus"}
+{"id":13534,"cat":"science","q":"How many pairs of cranial nerves do humans have?","o":["10","31","12","8"],"a":2,"d":2,"held_because":"second check picked A) 10"}
+{"id":14838,"cat":"science","q":"Which is the only spacecraft to have visited Uranus and Neptune?","o":["Voyager 1","Voyager 2","Cassini","New Horizons"],"a":1,"d":3,"held_because":"flagged DATED"}
+{"id":15087,"cat":"sports","q":"An umpire raising an open palm above the head signals?","o":["Bye","Out","Six","Leg bye"],"a":0,"d":2,"held_because":"second check picked C) Six"}
+{"id":15169,"cat":"sports","q":"In which year did India first host a men's World Cup alone?","o":["2023","1987","2011","1996"],"a":0,"d":2,"held_because":"flagged AMBIGUOUS"}
+{"id":15190,"cat":"sports","q":"Which team lost the 2023 World Cup final?","o":["Pakistan","India","South Africa","New Zealand"],"a":1,"d":1,"held_because":"flagged AMBIGUOUS"}
+{"id":15297,"cat":"sports","q":"The ACA-VDCA Stadium is in which city?","o":["Vijayawada","Visakhapatnam","Guntur","Hyderabad"],"a":1,"d":3,"held_because":"flagged UNFAIR"}
+{"id":15389,"cat":"sports","q":"An umpire holding one arm out sideways signals?","o":["No-ball","Bye","Four","Wide"],"a":0,"d":2,"held_because":"second check picked D) Wide"}
+{"id":15399,"cat":"sports","q":"Australia's Test cap is famously called the?","o":["Southern cap","Baggy green","Wattle cap","Green beanie"],"a":1,"d":2,"held_because":"second check picked A) Southern cap"}
+{"id":15538,"cat":"sports","q":"In which city was the 2022 Women's World Cup final played?","o":["Christchurch","Wellington","Hamilton","Auckland"],"a":0,"d":3,"held_because":"flagged AMBIGUOUS"}
+{"id":15577,"cat":"sports","q":"How many umpires stand on the field in a match?","o":["3","4","1","2"],"a":3,"d":1,"held_because":"flagged AMBIGUOUS"}
+{"id":15667,"cat":"sports","q":"Who scored the first double century in World Cup history?","o":["Martin Guptill","Chris Gayle","Rohit Sharma","Glenn Maxwell"],"a":1,"d":1,"held_because":"flagged AMBIGUOUS"}
+{"id":15700,"cat":"sports","q":"Which team won the 2000 Women's World Cup?","o":["England","New Zealand","India","Australia"],"a":1,"d":3,"held_because":"flagged AMBIGUOUS"}
+{"id":15704,"cat":"sports","q":"The JSCA International Stadium is in which city?","o":["Ranchi","Jamshedpur","Patna","Dhanbad"],"a":0,"d":2,"held_because":"flagged UNFAIR"}
+{"id":15915,"cat":"sports","q":"At which ground did Australia beat India in the 2020 T20 WC final?","o":["MCG","Adelaide Oval","Perth Stadium","SCG"],"a":0,"d":2,"held_because":"flagged AMBIGUOUS"}
+{"id":15930,"cat":"sports","q":"What does ODI stand for?","o":["Open Day International","One Day International","One Day Innings","Over Day International"],"a":1,"d":1,"held_because":"second check picked C) One Day Innings"}
+{"id":16035,"cat":"sports","q":"How far does the goal area extend from the goal line?","o":["6 metres","4 metres","5.5 metres","7 metres"],"a":2,"d":3,"held_because":"flagged AMBIGUOUS"}
+{"id":16078,"cat":"sports","q":"A match cannot start if a team has fewer than how many players?","o":["8","7","9","6"],"a":1,"d":2,"held_because":"flagged AMBIGUOUS"}
+{"id":16254,"cat":"sports","q":"1998 was the first World Cup with how many teams?","o":["32","24","28","36"],"a":0,"d":2,"held_because":"flagged AMBIGUOUS"}
+{"id":16305,"cat":"sports","q":"What was the score after extra time in the 2022 final?","o":["2-2","1-1","3-3","4-4"],"a":2,"d":2,"held_because":"flagged AMBIGUOUS"}
+{"id":16315,"cat":"sports","q":"With 2026, which became the first nation to host 3 men's World Cups?","o":["Brazil","Italy","France","Mexico"],"a":3,"d":2,"held_because":"second check picked B) Italy"}
+{"id":16378,"cat":"sports","q":"Which national team is called the 'Seleção'?","o":["Brazil","Portugal","Argentina","Colombia"],"a":0,"d":1,"held_because":"flagged AMBIGUOUS"}
+{"id":16816,"cat":"sports","q":"How many points does it take to win a game of badminton?","o":["15","21","11","25"],"a":1,"d":1,"held_because":"flagged DATED"}
+{"id":16831,"cat":"sports","q":"In singles, with an even score the server serves from the?","o":["Left service court","Right service court","Centre line","Back line"],"a":1,"d":2,"held_because":"flagged AMBIGUOUS"}
+{"id":16935,"cat":"sports","q":"In a serve, where must the ball bounce first?","o":["Receiver's court","On the net","Off the table","Server's own court"],"a":3,"d":2,"held_because":"flagged AMBIGUOUS"}
+{"id":16946,"cat":"sports","q":"A short, controlled return of a fast attack is a?","o":["Chop","Block","Lob","Serve"],"a":1,"d":2,"held_because":"flagged AMBIGUOUS"}
+{"id":16953,"cat":"sports","q":"What is the men's team trophy at the World Championships called?","o":["Corbillon Cup","Thomas Cup","Swaythling Cup","Davis Cup"],"a":2,"d":3,"held_because":"flagged AMBIGUOUS"}
+{"id":16954,"cat":"sports","q":"What is the women's team trophy at the World Championships called?","o":["Uber Cup","Fed Cup","Wightman Cup","Corbillon Cup"],"a":3,"d":3,"held_because":"flagged AMBIGUOUS"}
+{"id":16961,"cat":"sports","q":"Who won Olympic men's singles table tennis gold in 1996?","o":["Liu Guoliang","Wang Tao","Jörg Roßkopf","Kong Linghui"],"a":0,"d":3,"held_because":"second check picked D) Kong Linghui"}
+{"id":16993,"cat":"sports","q":"India won its first Asian Games table tennis medals in which year?","o":["2018","2010","2014","2006"],"a":0,"d":3,"held_because":"second check picked B) 2010"}
+{"id":17248,"cat":"sports","q":"Bhubaneswar's main hockey stadium is called what?","o":["Kalinga Stadium","Birsa Munda Stadium","Salt Lake Stadium","Barabati Stadium"],"a":0,"d":2,"held_because":"flagged UNFAIR"}
+{"id":17521,"cat":"sports","q":"Who became the first women's Olympic boxing champion in 2012?","o":["Claressa Shields","Katie Taylor","Nicola Adams","Mary Kom"],"a":2,"d":3,"held_because":"flagged AMBIGUOUS"}
+{"id":17547,"cat":"sports","q":"A wrestler who avoids action is penalised for what?","o":["Stalling","Fleeing","Holding","Passivity"],"a":3,"d":2,"held_because":"flagged AMBIGUOUS"}
+{"id":17574,"cat":"sports","q":"How many officials judge an Olympic wrestling bout?","o":["3","2","4","5"],"a":0,"d":3,"held_because":"second check picked C) 4"}
+{"id":17689,"cat":"sports","q":"In an 8-lane final, which lane goes to the fastest qualifier?","o":["Lane 4","Lane 1","Lane 8","Lane 2"],"a":0,"d":2,"held_because":"flagged AMBIGUOUS"}
+{"id":17703,"cat":"sports","q":"On a standard target, what does the centre ring score?","o":["10","5","50","100"],"a":0,"d":1,"held_because":"flagged AMBIGUOUS"}
+{"id":17834,"cat":"sports","q":"Shielding the ball with your body to block a tackle is called what?","o":["Interference","Blocking","Screening","Obstruction"],"a":3,"d":2,"held_because":"second check picked C) Screening; flagged AMBIGUOUS"}
+{"id":18139,"cat":"sports","q":"Who became India's first woman grandmaster?","o":["S Vijayalakshmi","Koneru Humpy","Harika Dronavalli","Tania Sachdev"],"a":0,"d":3,"held_because":"second check picked B) Koneru Humpy"}
+{"id":18232,"cat":"sports","q":"India won every Asian Games men's kabaddi gold from 1990 until?","o":["2014","2006","2010","2018"],"a":0,"d":2,"held_because":"second check picked D) 2018"}
+{"id":18325,"cat":"sports","q":"An attacker may stay in the restricted area for at most how long?","o":["5 seconds","8 seconds","10 seconds","3 seconds"],"a":3,"d":2,"held_because":"flagged AMBIGUOUS"}
+{"id":18326,"cat":"sports","q":"A team must move the ball past half court within how many seconds?","o":["5","10","8","24"],"a":2,"d":2,"held_because":"flagged AMBIGUOUS"}
+{"id":18327,"cat":"sports","q":"How long does a player have to throw the ball in from out of bounds?","o":["3 seconds","5 seconds","8 seconds","10 seconds"],"a":1,"d":2,"held_because":"flagged AMBIGUOUS"}
+{"id":18527,"cat":"sports","q":"Which Scottish F1 champion was nicknamed \"The Flying Scot\"?","o":["Jim Clark","David Coulthard","Innes Ireland","Jackie Stewart"],"a":3,"d":2,"held_because":"flagged AMBIGUOUS"}
+{"id":18622,"cat":"sports","q":"Tapping the ball softly without a full swing is called a what?","o":["Chop","Bunt","Dink","Poke"],"a":1,"d":2,"held_because":"flagged AMBIGUOUS"}
+{"id":18745,"cat":"sports","q":"The Aga Khan Gold Cup is a tournament in which sport?","o":["Football","Polo","Hockey","Cricket"],"a":2,"d":3,"held_because":"second check picked A) Football; flagged AMBIGUOUS"}
+{"id":18850,"cat":"sports","q":"The Anthony de Mello Trophy is a Test series between India and?","o":["Australia","Pakistan","New Zealand","England"],"a":3,"d":3,"held_because":"second check picked A) Australia"}
+{"id":20541,"cat":"maths","q":"HCF of 30 and 48?","o":["6","11","12","3"],"a":0,"d":2,"held_because":"second check picked C) 12"}

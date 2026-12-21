@@ -1,0 +1,128 @@
+31117	By how much was Vinesh Phogat overweight at Paris 2024?	A) 100 g | B) 50 g | C) 200 g | D) 500 g
+31118	How old was Aman Sehrawat when he won Paris 2024 bronze?	A) 19 | B) 21 | C) 23 | D) 25
+31119	In which weight did Bajrang Punia win world silver in 2018?	A) 57 kg | B) 74 kg | C) 65 kg | D) 61 kg
+31120	Antim Panghal became the first Indian woman U20 world champion in?	A) 2020 | B) 2018 | C) 2024 | D) 2022
+31122	In which year did Deepak Punia win world championship silver?	A) 2021 | B) 2019 | C) 2017 | D) 2023
+31123	India's men beat which team in the Hangzhou Asian Games kabaddi final?	A) Pakistan | B) South Korea | C) Iran | D) Chinese Taipei
+31124	India's women beat whom in the Hangzhou Asian Games kabaddi final?	A) Iran | B) Nepal | C) South Korea | D) Chinese Taipei
+31128	The 2024 Physics Nobel honoured work that laid the base for?	A) Machine learning | B) Quantum computing | C) Dark matter | D) Fusion energy
+31129	Which 'godfather of AI' shared the 2024 Nobel Prize in Physics?	A) Yann LeCun | B) Geoffrey Hinton | C) Yoshua Bengio | D) Andrew Ng
+31130	The 2023 Physics Nobel was for making light pulses lasting mere?	A) Nanoseconds | B) Milliseconds | C) Attoseconds | D) Microseconds
+31131	Anne L'Huillier won the 2023 Nobel Prize in which subject?	A) Chemistry | B) Medicine | C) Economics | D) Physics
+31132	The 2022 Physics Nobel honoured experiments with?	A) Entangled photons | B) Gravitational waves | C) Neutrinos | D) Dark matter
+31133	Which Austrian shared the 2022 Physics Nobel for quantum experiments?	A) Wolfgang Pauli | B) Anton Zeilinger | C) Lise Meitner | D) Erwin Schrödinger
+31134	Syukuro Manabe shared the 2021 Physics Nobel for modelling?	A) Black holes | B) Ocean tides | C) Earth's climate | D) Protein folding
+31135	Roger Penrose won the 2020 Physics Nobel for work on?	A) Exoplanets | B) Neutrinos | C) Graphene | D) Black holes
+31136	Andrea Ghez's 2020 Physics Nobel was for studying the centre of?	A) The Milky Way | B) The Andromeda galaxy | C) The Sun | D) Jupiter
+31137	Michel Mayor and Didier Queloz won the 2019 Physics Nobel for finding?	A) A pulsar | B) An exoplanet | C) A neutrino | D) A comet
+31138	James Peebles shared the 2019 Physics Nobel for work in?	A) Optics | B) Climate science | C) Cosmology | D) Quantum computing
+31139	Donna Strickland shared the 2018 Physics Nobel for work on?	A) Graphene | B) Neutrinos | C) Superconductors | D) Lasers
+31140	Arthur Ashkin won the 2018 Physics Nobel for inventing?	A) Optical tweezers | B) Blue LEDs | C) Optical fibres | D) Atomic clocks
+31145	The 2019 Chemistry Nobel honoured the development of?	A) Solar cells | B) Lithium-ion batteries | C) Fuel cells | D) LED lights
+31146	Which Japanese chemist shared the 2019 Nobel for lithium-ion batteries?	A) Ryoji Noyori | B) Hideki Shirakawa | C) Akira Yoshino | D) Koichi Tanaka
+31147	2020 Chemistry Nobel winner Emmanuelle Charpentier is from?	A) Belgium | B) Switzerland | C) Italy | D) France
+31148	The 2021 Chemistry Nobel was for asymmetric?	A) Organocatalysis | B) Electrolysis | C) Crystallography | D) Polymerisation
+31149	The 2022 Chemistry Nobel honoured which kind of chemistry?	A) Green chemistry | B) Click chemistry | C) Nuclear chemistry | D) Soil chemistry
+31150	The 2023 Chemistry Nobel was for discovering and making?	A) Graphene | B) Fullerenes | C) Quantum dots | D) Nanotubes
+31151	Demis Hassabis shared the 2024 Chemistry Nobel for which AI tool?	A) AlphaGo | B) ChatGPT | C) Watson | D) AlphaFold
+31152	AlphaFold, which shone in 2020, predicts the 3D shapes of?	A) Proteins | B) Galaxies | C) Minerals | D) Weather fronts
+31153	Who shared the 2024 Chemistry Nobel with Hassabis and Jumper?	A) John Hopfield | B) David Baker | C) Frances Arnold | D) Geoffrey Hinton
+31154	Frances Arnold won the 2018 Chemistry Nobel for the directed evolution of?	A) Viruses | B) Crystals | C) Enzymes | D) Polymers
+31160	The 2018 Medicine Nobel was for a new way to treat?	A) Cancer | B) Malaria | C) Diabetes | D) Tuberculosis
+31161	Which Japanese scientist shared the 2018 Medicine Nobel for cancer therapy?	A) Shinya Yamanaka | B) Tasuku Honjo | C) Yoshinori Ohsumi | D) Satoshi Omura
+31162	The 2019 Medicine Nobel explained how cells sense levels of?	A) Glucose | B) Light | C) Oxygen | D) Sound
+31163	The 2020 Medicine Nobel honoured the discovery of which virus?	A) HIV | B) Zika | C) Ebola | D) Hepatitis C
+31164	The 2021 Medicine Nobel was for finding receptors for touch and?	A) Temperature | B) Taste | C) Smell | D) Hearing
+31165	David Julius (Nobel 2021) found heat receptors using which chilli chemical?	A) Caffeine | B) Capsaicin | C) Nicotine | D) Piperine
+31166	Svante Pääbo won the 2022 Medicine Nobel for decoding the genome of?	A) Chimpanzees | B) Woolly mammoths | C) Neanderthals | D) Dodos
+31167	Svante Pääbo, Nobel 2022, identified which extinct humans?	A) Homo erectus | B) Cro-Magnons | C) Homo floresiensis | D) Denisovans
+31168	The 2024 Medicine Nobel honoured the discovery of?	A) MicroRNA | B) Telomeres | C) Prions | D) Stem cells
+31172	Which part of Chandrayaan-2 kept working after its lander crashed in 2019?	A) The orbiter | B) The rover | C) The lander | D) The impact probe
+31173	Chandrayaan-3 (2023) made India which country to soft-land on the Moon?	A) 3rd | B) 4th | C) 5th | D) 6th
+31174	Which country's Luna 25 crashed days before Chandrayaan-3 landed in 2023?	A) China | B) Japan | C) Russia | D) Israel
+31175	Chandrayaan-3's lander was built to work for about how many Earth days?	A) 7 | B) 30 | C) 60 | D) 14
+31176	In September 2023, Chandrayaan-3's Vikram lander made a short?	A) Hop | B) Drill | C) Dive | D) Flyby
+31177	Aditya-L1's main payload VELC is a type of?	A) Radar | B) Seismometer | C) Coronagraph | D) Drill
+31180	Gaganyaan's TV-D1 flight in October 2023 tested the?	A) Docking system | B) Lunar landing | C) Crew escape system | D) Mars entry
+31181	The four Gaganyaan astronaut-designates named in 2024 are from the?	A) Indian Navy | B) Indian Army | C) Coast Guard | D) Indian Air Force
+31188	NASA's Perseverance rover landed on Mars in which year?	A) 2021 | B) 2019 | C) 2020 | D) 2023
+31189	Perseverance landed in which Martian crater in 2021?	A) Gale | B) Jezero | C) Gusev | D) Endurance
+31190	Ingenuity, which first flew on Mars in 2021, was a?	A) Rover | B) Lander | C) Helicopter | D) Balloon
+31191	Mars helicopter Ingenuity (2021) carried a scrap of fabric from?	A) Spirit of St. Louis | B) Concorde | C) Hindenburg | D) Wright Flyer
+31192	Perseverance's MOXIE test in 2021 made which gas from Martian air?	A) Oxygen | B) Hydrogen | C) Methane | D) Nitrogen
+31193	Which country's Hope probe reached Mars orbit in 2021?	A) Saudi Arabia | B) UAE | C) Japan | D) South Korea
+31194	NASA's InSight lander, which reached Mars in 2018, was built to detect?	A) Water | B) Life | C) Marsquakes | D) Dust storms
+31195	The James Webb telescope was launched in 2021 from Kourou in?	A) Florida | B) Kazakhstan | C) Japan | D) French Guiana
+31196	Which rocket carried the James Webb Space Telescope to space in 2021?	A) Ariane 5 | B) Falcon Heavy | C) Atlas V | D) Delta IV Heavy
+31197	The James Webb telescope's mirrors are coated with which metal?	A) Silver | B) Gold | C) Platinum | D) Aluminium
+31198	The James Webb telescope works near which Sun-Earth point?	A) L1 | B) L3 | C) L2 | D) L4
+31199	In which year were the James Webb telescope's first colour images released?	A) 2020 | B) 2021 | C) 2023 | D) 2022
+31200	The James Webb telescope's 18 mirror segments are what shape?	A) Hexagonal | B) Square | C) Circular | D) Triangular
+31201	The James Webb telescope (2021) is the scientific successor to?	A) Kepler | B) Hubble | C) Spitzer | D) Chandra
+31202	The James Webb telescope is named after a former head of?	A) ESA | B) Harvard | C) NASA | D) MIT
+31203	The first image of a black hole, released in 2019, showed the one in?	A) Andromeda | B) The Milky Way | C) Triangulum | D) Galaxy M87
+31204	Which project released the first image of a black hole in 2019?	A) Event Horizon Telescope | B) Hubble | C) James Webb | D) Chandra
+31205	In 2022 the EHT imaged Sagittarius A*, the black hole at the centre of?	A) Andromeda | B) The Milky Way | C) Galaxy M87 | D) Magellanic Cloud
+31206	NASA's DART spacecraft crashed into an asteroid in 2022 to test?	A) Asteroid mining | B) Sample return | C) Asteroid deflection | D) Life detection
+31207	Which asteroid moonlet did NASA's DART spacecraft hit in 2022?	A) Bennu | B) Ryugu | C) Apophis | D) Dimorphos
+31209	OSIRIS-REx brought samples from which asteroid to Earth in 2023?	A) Ryugu | B) Bennu | C) Vesta | D) Eros
+31210	After 2023, OSIRIS-REx was renamed OSIRIS-APEX to visit which asteroid?	A) Bennu | B) Ryugu | C) Apophis | D) Vesta
+31211	Japan's Hayabusa2 returned samples from which asteroid in 2020?	A) Itokawa | B) Bennu | C) Ceres | D) Ryugu
+31212	NASA's uncrewed Artemis I mission flew around the Moon in which year?	A) 2022 | B) 2019 | C) 2020 | D) 2024
+31224	In 2019 China's Chang'e 4 made the first soft landing on the Moon's?	A) Far side | B) South pole | C) North pole | D) Equator
+31225	Which mission brought the first samples from the Moon's far side in 2024?	A) Chang'e 5 | B) Chang'e 6 | C) Luna 25 | D) SLIM
+31226	With SLIM in 2024, which country became the 5th to soft-land on the Moon?	A) Israel | B) UAE | C) Japan | D) South Korea
+31227	Beresheet, which crashed on the Moon in 2019, was from which country?	A) UAE | B) Japan | C) Iran | D) Israel
+31228	SpaceX's Crew Dragon first carried NASA astronauts to the ISS in?	A) 2020 | B) 2016 | C) 2018 | D) 2022
+31229	In 2019 Christina Koch and Jessica Meir made the first all-female?	A) Moon landing | B) Spacewalk | C) Mars flight | D) Space station
+31230	In 2024, Polaris Dawn carried out the first spacewalk by?	A) An Indian crew | B) A robot | C) Private astronauts | D) A Chinese crew
+31231	Inspiration4 (2021) was the first orbital flight with an all-?	A) Female crew | B) Robot crew | C) Military crew | D) Civilian crew
+31236	Euclid, launched in 2023 to study dark energy, is a mission of?	A) NASA | B) ESA | C) JAXA | D) ISRO
+31238	Which bright comet could be seen with the naked eye in July 2020?	A) Hale-Bopp | B) Halley | C) ISON | D) NEOWISE
+31239	NASA's Europa Clipper, launched in 2024, will study a moon of?	A) Jupiter | B) Saturn | C) Neptune | D) Uranus
+31240	NASA's Psyche probe (2023) is heading to an asteroid rich in?	A) Ice | B) Metal | C) Carbon | D) Water
+31241	NASA's Lucy probe (2021) will visit Jupiter's asteroids called?	A) Centaurs | B) Kuiper objects | C) Trojans | D) Near-Earth objects
+31242	The 8 April 2024 total solar eclipse crossed which continent?	A) Europe | B) Africa | C) Asia | D) North America
+31244	WHO declared COVID-19 a pandemic in which month?	A) December 2019 | B) March 2020 | C) January 2020 | D) June 2020
+31245	COVID-19 was first reported in which city in December 2019?	A) Beijing | B) Shanghai | C) Wuhan | D) Hong Kong
+31246	India's COVID-19 vaccination drive began in which month?	A) March 2020 | B) October 2020 | C) June 2021 | D) January 2021
+31247	Covaxin, India's COVID-19 vaccine, was developed by?	A) Bharat Biotech | B) Serum Institute | C) Biological E | D) Zydus Cadila
+31248	Covishield was made in India by?	A) Bharat Biotech | B) Serum Institute | C) Dr. Reddy's | D) Cipla
+31249	Covishield was developed by Oxford University and?	A) Pfizer | B) Moderna | C) AstraZeneca | D) Johnson & Johnson
+31250	ZyCoV-D (2021) was the world's first COVID-19 vaccine of which type?	A) mRNA | B) Inactivated | C) Viral vector | D) DNA
+31251	Which COVID-19 variant did WHO name in November 2021?	A) Omicron | B) Delta | C) Alpha | D) Beta
+31252	From 2021, WHO named COVID-19 variants using which alphabet?	A) Latin | B) Greek | C) Hebrew | D) Cyrillic
+31253	Which company partnered BioNTech on a COVID-19 vaccine in 2020?	A) Moderna | B) AstraZeneca | C) Novavax | D) Pfizer
+31254	Sputnik V was a COVID-19 vaccine from which country?	A) Russia | B) China | C) Cuba | D) Iran
+31255	Which Indian portal was used to book COVID-19 vaccine slots?	A) Aarogya Setu | B) CoWIN | C) DigiLocker | D) UMANG
+31256	India's COVID-19 contact-tracing app, launched in 2020, was?	A) CoWIN | B) BHIM | C) Aarogya Setu | D) UMANG
+31257	In 2022 WHO renamed monkeypox as?	A) Simian pox | B) Orthopox | C) MPV-22 | D) Mpox
+31258	WHO declared which disease a global health emergency in August 2024?	A) Mpox | B) Ebola | C) Zika | D) Cholera
+31259	The first malaria vaccine recommended by WHO, in 2021, is?	A) R21 | B) RTS,S | C) Rotarix | D) Qdenga
+31260	R21, a malaria vaccine WHO backed in 2023, is mass-made by?	A) Bharat Biotech | B) GSK | C) Serum Institute | D) Pfizer
+31261	In 2023 the UK approved Casgevy, the first medicine made using?	A) mRNA | B) Stem cells | C) Antibodies | D) CRISPR
+31262	In January 2022, US surgeons transplanted a heart from a?	A) Pig | B) Baboon | C) Sheep | D) Cow
+31263	In December 2022, US scientists first achieved fusion ignition using?	A) Magnets | B) Lasers | C) Microwaves | D) Neutron beams
+31264	Frontier, the first exascale supercomputer (2022), is in which country?	A) Japan | B) China | C) USA | D) Germany
+31265	An exascale computer does about how many calculations a second?	A) A million million | B) A billion | C) A trillion trillion | D) A billion billion
+31266	Hinton, LeCun and Bengio shared which prize for 2018?	A) Turing Award | B) Nobel Prize | C) Fields Medal | D) Abel Prize
+31267	In 2019, how many SI base units were given new definitions?	A) 1 | B) 4 | C) 2 | D) 7
+31268	Until 2019, the kilogram was set by a metal cylinder kept near?	A) London | B) Geneva | C) Paris | D) Berlin
+31269	Since 2019, the kelvin has been defined using which constant?	A) Planck constant | B) Avogadro constant | C) Gas constant | D) Boltzmann constant
+31270	Since 2019, the mole has been defined by fixing which constant?	A) Avogadro constant | B) Boltzmann constant | C) Planck constant | D) Faraday constant
+31271	Which SI prefix, added in 2022, means 10 to the power 30?	A) Ronna | B) Quetta | C) Yotta | D) Zetta
+31272	In 2022, world metrologists voted to scrap the leap second by?	A) 2030 | B) 2040 | C) 2035 | D) 2050
+31273	The UN marked 2019 as the International Year of the?	A) Light | B) Chemistry | C) Crystallography | D) Periodic Table
+31275	The James Webb Space Telescope (2021) is led by which agency?	A) ESA | B) NASA | C) ISRO | D) JAXA
+31276	In 2021, Perseverance and China's Zhurong both landed on which planet?	A) Venus | B) Mercury | C) Mars | D) Jupiter
+31278	The Pfizer and Moderna COVID-19 vaccines (2020) use which technology?	A) mRNA | B) Live virus | C) DNA plasmid | D) Protein subunit
+31279	What does 'CoV' in SARS-CoV-2 stand for?	A) Covid variant | B) Coronavirus | C) Cobalt virus | D) Co-virus
+31280	ISRO's Gaganyaan programme aims to fly Indians to?	A) The Moon | B) Mars | C) Low Earth orbit | D) The Sun
+31281	COVID-19 mainly attacks which body system?	A) Digestive system | B) Skeletal system | C) Nervous system | D) Respiratory system
+31282	India crossed 100 crore COVID-19 vaccine doses in which year?	A) 2021 | B) 2020 | C) 2022 | D) 2023
+31283	Malaria, targeted by vaccines approved in 2021 and 2023, is caused by a?	A) Virus | B) Parasite | C) Bacterium | D) Fungus
+31284	Which country launched the Tianwen-1 mission to Mars in 2020?	A) Japan | B) India | C) China | D) UAE
+31286	Sunita Williams's 2024 Starliner trip was planned to last about?	A) 8 days | B) 2 days | C) 30 days | D) 6 months
+31287	In Aditya-L1 (2023), what does 'L' stand for?	A) Launch | B) Lagrange | C) Lunar | D) Light
+31289	Covaxin (2021) is which type of COVID-19 vaccine?	A) mRNA | B) DNA | C) Viral vector | D) Inactivated virus
+31290	Which telescope released an infrared 'Pillars of Creation' image in 2022?	A) James Webb | B) Hubble | C) Kepler | D) Spitzer

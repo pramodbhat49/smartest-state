@@ -1,0 +1,100 @@
+{"cat": "science", "q": "Which of these diseases is caused by a virus?", "o": ["Typhoid", "Cholera", "Tuberculosis", "Measles"], "a": 3, "d": 2, "topic": "microbes"}
+{"cat": "science", "q": "Chickenpox is caused by which type of microbe?", "o": ["Virus", "Bacterium", "Fungus", "Protozoan"], "a": 0, "d": 1, "topic": "microbes"}
+{"cat": "science", "q": "Diphtheria is caused by which type of microbe?", "o": ["Virus", "Fungus", "Bacterium", "Protozoan"], "a": 2, "d": 2, "topic": "microbes"}
+{"cat": "science", "q": "Rabies spreads to humans mainly through the bite of?", "o": ["Mosquitoes", "Infected dogs", "Houseflies", "Ticks"], "a": 1, "d": 1, "topic": "microbes"}
+{"cat": "science", "q": "Which disease does Mycobacterium leprae cause?", "o": ["Tuberculosis", "Tetanus", "Leprosy", "Plague"], "a": 2, "d": 2, "topic": "microbes"}
+{"cat": "science", "q": "Plague spreads to humans mainly through?", "o": ["Mosquitoes", "Houseflies", "Bed bugs", "Rat fleas"], "a": 3, "d": 2, "topic": "microbes"}
+{"cat": "science", "q": "Kala-azar is spread by which insect?", "o": ["Sandfly", "Mosquito", "Housefly", "Tsetse fly"], "a": 0, "d": 2, "topic": "microbes"}
+{"cat": "science", "q": "African sleeping sickness is spread by which insect?", "o": ["Sandfly", "Tsetse fly", "Housefly", "Mosquito"], "a": 1, "d": 2, "topic": "microbes"}
+{"cat": "science", "q": "Which protozoan causes sleeping sickness?", "o": ["Plasmodium", "Leishmania", "Giardia", "Trypanosoma"], "a": 3, "d": 3, "topic": "microbes"}
+{"cat": "science", "q": "Which mosquito spreads chikungunya?", "o": ["Aedes", "Anopheles", "Culex", "Mansonia"], "a": 0, "d": 2, "topic": "microbes"}
+{"cat": "science", "q": "Which bacterium turns alcohol into vinegar?", "o": ["Lactobacillus", "Acetobacter", "Rhizobium", "Penicillium"], "a": 1, "d": 3, "topic": "microbes"}
+{"cat": "science", "q": "The holes in Swiss cheese come from gas made by?", "o": ["Yeast", "Moulds", "Bacteria", "Viruses"], "a": 2, "d": 3, "topic": "microbes"}
+{"cat": "science", "q": "Which antibiotic was the first effective drug against TB?", "o": ["Penicillin", "Streptomycin", "Tetracycline", "Chloramphenicol"], "a": 1, "d": 3, "topic": "microbes"}
+{"cat": "science", "q": "Antibiotics are used to treat infections caused by?", "o": ["Bacteria", "Viruses", "Prions", "Viroids"], "a": 0, "d": 1, "topic": "microbes"}
+{"cat": "science", "q": "Tobacco mosaic virus infects which kind of organism?", "o": ["Humans", "Bacteria", "Plants", "Insects"], "a": 2, "d": 2, "topic": "microbes"}
+{"cat": "science", "q": "Viruses that make DNA from their RNA are called?", "o": ["Bacteriophages", "Viroids", "Prions", "Retroviruses"], "a": 3, "d": 3, "topic": "microbes"}
+{"cat": "science", "q": "Which infectious agents are made only of protein?", "o": ["Viroids", "Viruses", "Prions", "Plasmids"], "a": 2, "d": 3, "topic": "microbes"}
+{"cat": "science", "q": "Infectious RNA without a protein coat is called a?", "o": ["Prion", "Viroid", "Plasmid", "Phage"], "a": 1, "d": 3, "topic": "microbes"}
+{"cat": "science", "q": "Which partnership of an alga and a fungus grows on rocks?", "o": ["Moss", "Fern", "Liverwort", "Lichen"], "a": 3, "d": 2, "topic": "microbes"}
+{"cat": "science", "q": "Black bread mould is which fungus?", "o": ["Rhizopus", "Penicillium", "Yeast", "Agaricus"], "a": 0, "d": 3, "topic": "microbes"}
+{"cat": "science", "q": "Which disease spreads mainly through contaminated water?", "o": ["Malaria", "Dengue", "Rabies", "Cholera"], "a": 3, "d": 1, "topic": "microbes"}
+{"cat": "science", "q": "Which disease spreads mainly through air droplets?", "o": ["Malaria", "Tuberculosis", "Cholera", "Typhoid"], "a": 1, "d": 2, "topic": "microbes"}
+{"cat": "science", "q": "Hepatitis mainly damages which organ?", "o": ["Kidney", "Lungs", "Liver", "Heart"], "a": 2, "d": 1, "topic": "microbes"}
+{"cat": "science", "q": "Which bacteria turn ammonia into nitrates in soil?", "o": ["Nitrifying bacteria", "Denitrifying bacteria", "Lactobacillus", "Rhizobium"], "a": 0, "d": 3, "topic": "microbes"}
+{"cat": "science", "q": "Which bacteria turn nitrates back into nitrogen gas?", "o": ["Nitrifying bacteria", "Rhizobium", "Lactobacillus", "Denitrifying bacteria"], "a": 3, "d": 3, "topic": "microbes"}
+{"cat": "science", "q": "Which blue-green alga fixes nitrogen in paddy fields?", "o": ["Anabaena", "Penicillium", "Lactobacillus", "Plasmodium"], "a": 0, "d": 3, "topic": "microbes"}
+{"cat": "science", "q": "What is the study of fungi called?", "o": ["Phycology", "Virology", "Mycology", "Bacteriology"], "a": 2, "d": 2, "topic": "microbes"}
+{"cat": "science", "q": "What is the study of algae called?", "o": ["Mycology", "Phycology", "Ecology", "Ornithology"], "a": 1, "d": 3, "topic": "microbes"}
+{"cat": "science", "q": "Athlete's foot is caused by a?", "o": ["Bacterium", "Virus", "Fungus", "Worm"], "a": 2, "d": 2, "topic": "microbes"}
+{"cat": "science", "q": "Which protozoan moves using pseudopodia?", "o": ["Paramecium", "Amoeba", "Euglena", "Plasmodium"], "a": 1, "d": 2, "topic": "microbes"}
+{"cat": "science", "q": "Paramecium moves using?", "o": ["Flagella", "Pseudopodia", "Setae", "Cilia"], "a": 3, "d": 2, "topic": "microbes"}
+{"cat": "science", "q": "Which protozoan is called the slipper animalcule?", "o": ["Paramecium", "Amoeba", "Euglena", "Plasmodium"], "a": 0, "d": 3, "topic": "microbes"}
+{"cat": "science", "q": "Euglena moves using a?", "o": ["Flagellum", "Cilium", "Pseudopodium", "Tentacle"], "a": 0, "d": 3, "topic": "microbes"}
+{"cat": "science", "q": "Mushrooms, moulds and yeast belong to which group?", "o": ["Bacteria", "Algae", "Fungi", "Protozoa"], "a": 2, "d": 1, "topic": "microbes"}
+{"cat": "science", "q": "Covid-19 is caused by which virus?", "o": ["H1N1", "HIV", "Ebola", "SARS-CoV-2"], "a": 3, "d": 1, "topic": "microbes"}
+{"cat": "science", "q": "Swine flu is caused by which flu virus strain?", "o": ["H5N1", "H1N1", "H3N2", "H7N9"], "a": 1, "d": 2, "topic": "microbes"}
+{"cat": "science", "q": "Which virus is the main cause of cervical cancer?", "o": ["HIV", "HBV", "HPV", "EBV"], "a": 2, "d": 2, "topic": "microbes"}
+{"cat": "science", "q": "Microbes that cause disease are called?", "o": ["Antigens", "Pathogens", "Antibodies", "Vectors"], "a": 1, "d": 2, "topic": "microbes"}
+{"cat": "science", "q": "An insect that carries a disease germ is called a?", "o": ["Vector", "Pathogen", "Antigen", "Allergen"], "a": 0, "d": 2, "topic": "microbes"}
+{"cat": "science", "q": "Tiny floating plant-like organisms in water are called?", "o": ["Zooplankton", "Nekton", "Benthos", "Phytoplankton"], "a": 3, "d": 2, "topic": "microbes"}
+{"cat": "science", "q": "Diseases that spread from animals to humans are called?", "o": ["Zoonotic diseases", "Genetic diseases", "Deficiency diseases", "Allergies"], "a": 0, "d": 2, "topic": "microbes"}
+{"cat": "science", "q": "Who is known as the father of genetics?", "o": ["Charles Darwin", "Gregor Mendel", "Hugo de Vries", "Thomas Morgan"], "a": 1, "d": 1, "topic": "genetics"}
+{"cat": "science", "q": "Mendel did his famous experiments on which plant?", "o": ["Maize", "Wheat", "Mustard", "Garden pea"], "a": 3, "d": 2, "topic": "genetics"}
+{"cat": "science", "q": "How many contrasting traits did Mendel study in peas?", "o": ["5", "9", "7", "12"], "a": 2, "d": 3, "topic": "genetics"}
+{"cat": "science", "q": "Who proposed the double helix model of DNA in 1953?", "o": ["Mendel and Morgan", "Hershey and Chase", "Singer and Nicolson", "Watson and Crick"], "a": 3, "d": 1, "topic": "genetics"}
+{"cat": "science", "q": "Whose X-ray image helped reveal the structure of DNA?", "o": ["Barbara McClintock", "Marie Curie", "Rosalind Franklin", "Dorothy Hodgkin"], "a": 2, "d": 2, "topic": "genetics"}
+{"cat": "science", "q": "How many chromosomes are in a normal human body cell?", "o": ["46", "23", "44", "48"], "a": 0, "d": 1, "topic": "genetics"}
+{"cat": "science", "q": "Which sex chromosomes does a human male have?", "o": ["XX", "XY", "YY", "XO"], "a": 1, "d": 1, "topic": "genetics"}
+{"cat": "science", "q": "Whose chromosome decides the sex of a human baby?", "o": ["Father's", "Mother's", "Grandfather's", "Grandmother's"], "a": 0, "d": 2, "topic": "genetics"}
+{"cat": "science", "q": "What is the full form of DNA?", "o": ["Diribonucleic acid", "Dinucleotide acid", "Deoxyribonucleic acid", "Deoxyribose amine"], "a": 2, "d": 1, "topic": "genetics"}
+{"cat": "science", "q": "Which base is found in RNA but not in DNA?", "o": ["Thymine", "Uracil", "Adenine", "Guanine"], "a": 1, "d": 2, "topic": "genetics"}
+{"cat": "science", "q": "In DNA, adenine pairs with which base?", "o": ["Guanine", "Cytosine", "Uracil", "Thymine"], "a": 3, "d": 2, "topic": "genetics"}
+{"cat": "science", "q": "In DNA, guanine pairs with which base?", "o": ["Adenine", "Thymine", "Cytosine", "Uracil"], "a": 2, "d": 2, "topic": "genetics"}
+{"cat": "science", "q": "Which sugar is found in DNA?", "o": ["Ribose", "Deoxyribose", "Glucose", "Fructose"], "a": 1, "d": 2, "topic": "genetics"}
+{"cat": "science", "q": "A unit of heredity on a chromosome is called a?", "o": ["Cell", "Tissue", "Enzyme", "Gene"], "a": 3, "d": 1, "topic": "genetics"}
+{"cat": "science", "q": "Different forms of the same gene are called?", "o": ["Alleles", "Genomes", "Codons", "Clones"], "a": 0, "d": 2, "topic": "genetics"}
+{"cat": "science", "q": "The visible traits of an organism make up its?", "o": ["Genotype", "Genome", "Phenotype", "Karyotype"], "a": 2, "d": 2, "topic": "genetics"}
+{"cat": "science", "q": "The set of alleles an organism carries is its?", "o": ["Phenotype", "Genotype", "Haplotype", "Ecotype"], "a": 1, "d": 2, "topic": "genetics"}
+{"cat": "science", "q": "What is the F2 phenotype ratio in Mendel's monohybrid cross?", "o": ["1:2:1", "9:3:3:1", "1:1", "3:1"], "a": 3, "d": 2, "topic": "genetics"}
+{"cat": "science", "q": "What is the F2 phenotype ratio in Mendel's dihybrid cross?", "o": ["9:3:3:1", "3:1", "1:2:1", "1:1:1:1"], "a": 0, "d": 3, "topic": "genetics"}
+{"cat": "science", "q": "What is the F2 genotype ratio in a monohybrid cross?", "o": ["3:1", "1:2:1", "9:3:3:1", "2:1"], "a": 1, "d": 3, "topic": "genetics"}
+{"cat": "science", "q": "Crossing with a homozygous recessive to find a genotype is a?", "o": ["Dihybrid cross", "Monohybrid cross", "Test cross", "Reciprocal cross"], "a": 2, "d": 2, "topic": "genetics"}
+{"cat": "science", "q": "An organism with two identical alleles for a trait is?", "o": ["Heterozygous", "Hemizygous", "Polygenic", "Homozygous"], "a": 3, "d": 2, "topic": "genetics"}
+{"cat": "science", "q": "The AB blood group is an example of?", "o": ["Codominance", "Incomplete dominance", "Polyploidy", "Linkage"], "a": 0, "d": 2, "topic": "genetics"}
+{"cat": "science", "q": "Pink flowers from red and white snapdragon parents show?", "o": ["Codominance", "Epistasis", "Linkage", "Incomplete dominance"], "a": 3, "d": 3, "topic": "genetics"}
+{"cat": "science", "q": "Down syndrome is caused by an extra copy of chromosome?", "o": ["21", "18", "13", "23"], "a": 0, "d": 2, "topic": "genetics"}
+{"cat": "science", "q": "Females with Turner syndrome have which sex chromosomes?", "o": ["XXY", "XXX", "XO", "XYY"], "a": 2, "d": 3, "topic": "genetics"}
+{"cat": "science", "q": "Males with Klinefelter syndrome have which sex chromosomes?", "o": ["XO", "XXY", "XYY", "XXX"], "a": 1, "d": 3, "topic": "genetics"}
+{"cat": "science", "q": "Red-green colour blindness is linked to which chromosome?", "o": ["Y chromosome", "Chromosome 21", "Chromosome 1", "X chromosome"], "a": 3, "d": 2, "topic": "genetics"}
+{"cat": "science", "q": "Haemophilia is a genetic disorder of?", "o": ["Vision", "Hearing", "Blood clotting", "Bone growth"], "a": 2, "d": 2, "topic": "genetics"}
+{"cat": "science", "q": "Sickle cell anaemia changes the shape of which cells?", "o": ["White blood cells", "Red blood cells", "Platelets", "Nerve cells"], "a": 1, "d": 2, "topic": "genetics"}
+{"cat": "science", "q": "Whose fruit fly work showed genes are on chromosomes?", "o": ["Thomas Hunt Morgan", "Gregor Mendel", "Hugo de Vries", "Francis Galton"], "a": 0, "d": 2, "topic": "genetics"}
+{"cat": "science", "q": "Who coined the word \"gene\" in 1909?", "o": ["Gregor Mendel", "William Bateson", "Wilhelm Johannsen", "Thomas Morgan"], "a": 2, "d": 3, "topic": "genetics"}
+{"cat": "science", "q": "Who coined the word \"genetics\"?", "o": ["William Bateson", "Wilhelm Johannsen", "Charles Darwin", "Francis Crick"], "a": 0, "d": 3, "topic": "genetics"}
+{"cat": "science", "q": "A sudden heritable change in DNA is called a?", "o": ["Adaptation", "Mitosis", "Selection", "Mutation"], "a": 3, "d": 2, "topic": "genetics"}
+{"cat": "science", "q": "A genetically identical copy of an organism is a?", "o": ["Hybrid", "Clone", "Mutant", "Gamete"], "a": 1, "d": 2, "topic": "genetics"}
+{"cat": "science", "q": "What was the name of the first mammal cloned from an adult cell?", "o": ["Polly", "Molly", "Dolly", "Daisy"], "a": 2, "d": 1, "topic": "genetics"}
+{"cat": "science", "q": "Three DNA bases that code for one amino acid form a?", "o": ["Gene", "Allele", "Exon", "Codon"], "a": 3, "d": 2, "topic": "genetics"}
+{"cat": "science", "q": "How many codons make up the genetic code?", "o": ["20", "64", "46", "32"], "a": 1, "d": 3, "topic": "genetics"}
+{"cat": "science", "q": "Which codon is the usual start codon?", "o": ["AUG", "UAA", "UGA", "UAG"], "a": 0, "d": 3, "topic": "genetics"}
+{"cat": "science", "q": "Copying information from DNA into RNA is called?", "o": ["Translation", "Replication", "Transduction", "Transcription"], "a": 3, "d": 2, "topic": "genetics"}
+{"cat": "science", "q": "Making a protein from an mRNA message is called?", "o": ["Transcription", "Translation", "Replication", "Mutation"], "a": 1, "d": 2, "topic": "genetics"}
+{"cat": "science", "q": "Which enzyme builds new DNA strands during replication?", "o": ["RNA polymerase", "Amylase", "DNA polymerase", "Lipase"], "a": 2, "d": 3, "topic": "genetics"}
+{"cat": "science", "q": "Which enzymes act as molecular scissors in gene cloning?", "o": ["Restriction enzymes", "Ligases", "Polymerases", "Amylases"], "a": 0, "d": 2, "topic": "genetics"}
+{"cat": "science", "q": "Bt cotton carries a gene taken from a?", "o": ["Virus", "Fungus", "Insect", "Bacterium"], "a": 3, "d": 2, "topic": "genetics"}
+{"cat": "science", "q": "Which GM crop was approved for Indian farms in 2002?", "o": ["Bt cotton", "Bt brinjal", "Golden rice", "GM mustard"], "a": 0, "d": 2, "topic": "genetics"}
+{"cat": "science", "q": "Golden rice is enriched with which nutrient?", "o": ["Iron", "Vitamin C", "Beta-carotene", "Calcium"], "a": 2, "d": 2, "topic": "genetics"}
+{"cat": "science", "q": "In which year was the Human Genome Project completed?", "o": ["1990", "2003", "1998", "2010"], "a": 1, "d": 3, "topic": "genetics"}
+{"cat": "science", "q": "Roughly how many protein-coding genes do humans have?", "o": ["2,000", "20,000", "200,000", "2 million"], "a": 1, "d": 3, "topic": "genetics"}
+{"cat": "science", "q": "Who invented DNA fingerprinting in 1984?", "o": ["Alec Jeffreys", "Kary Mullis", "Francis Crick", "James Watson"], "a": 0, "d": 2, "topic": "genetics"}
+{"cat": "science", "q": "Who invented the PCR method of copying DNA?", "o": ["Alec Jeffreys", "Paul Berg", "Kary Mullis", "Frederick Sanger"], "a": 2, "d": 3, "topic": "genetics"}
+{"cat": "science", "q": "Who is called the father of DNA fingerprinting in India?", "o": ["Har Gobind Khorana", "M. S. Swaminathan", "J. C. Bose", "Lalji Singh"], "a": 3, "d": 3, "topic": "genetics"}
+{"cat": "science", "q": "Which India-born scientist shared the 1968 Nobel for the genetic code?", "o": ["C. V. Raman", "S. Chandrasekhar", "Har Gobind Khorana", "Venki Ramakrishnan"], "a": 2, "d": 2, "topic": "genetics"}
+{"cat": "science", "q": "Venki Ramakrishnan won the 2009 Nobel for work on?", "o": ["Ribosomes", "Genetic code", "DNA repair", "Cell cycle"], "a": 0, "d": 3, "topic": "genetics"}
+{"cat": "science", "q": "The complete set of an organism's DNA is its?", "o": ["Karyotype", "Phenotype", "Allele", "Genome"], "a": 3, "d": 2, "topic": "genetics"}
+{"cat": "science", "q": "Chromosomes other than the sex chromosomes are called?", "o": ["Allosomes", "Autosomes", "Centrosomes", "Ribosomes"], "a": 1, "d": 2, "topic": "genetics"}
+{"cat": "science", "q": "Mendel's law that allele pairs separate in gametes is?", "o": ["Independent assortment", "Dominance", "Segregation", "Linkage"], "a": 2, "d": 3, "topic": "genetics"}
+{"cat": "science", "q": "Identical twins develop from how many fertilised eggs?", "o": ["2", "1", "3", "4"], "a": 1, "d": 2, "topic": "genetics"}
+{"cat": "science", "q": "Who developed the first widely used DNA sequencing method?", "o": ["Kary Mullis", "Alec Jeffreys", "James Watson", "Frederick Sanger"], "a": 3, "d": 3, "topic": "genetics"}
+{"cat": "science", "q": "Bacteria that need oxygen to live are called?", "o": ["Anaerobes", "Aerobes", "Autotrophs", "Parasites"], "a": 1, "d": 2, "topic": "microbes"}

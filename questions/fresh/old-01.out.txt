@@ -1,0 +1,320 @@
+809	KEEP	well-known, easy
+849	KEEP	landmark, India's neighbour
+1082	DROP	obscure old eruption
+1148	DROP	obscure volcano
+1209	DROP	obscure island
+1243	DROP	obscure eruption
+1280	DROP	obscure eruption date
+1351	DROP	obscure eruption date
+1444	DROP	obscure old name
+1453	DROP	obscure eruption date
+1719	DROP	obscure eruption
+1780	DROP	obscure disaster
+1909	DROP	obscure eruption
+1994	DROP	obscure eruption date
+2027	KEEP	known Indian GK
+2041	DROP	obscure founding date
+2264	KEEP	school syllabus
+2310	KEEP	Indian GK first
+2545	KEEP	Indian school geography
+2656	KEEP	common GK date
+2657	KEEP	common GK date
+2975	DROP	obscure date
+3029	KEEP	famous landmark
+3046	DROP	obscure handover date
+3047	DROP	obscure date
+3142	KEEP	Indian landmark
+3154	KEEP	school history
+3460	DROP	obscure canal
+3562	KEEP	famous invention
+3564	KEEP	famous first flight
+3565	DROP	minor inventor
+3566	KEEP	school science
+3569	DROP	minor inventor
+3570	KEEP	famous name
+3571	KEEP	school physics
+3576	DROP	minor invention
+3577	KEEP	famous invention
+3580	DROP	minor Nobel
+3584	DROP	minor inventor
+3586	KEEP	known invention
+3618	KEEP	famous painting
+3620	DROP	obscure painting
+3624	DROP	obscure painting
+3628	DROP	obscure painting
+3630	DROP	obscure painting
+3631	DROP	obscure painting
+3633	KEEP	answer guessable
+3665	KEEP	famous discovery
+3667	KEEP	famous invention
+3668	DROP	minor inventor
+3669	KEEP	famous invention
+3670	KEEP	famous car
+3671	KEEP	known brand name
+3673	DROP	minor inventor
+3676	KEEP	known scientist
+3677	DROP	minor invention
+3678	KEEP	school computer history
+3680	DROP	minor inventor
+3681	DROP	minor detail
+3682	DROP	minor person
+3683	KEEP	famous invention
+3685	KEEP	famous name, easy
+3711	KEEP	famous painting
+3714	DROP	obscure painting
+3716	DROP	obscure painting
+3728	DROP	obscure sculptor
+3731	DROP	obscure painting
+3733	DROP	obscure painting
+3740	DROP	obscure opera
+3761	DROP	minor inventor
+3762	DROP	minor inventor
+3766	DROP	minor inventor
+3768	DROP	minor inventor
+3769	KEEP	tech, relevant
+3770	KEEP	tech, relevant
+3774	DROP	minor person
+3794	DROP	obscure novel
+3800	KEEP	popular book
+3810	KEEP	famous sculpture
+3814	DROP	obscure date
+3816	DROP	obscure painting
+3818	DROP	obscure painting
+3819	DROP	obscure painting
+3820	DROP	obscure painting
+3821	DROP	obscure painting
+3822	DROP	obscure painting
+3838	DROP	obscure opera
+3858	DROP	obscure composer
+3859	DROP	obscure composer
+3866	DROP	minor inventor
+3867	DROP	minor inventor
+3868	DROP	minor inventor
+3869	DROP	minor inventor
+3870	DROP	minor inventor
+3874	DROP	minor Nobel
+3876	DROP	minor person
+3879	KEEP	common GK invention
+3881	DROP	minor inventor
+3883	DROP	minor inventor
+3911	DROP	obscure painting
+3914	DROP	obscure painting
+3915	DROP	obscure painting
+3917	DROP	obscure painting
+3918	DROP	obscure painting
+3922	DROP	obscure painting
+3923	DROP	obscure painting
+3939	DROP	obscure classical music
+3960	KEEP	famous first flight
+3967	DROP	minor inventor
+3970	DROP	obscure old trial
+3971	KEEP	known brand name
+3992	DROP	obscure novel
+4002	KEEP	Indian literature
+4005	KEEP	famous story
+4012	DROP	obscure painting
+4021	DROP	obscure painting
+4023	DROP	obscure painting
+4025	DROP	obscure art movement
+4026	DROP	obscure art school
+4029	KEEP	famous composer
+4031	DROP	obscure ballet
+4032	DROP	obscure composer
+4053	DROP	obscure opera
+4055	DROP	obscure composer
+4063	KEEP	relevant, known
+4065	DROP	obscure railway detail
+4067	DROP	minor person
+4070	DROP	minor inventor
+4071	KEEP	popular book
+4082	KEEP	popular book
+4086	KEEP	popular book/film
+4089	KEEP	popular book/series
+4090	DROP	less known in India
+4092	DROP	less known novel
+4093	KEEP	Indian literature
+4095	KEEP	well-known book
+4108	DROP	obscure painting
+4115	DROP	obscure painting
+4139	DROP	minor detail
+4158	KEEP	landmark space event
+4162	KEEP	famous innovation
+4163	KEEP	common GK
+4164	DROP	minor inventor
+4165	DROP	minor inventor
+4166	DROP	minor inventor
+4167	KEEP	famous Nobel winner
+4181	KEEP	India-set classic
+4182	DROP	less known novel
+4208	DROP	obscure painting
+4209	DROP	obscure painting
+4213	KEEP	school history
+4217	DROP	obscure art group
+4252	DROP	obscure opera
+4261	DROP	minor detail
+4265	DROP	minor inventor
+4269	DROP	obscure statistic
+4287	KEEP	famous science work
+4288	DROP	less known book
+4311	KEEP	known Indian artist
+4318	DROP	obscure sculpture
+4328	DROP	obscure opera
+4329	DROP	obscure opera
+4347	DROP	obscure opera
+4361	DROP	obscure computer
+4362	DROP	minor inventor
+4364	DROP	obscure old fair
+4383	DROP	obscure novel
+4385	DROP	less known novel
+4408	DROP	obscure art movement
+4415	DROP	obscure painting
+4416	DROP	obscure tapestry
+4436	DROP	obscure opera
+4460	DROP	minor inventor
+4461	DROP	minor person
+4464	KEEP	popular book
+4482	DROP	obscure novel
+4483	DROP	less known novel
+4502	DROP	obscure painting
+4504	DROP	obscure artwork
+4557	KEEP	landmark event
+4558	KEEP	landmark event
+4559	KEEP	school history
+4560	KEEP	landmark date
+4562	KEEP	landmark event
+4566	KEEP	famous battle
+4570	KEEP	school history
+4571	KEEP	famous event
+4572	KEEP	landmark event
+4588	KEEP	landmark voyage
+4589	KEEP	school history
+4592	DROP	obscure date
+4593	KEEP	landmark event
+4597	DROP	minor explorer
+4598	DROP	minor explorer
+4600	DROP	US-centric detail
+4603	DROP	minor detail
+4605	DROP	obscure voyage
+4631	KEEP	famous discovery
+4636	KEEP	first Olympics
+4639	KEEP	well-known date
+4641	DROP	British history date
+4646	DROP	obscure date
+4647	DROP	minor person
+4649	DROP	obscure date
+4651	KEEP	famous WWII event
+4652	KEEP	famous WWII event
+4655	KEEP	school history
+4657	KEEP	landmark date
+4660	KEEP	major world event
+4661	KEEP	major world event
+4675	DROP	minor detail
+4685	KEEP	famous first flight
+4688	DROP	obscure expedition
+4734	KEEP	famous figure
+4736	DROP	British history
+4738	DROP	obscure date
+4740	DROP	US-centric detail
+4741	KEEP	school history
+4743	DROP	obscure date
+4744	DROP	obscure date
+4746	DROP	minor person
+4750	KEEP	well-known
+4756	DROP	minor explorer
+4762	KEEP	famous space fact
+4818	KEEP	landmark date
+4819	KEEP	landmark date
+4822	KEEP	school history
+4825	KEEP	major world event
+4826	KEEP	easy, well-known
+4828	DROP	obscure date
+4829	KEEP	famous event
+4830	DROP	date too specific
+4831	KEEP	famous figure
+4834	DROP	British history
+4837	DROP	British history date
+4840	DROP	obscure event
+4844	DROP	minor explorer
+4849	KEEP	space milestone
+4852	DROP	minor person
+4853	DROP	minor event
+4855	KEEP	famous landmark
+4906	DROP	obscure code name
+4907	DROP	obscure code name
+4908	DROP	US-centric detail
+4909	KEEP	interesting, known
+4923	KEEP	famous figure
+4939	KEEP	famous event
+4940	KEEP	school history
+4941	DROP	minor event
+4942	KEEP	school civics
+4970	KEEP	famous mission
+4976	DROP	minor detail
+4977	DROP	minor detail
+4979	DROP	minor explorer
+4981	DROP	obscure submarine
+4982	DROP	minor person
+5002	KEEP	well-known
+5012	KEEP	landmark event
+5015	DROP	obscure date
+5020	DROP	British history
+5031	DROP	minor detail, confusing
+5037	DROP	obscure date
+5038	KEEP	common GK
+5044	DROP	minor event
+5046	KEEP	space milestone
+5048	KEEP	famous disaster
+5059	DROP	minor person
+5061	DROP	minor person
+5063	DROP	minor event
+5064	DROP	obscure climb
+5068	DROP	obscure date
+5096	KEEP	well-known
+5119	DROP	Scottish history
+5120	DROP	Scottish history
+5122	DROP	British history
+5125	KEEP	school history
+5131	KEEP	famous event
+5135	KEEP	famous leader
+5140	KEEP	famous event
+5144	DROP	obscure event
+5160	DROP	minor explorer
+5195	KEEP	famous event
+5234	KEEP	famous speech
+5235	DROP	minor detail
+5236	DROP	obscure date
+5238	DROP	US-centric detail
+5250	DROP	minor detail
+5251	DROP	US-centric detail
+5261	KEEP	famous landmark
+5274	DROP	minor mission
+5275	KEEP	easy, relevant
+5282	KEEP	space milestone
+5293	KEEP	well-known term
+5295	KEEP	well-known
+5301	DROP	obscure date
+5302	DROP	obscure treaty
+5305	DROP	minor person
+5307	DROP	obscure war
+5309	DROP	minor person
+5312	DROP	minor person
+5313	KEEP	major world event
+5315	KEEP	major world event
+5328	DROP	obscure detail
+5337	DROP	minor explorer
+5338	DROP	minor explorer
+5340	DROP	minor person
+5342	DROP	minor detail
+5343	DROP	obscure date
+5377	DROP	minor explorer
+5383	DROP	British history
+5392	DROP	British history
+5394	DROP	British history
+5399	DROP	obscure battle
+5403	DROP	obscure event
+5405	DROP	minor person
+5412	DROP	obscure battle
+5420	KEEP	well-known capital
+5426	DROP	minor explorer
+5428	DROP	minor person
+5432	KEEP	still-used spacecraft

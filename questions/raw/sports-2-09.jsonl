@@ -1,0 +1,100 @@
+{"cat": "sports", "q": "How many points does it take to win a game of badminton?", "o": ["15", "21", "11", "25"], "a": 1, "d": 1, "topic": "badminton rules"}
+{"cat": "sports", "q": "At 29-all in badminton, which point decides the game?", "o": ["31st point", "32nd point", "30th point", "35th point"], "a": 2, "d": 3, "topic": "badminton rules"}
+{"cat": "sports", "q": "At 20-all in badminton, how many clear points are needed to win?", "o": ["2", "1", "3", "5"], "a": 0, "d": 2, "topic": "badminton rules"}
+{"cat": "sports", "q": "A badminton match is played as the best of how many games?", "o": ["5", "3", "7", "2"], "a": 1, "d": 1, "topic": "badminton rules"}
+{"cat": "sports", "q": "In a badminton game, the first interval comes when a player reaches?", "o": ["10", "11", "15", "7"], "a": 1, "d": 3, "topic": "badminton rules"}
+{"cat": "sports", "q": "How many feathers does a standard shuttlecock have?", "o": ["12", "16", "20", "24"], "a": 1, "d": 2, "topic": "badminton rules"}
+{"cat": "sports", "q": "Roughly how much does a shuttlecock weigh?", "o": ["About 15 grams", "About 5 grams", "About 50 grams", "About 1 gram"], "a": 1, "d": 2, "topic": "badminton rules"}
+{"cat": "sports", "q": "Shuttlecock feathers traditionally come from which birds?", "o": ["Chickens", "Ostriches", "Peacocks", "Geese or ducks"], "a": 3, "d": 2, "topic": "badminton rules"}
+{"cat": "sports", "q": "What is the object hit in badminton called?", "o": ["Puck", "Pellet", "Shuttlecock", "Ringlet"], "a": 2, "d": 1, "topic": "badminton terms"}
+{"cat": "sports", "q": "The shuttlecock is also commonly called a?", "o": ["Pellet", "Plume", "Dart", "Birdie"], "a": 3, "d": 1, "topic": "badminton terms"}
+{"cat": "sports", "q": "How high is a badminton net at the centre?", "o": ["1.83 metres", "0.914 metres", "1.524 metres", "1.2 metres"], "a": 2, "d": 3, "topic": "badminton rules"}
+{"cat": "sports", "q": "How long is a badminton court?", "o": ["11.88 metres", "15 metres", "13.4 metres", "23.77 metres"], "a": 2, "d": 3, "topic": "badminton rules"}
+{"cat": "sports", "q": "How wide is a badminton court for doubles?", "o": ["6.1 metres", "5.18 metres", "7.3 metres", "8.23 metres"], "a": 0, "d": 3, "topic": "badminton rules"}
+{"cat": "sports", "q": "How many players are on each side in badminton doubles?", "o": ["1", "3", "2", "4"], "a": 2, "d": 1, "topic": "badminton rules"}
+{"cat": "sports", "q": "Where must a badminton serve land?", "o": ["Straight ahead", "Anywhere in court", "Behind the back line", "Diagonal service court"], "a": 3, "d": 2, "topic": "badminton rules"}
+{"cat": "sports", "q": "In singles, with an even score the server serves from the?", "o": ["Left service court", "Right service court", "Centre line", "Back line"], "a": 1, "d": 2, "topic": "badminton rules"}
+{"cat": "sports", "q": "In which year did badminton adopt 21-point rally scoring?", "o": ["2006", "2000", "1992", "2010"], "a": 0, "d": 3, "topic": "badminton rules"}
+{"cat": "sports", "q": "What is the fast, steep attacking shot in badminton called?", "o": ["Clear", "Smash", "Drop", "Lift"], "a": 1, "d": 1, "topic": "badminton terms"}
+{"cat": "sports", "q": "A high, deep shot to the back of the opponent's court is a?", "o": ["Smash", "Drive", "Net kill", "Clear"], "a": 3, "d": 2, "topic": "badminton terms"}
+{"cat": "sports", "q": "A fast, flat shot just above net height is a?", "o": ["Lob", "Smash", "Clear", "Drive"], "a": 3, "d": 2, "topic": "badminton terms"}
+{"cat": "sports", "q": "Hitting the shuttle from near the net high to the back is a?", "o": ["Lift", "Smash", "Drive", "Kill"], "a": 0, "d": 3, "topic": "badminton terms"}
+{"cat": "sports", "q": "A serve flicked high over a receiver expecting a short serve is a?", "o": ["Flick serve", "Smash serve", "Drop serve", "Cut serve"], "a": 0, "d": 3, "topic": "badminton terms"}
+{"cat": "sports", "q": "What is the world governing body of badminton?", "o": ["ITTF", "BWF", "FIBA", "FIH"], "a": 1, "d": 1, "topic": "badminton history"}
+{"cat": "sports", "q": "Until 2006, the Badminton World Federation was known as the?", "o": ["IBA", "WBA", "IBF", "ITF"], "a": 2, "d": 3, "topic": "badminton history"}
+{"cat": "sports", "q": "In which year was the International Badminton Federation founded?", "o": ["1948", "1934", "1926", "1904"], "a": 1, "d": 3, "topic": "badminton history"}
+{"cat": "sports", "q": "Badminton is named after Badminton House in which country?", "o": ["Scotland", "Ireland", "Wales", "England"], "a": 3, "d": 2, "topic": "badminton history"}
+{"cat": "sports", "q": "Badminton House was the estate of which duke?", "o": ["Duke of York", "Duke of Beaufort", "Duke of Wellington", "Duke of Norfolk"], "a": 1, "d": 3, "topic": "badminton history"}
+{"cat": "sports", "q": "Badminton was once known by the name of which Indian city?", "o": ["Madras", "Calcutta", "Bombay", "Poona"], "a": 3, "d": 2, "topic": "badminton history"}
+{"cat": "sports", "q": "Badminton became a full Olympic medal sport in which year?", "o": ["1992", "1988", "1996", "1972"], "a": 0, "d": 2, "topic": "badminton history"}
+{"cat": "sports", "q": "Mixed doubles badminton joined the Olympics in which year?", "o": ["1992", "2000", "2004", "1996"], "a": 3, "d": 3, "topic": "badminton history"}
+{"cat": "sports", "q": "Which city hosted the first Badminton World Championships in 1977?", "o": ["Copenhagen", "Jakarta", "London", "Malmö"], "a": 3, "d": 3, "topic": "badminton history"}
+{"cat": "sports", "q": "The Thomas Cup is contested by which teams?", "o": ["Women's national teams", "Mixed national teams", "Junior national teams", "Men's national teams"], "a": 3, "d": 2, "topic": "badminton history"}
+{"cat": "sports", "q": "The Uber Cup is contested by which teams?", "o": ["Men's national teams", "Mixed national teams", "Women's national teams", "Club teams"], "a": 2, "d": 2, "topic": "badminton history"}
+{"cat": "sports", "q": "The Sudirman Cup is contested by which teams?", "o": ["Mixed national teams", "Women's national teams", "Men's national teams", "Junior national teams"], "a": 0, "d": 2, "topic": "badminton history"}
+{"cat": "sports", "q": "The Thomas Cup is named after which badminton figure?", "o": ["George Thomas", "Herbert Thomas", "Dick Thomas", "Frank Thomas"], "a": 0, "d": 3, "topic": "badminton history"}
+{"cat": "sports", "q": "The Uber Cup is named after which English player?", "o": ["Judy Uber", "Betty Uber", "Mary Uber", "Ann Uber"], "a": 1, "d": 3, "topic": "badminton history"}
+{"cat": "sports", "q": "Dick Sudirman, after whom the Sudirman Cup is named, was from?", "o": ["Malaysia", "China", "Denmark", "Indonesia"], "a": 3, "d": 3, "topic": "badminton history"}
+{"cat": "sports", "q": "Which team won the first Thomas Cup in 1949?", "o": ["Denmark", "Indonesia", "China", "Malaya"], "a": 3, "d": 3, "topic": "badminton history"}
+{"cat": "sports", "q": "Which team won the first Uber Cup in 1957?", "o": ["Denmark", "England", "USA", "Japan"], "a": 2, "d": 3, "topic": "badminton history"}
+{"cat": "sports", "q": "Which team won the first Sudirman Cup in 1989?", "o": ["China", "South Korea", "Indonesia", "Denmark"], "a": 2, "d": 3, "topic": "badminton history"}
+{"cat": "sports", "q": "In which year did India first win the Thomas Cup?", "o": ["2018", "2014", "2022", "2024"], "a": 2, "d": 1, "topic": "India badminton"}
+{"cat": "sports", "q": "Whom did India beat in the 2022 Thomas Cup final?", "o": ["China", "Malaysia", "Indonesia", "Denmark"], "a": 2, "d": 2, "topic": "India badminton"}
+{"cat": "sports", "q": "In which city did India win the 2022 Thomas Cup?", "o": ["Kuala Lumpur", "Bangkok", "Jakarta", "Aarhus"], "a": 1, "d": 3, "topic": "India badminton"}
+{"cat": "sports", "q": "Which badminton tournament, first held in 1899, is the oldest?", "o": ["Indonesia Open", "Denmark Open", "All England Open", "India Open"], "a": 2, "d": 2, "topic": "badminton history"}
+{"cat": "sports", "q": "Who became the first Indian to win the All England title, in 1980?", "o": ["Pullela Gopichand", "Prakash Padukone", "Syed Modi", "Nandu Natekar"], "a": 1, "d": 2, "topic": "India badminton"}
+{"cat": "sports", "q": "Which Indian won the All England men's singles title in 2001?", "o": ["Pullela Gopichand", "Prakash Padukone", "Chetan Anand", "Anup Sridhar"], "a": 0, "d": 2, "topic": "India badminton"}
+{"cat": "sports", "q": "Who won India's first Olympic badminton medal, bronze in 2012?", "o": ["P. V. Sindhu", "Jwala Gutta", "Aparna Popat", "Saina Nehwal"], "a": 3, "d": 1, "topic": "India badminton"}
+{"cat": "sports", "q": "In which year did P. V. Sindhu win Olympic silver?", "o": ["2016", "2012", "2020", "2024"], "a": 0, "d": 1, "topic": "India badminton"}
+{"cat": "sports", "q": "At which Olympics did P. V. Sindhu win bronze?", "o": ["Rio 2016", "Tokyo 2020", "London 2012", "Paris 2024"], "a": 1, "d": 1, "topic": "India badminton"}
+{"cat": "sports", "q": "Who beat P. V. Sindhu in the 2016 Olympic final?", "o": ["Carolina Marín", "Nozomi Okuhara", "Li Xuerui", "Ratchanok Intanon"], "a": 0, "d": 1, "topic": "India badminton"}
+{"cat": "sports", "q": "In 2019, who became India's first badminton world champion?", "o": ["P. V. Sindhu", "Saina Nehwal", "Kidambi Srikanth", "Lakshya Sen"], "a": 0, "d": 1, "topic": "India badminton"}
+{"cat": "sports", "q": "In which city did P. V. Sindhu become world champion in 2019?", "o": ["Nanjing", "Glasgow", "Basel", "Tokyo"], "a": 2, "d": 3, "topic": "India badminton"}
+{"cat": "sports", "q": "Whom did P. V. Sindhu beat in the 2019 World Championships final?", "o": ["Nozomi Okuhara", "Carolina Marín", "Chen Yufei", "Ratchanok Intanon"], "a": 0, "d": 3, "topic": "India badminton"}
+{"cat": "sports", "q": "Who beat P. V. Sindhu in the 2017 World Championships final?", "o": ["Carolina Marín", "Akane Yamaguchi", "Nozomi Okuhara", "Sung Ji-hyun"], "a": 2, "d": 3, "topic": "India badminton"}
+{"cat": "sports", "q": "Who became the first Indian woman ranked world No.1, in 2015?", "o": ["P. V. Sindhu", "Jwala Gutta", "Ashwini Ponnappa", "Saina Nehwal"], "a": 3, "d": 1, "topic": "India badminton"}
+{"cat": "sports", "q": "Which Indian man reached world No.1 in 2018?", "o": ["Kidambi Srikanth", "Lakshya Sen", "H. S. Prannoy", "B. Sai Praneeth"], "a": 0, "d": 3, "topic": "India badminton"}
+{"cat": "sports", "q": "In which year did Kidambi Srikanth reach the World Championships final?", "o": ["2019", "2021", "2017", "2023"], "a": 1, "d": 3, "topic": "India badminton"}
+{"cat": "sports", "q": "In which city did Satwik and Chirag win Asian Games gold?", "o": ["Jakarta", "Incheon", "Guangzhou", "Hangzhou"], "a": 3, "d": 3, "topic": "India badminton"}
+{"cat": "sports", "q": "Satwiksairaj Rankireddy and Chirag Shetty play which event?", "o": ["Mixed doubles", "Men's doubles", "Men's singles", "Team singles"], "a": 1, "d": 1, "topic": "India badminton"}
+{"cat": "sports", "q": "Who won men's singles badminton gold at the 2022 Commonwealth Games?", "o": ["Kidambi Srikanth", "H. S. Prannoy", "Lakshya Sen", "Parupalli Kashyap"], "a": 2, "d": 2, "topic": "India badminton"}
+{"cat": "sports", "q": "Who won women's singles badminton gold at the 2010 Commonwealth Games?", "o": ["Saina Nehwal", "P. V. Sindhu", "Jwala Gutta", "Aditi Mutatkar"], "a": 0, "d": 2, "topic": "India badminton"}
+{"cat": "sports", "q": "Who won the all-Indian women's singles final at the 2018 Commonwealth Games?", "o": ["Saina Nehwal", "P. V. Sindhu", "Ashwini Ponnappa", "Gayatri Gopichand"], "a": 0, "d": 2, "topic": "India badminton"}
+{"cat": "sports", "q": "In which year did Prakash Padukone win World Championships bronze?", "o": ["1980", "1977", "1985", "1983"], "a": 3, "d": 3, "topic": "India badminton"}
+{"cat": "sports", "q": "The Syed Modi International is a tournament in which sport?", "o": ["Tennis", "Hockey", "Badminton", "Squash"], "a": 2, "d": 1, "topic": "India badminton"}
+{"cat": "sports", "q": "In which year did B. Sai Praneeth win World Championships bronze?", "o": ["2017", "2021", "2019", "2015"], "a": 2, "d": 3, "topic": "India badminton"}
+{"cat": "sports", "q": "In which year did Lakshya Sen reach the All England final?", "o": ["2023", "2021", "2022", "2024"], "a": 2, "d": 3, "topic": "India badminton"}
+{"cat": "sports", "q": "In which year did Saina Nehwal reach the All England final?", "o": ["2012", "2016", "2010", "2015"], "a": 3, "d": 3, "topic": "India badminton"}
+{"cat": "sports", "q": "Who won Olympic men's singles badminton gold in 1992?", "o": ["Ardy Wiranata", "Thomas Stuer-Lauridsen", "Alan Budikusuma", "Joko Suprianto"], "a": 2, "d": 3, "topic": "badminton Olympics"}
+{"cat": "sports", "q": "Who won Olympic women's singles badminton gold in 1992?", "o": ["Susi Susanti", "Bang Soo-hyun", "Tang Jiuhong", "Huang Hua"], "a": 0, "d": 2, "topic": "badminton Olympics"}
+{"cat": "sports", "q": "Who won Olympic men's singles badminton gold in 1996?", "o": ["Dong Jiong", "Rashid Sidek", "Poul-Erik Høyer Larsen", "Peter Gade"], "a": 2, "d": 3, "topic": "badminton Olympics"}
+{"cat": "sports", "q": "Who won Olympic men's singles badminton gold in 2004?", "o": ["Shon Seung-mo", "Taufik Hidayat", "Lin Dan", "Lee Chong Wei"], "a": 1, "d": 2, "topic": "badminton Olympics"}
+{"cat": "sports", "q": "Who won Olympic women's singles badminton gold in 2004 and 2008?", "o": ["Xie Xingfang", "Zhang Ning", "Mia Audina", "Gong Ruina"], "a": 1, "d": 3, "topic": "badminton Olympics"}
+{"cat": "sports", "q": "Who won Olympic men's singles badminton gold in 2008 and 2012?", "o": ["Lee Chong Wei", "Chen Long", "Taufik Hidayat", "Lin Dan"], "a": 3, "d": 1, "topic": "badminton Olympics"}
+{"cat": "sports", "q": "Who won Olympic women's singles badminton gold in 2012?", "o": ["Wang Yihan", "Li Xuerui", "Saina Nehwal", "Wang Xin"], "a": 1, "d": 3, "topic": "badminton Olympics"}
+{"cat": "sports", "q": "Who won Olympic men's singles badminton gold in 2016?", "o": ["Lee Chong Wei", "Chen Long", "Lin Dan", "Viktor Axelsen"], "a": 1, "d": 2, "topic": "badminton Olympics"}
+{"cat": "sports", "q": "Who won Olympic men's singles badminton gold in 2020 and 2024?", "o": ["Viktor Axelsen", "Chen Long", "Kento Momota", "Kunlavut Vitidsarn"], "a": 0, "d": 2, "topic": "badminton Olympics"}
+{"cat": "sports", "q": "Who won Olympic women's singles badminton gold in 2020?", "o": ["Chen Yufei", "P. V. Sindhu", "Carolina Marín", "Akane Yamaguchi"], "a": 0, "d": 3, "topic": "badminton Olympics"}
+{"cat": "sports", "q": "Who won Olympic women's singles badminton gold in 2024?", "o": ["He Bingjiao", "Carolina Marín", "Chen Yufei", "An Se-young"], "a": 3, "d": 2, "topic": "badminton Olympics"}
+{"cat": "sports", "q": "Which Malaysian won three Olympic singles silver medals?", "o": ["Rashid Sidek", "Lee Chong Wei", "Lee Zii Jia", "Wong Choong Hann"], "a": 1, "d": 1, "topic": "badminton Olympics"}
+{"cat": "sports", "q": "Lin Dan represented which country?", "o": ["Malaysia", "China", "Indonesia", "South Korea"], "a": 1, "d": 1, "topic": "badminton players"}
+{"cat": "sports", "q": "Lee Chong Wei represented which country?", "o": ["Singapore", "Indonesia", "China", "Malaysia"], "a": 3, "d": 1, "topic": "badminton players"}
+{"cat": "sports", "q": "Taufik Hidayat represented which country?", "o": ["Malaysia", "Thailand", "Philippines", "Indonesia"], "a": 3, "d": 2, "topic": "badminton players"}
+{"cat": "sports", "q": "Rudy Hartono represented which country?", "o": ["Malaysia", "Netherlands", "Indonesia", "Thailand"], "a": 2, "d": 3, "topic": "badminton players"}
+{"cat": "sports", "q": "Viktor Axelsen has represented which country?", "o": ["Sweden", "Norway", "Denmark", "Netherlands"], "a": 2, "d": 1, "topic": "badminton players"}
+{"cat": "sports", "q": "Peter Gade represented which country?", "o": ["Denmark", "Sweden", "England", "Germany"], "a": 0, "d": 3, "topic": "badminton players"}
+{"cat": "sports", "q": "Morten Frost represented which country?", "o": ["Denmark", "England", "Norway", "Sweden"], "a": 0, "d": 3, "topic": "badminton players"}
+{"cat": "sports", "q": "Carolina Marín has represented which country?", "o": ["Spain", "Portugal", "Argentina", "Italy"], "a": 0, "d": 1, "topic": "badminton players"}
+{"cat": "sports", "q": "Kento Momota represented which country?", "o": ["South Korea", "Japan", "China", "Thailand"], "a": 1, "d": 2, "topic": "badminton players"}
+{"cat": "sports", "q": "Nozomi Okuhara has represented which country?", "o": ["South Korea", "China", "Japan", "Indonesia"], "a": 2, "d": 2, "topic": "badminton players"}
+{"cat": "sports", "q": "Ratchanok Intanon has represented which country?", "o": ["Thailand", "Malaysia", "Indonesia", "Vietnam"], "a": 0, "d": 2, "topic": "badminton players"}
+{"cat": "sports", "q": "An Se-young has represented which country?", "o": ["South Korea", "Japan", "China", "Thailand"], "a": 0, "d": 2, "topic": "badminton players"}
+{"cat": "sports", "q": "Chen Long has represented which country?", "o": ["Malaysia", "Singapore", "Indonesia", "China"], "a": 3, "d": 2, "topic": "badminton players"}
+{"cat": "sports", "q": "Kunlavut Vitidsarn has represented which country?", "o": ["Thailand", "Malaysia", "Indonesia", "Vietnam"], "a": 0, "d": 3, "topic": "badminton players"}
+{"cat": "sports", "q": "Loh Kean Yew, the 2021 world champion, has represented which country?", "o": ["Malaysia", "Singapore", "Indonesia", "Thailand"], "a": 1, "d": 3, "topic": "badminton players"}
+{"cat": "sports", "q": "How many All England singles titles did Rudy Hartono win?", "o": ["6", "8", "7", "10"], "a": 1, "d": 3, "topic": "badminton players"}
+{"cat": "sports", "q": "A sharp downward shot that ends a rally near the net is a?", "o": ["Clear", "Net kill", "Lift", "Drive"], "a": 1, "d": 2, "topic": "badminton terms"}
+{"cat": "sports", "q": "At which Olympics was badminton first a demonstration sport?", "o": ["1964 Tokyo", "1968 Mexico City", "1976 Montreal", "1972 Munich"], "a": 3, "d": 3, "topic": "badminton history"}
+{"cat": "sports", "q": "The Eredivisie is the top football league of which country?", "o": ["Belgium", "Denmark", "Sweden", "Netherlands"], "a": 3, "d": 2, "topic": "football clubs"}
+{"cat": "sports", "q": "How many league points is a draw usually worth in football?", "o": ["0", "2", "3", "1"], "a": 3, "d": 1, "topic": "football rules"}
+{"cat": "sports", "q": "Lionel Messi spent most of his club career at which club?", "o": ["Real Madrid", "Paris Saint-Germain", "Barcelona", "Inter Miami"], "a": 2, "d": 1, "topic": "football players"}

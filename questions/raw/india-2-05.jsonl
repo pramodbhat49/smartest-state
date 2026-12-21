@@ -1,0 +1,100 @@
+{"cat": "india", "q": "Who founded the imperial Chola dynasty in the 9th century?", "o": ["Karikala", "Vijayalaya", "Rajaraja I", "Parantaka I"], "a": 1, "d": 2, "topic": "Cholas"}
+{"cat": "india", "q": "Vijayalaya made which city the Chola capital?", "o": ["Madurai", "Thanjavur", "Kanchipuram", "Uraiyur"], "a": 1, "d": 2, "topic": "Cholas"}
+{"cat": "india", "q": "Who built the Brihadeeswarar temple at Thanjavur?", "o": ["Rajaraja I", "Rajendra I", "Vijayalaya", "Karikala"], "a": 0, "d": 1, "topic": "Cholas"}
+{"cat": "india", "q": "The Brihadeeswarar temple was completed around?", "o": ["850 CE", "1010 CE", "1200 CE", "950 CE"], "a": 1, "d": 3, "topic": "Cholas"}
+{"cat": "india", "q": "The Brihadeeswarar temple is built mainly of?", "o": ["Sandstone", "Marble", "Granite", "Brick"], "a": 2, "d": 2, "topic": "Cholas"}
+{"cat": "india", "q": "What was Rajaraja I's original name?", "o": ["Arulmozhivarman", "Madhurantaka", "Parakesari", "Kulottunga"], "a": 0, "d": 3, "topic": "Cholas"}
+{"cat": "india", "q": "Which Chola king took the title 'Mummudi Chola'?", "o": ["Rajendra I", "Vijayalaya", "Parantaka I", "Rajaraja I"], "a": 3, "d": 3, "topic": "Cholas"}
+{"cat": "india", "q": "Rajendra I was the son of?", "o": ["Rajaraja I", "Vijayalaya", "Karikala", "Kulottunga I"], "a": 0, "d": 1, "topic": "Cholas"}
+{"cat": "india", "q": "Which title did Rajendra I take after his Ganga campaign?", "o": ["Vatapikonda", "Mamalla", "Rajakesari", "Gangaikonda Chola"], "a": 3, "d": 2, "topic": "Cholas"}
+{"cat": "india", "q": "What was Rajendra I's new capital called?", "o": ["Thanjavur", "Kanchipuram", "Uraiyur", "Gangaikonda Cholapuram"], "a": 3, "d": 2, "topic": "Cholas"}
+{"cat": "india", "q": "Rajendra I's navy attacked which Southeast Asian empire?", "o": ["Khmer", "Champa", "Srivijaya", "Majapahit"], "a": 2, "d": 2, "topic": "Cholas"}
+{"cat": "india", "q": "Which island did Rajaraja I invade?", "o": ["Maldives", "Sri Lanka", "Java", "Sumatra"], "a": 1, "d": 1, "topic": "Cholas"}
+{"cat": "india", "q": "The Cholas were famous for their powerful?", "o": ["Camel corps", "Artillery", "Navy", "Cavalry archers"], "a": 2, "d": 1, "topic": "Cholas"}
+{"cat": "india", "q": "The Chola heartland lay in which river delta?", "o": ["Godavari", "Kaveri", "Krishna", "Ganga"], "a": 1, "d": 1, "topic": "Cholas"}
+{"cat": "india", "q": "Chola village self-rule is recorded in inscriptions at?", "o": ["Aihole", "Uttaramerur", "Junagadh", "Nasik"], "a": 1, "d": 2, "topic": "Cholas"}
+{"cat": "india", "q": "The Chola 'Kudavolai' was a way of?", "o": ["Collecting tax", "Measuring land", "Training troops", "Choosing by lot"], "a": 3, "d": 2, "topic": "Cholas"}
+{"cat": "india", "q": "The Chola assembly of merchants was called?", "o": ["Ur", "Mandalam", "Nagaram", "Valanadu"], "a": 2, "d": 3, "topic": "Cholas"}
+{"cat": "india", "q": "Chola provinces were called?", "o": ["Bhuktis", "Subahs", "Iqtas", "Mandalams"], "a": 3, "d": 2, "topic": "Cholas"}
+{"cat": "india", "q": "Chola bronzes were cast using which method?", "o": ["Sand casting", "Forging", "Lost-wax", "Pressing"], "a": 2, "d": 2, "topic": "Cholas"}
+{"cat": "india", "q": "Who built the Airavatesvara temple at Darasuram?", "o": ["Rajaraja I", "Rajendra I", "Kulottunga III", "Rajaraja II"], "a": 3, "d": 3, "topic": "Cholas"}
+{"cat": "india", "q": "What was the Hoysala capital?", "o": ["Devagiri", "Warangal", "Madurai", "Dwarasamudra"], "a": 3, "d": 2, "topic": "Hoysalas"}
+{"cat": "india", "q": "Who built the Chennakeshava temple at Belur?", "o": ["Ballala III", "Narasimha I", "Krishnadevaraya", "Vishnuvardhana"], "a": 3, "d": 2, "topic": "Hoysalas"}
+{"cat": "india", "q": "The Hoysaleswara temple is located at?", "o": ["Belur", "Halebidu", "Hampi", "Badami"], "a": 1, "d": 2, "topic": "Hoysalas"}
+{"cat": "india", "q": "Hoysala temples were mostly carved in?", "o": ["Marble", "Granite", "Soapstone", "Sandstone"], "a": 2, "d": 2, "topic": "Hoysalas"}
+{"cat": "india", "q": "Hoysala temples became a World Heritage Site in?", "o": ["2014", "2004", "2023", "1986"], "a": 2, "d": 2, "topic": "Hoysalas"}
+{"cat": "india", "q": "What was the capital of the Kakatiyas?", "o": ["Warangal", "Devagiri", "Dwarasamudra", "Vengi"], "a": 0, "d": 2, "topic": "Kakatiyas"}
+{"cat": "india", "q": "The Ramappa temple was built under which dynasty?", "o": ["Kakatiyas", "Hoysalas", "Cholas", "Pallavas"], "a": 0, "d": 2, "topic": "Kakatiyas"}
+{"cat": "india", "q": "The last Kakatiya king, defeated by the Tughlaqs, was?", "o": ["Ganapati", "Prataparudra", "Rudra Deva", "Beta I"], "a": 1, "d": 2, "topic": "Kakatiyas"}
+{"cat": "india", "q": "What was the capital of the Yadavas?", "o": ["Warangal", "Dwarasamudra", "Devagiri", "Manyakheta"], "a": 2, "d": 2, "topic": "Yadavas"}
+{"cat": "india", "q": "Which Yadava king was defeated by Alauddin Khalji?", "o": ["Singhana", "Ramachandra", "Bhillama", "Krishna"], "a": 1, "d": 2, "topic": "Yadavas"}
+{"cat": "india", "q": "Who founded the Kadamba dynasty?", "o": ["Mayurasharma", "Dantidurga", "Tailapa", "Simuka"], "a": 0, "d": 2, "topic": "Kadambas"}
+{"cat": "india", "q": "What was the Kadamba capital?", "o": ["Talakad", "Vatapi", "Banavasi", "Kalyani"], "a": 2, "d": 3, "topic": "Kadambas"}
+{"cat": "india", "q": "Talakad was the capital of which dynasty?", "o": ["Kadambas", "Hoysalas", "Pallavas", "Western Gangas"], "a": 3, "d": 3, "topic": "Gangas"}
+{"cat": "india", "q": "Who built the Konark Sun Temple?", "o": ["Narasimhadeva I", "Anantavarman", "Rajaraja I", "Rana Kumbha"], "a": 0, "d": 2, "topic": "Monuments"}
+{"cat": "india", "q": "The Konark Sun Temple is designed as a giant?", "o": ["Chariot", "Lotus", "Ship", "Elephant"], "a": 0, "d": 1, "topic": "Monuments"}
+{"cat": "india", "q": "The Konark Sun Temple is also called the?", "o": ["Black Pagoda", "White Pagoda", "Golden Temple", "Shore Temple"], "a": 0, "d": 1, "topic": "Monuments"}
+{"cat": "india", "q": "The Khajuraho temples were built by the?", "o": ["Chandellas", "Cholas", "Pallavas", "Solankis"], "a": 0, "d": 1, "topic": "Monuments"}
+{"cat": "india", "q": "The Khajuraho temples are famous for their?", "o": ["Murals", "Sculptures", "Stepwells", "Iron pillars"], "a": 1, "d": 1, "topic": "Monuments"}
+{"cat": "india", "q": "Khajuraho became a World Heritage Site in?", "o": ["1993", "2002", "1975", "1986"], "a": 3, "d": 3, "topic": "Monuments"}
+{"cat": "india", "q": "The Dilwara temples are at?", "o": ["Chittorgarh", "Khajuraho", "Ajmer", "Mount Abu"], "a": 3, "d": 2, "topic": "Monuments"}
+{"cat": "india", "q": "Who built the Modhera Sun Temple?", "o": ["Rana Kumbha", "Raja Bhoja", "Siddharaja", "Bhima I"], "a": 3, "d": 3, "topic": "Rajputs"}
+{"cat": "india", "q": "Which queen built the Rani ki Vav stepwell?", "o": ["Padmini", "Udayamati", "Karnavati", "Rudramadevi"], "a": 1, "d": 2, "topic": "Rajputs"}
+{"cat": "india", "q": "Who won the First Battle of Tarain in 1191?", "o": ["Prithviraj Chauhan", "Muhammad Ghori", "Jaichand", "Qutbuddin Aibak"], "a": 0, "d": 1, "topic": "Rajputs"}
+{"cat": "india", "q": "Who won the Second Battle of Tarain in 1192?", "o": ["Muhammad Ghori", "Prithviraj Chauhan", "Jaichand", "Mahmud of Ghazni"], "a": 0, "d": 1, "topic": "Rajputs"}
+{"cat": "india", "q": "The Tarain battlefield is near which present town?", "o": ["Ajmer", "Karnal", "Meerut", "Agra"], "a": 1, "d": 2, "topic": "Rajputs"}
+{"cat": "india", "q": "Who wrote 'Prithviraj Raso'?", "o": ["Amir Khusrau", "Kalhana", "Chand Bardai", "Banabhatta"], "a": 2, "d": 1, "topic": "Rajputs"}
+{"cat": "india", "q": "Prithviraj Chauhan's ancestral capital was?", "o": ["Kannauj", "Ajmer", "Chittor", "Ujjain"], "a": 1, "d": 2, "topic": "Rajputs"}
+{"cat": "india", "q": "Muhammad Ghori defeated Jaichand at Chandawar in?", "o": ["1194", "1191", "1206", "1175"], "a": 0, "d": 2, "topic": "Rajputs"}
+{"cat": "india", "q": "Jaichand of Kannauj belonged to which dynasty?", "o": ["Chauhan", "Paramara", "Chandella", "Gahadavala"], "a": 3, "d": 2, "topic": "Rajputs"}
+{"cat": "india", "q": "Muhammad Ghori's first Indian conquest, in 1175, was?", "o": ["Lahore", "Ajmer", "Multan", "Kannauj"], "a": 2, "d": 2, "topic": "Ghurids"}
+{"cat": "india", "q": "In which year was Muhammad Ghori killed?", "o": ["1192", "1210", "1206", "1236"], "a": 2, "d": 2, "topic": "Ghurids"}
+{"cat": "india", "q": "Which Paramara king was famed as a scholar-king?", "o": ["Prithviraj III", "Rana Kumbha", "Jaichand", "Raja Bhoja"], "a": 3, "d": 2, "topic": "Rajputs"}
+{"cat": "india", "q": "What was Raja Bhoja's capital?", "o": ["Ajmer", "Chittor", "Dhar", "Kannauj"], "a": 2, "d": 2, "topic": "Rajputs"}
+{"cat": "india", "q": "Raja Bhoja's Samarangana Sutradhara is about?", "o": ["Medicine", "Architecture", "Music", "Astronomy"], "a": 1, "d": 2, "topic": "Rajputs"}
+{"cat": "india", "q": "The Paramaras ruled which region?", "o": ["Mewar", "Bundelkhand", "Doab", "Malwa"], "a": 3, "d": 2, "topic": "Rajputs"}
+{"cat": "india", "q": "Who built the Vijay Stambha at Chittorgarh?", "o": ["Rana Sanga", "Maharana Pratap", "Rana Kumbha", "Udai Singh II"], "a": 2, "d": 2, "topic": "Rajputs"}
+{"cat": "india", "q": "The Vijay Stambha marks a win over which ruler?", "o": ["Alauddin Khalji", "Mahmud Khalji of Malwa", "Akbar", "Babur"], "a": 1, "d": 2, "topic": "Rajputs"}
+{"cat": "india", "q": "Who built the Kumbhalgarh fort?", "o": ["Rana Sanga", "Rao Jodha", "Raja Man Singh", "Rana Kumbha"], "a": 3, "d": 2, "topic": "Rajputs"}
+{"cat": "india", "q": "Kumbhalgarh fort lies in which hill range?", "o": ["Vindhya", "Aravalli", "Satpura", "Western Ghats"], "a": 1, "d": 2, "topic": "Rajputs"}
+{"cat": "india", "q": "Who founded the city of Jodhpur in 1459?", "o": ["Rao Bika", "Rao Jodha", "Udai Singh II", "Jai Singh II"], "a": 1, "d": 2, "topic": "Rajputs"}
+{"cat": "india", "q": "Bikaner is named after its founder?", "o": ["Rao Bika", "Rao Jodha", "Rana Kumbha", "Rao Maldeo"], "a": 0, "d": 2, "topic": "Rajputs"}
+{"cat": "india", "q": "Udaipur was founded by which Mewar ruler?", "o": ["Rana Sanga", "Rana Kumbha", "Udai Singh II", "Maharana Pratap"], "a": 2, "d": 2, "topic": "Rajputs"}
+{"cat": "india", "q": "Lal Kot, Delhi's early fort, was built by the?", "o": ["Tomaras", "Chauhans", "Paramaras", "Solankis"], "a": 0, "d": 3, "topic": "Rajputs"}
+{"cat": "india", "q": "Six Rajput 'Hill Forts' became World Heritage in?", "o": ["2004", "2019", "1999", "2013"], "a": 3, "d": 3, "topic": "Monuments"}
+{"cat": "india", "q": "Bakhtiyar Khalji drove out which Sena king?", "o": ["Vijaya Sena", "Lakshmana Sena", "Ballala Sena", "Samanta Sena"], "a": 1, "d": 2, "topic": "Senas"}
+{"cat": "india", "q": "Who founded the Ahom kingdom in 1228?", "o": ["Rudra Singha", "Lachit Borphukan", "Gadadhar Singha", "Sukaphaa"], "a": 3, "d": 2, "topic": "Ahoms"}
+{"cat": "india", "q": "Who founded the Delhi Sultanate?", "o": ["Iltutmish", "Qutbuddin Aibak", "Balban", "Muhammad Ghori"], "a": 1, "d": 1, "topic": "Sultanate"}
+{"cat": "india", "q": "Qutbuddin Aibak was a slave-general of?", "o": ["Muhammad Ghori", "Mahmud of Ghazni", "Babur", "Timur"], "a": 0, "d": 1, "topic": "Sultanate"}
+{"cat": "india", "q": "The first dynasty of the Delhi Sultanate is called?", "o": ["Slave dynasty", "Khalji dynasty", "Lodi dynasty", "Sayyid dynasty"], "a": 0, "d": 1, "topic": "Sultanate"}
+{"cat": "india", "q": "Slave dynasty rulers were mostly of which origin?", "o": ["Afghan", "Persian", "Turkish", "Arab"], "a": 2, "d": 1, "topic": "Sultanate"}
+{"cat": "india", "q": "Who began building the Qutub Minar?", "o": ["Qutbuddin Aibak", "Iltutmish", "Alauddin Khalji", "Firoz Shah Tughlaq"], "a": 0, "d": 1, "topic": "Sultanate"}
+{"cat": "india", "q": "Who completed the Qutub Minar begun by Aibak?", "o": ["Balban", "Razia Sultan", "Iltutmish", "Alauddin Khalji"], "a": 2, "d": 2, "topic": "Sultanate"}
+{"cat": "india", "q": "The Qutub Minar is built mainly of?", "o": ["White marble", "Granite", "Brick", "Red sandstone"], "a": 3, "d": 1, "topic": "Sultanate"}
+{"cat": "india", "q": "Delhi's Iron Pillar stands in which complex?", "o": ["Red Fort", "Purana Qila", "Qutb complex", "Humayun's Tomb"], "a": 2, "d": 1, "topic": "Sultanate"}
+{"cat": "india", "q": "Aibak was called 'Lakh Bakhsh' for his?", "o": ["Bravery", "Wealth", "Generosity", "Large army"], "a": 2, "d": 2, "topic": "Sultanate"}
+{"cat": "india", "q": "Qutbuddin Aibak died in 1210 while playing?", "o": ["Polo", "Chess", "Wrestling", "Archery"], "a": 0, "d": 1, "topic": "Sultanate"}
+{"cat": "india", "q": "Qutbuddin Aibak ruled mainly from which city?", "o": ["Multan", "Agra", "Ajmer", "Lahore"], "a": 3, "d": 2, "topic": "Sultanate"}
+{"cat": "india", "q": "Iltutmish was the son-in-law of?", "o": ["Muhammad Ghori", "Balban", "Qutbuddin Aibak", "Aram Shah"], "a": 2, "d": 2, "topic": "Sultanate"}
+{"cat": "india", "q": "Which Sultan introduced the silver tanka and copper jital?", "o": ["Iltutmish", "Balban", "Alauddin Khalji", "Aibak"], "a": 0, "d": 2, "topic": "Sultanate"}
+{"cat": "india", "q": "Iltutmish's group of Turkish nobles was called?", "o": ["The Forty", "The Nine Gems", "The Twelve", "The Council of Five"], "a": 0, "d": 2, "topic": "Sultanate"}
+{"cat": "india", "q": "Which land-assignment system did Iltutmish develop?", "o": ["Zabti", "Iqta", "Jagir", "Ryotwari"], "a": 1, "d": 2, "topic": "Sultanate"}
+{"cat": "india", "q": "Iltutmish received a letter of investiture from the?", "o": ["Abbasid Caliph", "Ottoman Sultan", "Mughal Emperor", "Pope"], "a": 0, "d": 2, "topic": "Sultanate"}
+{"cat": "india", "q": "Which Mongol leader reached the Indus in Iltutmish's reign?", "o": ["Timur", "Genghis Khan", "Kublai Khan", "Hulagu"], "a": 1, "d": 2, "topic": "Sultanate"}
+{"cat": "india", "q": "Which Khwarizm prince fled Genghis Khan into India?", "o": ["Alauddin Masud", "Malik Kafur", "Ghiyasuddin", "Jalaluddin Mangbarni"], "a": 3, "d": 2, "topic": "Sultanate"}
+{"cat": "india", "q": "Who was the only woman to rule the Delhi Sultanate?", "o": ["Chand Bibi", "Nur Jahan", "Rani Durgavati", "Razia Sultan"], "a": 3, "d": 1, "topic": "Sultanate"}
+{"cat": "india", "q": "Razia Sultan was the daughter of?", "o": ["Balban", "Aibak", "Iltutmish", "Alauddin Khalji"], "a": 2, "d": 1, "topic": "Sultanate"}
+{"cat": "india", "q": "Razia Sultan ruled in which century?", "o": ["13th", "11th", "15th", "16th"], "a": 0, "d": 2, "topic": "Sultanate"}
+{"cat": "india", "q": "Who was Razia Sultan's Abyssinian favourite?", "o": ["Malik Kafur", "Altunia", "Khizr Khan", "Jamaluddin Yaqut"], "a": 3, "d": 2, "topic": "Sultanate"}
+{"cat": "india", "q": "Which governor of Bathinda did Razia marry?", "o": ["Yaqut", "Balban", "Altunia", "Aibak"], "a": 2, "d": 2, "topic": "Sultanate"}
+{"cat": "india", "q": "Which Sultan followed a policy of 'blood and iron'?", "o": ["Iltutmish", "Firoz Shah Tughlaq", "Bahlul Lodi", "Balban"], "a": 3, "d": 2, "topic": "Sultanate"}
+{"cat": "india", "q": "Balban made nobles perform which Persian bow?", "o": ["Salaam", "Sijda", "Namaste", "Kurnish"], "a": 1, "d": 2, "topic": "Sultanate"}
+{"cat": "india", "q": "Balban broke the power of which group of nobles?", "o": ["The Forty", "The Sayyids", "The Mansabdars", "The Amirs of Sindh"], "a": 0, "d": 2, "topic": "Sultanate"}
+{"cat": "india", "q": "Balban's title 'Zil-i-Ilahi' means?", "o": ["King of kings", "Sword of Islam", "Shadow of God", "Lord of the world"], "a": 2, "d": 2, "topic": "Sultanate"}
+{"cat": "india", "q": "Balban set up which department for the army?", "o": ["Diwan-i-Riyasat", "Diwan-i-Kohi", "Diwan-i-Arz", "Diwan-i-Insha"], "a": 2, "d": 2, "topic": "Sultanate"}
+{"cat": "india", "q": "Balban's son killed fighting the Mongols in 1285 was?", "o": ["Bughra Khan", "Prince Muhammad", "Kaiqubad", "Khizr Khan"], "a": 1, "d": 3, "topic": "Sultanate"}
+{"cat": "india", "q": "Who wrote the history 'Tabaqat-i-Nasiri'?", "o": ["Ziauddin Barani", "Minhaj-us-Siraj", "Amir Khusrau", "Abul Fazl"], "a": 1, "d": 2, "topic": "Sultanate"}
+{"cat": "india", "q": "Rana Kumbha was the ruler of which kingdom?", "o": ["Mewar", "Marwar", "Malwa", "Amber"], "a": 0, "d": 2, "topic": "Rajputs"}
+{"cat": "india", "q": "Ghor, homeland of Muhammad Ghori, is in present-day?", "o": ["Iran", "Afghanistan", "Turkey", "Uzbekistan"], "a": 1, "d": 1, "topic": "Ghurids"}
+{"cat": "india", "q": "Rani ki Vav became a World Heritage Site in?", "o": ["2004", "1993", "2014", "2021"], "a": 2, "d": 3, "topic": "Monuments"}
+{"cat": "india", "q": "Like Aibak, Iltutmish began his career as a?", "o": ["Prince", "Priest", "Merchant", "Slave"], "a": 3, "d": 1, "topic": "Sultanate"}
