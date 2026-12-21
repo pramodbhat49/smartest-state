@@ -98,6 +98,10 @@ npx wrangler d1 migrations apply smartest-state --remote
 npx wrangler deploy
 ```
 
+`public/_headers` makes browsers check for a new `app.js`, `style.css` and pages on every load, and
+the `?v=` on those links in the HTML files is a second guard: change it (any new value) when you
+change `app.js` or `style.css`.
+
 `0002_state_h2h.sql` (21 Dec) adds the state head-to-head table. If the code goes out before the
 migration, games and rankings carry on as normal; the head-to-head card just stays hidden, and duels
 played in that gap are not in the head-to-head.

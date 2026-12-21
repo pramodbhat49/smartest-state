@@ -1,0 +1,10 @@
+# Pages, script and styles: the browser checks with Cloudflare on every load (a quick "not changed"
+# when nothing changed), so a deploy shows at once and nobody keeps an old copy.
+/
+  Cache-Control: no-cache
+/*.html
+  Cache-Control: no-cache
+/*.js
+  Cache-Control: no-cache
+/*.css
+  Cache-Control: no-cache
