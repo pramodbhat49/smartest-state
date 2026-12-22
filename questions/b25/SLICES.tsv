@@ -1,0 +1,75 @@
+i01	india	no	Ancient India: Indus Valley, Mauryas, Guptas, ancient kingdoms, rulers and their capitals (avoid religious content)
+i02	india	no	Ancient India: foreign travellers, ancient universities, art, cave paintings, inscriptions, coins, ancient scholars and scientists
+i03	india	no	Medieval India: Delhi Sultanate, Vijayanagara, Cholas, Rajputs, Marathas as national history (rulers, battles with years, capitals)
+i04	india	no	Mughal Empire: emperors, battles with years, monuments, administration, visitors to the court
+i05	india	no	Modern India 1757 to 1900: East India Company, battles, Governors-General, 1857 revolt, reforms and acts with years
+i06	india	no	Freedom struggle 1900 to 1947: movements, events and their years, acts, commissions, partition, independence
+i07	india	no	Freedom fighters and leaders: who led what, slogans, newspapers, Congress sessions, Gandhi's movements
+i08	india	no	Constitution of India: drafting, Constituent Assembly, fundamental rights and duties, schedules, key articles everyone learns in school
+i09	india	no	Indian institutions: Parliament, Lok Sabha, Rajya Sabha, President, Vice-President, Supreme Court, Election Commission, CAG, how they work
+i10	india	no	Indian political history 1947 to 1990: Prime Ministers and Presidents with years, landmark national events, wars, reorganisations (neutral facts only)
+i11	india	no	Indian governance 1991 to 2013: Prime Ministers and Presidents with years, liberalisation, landmark laws and national events (neutral facts only)
+i12	india	yes	Indian governance 2014 to 2026: Prime Ministers and Presidents with years, general elections as events, landmark laws, new institutions (neutral facts only, no parties)
+i13	india	no	Indian economy: RBI, rupee, banking, budget basics, GST, stock exchanges, Planning Commission and NITI Aayog, famous economic reforms
+i14	india	yes	Government schemes and missions 2014 to 2026: Swachh Bharat, Jan Dhan, Make in India, Digital India, UPI, Ayushman Bharat, launch years and purpose
+i15	india	no	ISRO and Indian space: Chandrayaan, Mangalyaan, Aditya-L1, PSLV, GSLV, Aryabhata, Indian astronauts, launch sites, space scientists
+i16	india	no	Indian defence: Army, Navy, Air Force basics, missiles, aircraft carriers, ranks, wars with years, gallantry awards, Kargil
+i17	india	no	National symbols and honours: national emblem, anthem, song, flag, animal, bird, national days, Bharat Ratna, Padma awards, Param Vir Chakra
+i18	india	no	Indian monuments and heritage: UNESCO World Heritage sites in India, forts, palaces, towers, who built what, architecture
+i19	india	no	Indian literature and languages: famous national authors and poets, Jnanpith, Sahitya Akademi, scheduled languages, classical languages, famous books (no religious texts)
+i20	india	no	Famous Indians and firsts: scientists, reformers, industrialists, sportspersons as people, first Indian woman to do something, Nobel laureates from India
+i21	india	yes	India 2014 to 2026: infrastructure and landmarks (Vande Bharat, Statue of Unity, new Parliament building, Atal Tunnel, Chenab bridge, expressways, metro) with years
+i22	india	yes	India 2014 to 2026: economy, technology and milestones (UPI, G20 presidency 2023, Chandrayaan-3 landing, demonetisation 2016, digital records, startups)
+i23	india	no	India mixed GK: Indian Railways, IITs, AIIMS, headquarters of national bodies, famous Indian companies and founders, national-level firsts
+g01	geography	no	Rivers of India: origins, tributaries, which sea they flow into, longest, cities on their banks
+g02	geography	no	Lakes, dams, reservoirs and waterfalls of India; famous river-side cities
+g03	geography	no	Mountains of India: ranges, highest peaks, passes, plateaus, hills, glaciers
+g04	geography	no	National parks, tiger reserves, wildlife sanctuaries and biosphere reserves of India, and the animals they are known for
+g05	geography	no	Indian cities: nicknames (Pink City, Silicon Valley of India), ports, airports, famous for, founded by
+g06	geography	no	India physical geography: monsoon, climate, soils, forests, minerals, crops, Thar desert, islands, coasts
+g07	geography	no	India and its neighbours: countries bordering India, seas and straits around India, extreme points, famous boundary lines by name (no disputes)
+g08	geography	no	India map basics: Tropic of Cancer, standard time, area rank in the world, coastline, number of states, capitals of neighbouring countries
+g09	geography	no	World capitals and countries of Asia and Oceania
+g10	geography	no	World capitals and countries of Europe, Africa and the Americas
+g11	geography	no	World rivers, mountains, deserts, oceans, lakes and waterfalls
+g12	geography	no	World countries: currencies, famous landmarks, largest and smallest, nicknames (Land of the Rising Sun)
+g13	geography	no	Indian transport geography: national highways, expressways, tunnels, bridges, railway firsts, major ports and airports
+g14	geography	no	Indian agriculture and resources: Green, White, Blue revolutions, crops and seasons (kharif, rabi), oil fields, coal and iron mining (answers not state names)
+g15	geography	no	Physical world: continents, volcanoes, islands, straits, canals, the largest and longest of each
+g16	geography	no	Earth basics: latitude, longitude, time zones, layers of the earth, rocks, earthquakes, the solar system as geography
+g17	geography	no	Easy India geography mix for school students: rivers, mountains, coasts, islands, capitals of neighbours
+s01	sports	no	Indian cricket history 1932 to 2000: first Test, first wins, 1983 World Cup, captains with years, legends
+s02	sports	yes	Indian cricket 2000 to 2026: series wins, captains with years, famous matches, records set with years
+s03	sports	no	ODI Cricket World Cups 1975 to 2023: winners, finals, hosts, player of the tournament, famous moments
+s04	sports	yes	T20 World Cups, Champions Trophy and World Test Championship: winners and finals with years, through 2026
+s05	sports	yes	IPL 2008 to 2026: winners by year, finals, Orange and Purple caps by year, famous firsts (teams as franchises, no state trivia)
+s06	sports	no	Cricket legends of the world: Bradman, Sobers, Warne, Tendulkar records with years, famous nicknames
+s07	sports	no	Cricket rules, terms and trophies: Ranji Trophy, Duleep Trophy, Ashes, fielding positions, DRS, formats, equipment
+s08	sports	yes	Women's cricket: Indian and world, World Cups with years, famous players, WPL seasons
+s09	sports	no	Cricket grounds and firsts: famous stadiums, Lord's, Eden Gardens, first hat-tricks, first double centuries with years
+s10	sports	no	Olympics: India's Olympic medals with years and athletes, Olympic history, host cities
+s11	sports	yes	Football: FIFA World Cups winners and hosts through 2022 and 2026 if confirmed, Ballon d'Or by year, Indian football, Durand Cup, ISL
+s12	sports	no	Hockey, badminton, kabaddi, wrestling, boxing and shooting in India: famous players, medals with years, Pro Kabaddi
+s13	sports	no	Tennis, chess, athletics, Formula 1 and other world sports: Grand Slams, world champions with years, Viswanathan Anand
+s14	sports	no	Asian Games, Commonwealth Games and sports awards: hosts with years, India's medals, Khel Ratna, Arjuna, Dronacharya
+s15	sports	no	Sports terms and trophies: which term belongs to which sport, number of players per team, famous cups and their sport
+k01	gk	no	World events 2014 to 2019: elections abroad, Brexit, summits, disasters, firsts, sporting and scientific milestones (neutral)
+k02	gk	no	World events 2020 to 2024: COVID-19 timeline facts, vaccines, Olympics, space milestones, world leaders who took office by year (neutral)
+k03	gk	yes	World events 2025 and 2026 only, each confirmed with a source: summits, elections abroad as events, sport, science, space
+k04	gk	yes	Nobel prizes and big international awards 2014 to 2026: winners by year and field, Booker, Oscars excluded (pop culture)
+k05	gk	no	Inventions, inventors and discoveries: telephone, bulb, penicillin, internet, who invented what and when
+k06	gk	no	Technology and internet: company founders, computing terms and abbreviations, famous firsts in technology, social media only as companies
+k07	gk	no	International organisations: UN and its agencies, WHO, IMF, World Bank, BRICS, SAARC, ASEAN, their headquarters and founding years
+k08	gk	no	Books and authors: classic world literature and Indian English writers, famous fictional detectives, who wrote what
+k09	gk	no	Mixed world GK: Seven Wonders, largest and smallest things, famous firsts, flags, currencies, nicknames of places
+k10	gk	yes	Space and astronomy 2014 to 2026 worldwide: missions, landings, telescopes (James Webb), first images, with years
+k11	gk	no	Famous people in world history: scientists, explorers, inventors, leaders before 1990, who did what
+k12	gk	no	Everyday GK: units of measure, abbreviations (GDP, NASA, ISRO), food and nutrition facts, calendars, colours, animals
+c01	science	no	Physics basics: SI units, laws of motion, light, sound, electricity, simple machines
+c02	science	no	Physics: famous physicists and discoveries, energy, magnetism, heat, everyday physics
+c03	science	no	Chemistry: elements and symbols, common compounds and their formulas, everyday chemistry (baking soda, salt)
+c04	science	no	Chemistry: acids and bases, metals and non-metals, periodic table facts, gases in the air
+c05	science	no	Biology: plants and animals, classification, largest and fastest animals, plant parts and processes
+c06	science	no	Biology: cells, DNA and genetics basics, microbes, famous biologists and discoveries
+c07	science	no	Human body and health: organs, bones, blood, vitamins and deficiency diseases, nutrition
+c08	science	no	Environment and earth science: ecology, pollution, climate, weather instruments, renewable energy, everyday science

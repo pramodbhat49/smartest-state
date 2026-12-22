@@ -30,8 +30,9 @@ minute; question stats are written once per set of 10 games.
 | `public/` | The site: home, state picker, duel, result, share card, leaderboard, about, privacy, and `review.html` for checking questions |
 | `migrations/0001_init.sql` | D1 schema |
 | `migrations/0002_state_h2h.sql` | state head-to-head table |
-| `questions/bank.jsonl` | 21,913 live questions (passed automated checks and a second check; 2025-26 facts confirmed online, with the source in a `src` field). Questions taken out stay in the file marked `removed` |
+| `questions/bank.jsonl` | 44,321 live questions (passed automated checks and a second check; 2025-26 facts confirmed online, with the source in a `src` field). Questions taken out stay in the file marked `removed` |
 | `questions/held-for-review.jsonl` | 123 questions held back, each with the reason (2 more new ones in `questions/fresh/new-held.jsonl`) |
+| `questions/b25/` | How the December 2026 batch of 22,411 easier questions was written (guide, topic list, easy maths generator in `scripts/gen-maths-easy.mjs`). `questions/held-b25.jsonl` holds the 284 the second check held back |
 | `seed/*.sql` | The bank as SQL for D1 (built by `npm run questions:sql`) |
 | `scripts/` | Question tools (maths generator, checker, cross-check merge, seed builder) and an end-to-end smoke test |
 | `test/` | 57 tests: rules plus the full engine on a real SQLite database, including a check that answers 1 to 4 write nothing |

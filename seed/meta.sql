@@ -1,1 +1,1 @@
-INSERT INTO meta (k, v) VALUES ('cat_counts', '{"geography":3541,"gk":4021,"india":3914,"science":3932,"sports":4757,"maths":3391}') ON CONFLICT(k) DO UPDATE SET v = excluded.v;
+INSERT INTO meta (k, v) VALUES ('cat_counts', '{"geography":7990,"gk":7365,"india":9831,"science":6289,"sports":8601,"maths":5891}') ON CONFLICT(k) DO UPDATE SET v = excluded.v;
